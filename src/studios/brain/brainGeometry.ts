@@ -81,11 +81,12 @@ function hemisphereSurface(e: Ellipsoid, wSeg: number, hSeg: number, fixedLobe: 
   return { index: sphere.index!.array as ArrayLike<number>, mni, shade, count: n, dispose: () => sphere.dispose() };
 }
 
-/** Builds the cortical surface of both hemispheres, split into one mesh per lobe and side. */
-export function buildCortex(): LobeMesh[] {
+/** Builds the cortical surface of both hemispheres, split into one mesh per lobe and side. `detail` scales the mesh resolution. */
+export function buildCortex(detail = 1): LobeMesh[] {
+  const seg = (n: number) => Math.round(n * detail);
   const parts = [
-    { surf: hemisphereSurface(CEREBRUM, 150, 110, null), fixed: null as LobeId | null },
-    { surf: hemisphereSurface(TEMPORAL, 80, 56, 'ANAT-TEMPORAL-LOBE'), fixed: 'ANAT-TEMPORAL-LOBE' as LobeId | null },
+    { surf: hemisphereSurface(CEREBRUM, seg(150), seg(110), null), fixed: null as LobeId | null },
+    { surf: hemisphereSurface(TEMPORAL, seg(80), seg(56), 'ANAT-TEMPORAL-LOBE'), fixed: 'ANAT-TEMPORAL-LOBE' as LobeId | null },
   ];
   const out: LobeMesh[] = [];
   for (const side of ['R', 'L'] as const) {

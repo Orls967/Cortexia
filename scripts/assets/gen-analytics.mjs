@@ -3,12 +3,9 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { ASSETS, ROOT, withKernels } from './kernels.mjs';
+import { random } from './random.mjs';
 import { PY } from './analytics-python.mjs';
 
-export function random(seed) {
-  let a = seed >>> 0; const u = () => { a = (a + 0x6d2b79f5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-  return { u, n: () => Math.sqrt(-2 * Math.log(1 - u())) * Math.cos(2 * Math.PI * u()), e: (m) => -m * Math.log(1 - u()) };
-}
 const R6 = (a) => Array.from(a, (v) => +v.toPrecision(7)), seq = (n, f) => Array.from({ length: n }, (_, i) => f(i));
 
 await withKernels(async (K) => {

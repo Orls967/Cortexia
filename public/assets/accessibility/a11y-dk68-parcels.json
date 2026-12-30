@@ -5,276 +5,276 @@
   "entryCount": 68,
   "entries": [
     {
-      "id": "{'id': 'lh-bankssts', 'hemi': 'L', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [-52, -44, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-bankssts', 'hemi': 'L', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [-52, -44, 6]}."
+      "id": "lh-bankssts",
+      "longDescription": "Bankssts, left hemisphere, temporal lobe. Centre: 52 mm left of the midline, 44 mm behind the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'lh-caudalanteriorcingulate', 'hemi': 'L', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 18, 28]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-caudalanteriorcingulate', 'hemi': 'L', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 18, 28]}."
+      "id": "lh-caudalanteriorcingulate",
+      "longDescription": "Caudal anterior cingulate, left hemisphere, cingulate lobe. Centre: 6 mm left of the midline, 18 mm in front of the anterior commissure, 28 mm above it."
     },
     {
-      "id": "{'id': 'lh-caudalmiddlefrontal', 'hemi': 'L', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [-38, 10, 48]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-caudalmiddlefrontal', 'hemi': 'L', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [-38, 10, 48]}."
+      "id": "lh-caudalmiddlefrontal",
+      "longDescription": "Caudal middle frontal, left hemisphere, frontal lobe. Centre: 38 mm left of the midline, 10 mm in front of the anterior commissure, 48 mm above it."
     },
     {
-      "id": "{'id': 'lh-cuneus', 'hemi': 'L', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [-8, -80, 20]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-cuneus', 'hemi': 'L', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [-8, -80, 20]}."
+      "id": "lh-cuneus",
+      "longDescription": "Cuneus, left hemisphere, occipital lobe. Centre: 8 mm left of the midline, 80 mm behind the anterior commissure, 20 mm above it."
     },
     {
-      "id": "{'id': 'lh-entorhinal', 'hemi': 'L', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [-24, -8, -32]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-entorhinal', 'hemi': 'L', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [-24, -8, -32]}."
+      "id": "lh-entorhinal",
+      "longDescription": "Entorhinal, left hemisphere, temporal lobe. Centre: 24 mm left of the midline, 8 mm behind the anterior commissure, 32 mm below it."
     },
     {
-      "id": "{'id': 'lh-fusiform', 'hemi': 'L', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [-34, -44, -20]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-fusiform', 'hemi': 'L', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [-34, -44, -20]}."
+      "id": "lh-fusiform",
+      "longDescription": "Fusiform, left hemisphere, temporal lobe. Centre: 34 mm left of the midline, 44 mm behind the anterior commissure, 20 mm below it."
     },
     {
-      "id": "{'id': 'lh-inferiorparietal', 'hemi': 'L', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [-44, -64, 30]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-inferiorparietal', 'hemi': 'L', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [-44, -64, 30]}."
+      "id": "lh-inferiorparietal",
+      "longDescription": "Inferior parietal, left hemisphere, parietal lobe. Centre: 44 mm left of the midline, 64 mm behind the anterior commissure, 30 mm above it."
     },
     {
-      "id": "{'id': 'lh-inferiortemporal', 'hemi': 'L', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [-50, -32, -24]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-inferiortemporal', 'hemi': 'L', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [-50, -32, -24]}."
+      "id": "lh-inferiortemporal",
+      "longDescription": "Inferior temporal, left hemisphere, temporal lobe. Centre: 50 mm left of the midline, 32 mm behind the anterior commissure, 24 mm below it."
     },
     {
-      "id": "{'id': 'lh-isthmuscingulate', 'hemi': 'L', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [-8, -46, 14]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-isthmuscingulate', 'hemi': 'L', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [-8, -46, 14]}."
+      "id": "lh-isthmuscingulate",
+      "longDescription": "Isthmus cingulate, left hemisphere, cingulate lobe. Centre: 8 mm left of the midline, 46 mm behind the anterior commissure, 14 mm above it."
     },
     {
-      "id": "{'id': 'lh-lateraloccipital', 'hemi': 'L', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [-32, -86, 2]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-lateraloccipital', 'hemi': 'L', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [-32, -86, 2]}."
+      "id": "lh-lateraloccipital",
+      "longDescription": "Lateral occipital, left hemisphere, occipital lobe. Centre: 32 mm left of the midline, 86 mm behind the anterior commissure, 2 mm above it."
     },
     {
-      "id": "{'id': 'lh-lateralorbitofrontal', 'hemi': 'L', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [-26, 34, -14]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-lateralorbitofrontal', 'hemi': 'L', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [-26, 34, -14]}."
+      "id": "lh-lateralorbitofrontal",
+      "longDescription": "Lateral orbitofrontal, left hemisphere, frontal lobe. Centre: 26 mm left of the midline, 34 mm in front of the anterior commissure, 14 mm below it."
     },
     {
-      "id": "{'id': 'lh-lingual', 'hemi': 'L', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [-14, -68, -4]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-lingual', 'hemi': 'L', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [-14, -68, -4]}."
+      "id": "lh-lingual",
+      "longDescription": "Lingual, left hemisphere, occipital lobe. Centre: 14 mm left of the midline, 68 mm behind the anterior commissure, 4 mm below it."
     },
     {
-      "id": "{'id': 'lh-medialorbitofrontal', 'hemi': 'L', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [-6, 40, -16]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-medialorbitofrontal', 'hemi': 'L', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [-6, 40, -16]}."
+      "id": "lh-medialorbitofrontal",
+      "longDescription": "Medial orbitofrontal, left hemisphere, frontal lobe. Centre: 6 mm left of the midline, 40 mm in front of the anterior commissure, 16 mm below it."
     },
     {
-      "id": "{'id': 'lh-middletemporal', 'hemi': 'L', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [-58, -26, -12]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-middletemporal', 'hemi': 'L', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [-58, -26, -12]}."
+      "id": "lh-middletemporal",
+      "longDescription": "Middle temporal, left hemisphere, temporal lobe. Centre: 58 mm left of the midline, 26 mm behind the anterior commissure, 12 mm below it."
     },
     {
-      "id": "{'id': 'lh-parahippocampal', 'hemi': 'L', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [-24, -30, -16]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parahippocampal', 'hemi': 'L', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [-24, -30, -16]}."
+      "id": "lh-parahippocampal",
+      "longDescription": "Parahippocampal, left hemisphere, temporal lobe. Centre: 24 mm left of the midline, 30 mm behind the anterior commissure, 16 mm below it."
     },
     {
-      "id": "{'id': 'lh-paracentral', 'hemi': 'L', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [-8, -28, 58]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-paracentral', 'hemi': 'L', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [-8, -28, 58]}."
+      "id": "lh-paracentral",
+      "longDescription": "Paracentral, left hemisphere, frontal lobe. Centre: 8 mm left of the midline, 28 mm behind the anterior commissure, 58 mm above it."
     },
     {
-      "id": "{'id': 'lh-parsopercularis', 'hemi': 'L', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [-48, 14, 14]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parsopercularis', 'hemi': 'L', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [-48, 14, 14]}."
+      "id": "lh-parsopercularis",
+      "longDescription": "Pars opercularis, left hemisphere, frontal lobe. Centre: 48 mm left of the midline, 14 mm in front of the anterior commissure, 14 mm above it."
     },
     {
-      "id": "{'id': 'lh-parsorbitalis', 'hemi': 'L', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [-44, 34, -8]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parsorbitalis', 'hemi': 'L', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [-44, 34, -8]}."
+      "id": "lh-parsorbitalis",
+      "longDescription": "Pars orbitalis, left hemisphere, frontal lobe. Centre: 44 mm left of the midline, 34 mm in front of the anterior commissure, 8 mm below it."
     },
     {
-      "id": "{'id': 'lh-parstriangularis', 'hemi': 'L', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [-48, 28, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parstriangularis', 'hemi': 'L', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [-48, 28, 6]}."
+      "id": "lh-parstriangularis",
+      "longDescription": "Pars triangularis, left hemisphere, frontal lobe. Centre: 48 mm left of the midline, 28 mm in front of the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'lh-pericalcarine', 'hemi': 'L', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [-12, -80, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-pericalcarine', 'hemi': 'L', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [-12, -80, 6]}."
+      "id": "lh-pericalcarine",
+      "longDescription": "Pericalcarine, left hemisphere, occipital lobe. Centre: 12 mm left of the midline, 80 mm behind the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'lh-postcentral', 'hemi': 'L', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [-42, -26, 52]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-postcentral', 'hemi': 'L', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [-42, -26, 52]}."
+      "id": "lh-postcentral",
+      "longDescription": "Postcentral, left hemisphere, parietal lobe. Centre: 42 mm left of the midline, 26 mm behind the anterior commissure, 52 mm above it."
     },
     {
-      "id": "{'id': 'lh-posteriorcingulate', 'hemi': 'L', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, -22, 36]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-posteriorcingulate', 'hemi': 'L', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, -22, 36]}."
+      "id": "lh-posteriorcingulate",
+      "longDescription": "Posterior cingulate, left hemisphere, cingulate lobe. Centre: 6 mm left of the midline, 22 mm behind the anterior commissure, 36 mm above it."
     },
     {
-      "id": "{'id': 'lh-precentral', 'hemi': 'L', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [-38, -10, 52]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-precentral', 'hemi': 'L', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [-38, -10, 52]}."
+      "id": "lh-precentral",
+      "longDescription": "Precentral, left hemisphere, frontal lobe. Centre: 38 mm left of the midline, 10 mm behind the anterior commissure, 52 mm above it."
     },
     {
-      "id": "{'id': 'lh-precuneus', 'hemi': 'L', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [-10, -58, 40]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-precuneus', 'hemi': 'L', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [-10, -58, 40]}."
+      "id": "lh-precuneus",
+      "longDescription": "Precuneus, left hemisphere, parietal lobe. Centre: 10 mm left of the midline, 58 mm behind the anterior commissure, 40 mm above it."
     },
     {
-      "id": "{'id': 'lh-rostralanteriorcingulate', 'hemi': 'L', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 36, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-rostralanteriorcingulate', 'hemi': 'L', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 36, 6]}."
+      "id": "lh-rostralanteriorcingulate",
+      "longDescription": "Rostral anterior cingulate, left hemisphere, cingulate lobe. Centre: 6 mm left of the midline, 36 mm in front of the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'lh-rostralmiddlefrontal', 'hemi': 'L', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [-34, 44, 20]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-rostralmiddlefrontal', 'hemi': 'L', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [-34, 44, 20]}."
+      "id": "lh-rostralmiddlefrontal",
+      "longDescription": "Rostral middle frontal, left hemisphere, frontal lobe. Centre: 34 mm left of the midline, 44 mm in front of the anterior commissure, 20 mm above it."
     },
     {
-      "id": "{'id': 'lh-superiorfrontal', 'hemi': 'L', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [-14, 28, 50]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-superiorfrontal', 'hemi': 'L', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [-14, 28, 50]}."
+      "id": "lh-superiorfrontal",
+      "longDescription": "Superior frontal, left hemisphere, frontal lobe. Centre: 14 mm left of the midline, 28 mm in front of the anterior commissure, 50 mm above it."
     },
     {
-      "id": "{'id': 'lh-superiorparietal', 'hemi': 'L', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [-24, -60, 56]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-superiorparietal', 'hemi': 'L', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [-24, -60, 56]}."
+      "id": "lh-superiorparietal",
+      "longDescription": "Superior parietal, left hemisphere, parietal lobe. Centre: 24 mm left of the midline, 60 mm behind the anterior commissure, 56 mm above it."
     },
     {
-      "id": "{'id': 'lh-superiortemporal', 'hemi': 'L', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [-56, -14, -2]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-superiortemporal', 'hemi': 'L', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [-56, -14, -2]}."
+      "id": "lh-superiortemporal",
+      "longDescription": "Superior temporal, left hemisphere, temporal lobe. Centre: 56 mm left of the midline, 14 mm behind the anterior commissure, 2 mm below it."
     },
     {
-      "id": "{'id': 'lh-supramarginal', 'hemi': 'L', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [-54, -38, 32]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-supramarginal', 'hemi': 'L', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [-54, -38, 32]}."
+      "id": "lh-supramarginal",
+      "longDescription": "Supramarginal, left hemisphere, parietal lobe. Centre: 54 mm left of the midline, 38 mm behind the anterior commissure, 32 mm above it."
     },
     {
-      "id": "{'id': 'lh-frontalpole', 'hemi': 'L', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [-10, 62, -6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-frontalpole', 'hemi': 'L', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [-10, 62, -6]}."
+      "id": "lh-frontalpole",
+      "longDescription": "Frontal pole, left hemisphere, frontal lobe. Centre: 10 mm left of the midline, 62 mm in front of the anterior commissure, 6 mm below it."
     },
     {
-      "id": "{'id': 'lh-temporalpole', 'hemi': 'L', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [-36, 12, -34]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-temporalpole', 'hemi': 'L', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [-36, 12, -34]}."
+      "id": "lh-temporalpole",
+      "longDescription": "Temporal pole, left hemisphere, temporal lobe. Centre: 36 mm left of the midline, 12 mm in front of the anterior commissure, 34 mm below it."
     },
     {
-      "id": "{'id': 'lh-transversetemporal', 'hemi': 'L', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [-46, -22, 10]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-transversetemporal', 'hemi': 'L', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [-46, -22, 10]}."
+      "id": "lh-transversetemporal",
+      "longDescription": "Transverse temporal, left hemisphere, temporal lobe. Centre: 46 mm left of the midline, 22 mm behind the anterior commissure, 10 mm above it."
     },
     {
-      "id": "{'id': 'lh-insula', 'hemi': 'L', 'name': 'insula', 'lobe': 'Insula', 'coords': [-36, 2, 4]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-insula', 'hemi': 'L', 'name': 'insula', 'lobe': 'Insula', 'coords': [-36, 2, 4]}."
+      "id": "lh-insula",
+      "longDescription": "Insula, left hemisphere, insula lobe. Centre: 36 mm left of the midline, 2 mm in front of the anterior commissure, 4 mm above it."
     },
     {
-      "id": "{'id': 'rh-bankssts', 'hemi': 'R', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [52, -44, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-bankssts', 'hemi': 'R', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [52, -44, 6]}."
+      "id": "rh-bankssts",
+      "longDescription": "Bankssts, right hemisphere, temporal lobe. Centre: 52 mm right of the midline, 44 mm behind the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'rh-caudalanteriorcingulate', 'hemi': 'R', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 18, 28]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-caudalanteriorcingulate', 'hemi': 'R', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 18, 28]}."
+      "id": "rh-caudalanteriorcingulate",
+      "longDescription": "Caudal anterior cingulate, right hemisphere, cingulate lobe. Centre: 6 mm right of the midline, 18 mm in front of the anterior commissure, 28 mm above it."
     },
     {
-      "id": "{'id': 'rh-caudalmiddlefrontal', 'hemi': 'R', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [38, 10, 48]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-caudalmiddlefrontal', 'hemi': 'R', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [38, 10, 48]}."
+      "id": "rh-caudalmiddlefrontal",
+      "longDescription": "Caudal middle frontal, right hemisphere, frontal lobe. Centre: 38 mm right of the midline, 10 mm in front of the anterior commissure, 48 mm above it."
     },
     {
-      "id": "{'id': 'rh-cuneus', 'hemi': 'R', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [8, -80, 20]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-cuneus', 'hemi': 'R', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [8, -80, 20]}."
+      "id": "rh-cuneus",
+      "longDescription": "Cuneus, right hemisphere, occipital lobe. Centre: 8 mm right of the midline, 80 mm behind the anterior commissure, 20 mm above it."
     },
     {
-      "id": "{'id': 'rh-entorhinal', 'hemi': 'R', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [24, -8, -32]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-entorhinal', 'hemi': 'R', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [24, -8, -32]}."
+      "id": "rh-entorhinal",
+      "longDescription": "Entorhinal, right hemisphere, temporal lobe. Centre: 24 mm right of the midline, 8 mm behind the anterior commissure, 32 mm below it."
     },
     {
-      "id": "{'id': 'rh-fusiform', 'hemi': 'R', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [34, -44, -20]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-fusiform', 'hemi': 'R', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [34, -44, -20]}."
+      "id": "rh-fusiform",
+      "longDescription": "Fusiform, right hemisphere, temporal lobe. Centre: 34 mm right of the midline, 44 mm behind the anterior commissure, 20 mm below it."
     },
     {
-      "id": "{'id': 'rh-inferiorparietal', 'hemi': 'R', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [44, -64, 30]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-inferiorparietal', 'hemi': 'R', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [44, -64, 30]}."
+      "id": "rh-inferiorparietal",
+      "longDescription": "Inferior parietal, right hemisphere, parietal lobe. Centre: 44 mm right of the midline, 64 mm behind the anterior commissure, 30 mm above it."
     },
     {
-      "id": "{'id': 'rh-inferiortemporal', 'hemi': 'R', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [50, -32, -24]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-inferiortemporal', 'hemi': 'R', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [50, -32, -24]}."
+      "id": "rh-inferiortemporal",
+      "longDescription": "Inferior temporal, right hemisphere, temporal lobe. Centre: 50 mm right of the midline, 32 mm behind the anterior commissure, 24 mm below it."
     },
     {
-      "id": "{'id': 'rh-isthmuscingulate', 'hemi': 'R', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [8, -46, 14]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-isthmuscingulate', 'hemi': 'R', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [8, -46, 14]}."
+      "id": "rh-isthmuscingulate",
+      "longDescription": "Isthmus cingulate, right hemisphere, cingulate lobe. Centre: 8 mm right of the midline, 46 mm behind the anterior commissure, 14 mm above it."
     },
     {
-      "id": "{'id': 'rh-lateraloccipital', 'hemi': 'R', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [32, -86, 2]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-lateraloccipital', 'hemi': 'R', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [32, -86, 2]}."
+      "id": "rh-lateraloccipital",
+      "longDescription": "Lateral occipital, right hemisphere, occipital lobe. Centre: 32 mm right of the midline, 86 mm behind the anterior commissure, 2 mm above it."
     },
     {
-      "id": "{'id': 'rh-lateralorbitofrontal', 'hemi': 'R', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [26, 34, -14]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-lateralorbitofrontal', 'hemi': 'R', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [26, 34, -14]}."
+      "id": "rh-lateralorbitofrontal",
+      "longDescription": "Lateral orbitofrontal, right hemisphere, frontal lobe. Centre: 26 mm right of the midline, 34 mm in front of the anterior commissure, 14 mm below it."
     },
     {
-      "id": "{'id': 'rh-lingual', 'hemi': 'R', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [14, -68, -4]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-lingual', 'hemi': 'R', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [14, -68, -4]}."
+      "id": "rh-lingual",
+      "longDescription": "Lingual, right hemisphere, occipital lobe. Centre: 14 mm right of the midline, 68 mm behind the anterior commissure, 4 mm below it."
     },
     {
-      "id": "{'id': 'rh-medialorbitofrontal', 'hemi': 'R', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [6, 40, -16]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-medialorbitofrontal', 'hemi': 'R', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [6, 40, -16]}."
+      "id": "rh-medialorbitofrontal",
+      "longDescription": "Medial orbitofrontal, right hemisphere, frontal lobe. Centre: 6 mm right of the midline, 40 mm in front of the anterior commissure, 16 mm below it."
     },
     {
-      "id": "{'id': 'rh-middletemporal', 'hemi': 'R', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [58, -26, -12]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-middletemporal', 'hemi': 'R', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [58, -26, -12]}."
+      "id": "rh-middletemporal",
+      "longDescription": "Middle temporal, right hemisphere, temporal lobe. Centre: 58 mm right of the midline, 26 mm behind the anterior commissure, 12 mm below it."
     },
     {
-      "id": "{'id': 'rh-parahippocampal', 'hemi': 'R', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [24, -30, -16]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parahippocampal', 'hemi': 'R', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [24, -30, -16]}."
+      "id": "rh-parahippocampal",
+      "longDescription": "Parahippocampal, right hemisphere, temporal lobe. Centre: 24 mm right of the midline, 30 mm behind the anterior commissure, 16 mm below it."
     },
     {
-      "id": "{'id': 'rh-paracentral', 'hemi': 'R', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [8, -28, 58]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-paracentral', 'hemi': 'R', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [8, -28, 58]}."
+      "id": "rh-paracentral",
+      "longDescription": "Paracentral, right hemisphere, frontal lobe. Centre: 8 mm right of the midline, 28 mm behind the anterior commissure, 58 mm above it."
     },
     {
-      "id": "{'id': 'rh-parsopercularis', 'hemi': 'R', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [48, 14, 14]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parsopercularis', 'hemi': 'R', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [48, 14, 14]}."
+      "id": "rh-parsopercularis",
+      "longDescription": "Pars opercularis, right hemisphere, frontal lobe. Centre: 48 mm right of the midline, 14 mm in front of the anterior commissure, 14 mm above it."
     },
     {
-      "id": "{'id': 'rh-parsorbitalis', 'hemi': 'R', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [44, 34, -8]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parsorbitalis', 'hemi': 'R', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [44, 34, -8]}."
+      "id": "rh-parsorbitalis",
+      "longDescription": "Pars orbitalis, right hemisphere, frontal lobe. Centre: 44 mm right of the midline, 34 mm in front of the anterior commissure, 8 mm below it."
     },
     {
-      "id": "{'id': 'rh-parstriangularis', 'hemi': 'R', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [48, 28, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parstriangularis', 'hemi': 'R', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [48, 28, 6]}."
+      "id": "rh-parstriangularis",
+      "longDescription": "Pars triangularis, right hemisphere, frontal lobe. Centre: 48 mm right of the midline, 28 mm in front of the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'rh-pericalcarine', 'hemi': 'R', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [12, -80, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-pericalcarine', 'hemi': 'R', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [12, -80, 6]}."
+      "id": "rh-pericalcarine",
+      "longDescription": "Pericalcarine, right hemisphere, occipital lobe. Centre: 12 mm right of the midline, 80 mm behind the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'rh-postcentral', 'hemi': 'R', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [42, -26, 52]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-postcentral', 'hemi': 'R', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [42, -26, 52]}."
+      "id": "rh-postcentral",
+      "longDescription": "Postcentral, right hemisphere, parietal lobe. Centre: 42 mm right of the midline, 26 mm behind the anterior commissure, 52 mm above it."
     },
     {
-      "id": "{'id': 'rh-posteriorcingulate', 'hemi': 'R', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, -22, 36]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-posteriorcingulate', 'hemi': 'R', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, -22, 36]}."
+      "id": "rh-posteriorcingulate",
+      "longDescription": "Posterior cingulate, right hemisphere, cingulate lobe. Centre: 6 mm right of the midline, 22 mm behind the anterior commissure, 36 mm above it."
     },
     {
-      "id": "{'id': 'rh-precentral', 'hemi': 'R', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [38, -10, 52]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-precentral', 'hemi': 'R', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [38, -10, 52]}."
+      "id": "rh-precentral",
+      "longDescription": "Precentral, right hemisphere, frontal lobe. Centre: 38 mm right of the midline, 10 mm behind the anterior commissure, 52 mm above it."
     },
     {
-      "id": "{'id': 'rh-precuneus', 'hemi': 'R', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [10, -58, 40]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-precuneus', 'hemi': 'R', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [10, -58, 40]}."
+      "id": "rh-precuneus",
+      "longDescription": "Precuneus, right hemisphere, parietal lobe. Centre: 10 mm right of the midline, 58 mm behind the anterior commissure, 40 mm above it."
     },
     {
-      "id": "{'id': 'rh-rostralanteriorcingulate', 'hemi': 'R', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 36, 6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-rostralanteriorcingulate', 'hemi': 'R', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 36, 6]}."
+      "id": "rh-rostralanteriorcingulate",
+      "longDescription": "Rostral anterior cingulate, right hemisphere, cingulate lobe. Centre: 6 mm right of the midline, 36 mm in front of the anterior commissure, 6 mm above it."
     },
     {
-      "id": "{'id': 'rh-rostralmiddlefrontal', 'hemi': 'R', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [34, 44, 20]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-rostralmiddlefrontal', 'hemi': 'R', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [34, 44, 20]}."
+      "id": "rh-rostralmiddlefrontal",
+      "longDescription": "Rostral middle frontal, right hemisphere, frontal lobe. Centre: 34 mm right of the midline, 44 mm in front of the anterior commissure, 20 mm above it."
     },
     {
-      "id": "{'id': 'rh-superiorfrontal', 'hemi': 'R', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [14, 28, 50]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-superiorfrontal', 'hemi': 'R', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [14, 28, 50]}."
+      "id": "rh-superiorfrontal",
+      "longDescription": "Superior frontal, right hemisphere, frontal lobe. Centre: 14 mm right of the midline, 28 mm in front of the anterior commissure, 50 mm above it."
     },
     {
-      "id": "{'id': 'rh-superiorparietal', 'hemi': 'R', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [24, -60, 56]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-superiorparietal', 'hemi': 'R', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [24, -60, 56]}."
+      "id": "rh-superiorparietal",
+      "longDescription": "Superior parietal, right hemisphere, parietal lobe. Centre: 24 mm right of the midline, 60 mm behind the anterior commissure, 56 mm above it."
     },
     {
-      "id": "{'id': 'rh-superiortemporal', 'hemi': 'R', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [56, -14, -2]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-superiortemporal', 'hemi': 'R', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [56, -14, -2]}."
+      "id": "rh-superiortemporal",
+      "longDescription": "Superior temporal, right hemisphere, temporal lobe. Centre: 56 mm right of the midline, 14 mm behind the anterior commissure, 2 mm below it."
     },
     {
-      "id": "{'id': 'rh-supramarginal', 'hemi': 'R', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [54, -38, 32]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-supramarginal', 'hemi': 'R', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [54, -38, 32]}."
+      "id": "rh-supramarginal",
+      "longDescription": "Supramarginal, right hemisphere, parietal lobe. Centre: 54 mm right of the midline, 38 mm behind the anterior commissure, 32 mm above it."
     },
     {
-      "id": "{'id': 'rh-frontalpole', 'hemi': 'R', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [10, 62, -6]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-frontalpole', 'hemi': 'R', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [10, 62, -6]}."
+      "id": "rh-frontalpole",
+      "longDescription": "Frontal pole, right hemisphere, frontal lobe. Centre: 10 mm right of the midline, 62 mm in front of the anterior commissure, 6 mm below it."
     },
     {
-      "id": "{'id': 'rh-temporalpole', 'hemi': 'R', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [36, 12, -34]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-temporalpole', 'hemi': 'R', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [36, 12, -34]}."
+      "id": "rh-temporalpole",
+      "longDescription": "Temporal pole, right hemisphere, temporal lobe. Centre: 36 mm right of the midline, 12 mm in front of the anterior commissure, 34 mm below it."
     },
     {
-      "id": "{'id': 'rh-transversetemporal', 'hemi': 'R', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [46, -22, 10]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-transversetemporal', 'hemi': 'R', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [46, -22, 10]}."
+      "id": "rh-transversetemporal",
+      "longDescription": "Transverse temporal, right hemisphere, temporal lobe. Centre: 46 mm right of the midline, 22 mm behind the anterior commissure, 10 mm above it."
     },
     {
-      "id": "{'id': 'rh-insula', 'hemi': 'R', 'name': 'insula', 'lobe': 'Insula', 'coords': [36, 2, 4]}",
-      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-insula', 'hemi': 'R', 'name': 'insula', 'lobe': 'Insula', 'coords': [36, 2, 4]}."
+      "id": "rh-insula",
+      "longDescription": "Insula, right hemisphere, insula lobe. Centre: 36 mm right of the midline, 2 mm in front of the anterior commissure, 4 mm above it."
     }
   ],
   "schemaVersion": "1.0.0"
