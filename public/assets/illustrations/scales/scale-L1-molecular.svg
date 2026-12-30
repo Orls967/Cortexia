@@ -13,5 +13,5 @@
   <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">L1 · Molecular</text>
   <text x="224" y="23" text-anchor="end" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10"></text>
   <rect x="35" y="72" width="170" height="32" rx="6" fill="#1E293B" stroke="#334155"/><rect x="82" y="54" width="22" height="68" rx="7" fill="#38BDF8" fill-opacity="0.7"/><rect x="136" y="54" width="22" height="68" rx="7" fill="#A855F7" fill-opacity="0.7"/><circle cx="120" cy="88" r="6" fill="#F59E0B"/>
-  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">0.1–10 nm · µs–ms</text>
+  <text x="16" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">0.1 nm – 20 nm · µs – s</text>
 </svg>

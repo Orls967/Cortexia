@@ -13,5 +13,5 @@
   <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">L8 · Brain Networks</text>
   <text x="224" y="23" text-anchor="end" fill="#06B6D4" font-family="JetBrains Mono, monospace" font-size="10"></text>
   <ellipse cx="120" cy="90" rx="68" ry="46" fill="#0D1422" stroke="#334155"/><line x1="80" y1="74" x2="160" y2="74" stroke="#38BDF8" stroke-width="1.5"/><line x1="80" y1="74" x2="120" y2="115" stroke="#A855F7" stroke-width="1.5"/><line x1="160" y1="74" x2="120" y2="115" stroke="#F59E0B" stroke-width="1.5"/><circle cx="80" cy="74" r="7" fill="#38BDF8"/><circle cx="160" cy="74" r="7" fill="#10B981"/><circle cx="120" cy="115" r="7" fill="#F59E0B"/><circle cx="120" cy="64" r="6" fill="#A855F7"/>
-  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">10–20 cm · 100 ms–years</text>
+  <text x="16" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">5 cm – 20 cm · 100 ms – years</text>
 </svg>

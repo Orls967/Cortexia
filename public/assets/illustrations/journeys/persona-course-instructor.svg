@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Course Instructor">
-  <rect x="2" y="2" width="116" height="116" rx="18" fill="#111827" stroke="#10B981" stroke-width="2"/>
-  <circle cx="60" cy="56" r="34" fill="#10B981" fill-opacity="0.14"/>
-  <path d="M38 42 H82 V72 H38 Z M52 78 H68 M60 72 V78" fill="none" stroke="#10B981" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="60" y="106" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700">Worksheets &amp; Bundl</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Teacher"><rect x="1" y="1" width="118" height="118" rx="16" fill="#0f172a" stroke="#34d399" stroke-width="1.5"/><path d="M22 24H98V68H22ZM60 68V80M44 80H76" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M32 56L46 42L58 50L86 34" fill="none" stroke="#f59e0b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" /><text x="60" y="104" fill="#f1f5f9" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Teacher</text></svg>

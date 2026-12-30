@@ -1,5 +1,8 @@
-import { useEffect, useRef } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { AssetImage } from '../../components/media/AssetImage';
+import { ShowcaseGallery } from '../../components/media/ShowcaseGallery';
+import { assetUrl } from '../../data/assets';
 
 interface Node { x: number; y: number; vx: number; vy: number; r: number; glow: number; kind: 'E' | 'I' }
 interface Pulse { a: number; b: number; t: number; speed: number }
@@ -105,20 +108,61 @@ function useNetworkAnimation(canvasRef: React.RefObject<HTMLCanvasElement | null
   }, [canvasRef]);
 }
 
+const PROFILES = [
+  { id: 'student-undergrad', title: 'Student', text: 'See a structure in 3D, zoom in to its cells and simulate one of them.', journey: '01-anatomy-to-hh', steps: 'Brain, CA1, neuron, Hodgkin–Huxley model, export', to: '/explore/anatomy', cta: 'Start with the brain' },
+  { id: 'self-learner', title: 'Self-learner', text: 'Follow the guided route through all nine scales.', journey: '02-guided-self-study', steps: 'Scales, brain and cells, synapses, signals, knowledge graph', to: '/explore/observatory', cta: 'Follow the route' },
+  { id: 'comp-neuroscientist', title: 'Modeller', text: 'Change parameters, check the model and compare conditions.', journey: '03-sweep-and-twin-repro', steps: 'Configure, validate, run the digital twin, compare, export', to: '/lab/MODEL-008', cta: 'Open a model' },
+  { id: 'eeg-biomedical', title: 'Signal analyst', text: 'Open a recording and look at its rhythms and connections.', journey: '04-eeg-import-to-wavelet', steps: 'Import, filter, spectrum and wavelet, network measures, statistics', to: '/analytics/import', cta: 'Open a file' },
+  { id: 'course-instructor', title: 'Teacher', text: 'Use ready lessons, worksheets and starter notebooks in class.', journey: '05-classroom-lab-pack', steps: 'Choose a notebook, share a preset, print a worksheet, run the lab, collect results', to: '/learn', cta: 'See the lessons' },
+];
+const SHIELDS = [['version-1-0-0', 'Version 1.0.0'], ['models-28-verified', '28 models'], ['validation-19-19-pass', '19 of 19 validation cases pass'], ['uces-100pct-coverage', 'Explanations for all 17 kinds of content'], ['wcag-2-1-aa', 'Accessibility: WCAG 2.1 AA'], ['gh-pages-live', 'Hosted on GitHub Pages']] as const;
+
 export function LandingPage() {
   const ref = useRef<HTMLCanvasElement | null>(null);
   useNetworkAnimation(ref);
+  const [profile, setProfile] = useState(PROFILES[0]!);
   return (
     <main className="cx-landing" id="main-content">
-      <canvas ref={ref} className="cx-landing-canvas" aria-hidden="true" />
-      <div className="cx-landing-center">
-        <div className="cx-landing-mark" aria-hidden="true">◈</div>
-        <h1>CORTEXIA</h1>
-        <p className="cx-landing-tag">Explore the Brain. Decode Its Dynamics. Model Its Intelligence.</p>
-        <Link to="/explore/observatory" className="cx-landing-cta">Enter CORTEXIA</Link>
-        <p className="cx-landing-hint">Move the pointer or click anywhere: the network responds.</p>
-      </div>
-      <p className="cx-landing-foot">Educational and computational research environment · not a clinical tool</p>
+      <section className="cx-landing-hero">
+        <canvas ref={ref} className="cx-landing-canvas" aria-hidden="true" />
+        <div className="cx-landing-center">
+          <img className="cx-landing-mark" src={assetUrl('brand/cortexia-mark-color.svg')} alt="" width={64} height={64} />
+          <h1>CORTEXIA</h1>
+          <p className="cx-landing-tag">Explore the Brain. Decode Its Dynamics. Model Its Intelligence.</p>
+          <Link to="/explore/observatory" className="cx-landing-cta">Enter CORTEXIA</Link>
+          <p className="cx-landing-hint">Move the pointer or click anywhere: the network responds.</p>
+        </div>
+        <a className="cx-landing-more" href="#start" onClick={(e) => { e.preventDefault(); document.getElementById('start')?.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); }}>Where should I start?</a>
+      </section>
+
+      <section id="start" className="cx-landing-section" aria-labelledby="start-title">
+        <h2 id="start-title">Where should I start?</h2>
+        <div className="cx-profiles" role="group" aria-label="Choose a profile">
+          {PROFILES.map((p) => (
+            <button key={p.id} type="button" aria-pressed={p === profile} onClick={() => setProfile(p)}>
+              <AssetImage path={`illustrations/journeys/persona-${p.id}.svg`} alt={p.title} />
+              <span>{p.text}</span>
+            </button>
+          ))}
+        </div>
+        <div className="cx-journey">
+          <AssetImage path={`illustrations/journeys/journey-${profile.journey}.svg`} alt={`${profile.title}: ${profile.steps}`} />
+          <ol className="cx-journey-steps">{profile.steps.split(', ').map((x) => <li key={x}>{x}</li>)}</ol>
+          <Link className="cx-btn cx-btn-primary" to={profile.to}>{profile.cta}</Link>
+        </div>
+      </section>
+
+      <section className="cx-landing-section" aria-labelledby="clips-title">
+        <h2 id="clips-title">See it move</h2>
+        <ShowcaseGallery />
+        <p className="cx-note">Recorded from the studios and models of this site. The shapes are teaching models, not scans.</p>
+      </section>
+
+      <footer className="cx-landing-foot">
+        <p>Educational and computational research environment. Not a clinical tool.</p>
+        <div className="cx-shields">{SHIELDS.map(([f, alt]) => <AssetImage key={f} path={`badges/shields/shield-${f}.svg`} alt={alt} />)}</div>
+        <Link to="/about">About CORTEXIA</Link>
+      </footer>
     </main>
   );
 }

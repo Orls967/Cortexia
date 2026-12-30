@@ -13,5 +13,5 @@
   <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">L3 · Cellular</text>
   <text x="224" y="23" text-anchor="end" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10"></text>
   <polygon points="120,76 104,102 136,102" fill="#38BDF8"/><path d="M120,76 V40 M120,52 L96,36 M120,52 L144,36 M104,102 L78,118 M136,102 L162,118 M120,102 V142" stroke="#38BDF8" stroke-width="2" fill="none"/><circle cx="120" cy="122" r="5" fill="#F59E0B"/>
-  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">10 µm–1 mm · ms–s</text>
+  <text x="16" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">5 µm – meters (axons) · ms – hours</text>
 </svg>

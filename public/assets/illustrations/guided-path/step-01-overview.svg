@@ -1,17 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90" width="160" height="90" role="img" aria-label="1 · Overview">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
-    </linearGradient>
-    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
-    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
-    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
-    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
-  </defs>
-  <rect width="160" height="90" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
-  <rect x="0" y="0" width="160" height="3" rx="1.5" fill="#38BDF8"/>
-  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">1 · Overview</text>
-  <text x="144" y="23" text-anchor="end" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10"></text>
-  <circle cx="132" cy="56" r="18" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="1.5"/><text x="132" y="61" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="13" font-weight="700">1</text><path d="M16,66 H42 L50,48 L58,76 L66,62 H96" fill="none" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="16" y="80" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">L1-L9 Scales</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 90" width="160" height="90" role="img" aria-label="Nine nested scales"><rect width="160" height="90" rx="8" fill="#0a0e17"/><rect width="160" height="3" fill="#38bdf8"/><circle cx="80" cy="45" r="4" fill="#38bdf8" fill-opacity="0" stroke="#38bdf8" stroke-width="1.3"/><circle cx="80" cy="45" r="8.6" fill="#a78bfa" fill-opacity="0" stroke="#a78bfa" stroke-width="1.3"/><circle cx="80" cy="45" r="13.2" fill="#34d399" fill-opacity="0" stroke="#34d399" stroke-width="1.3"/><circle cx="80" cy="45" r="17.799999999999997" fill="#38bdf8" fill-opacity="0" stroke="#38bdf8" stroke-width="1.3"/><circle cx="80" cy="45" r="22.4" fill="#a78bfa" fill-opacity="0" stroke="#a78bfa" stroke-width="1.3"/><circle cx="80" cy="45" r="27" fill="#34d399" fill-opacity="0" stroke="#34d399" stroke-width="1.3"/><circle cx="80" cy="45" r="31.599999999999998" fill="#38bdf8" fill-opacity="0" stroke="#38bdf8" stroke-width="1.3"/><circle cx="80" cy="45" r="36.199999999999996" fill="#a78bfa" fill-opacity="0" stroke="#a78bfa" stroke-width="1.3"/><circle cx="80" cy="45" r="40.8" fill="#34d399" fill-opacity="0" stroke="#34d399" stroke-width="1.3"/><circle cx="80" cy="45" r="2.5" fill="#f59e0b" fill-opacity="1"/><circle cx="102.4" cy="45" r="2.5" fill="#38bdf8" fill-opacity="1"/><circle cx="44" cy="40" r="2.5" fill="#34d399" fill-opacity="1"/></svg>

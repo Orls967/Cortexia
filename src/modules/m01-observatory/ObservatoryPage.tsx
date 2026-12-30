@@ -2,27 +2,48 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import { GUIDED_PATH } from '../../data/learningPath';
 import { Link } from 'react-router-dom';
 import { EntityRef } from '../../components/ui/EntityRef';
+import { AssetImage } from '../../components/media/AssetImage';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
+import { useLoaded } from '../../components/media/useLoaded';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
-import { loadManifest, loadRegistry, type Manifest } from '../../data/registry';
+import { assetUrl } from '../../data/assets';
+import { loadIndex, loadManifest, loadRegistry, type Manifest } from '../../data/registry';
 import { SCALES, SCALE_INFO, type SystemEntity } from '../../data/types';
 import { useSelectionStore } from '../../stores/selectionStore';
 
 const StudioABrain = lazy(() => import('../../studios/StudioABrain').then((m) => ({ default: m.StudioABrain })));
 
 const MODULE_CARDS = [
-  { id: 'MOD-01', title: 'CORTEXIA Observatory', scale: 'L1–L9', to: '/explore/observatory', summary: 'Multi-scale command overview, 9-scale navigator & system discovery.' },
-  { id: 'MOD-02', title: 'Neuroanatomy Atlas', scale: 'L6–L7', to: '/explore/anatomy', summary: 'Interactive 3D Studio A, TNA hierarchy, MNI slicing & tract connections.' },
-  { id: 'MOD-03', title: 'Cellular Neuroscience', scale: 'L2–L3', to: '/explore/cellular', summary: 'Studio B neuron & glia morphologies, saltatory conduction & cell comparison.' },
-  { id: 'MOD-04', title: 'Molecular & Neurochemical', scale: 'L1–L2', to: '/explore/molecular', summary: 'Ion channels, receptors, Nernst/GHK calculator & 8 neurotransmitter systems.' },
-  { id: 'MOD-05', title: 'Synaptic & Plasticity', scale: 'L4', to: '/explore/synapses', summary: 'Studio C cleft mechanics, STF/STD, LTP/LTD, STDP & homeostatic scaling.' },
-  { id: 'MOD-06', title: 'Circuits & Connectomics', scale: 'L5, L8', to: '/explore/circuits', summary: 'Studio D 3D graphs, adjacency matrices, small-world & provenance controls.' },
-  { id: 'MOD-07', title: 'Neurophysiology & Dynamics', scale: 'L2–L6', to: '/explore/physiology', summary: 'Equivalent RC circuit, AP phase dynamics & oscillatory rhythm explorer.' },
-  { id: 'MOD-08', title: 'Computational Lab (28 Models)', scale: 'L1–L8', to: '/lab', summary: '5-panel ODE/SNN simulator, sweeps, sensitivity, validation & Digital Twin.' },
-  { id: 'MOD-09', title: 'Systems Neuroscience', scale: 'L7–L9', to: '/explore/systems', summary: '12 sensory, motor, autonomic, sleep & reward functional pathway maps.' },
-  { id: 'MOD-10', title: 'Cognitive Neuroscience', scale: 'L8–L9', to: '/explore/cognition', summary: 'Distributed memory, attention, decision, language & consciousness frameworks.' },
-  { id: 'MOD-11', title: 'Neural Signal Analytics', scale: 'L3–L8', to: '/analytics/signals', summary: 'Butterworth/FIR, Welch PSD, STFT, Morlet, ERP, spikes, graphs & CSV import.' },
-  { id: 'MOD-12', title: 'Knowledge & Research Library', scale: 'L1–L9', to: '/knowledge', summary: '774-node Knowledge Graph, 616 UCES encyclopedia pages, equations & refs.' },
+  { id: 'MOD-01', art: 'mod01-observatory', title: 'CORTEXIA Observatory', scale: 'L1–L9', to: '/explore/observatory', summary: 'Multi-scale command overview, 9-scale navigator & system discovery.' },
+  { id: 'MOD-02', art: 'mod02-neuroanatomy', title: 'Neuroanatomy Atlas', scale: 'L6–L7', to: '/explore/anatomy', summary: 'Interactive 3D Studio A, TNA hierarchy, MNI slicing & tract connections.' },
+  { id: 'MOD-03', art: 'mod03-cellular', title: 'Cellular Neuroscience', scale: 'L2–L3', to: '/explore/cellular', summary: 'Studio B neuron & glia morphologies, saltatory conduction & cell comparison.' },
+  { id: 'MOD-04', art: 'mod04-molecular', title: 'Molecular & Neurochemical', scale: 'L1–L2', to: '/explore/molecular', summary: 'Ion channels, receptors, Nernst/GHK calculator & 8 neurotransmitter systems.' },
+  { id: 'MOD-05', art: 'mod05-synaptic', title: 'Synaptic & Plasticity', scale: 'L4', to: '/explore/synapses', summary: 'Studio C cleft mechanics, STF/STD, LTP/LTD, STDP & homeostatic scaling.' },
+  { id: 'MOD-06', art: 'mod06-connectomics', title: 'Circuits & Connectomics', scale: 'L5, L8', to: '/explore/circuits', summary: 'Studio D 3D graphs, adjacency matrices, small-world & provenance controls.' },
+  { id: 'MOD-07', art: 'mod07-neurophysiology', title: 'Neurophysiology & Dynamics', scale: 'L2–L6', to: '/explore/physiology', summary: 'Equivalent RC circuit, AP phase dynamics & oscillatory rhythm explorer.' },
+  { id: 'MOD-08', art: 'mod08-comp-lab', title: 'Computational Lab (28 Models)', scale: 'L1–L8', to: '/lab', summary: '5-panel ODE/SNN simulator, sweeps, sensitivity, validation & Digital Twin.' },
+  { id: 'MOD-09', art: 'mod09-systems', title: 'Systems Neuroscience', scale: 'L7–L9', to: '/explore/systems', summary: '12 sensory, motor, autonomic, sleep & reward functional pathway maps.' },
+  { id: 'MOD-10', art: 'mod10-cognitive', title: 'Cognitive Neuroscience', scale: 'L8–L9', to: '/explore/cognition', summary: 'Distributed memory, attention, decision, language & consciousness frameworks.' },
+  { id: 'MOD-11', art: 'mod11-analytics', title: 'Neural Signal Analytics', scale: 'L3–L8', to: '/analytics/signals', summary: 'Butterworth/FIR, Welch PSD, STFT, Morlet, ERP, spikes, graphs & CSV import.' },
+  { id: 'MOD-12', art: 'mod12-knowledge', title: 'Knowledge & Research Library', scale: 'L1–L9', to: '/knowledge', summary: '774-node Knowledge Graph, 616 UCES encyclopedia pages, equations & refs.' },
 ];
+
+const STEP_ART = ['01-overview', '02-brain', '03-neuron', '04-hodgkin-huxley', '05-synapse', '06-circuit-twin', '07-signals', '08-knowledge'];
+const SCALE_ART: Record<string, string> = { L1: 'molecular', L2: 'subcellular', L3: 'cellular', L4: 'synaptic', L5: 'microcircuit', L6: 'mesoscopic', L7: 'brain-regions', L8: 'whole-brain-networks', L9: 'systems-cognition' };
+
+/** The twelve research domains of the registry, with their cover pictures. */
+function DomainGrid() {
+  const { data } = useLoaded('domains', async () => (await loadIndex()).list.filter((e) => e.id.startsWith('DOM-')));
+  if (!data) return null;
+  return (
+    <section>
+      <h2 style={{ fontSize: 16, margin: '0 0 10px' }}>Research domains</h2>
+      <div className="cx-domain-grid">
+        {data.map((d) => <Link key={d.id} to={`/knowledge/${d.id}`}><AssetImage path={`illustrations/domains/${d.id.toLowerCase()}.svg`} alt={`${d.name}. ${d.shortDefinition}`} /></Link>)}
+      </div>
+    </section>
+  );
+}
 
 export function ObservatoryPage() {
   const [manifest, setManifest] = useState<Manifest | null>(null);
@@ -59,7 +80,7 @@ export function ObservatoryPage() {
 
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
           <Link to="/lab/MODEL-001" className="cx-btn cx-btn-primary">Start: simulate a neuron (Hodgkin–Huxley)</Link>
-                    <Link to="/explore/anatomy" className="cx-btn">Or explore the brain in 3D</Link>
+          <Link to="/explore/anatomy" className="cx-btn">Or explore the brain in 3D</Link>
         </div>
       </section>
 
@@ -70,6 +91,7 @@ export function ObservatoryPage() {
           {GUIDED_PATH.map((st, i) => (
             <li key={st.to}>
               <Link to={st.to} className="cx-card" style={{ display: 'block', height: '100%', padding: 10, textDecoration: 'none', color: 'inherit', borderColor: i === 3 ? 'var(--accent-indicator-amber)' : undefined }}>
+                <img className="cx-step-art" src={assetUrl(`illustrations/guided-path/step-${STEP_ART[i]}.svg`)} alt="" loading="lazy" decoding="async" />
                 <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 4 }}>
                   <span className="cx-badge tabular" aria-hidden="true">{i + 1}</span>
                   <strong style={{ fontSize: 13 }}>{st.title}</strong>
@@ -149,6 +171,7 @@ export function ObservatoryPage() {
                 Spatial: {SCALE_INFO[activeScale].span} · Temporal: {SCALE_INFO[activeScale].time}
               </div>
               <p style={{ margin: 0, fontSize: 12, color: 'var(--text-secondary)' }}>{SCALE_INFO[activeScale].scope}</p>
+              <img className="cx-scale-art" src={assetUrl(`illustrations/scales/scale-${activeScale}-${SCALE_ART[activeScale]}.svg`)} alt="" decoding="async" />
             </div>
           </div>
         </div>
@@ -205,6 +228,7 @@ export function ObservatoryPage() {
         <div className="cx-grid-auto">
           {MODULE_CARDS.map((m) => (
             <Link key={m.id} to={m.to} className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 6, color: 'inherit', textDecoration: 'none' }}>
+              <span className="cx-module-art"><img src={assetUrl(`illustrations/modules/card-${m.art}.webp`)} alt="" loading="lazy" decoding="async" /></span>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <span className="cx-badge tabular" style={{ color: 'var(--accent-ice-blue)' }}>{m.id}</span>
                 <span className="cx-badge tabular" style={{ fontSize: 10 }}>{m.scale}</span>
@@ -215,6 +239,15 @@ export function ObservatoryPage() {
           ))}
         </div>
       </section>
+
+      <DomainGrid />
+
+      <section className="cx-card">
+        <div className="cx-card-title"><span>Seven decades of landmarks, 1952 to 2022</span><Link to="/knowledge/references" className="cx-btn cx-btn-sm">All references</Link></div>
+        <div className="cx-wide-figure" tabIndex={0} role="region" aria-label="Timeline"><AssetImage path="illustrations/timeline/neuroscience-landmarks-1952-2022.svg" alt="Timeline of the publications cited in CORTEXIA, from Hodgkin and Huxley in 1952 to 2022" /></div>
+      </section>
+
+      <VisualLibrary page="observatory" title="Observatory library" intro="Covers, posters of the research domains, learner journeys and video clips." />
     </div>
   );
 }

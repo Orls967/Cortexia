@@ -13,5 +13,5 @@
   <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">L6 · Mesoscopic</text>
   <text x="224" y="23" text-anchor="end" fill="#F59E0B" font-family="JetBrains Mono, monospace" font-size="10"></text>
   <rect x="52" y="42" width="136" height="12" rx="3" fill="#38BDF8" fill-opacity="0.35" stroke="#38BDF8"/><rect x="52" y="58" width="136" height="12" rx="3" fill="#06B6D4" fill-opacity="0.35" stroke="#06B6D4"/><rect x="52" y="74" width="136" height="12" rx="3" fill="#10B981" fill-opacity="0.35" stroke="#10B981"/><rect x="52" y="90" width="136" height="12" rx="3" fill="#F59E0B" fill-opacity="0.35" stroke="#F59E0B"/><rect x="52" y="106" width="136" height="12" rx="3" fill="#A855F7" fill-opacity="0.35" stroke="#A855F7"/><rect x="52" y="122" width="136" height="12" rx="3" fill="#60A5FA" fill-opacity="0.35" stroke="#60A5FA"/>
-  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">1 mm–2 cm · 10 ms–min</text>
+  <text x="16" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">0.5 mm – 10 mm · 10 ms – min</text>
 </svg>

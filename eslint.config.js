@@ -26,7 +26,7 @@ export default tseslint.config(
   },
   {
     // these scripts also contain functions that run inside the browser page
-    files: ['scripts/assets/{gen-bench,sheet3d}.mjs'],
+    files: ['scripts/assets/{gen-bench,gen-screens,sheet3d,video}.mjs'],
     languageOptions: { globals: globals.browser },
   },
   {

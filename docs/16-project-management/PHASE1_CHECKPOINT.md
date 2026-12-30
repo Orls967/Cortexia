@@ -48,7 +48,8 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-25 | Phase 1c: EXP-041/042 swap, quiz links, synonyms and twin decks aligned with the registries | DONE | `registries/`, `scripts/assets/gen-worksheet-pdf.mjs` |
 | CP-26 | Phase 1d: Digital Twin stage figures, engineering diagrams, mask icons | DONE | `gen-twins.mjs`, `gen-engineering.mjs` |
 | CP-27 | Phases 2: mount assets page by page, final QA | DONE | Phase 2: six themes, fonts, preferences menu, help, tours, glossary, icons, viewport HUD, 404 page, per-page share tags and sitemap. 178 unit tests and 10 e2e tests pass (`E2E_CHANNEL=chrome npx playwright test`). |
-| CP-28 | Phases 3–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-28 | Phase 3: Landing and Observatory, 26 recorded videos | DONE | `scripts/assets/gen-videos.mjs` (model videos), `gen-screens.mjs videos` (studio recordings, needs a build). 178 unit, 10 e2e. |
+| CP-29 | Phases 4–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 
@@ -76,7 +77,7 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-28 (asset integration, Phase 3)
+## Resume point for CP-29 (asset integration, Phase 4)
 
 Phase 2 is committed. Phase 3 was only inspected; no Phase 3 file has been changed yet.
 

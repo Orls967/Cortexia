@@ -13,5 +13,5 @@
   <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">L4 · Synaptic</text>
   <text x="224" y="23" text-anchor="end" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="10"></text>
   <path d="M70,42 H170 C170,76 145,84 120,84 C95,84 70,76 70,42 Z" fill="#1E3A8A" stroke="#38BDF8"/><circle cx="105" cy="68" r="7" fill="#06B6D4"/><circle cx="135" cy="68" r="7" fill="#06B6D4"/><circle cx="120" cy="96" r="3" fill="#38BDF8"/><circle cx="110" cy="100" r="3" fill="#38BDF8"/><circle cx="130" cy="100" r="3" fill="#38BDF8"/><rect x="70" y="110" width="100" height="24" rx="6" fill="#1E293B" stroke="#10B981"/>
-  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">20 nm–5 µm · ms–hr</text>
+  <text x="16" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">20 nm – 5 µm · ms – days</text>
 </svg>

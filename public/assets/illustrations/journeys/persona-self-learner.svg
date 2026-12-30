@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Self-Directed Learner">
-  <rect x="2" y="2" width="116" height="116" rx="18" fill="#111827" stroke="#06B6D4" stroke-width="2"/>
-  <circle cx="60" cy="56" r="34" fill="#06B6D4" fill-opacity="0.14"/>
-  <path d="M60 36 A16 16 0 1 0 60.1 36 M60 52 L72 68 M60 52 L48 68" fill="none" stroke="#06B6D4" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="60" y="106" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700">Guided Path L1–L9</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Self-learner"><rect x="1" y="1" width="118" height="118" rx="16" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/><path d="M60 32Q44 22 24 26V72Q44 68 60 78Q76 68 96 72V26Q76 22 60 32ZM60 32V78" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><text x="60" y="104" fill="#f1f5f9" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" text-anchor="middle">Self-learner</text></svg>

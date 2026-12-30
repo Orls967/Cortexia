@@ -13,5 +13,5 @@
   <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">L9 · Systems &amp; Cognition</text>
   <text x="224" y="23" text-anchor="end" fill="#A855F7" font-family="JetBrains Mono, monospace" font-size="10"></text>
   <circle cx="120" cy="90" r="46" fill="none" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="4 3"/><circle cx="120" cy="90" r="30" fill="none" stroke="#A855F7" stroke-width="1.8"/><circle cx="120" cy="90" r="14" fill="#F59E0B" fill-opacity="0.75"/><circle cx="166" cy="90" r="6" fill="#38BDF8"/><circle cx="74" cy="90" r="6" fill="#10B981"/><circle cx="120" cy="44" r="6" fill="#A855F7"/>
-  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">Whole Organism · s–lifetime</text>
+  <text x="16" y="150" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="9.5">Whole organism · 100 ms – lifetime</text>
 </svg>
