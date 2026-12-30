@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-brainstem-cranial-nerves",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        1.729,
-        0.419,
-        2.693
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -2.419,
-        0.645,
-        2.095
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -2.418,
-        0.278,
-        -2.097
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        1.731,
-        -0.344,
-        -2.691
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        2.91,
-        -0.65,
-        1.33
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-brainstem-cranial-nerves",
+ "studio": "A",
+ "title": "Brainstem and cranial nerves",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "cortexOpacity": 0.08
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    9,
+    -2.23,
+    -8.01
+   ],
+   "lookAt": [
+    0,
+    -1.38,
+    1.38
+   ],
+   "caption": "The brainstem joins the brain and the spinal cord."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    0,
+    -3.23,
+    -8.01
+   ],
+   "lookAt": [
+    0,
+    -1.65,
+    1.1
+   ],
+   "caption": "Seen from the front: most cranial nerves leave here."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    -7,
+    -4.23,
+    -4.01
+   ],
+   "lookAt": [
+    0,
+    -2.2,
+    1.65
+   ],
+   "caption": "The nerves serve the eyes, the face, the ears and the throat."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -8,
+    -1.23,
+    7.99
+   ],
+   "lookAt": [
+    0,
+    -1.65,
+    2.48
+   ],
+   "caption": "The cerebellum lies behind the brainstem."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

@@ -1,14 +1,18 @@
 {
-  "configType": "studio-clipping-plane",
-  "presetId": "clip-ventricle-window",
-  "description": "Anterior Ventricular Window",
-  "planeNormal": [
-    0,
-    1,
-    0
-  ],
-  "planeConstant": 0.1,
-  "capColor": "#1e293b",
-  "showHelperGrid": true,
-  "schemaVersion": "1.0.0"
+ "configType": "studio-clipping-plane",
+ "presetId": "clip-ventricle-window",
+ "studio": "A",
+ "title": "Top removed above the ventricles",
+ "view": "superior",
+ "cut": {
+  "z": 22
+ },
+ "corner": false,
+ "planeNormal": [
+  0,
+  -1,
+  0
+ ],
+ "planeConstant": 1.21,
+ "schemaVersion": "1.1.0"
 }

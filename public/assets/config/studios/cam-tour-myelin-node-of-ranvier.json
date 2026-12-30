@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-myelin-node-of-ranvier",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        -3.124,
-        0.64,
-        2.334
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -2.755,
-        0.248,
-        -2.76
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        2.34,
-        -0.371,
-        -3.12
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        3.421,
-        -0.65,
-        1.873
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        -1.367,
-        -0.331,
-        3.653
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-myelin-node-of-ranvier",
+ "studio": "B",
+ "title": "Myelin and nodes",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "cell": "CELL-PYRAMIDAL-L5"
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    3,
+    -2.5,
+    5.5
+   ],
+   "lookAt": [
+    0,
+    -2.8,
+    0
+   ],
+   "caption": "Myelin covers the axon in segments."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    1.5,
+    -1.8,
+    2.3
+   ],
+   "lookAt": [
+    0,
+    -2,
+    0
+   ],
+   "caption": "Between two segments lies a node, full of sodium channels."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    -1.5,
+    -3,
+    2.3
+   ],
+   "lookAt": [
+    0,
+    -3.1,
+    0
+   ],
+   "caption": "The spike is renewed at every node, so it seems to jump."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -3,
+    -4,
+    5
+   ],
+   "lookAt": [
+    0,
+    -3.6,
+    0
+   ],
+   "caption": "This makes conduction many times faster."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

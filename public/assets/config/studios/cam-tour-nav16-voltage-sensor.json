@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-nav16-voltage-sensor",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        -3.652,
-        0.415,
-        -1.368
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        0.834,
-        -0.197,
-        -3.81
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        3.89,
-        -0.628,
-        0.284
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        0.273,
-        -0.482,
-        3.89
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        -3.812,
-        0.107,
-        0.824
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-nav16-voltage-sensor",
+ "studio": "C",
+ "title": "Voltage-gated channels",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "mode": "channels"
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    0,
+    1.2,
+    7
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "Sodium channel, potassium channel and the sodium-potassium pump."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    -2.6,
+    0.9,
+    3
+   ],
+   "lookAt": [
+    -1.8,
+    0,
+    0
+   ],
+   "caption": "The sodium channel opens first and lets the voltage rise."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    0.4,
+    1,
+    3
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "The potassium channel opens later and brings it back."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    2.8,
+    0.8,
+    3
+   ],
+   "lookAt": [
+    1.8,
+    0,
+    0
+   ],
+   "caption": "The pump restores the ions and uses ATP."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

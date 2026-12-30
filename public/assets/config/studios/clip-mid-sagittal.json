@@ -1,14 +1,18 @@
 {
-  "configType": "studio-clipping-plane",
-  "presetId": "clip-mid-sagittal",
-  "description": "Mid-Sagittal Plane (X = 0)",
-  "planeNormal": [
-    1,
-    0,
-    0
-  ],
-  "planeConstant": 0.0,
-  "capColor": "#1e293b",
-  "showHelperGrid": true,
-  "schemaVersion": "1.0.0"
+ "configType": "studio-clipping-plane",
+ "presetId": "clip-mid-sagittal",
+ "studio": "A",
+ "title": "Middle of the brain",
+ "view": "right",
+ "cut": {
+  "x": 0
+ },
+ "corner": false,
+ "planeNormal": [
+  -1,
+  0,
+  0
+ ],
+ "planeConstant": 0,
+ "schemaVersion": "1.1.0"
 }

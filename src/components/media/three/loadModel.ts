@@ -26,7 +26,7 @@ const plain = (geometry: THREE.BufferGeometry) => {
 
 export interface SwcNode { id: number; type: number; x: number; y: number; z: number; r: number; parent: number }
 export const SWC_TYPES: Record<number, { name: string; color: string }> = {
-  1: { name: 'Soma', color: '#f59e0b' }, 2: { name: 'Axon', color: '#06b6d4' }, 3: { name: 'Basal dendrite', color: '#a855f7' }, 4: { name: 'Apical dendrite', color: '#f43f5e' },
+  1: { name: 'Soma', color: '#f59e0b' }, 2: { name: 'Axon', color: '#06b6d4' }, 3: { name: 'Basal dendrite', color: '#a855f7' }, 4: { name: 'Apical dendrite', color: '#f43f5e' }, 5: { name: 'Glial process', color: '#34d399' },
 };
 
 export function parseSwc(text: string): SwcNode[] {

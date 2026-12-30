@@ -8,7 +8,9 @@ import { addMapUv,
   BRAIN_CENTER, buildCortex, buildTube, DIVISION_COLOR, DIVISION_LAYER, getFoliaSphere, getUnitSphere, isBilateral, MM,
   PAIRED_MIDLINE_OFFSET_MM, shapeOf, toWorld, type LayerKey, type LobeId, type Mni, type Shape,
 } from './brain/brainGeometry';
-import { OVERLAYS, SURFACE_MAPS, useOverlay, useSurfaceMap, type OverlayId } from './brain/overlays';
+import { loadAssetJson } from '../data/assets';
+import type { StudioClip } from './common/tour';
+import { CLIPS, OVERLAYS, SURFACE_MAPS, useOverlay, useSurfaceMap, type OverlayId } from './brain/overlays';
 import { AssetIcon } from '../components/media/AssetIcon';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
@@ -52,6 +54,8 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
   const [clipSagittal, setClipSagittal] = useState(100);
   const [clipCoronal, setClipCoronal] = useState(100);
   const [clipAxial, setClipAxial] = useState(100);
+  const [clipId, setClipId] = useState('');
+  const [corner, setCorner] = useState(false);
   const [mapId, setMapId] = useState('');
   const [overlay, setOverlay] = useState<OverlayId | ''>('');
 
@@ -117,18 +121,40 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
   const anyEmphasis = selectedId !== null || highlightIds.length > 0;
 
   const clippingPlanes = useMemo(
-    () => [
-      new THREE.Plane(new THREE.Vector3(-1, 0, 0), clipSagittal * MM), // keep x ≤ clip
-      new THREE.Plane(new THREE.Vector3(0, 0, 1), clipCoronal * MM), // keep y ≤ clip (anterior is −Z)
-      new THREE.Plane(new THREE.Vector3(0, -1, 0), clipAxial * MM), // keep z ≤ clip
-    ],
-    [clipSagittal, clipCoronal, clipAxial],
+    () => {
+      const planes = [
+        clipSagittal < 100 || !corner ? new THREE.Plane(new THREE.Vector3(-1, 0, 0), clipSagittal * MM) : null, // keep x ≤ clip
+        clipCoronal < 100 || !corner ? new THREE.Plane(new THREE.Vector3(0, 0, 1), clipCoronal * MM) : null, // keep y ≤ clip (anterior is −Z)
+        clipAxial < 100 || !corner ? new THREE.Plane(new THREE.Vector3(0, -1, 0), clipAxial * MM) : null, // keep z ≤ clip
+      ];
+      return planes.filter((p): p is THREE.Plane => p !== null);
+    },
+    [clipSagittal, clipCoronal, clipAxial, corner],
   );
+  const applyClip = (id: string) => {
+    setClipId(id);
+    if (!id) { setClipSagittal(100); setClipCoronal(100); setClipAxial(100); setCorner(false); return; }
+    loadAssetJson<StudioClip>(`config/studios/${id}.json`).then((c) => {
+      setClipSagittal(c.cut.x ?? 100); setClipCoronal(c.cut.y ?? 100); setClipAxial(c.cut.z ?? 100); setCorner(c.corner); setCortexOpacity(1);
+      const view = BRAIN_CAMERA_PRESETS.find((p) => p.id === c.view);
+      if (view) setPreset({ ...view });
+    }).catch(() => {});
+  };
+  /** Layers and cuts that a guided tour asks for. */
+  const onTour = (setup: Record<string, unknown>) => {
+    applyClip('');
+    setMapId(''); setIsolateSelected(false);
+    setExplode(typeof setup.explode === 'number' ? setup.explode : 0);
+    setCortexOpacity(typeof setup.cortexOpacity === 'number' ? setup.cortexOpacity : 1);
+    setOverlay((setup.overlay as OverlayId | undefined) ?? '');
+    if (setup.clip === 'clip-mid-sagittal') setClipSagittal(0);
+  };
 
   const choosePreset = (p: CameraPreset) => {
     setPreset(p);
     // The medial view removes the right hemisphere so the medial wall of the left one is visible.
     setClipSagittal(p.id === 'medial' ? 0 : 100);
+    if (clipId) { setClipId(''); setCorner(false); setClipCoronal(100); setClipAxial(100); }
     if (p.id === 'limbic') setCortexOpacity(0.12);
   };
 
@@ -212,7 +238,7 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
       emissive: e === 'selected' ? '#0ea5e9' : e === 'part' ? '#0e7490' : e === 'connected' ? '#b45309' : '#000000',
       emissiveIntensity: e === 'selected' ? 0.55 : e === 'none' ? 0 : 0.35,
       transparent: opacity < 0.95, opacity, depthWrite: opacity >= 0.95,
-      roughness: 0.45, metalness: 0.05, clippingPlanes, side: THREE.DoubleSide,
+      roughness: 0.45, metalness: 0.05, clippingPlanes, clipIntersection: corner, side: THREE.DoubleSide,
     };
   };
 
@@ -228,6 +254,7 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
         height={height}
         fallback2D={fallback2D}
         metresPerUnit={0.001 / MM}
+        onTour={onTour}
         anatomical
       >
         {layers.cortex && cortex.map((m) => {
@@ -258,6 +285,7 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
                 metalness={0.02}
                 side={THREE.DoubleSide}
                 clippingPlanes={clippingPlanes}
+                clipIntersection={corner}
               />
             </mesh>
           );
@@ -338,6 +366,12 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
             </label>
           ))}
           <div className="cx-studio-selects">
+            <label>Cut
+              <select className="cx-select" value={clipId} onChange={(e) => applyClip(e.target.value)}>
+                <option value="">None</option>
+                {CLIPS.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
+              </select>
+            </label>
             <label>Surface map
               <select className="cx-select" value={mapId} onChange={(e) => { setMapId(e.target.value); if (e.target.value) setCortexOpacity(1); }}>
                 <option value="">Lobes</option>

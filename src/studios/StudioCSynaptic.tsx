@@ -133,6 +133,7 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
         presets={SYNAPSE_PRESETS}
         activePreset={preset}
         onSelectPreset={setPreset}
+        onTour={(setup) => { setMode((setup.mode as typeof mode | undefined) ?? 'chemical'); setTransmitter('glutamate'); }}
         disclosure="Procedural nanoscale biophysical 3D schematic (MIT_PROCEDURAL). Receptor and channel geometries are educational schematics, not cryo-EM atomic coordinates."
         height={height}
         fallback2D={

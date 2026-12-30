@@ -1,14 +1,18 @@
 {
-  "configType": "studio-clipping-plane",
-  "presetId": "clip-brainstem-reveal",
-  "description": "Inferior Brainstem Reveal",
-  "planeNormal": [
-    0,
-    0.2,
-    0.98
-  ],
-  "planeConstant": -0.25,
-  "capColor": "#1e293b",
-  "showHelperGrid": true,
-  "schemaVersion": "1.0.0"
+ "configType": "studio-clipping-plane",
+ "presetId": "clip-brainstem-reveal",
+ "studio": "A",
+ "title": "Everything in front of the brainstem removed",
+ "view": "anterior",
+ "cut": {
+  "y": -8
+ },
+ "corner": false,
+ "planeNormal": [
+  0,
+  0,
+  1
+ ],
+ "planeConstant": -0.44,
+ "schemaVersion": "1.1.0"
 }

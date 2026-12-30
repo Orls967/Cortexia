@@ -1,80 +1,84 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-pyramidal-soma-to-ais",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        -1.332,
-        0.641,
-        2.91
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -3.07,
-        0.439,
-        -0.904
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        0.458,
-        -0.166,
-        -3.167
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        3.2,
-        -0.618,
-        0.003
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        0.453,
-        -0.503,
-        3.168
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-pyramidal-soma-to-ais",
+ "studio": "B",
+ "title": "From the dendrite to the axon",
+ "interpolation": "CatmullRom",
+ "durationSec": 20,
+ "setup": {
+  "cell": "CELL-PYRAMIDAL-L5"
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    2.5,
+    5,
+    6.5
+   ],
+   "lookAt": [
+    0,
+    3,
+    0
+   ],
+   "caption": "Dendrites collect input from thousands of synapses."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    2.6,
+    1.2,
+    3.6
+   ],
+   "lookAt": [
+    0,
+    0.2,
+    0
+   ],
+   "caption": "The cell body adds the signals up."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    1.8,
+    -0.4,
+    2.4
+   ],
+   "lookAt": [
+    0,
+    -0.7,
+    0
+   ],
+   "caption": "The axon initial segment decides whether a spike starts."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    3,
+    -3,
+    5.5
+   ],
+   "lookAt": [
+    0,
+    -3,
+    0
+   ],
+   "caption": "The spike runs down the axon."
+  },
+  {
+   "timeSec": 20,
+   "position": [
+    1.5,
+    -4.8,
+    3
+   ],
+   "lookAt": [
+    0,
+    -5.1,
+    0
+   ],
+   "caption": "At the terminals it releases transmitter."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

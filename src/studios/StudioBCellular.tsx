@@ -1,6 +1,7 @@
 import { useFrame } from '@react-three/fiber';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
+import { AssetImage } from '../components/media/AssetImage';
 import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../stores/selectionStore';
 import { withBoundsTree } from './common/bvh';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
@@ -250,8 +251,10 @@ export function StudioBCellular({ cellId = 'CELL-PYRAMIDAL-L5', onSelectCell, he
         onSelectPreset={setPreset}
         disclosure={`Procedural parametric ${info.name} morphology (MIT_PROCEDURAL). Scale: soma ~${info.somaUm} µm, arbor span ~${info.arborUm} µm; illustrative compartments.`}
         height={height}
+        onTour={(setup) => { setIsolatePart(null); setMyelinatedOverride(null); if (setup.cell) onSelectCell?.(setup.cell as CellMorphologyId); }}
         fallback2D={
           <div className="cx-card">
+            <AssetImage path={`atlas-2d/cells-2d/${cellId.toLowerCase().replace('cell-', 'cell-2d-')}.svg`} alt={`Drawing of the ${info.name}`} className="cx-plate" eager />
             <strong>{info.name} — Accessible Compartment Map</strong>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 8 }}>
               <button type="button" className="cx-entity-chip" onClick={() => selectEntity(cellId)}>Soma ({info.name})</button>

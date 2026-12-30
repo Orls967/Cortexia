@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-multiscale-l7-to-l1",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        -3.487,
-        0.321,
-        -2.429
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        1.908,
-        -0.302,
-        -3.798
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        4.03,
-        -0.647,
-        1.348
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        -0.761,
-        -0.398,
-        4.181
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        -4.247,
-        0.217,
-        -0.158
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-multiscale-l7-to-l1",
+ "studio": "A",
+ "title": "From the whole brain to one nucleus",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "cortexOpacity": 0.15
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    17,
+    4.77,
+    -9.01
+   ],
+   "lookAt": [
+    0,
+    0.77,
+    0.99
+   ],
+   "caption": "Whole brain, about 17 cm long."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    10,
+    2.77,
+    -4.01
+   ],
+   "lookAt": [
+    1.93,
+    1.1,
+    1.1
+   ],
+   "caption": "One hemisphere."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    6,
+    1.77,
+    -2.01
+   ],
+   "lookAt": [
+    1.54,
+    -0.66,
+    1.1
+   ],
+   "caption": "Temporal lobe and hippocampus."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    3.4,
+    0.57,
+    -0.41
+   ],
+   "lookAt": [
+    1.43,
+    -0.77,
+    1.16
+   ],
+   "caption": "The hippocampus, about 4 cm long. Continue with single cells in Studio B."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

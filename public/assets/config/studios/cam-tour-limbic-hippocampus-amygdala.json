@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-limbic-hippocampus-amygdala",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        3.11,
-        0.326,
-        2.897
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -2.425,
-        0.649,
-        3.49
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -3.8,
-        0.376,
-        -1.904
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        1.343,
-        -0.242,
-        -4.032
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        4.182,
-        -0.638,
-        0.756
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-limbic-hippocampus-amygdala",
+ "studio": "A",
+ "title": "Memory and emotion",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "cortexOpacity": 0.12
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    14,
+    3.77,
+    -4.01
+   ],
+   "lookAt": [
+    0,
+    0.77,
+    0.99
+   ],
+   "caption": "The cortex turns transparent to show the deep structures."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    8,
+    1.77,
+    -3.01
+   ],
+   "lookAt": [
+    1.43,
+    -0.77,
+    1.16
+   ],
+   "caption": "The hippocampus lies inside the temporal lobe. It forms new memories."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    6,
+    -0.23,
+    -6.01
+   ],
+   "lookAt": [
+    1.26,
+    -1.04,
+    0.22
+   ],
+   "caption": "The amygdala sits in front of it and rates how important an event is."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -7,
+    5.77,
+    6.99
+   ],
+   "lookAt": [
+    0,
+    0.55,
+    1.1
+   ],
+   "caption": "The fornix leaves the hippocampus in an arch."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

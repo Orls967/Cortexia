@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-tripartite-synapse-cleft",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        -3.928,
-        0.61,
-        1.622
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -2.165,
-        0.14,
-        -3.657
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        3.312,
-        -0.458,
-        -2.663
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        3.107,
-        -0.636,
-        2.899
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        -2.428,
-        -0.229,
-        3.488
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-tripartite-synapse-cleft",
+ "studio": "C",
+ "title": "The three-part synapse",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "mode": "chemical"
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    0,
+    0.5,
+    9.2
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "Terminal above, receiving cell below, astrocyte at the side."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    2.4,
+    1.8,
+    4.6
+   ],
+   "lookAt": [
+    0,
+    1,
+    0
+   ],
+   "caption": "The terminal holds vesicles filled with transmitter."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    -2.6,
+    -0.4,
+    4.2
+   ],
+   "lookAt": [
+    0,
+    -1.1,
+    0
+   ],
+   "caption": "Receptors wait on the other side of the cleft."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    5.8,
+    0.6,
+    4
+   ],
+   "lookAt": [
+    2.6,
+    0,
+    -0.3
+   ],
+   "caption": "The astrocyte takes glutamate up and ends the signal."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

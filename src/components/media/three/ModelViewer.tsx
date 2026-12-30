@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import type * as THREE from 'three';
 import { StudioViewport, type CameraPreset } from '../../../studios/common/StudioViewport';
+import { applyStyle, GROUNDS, LIGHTS, STYLES } from './appearance';
+import { EnvironmentLight, Ground } from './SceneExtras';
 import { disposeObject, fitObject, loadModel } from './loadModel';
 
 const VIEWS: CameraPreset[] = [
@@ -25,6 +27,18 @@ export function ModelViewer({ path, title, note, height = 380 }: { path: string;
   }, [path]);
 
   const current = state?.path === path ? state : null;
+  const object = current?.object;
+  const [style, setStyle] = useState('');
+  const [light, setLight] = useState('');
+  const [surround, setSurround] = useState(false);
+  const [ground, setGround] = useState('');
+
+  useEffect(() => {
+    if (!object || !style) return;
+    let live = true, undo: (() => void) | null = null;
+    applyStyle(object, style).then((u) => { if (live) undo = u; else u(); }).catch(() => {});
+    return () => { live = false; undo?.(); };
+  }, [object, style]);
   return (
     <div>
       {current?.error && <div className="cx-banner cx-banner-rose" role="alert">This model could not be loaded: {current.error}</div>}
@@ -40,8 +54,34 @@ export function ModelViewer({ path, title, note, height = 380 }: { path: string;
         anatomical={path.startsWith('models/studio-a/')}
         disclosure={note ?? 'Simplified teaching geometry. Shapes, proportions and colours are schematic and are not reconstructed from a scan.'}
       >
-        {current?.object && <primitive object={current.object} dispose={null} />}
+        {object && <primitive object={object} dispose={null} />}
+        {light && <EnvironmentLight file={light} visible={surround} />}
+        {ground && <Ground file={ground} />}
       </StudioViewport>
+      <details className="cx-appearance">
+        <summary>Appearance</summary>
+        <div className="cx-studio-selects">
+          <label>Surface
+            <select className="cx-select" value={style} onChange={(e) => setStyle(e.target.value)}>
+              <option value="">Colours of the parts</option>
+              {(['Render style', 'Tissue'] as const).map((g) => <optgroup key={g} label={g}>{STYLES.filter((s) => s.group === g).map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</optgroup>)}
+            </select>
+          </label>
+          <label>Light
+            <select className="cx-select" value={light} onChange={(e) => setLight(e.target.value)}>
+              <option value="">Studio lamps</option>
+              {LIGHTS.map(([f, name]) => <option key={f} value={f}>{name}</option>)}
+            </select>
+          </label>
+          <label>Ground
+            <select className="cx-select" value={ground} onChange={(e) => setGround(e.target.value)}>
+              <option value="">None</option>
+              {GROUNDS.map(([f, name]) => <option key={f} value={f}>{name}</option>)}
+            </select>
+          </label>
+          {light && <label className="cx-check"><input type="checkbox" checked={surround} onChange={(e) => setSurround(e.target.checked)} /> Show the surroundings</label>}
+        </div>
+      </details>
     </div>
   );
 }

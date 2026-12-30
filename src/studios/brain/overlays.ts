@@ -10,6 +10,11 @@ export const SURFACE_MAPS: [id: string, name: string][] = [
   ['map-ampar-receptor-density', 'AMPA receptors'], ['map-gaba-a-receptor-density', 'GABA-A receptors'], ['map-5ht2a-serotonin-density', 'Serotonin 5-HT2A receptors'], ['map-d1-dopamine-density', 'Dopamine D1 receptors'],
 ];
 
+/** Cut presets in assets/config/studios. */
+export const CLIPS: [id: string, name: string][] = [
+  ['clip-mid-sagittal', 'Middle of the brain'], ['clip-cortex-hemisphere-split', 'Left hemisphere only'], ['clip-coronal-hippocampus', 'Frontal, through the hippocampus'], ['clip-axial-basal-ganglia', 'Horizontal, through the basal ganglia'], ['clip-quadrant-cutaway', 'Front right corner'], ['clip-brainstem-reveal', 'In front of the brainstem'], ['clip-ventricle-window', 'Above the ventricles'],
+];
+
 const vessel = (f: string) => `models/studio-a/vasculature/vasc-${f}.glb`;
 const tract = (f: string) => `samples/tractography/tract-${f}.streamlines.json`;
 export type OverlayId = 'arteries' | 'willis' | 'veins' | 'callosum' | 'projection' | 'association' | 'limbic' | 'cerebellar';

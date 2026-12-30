@@ -830,3 +830,22 @@ label {
 .cx-map-legend i { width: 90px; height: 10px; border-radius: 3px; background: linear-gradient(90deg, #440154, #3b528b, #21918c, #5ec962, #fde725); }
 @media (min-width: 1100px) { .cx-pair.both { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 600px) { .cx-slices { grid-template-columns: minmax(0, 1fr); } }
+.cx-studio-tour { padding: 2px 6px; font-size: 11px; width: auto; flex: 0 0 auto; }
+.cx-studio-caption { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: max-content; max-width: min(560px, calc(100% - 190px)); padding: 8px 12px; border-radius: var(--radius-md); background: #0a0e17e6; border: 1px solid var(--border-strong, #334155); color: #f1f5f9; font-size: 13px; line-height: 1.45; pointer-events: none; }
+@media (max-width: 600px) { .cx-studio-caption { max-width: calc(100% - 20px); bottom: 44px; width: calc(100% - 20px); } }
+.cx-appearance { padding: 6px 2px; font-size: 12px; }
+.cx-appearance summary { cursor: pointer; padding: 4px 0; }
+.cx-check { flex-direction: row !important; align-items: center; }
+.cx-matrix-scroll { overflow: auto; max-height: 560px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); }
+.cx-matrix { border-collapse: collapse; font-size: 12px; }
+.cx-matrix thead th { position: sticky; top: 0; z-index: 1; background: var(--bg-surface); vertical-align: bottom; padding: 6px 2px; }
+.cx-matrix thead th span { writing-mode: vertical-rl; transform: rotate(180deg); white-space: nowrap; font-weight: 500; }
+.cx-matrix tbody th { position: sticky; left: 0; background: var(--bg-surface); text-align: left; font-weight: 500; }
+.cx-matrix tbody th button { text-align: left; padding: 4px 8px; min-width: 220px; background: none; border: 0; color: inherit; cursor: pointer; }
+.cx-matrix tr.active th, .cx-matrix tr.active td { background: color-mix(in srgb, var(--accent-ice-blue) 18%, var(--bg-surface)); }
+.cx-matrix td { padding: 2px 4px; text-align: center; border-top: 1px solid var(--border-subtle); }
+.cx-matrix i { display: inline-block; width: 16px; height: 16px; border-radius: 4px; border: 1px solid var(--border-subtle); }
+.cx-matrix i[data-level='1'] { background: #10b981; border-color: #10b981; }
+.cx-matrix i[data-level='0.5'] { background: linear-gradient(135deg, #10b981 50%, transparent 50%); border-color: #10b981; }
+@media (max-width: 600px) { .cx-matrix tbody th button { min-width: 130px; } }
+@media (min-width: 768px) { .cx-studio-presets { flex-wrap: wrap; } }

@@ -1,80 +1,71 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-tractography-dti-bundles",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        1.119,
-        0.499,
-        3.369
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -3.175,
-        0.62,
-        1.587
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -2.023,
-        0.172,
-        -2.917
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        2.599,
-        -0.435,
-        -2.418
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        2.763,
-        -0.642,
-        2.229
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-tractography-dti-bundles",
+ "studio": "A",
+ "title": "Fibre bundles",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "cortexOpacity": 0.06,
+  "overlay": "projection"
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    13,
+    3.77,
+    -6.01
+   ],
+   "lookAt": [
+    0,
+    0.77,
+    0.99
+   ],
+   "caption": "Long bundles connect the cortex with the brainstem."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    4,
+    3.77,
+    -11.01
+   ],
+   "lookAt": [
+    0,
+    1.1,
+    0.82
+   ],
+   "caption": "The corticospinal tract carries movement commands down."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    -11,
+    2.77,
+    -1.01
+   ],
+   "lookAt": [
+    -1.1,
+    0.55,
+    1.65
+   ],
+   "caption": "The optic radiation runs back to the visual cortex."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -6,
+    12.77,
+    4.99
+   ],
+   "lookAt": [
+    0,
+    0.77,
+    0.99
+   ],
+   "caption": "Colours show direction: red sideways, green front to back, blue up and down."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

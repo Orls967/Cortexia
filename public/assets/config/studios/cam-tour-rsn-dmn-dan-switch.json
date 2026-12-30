@@ -1,80 +1,68 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-rsn-dmn-dan-switch",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        -0.758,
-        0.612,
-        4.182
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -4.247,
-        0.516,
-        -0.155
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -0.451,
-        -0.054,
-        -4.226
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        4.119,
-        -0.574,
-        -1.048
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        1.624,
-        -0.567,
-        3.928
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-rsn-dmn-dan-switch",
+ "studio": "D",
+ "title": "Two networks that alternate",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {},
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    9,
+    6,
+    11
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "Two groups of areas often work in turns."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    11,
+    3,
+    1
+   ],
+   "lookAt": [
+    0,
+    0.5,
+    0
+   ],
+   "caption": "The dorsal attention network looks outwards: parietal and frontal areas."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    0.5,
+    5,
+    12
+   ],
+   "lookAt": [
+    0,
+    0,
+    1
+   ],
+   "caption": "The default mode network looks inwards: midline and side parietal areas."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -9,
+    6,
+    -9
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "When one is active, the other tends to be quiet."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

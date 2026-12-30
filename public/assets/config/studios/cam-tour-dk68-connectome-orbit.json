@@ -1,80 +1,82 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-dk68-connectome-orbit",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        0.276,
-        0.564,
-        3.89
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -3.811,
-        0.577,
-        0.827
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -1.361,
-        0.06,
-        -3.655
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        3.424,
-        -0.512,
-        -1.867
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        2.335,
-        -0.614,
-        3.124
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-dk68-connectome-orbit",
+ "studio": "D",
+ "title": "Around the connectome",
+ "interpolation": "CatmullRom",
+ "durationSec": 20,
+ "setup": {},
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    9,
+    6,
+    11
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "Each dot is one cortical area, each line a connection."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    0.5,
+    14,
+    0.5
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "From above: two hemispheres joined by fewer, longer links."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    -11,
+    4,
+    7
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "Most links are short, because wiring costs energy."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -9,
+    3,
+    -10
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "A few hubs hold the network together."
+  },
+  {
+   "timeSec": 20,
+   "position": [
+    9,
+    6,
+    11
+   ],
+   "lookAt": [
+    0,
+    0,
+    0
+   ],
+   "caption": "Select a dot to see its links."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

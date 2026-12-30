@@ -1,22 +1,8 @@
-import { lazy, Suspense, useState } from 'react';
+import { useState } from 'react';
 import { AssetImage } from '../../components/media/AssetImage';
+import { Picker } from '../../components/media/PlatePicker';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import type { AnatomicalEntity } from '../../data/types';
-
-const ModelViewer = lazy(() => import('../../components/media/three/ModelViewer').then((m) => ({ default: m.ModelViewer })));
-
-/** A picture with the matching 3D model, which loads when the reader asks for it. */
-function Pair({ image, alt, model, title, height = 360 }: { image?: string; alt: string; model?: string | undefined; title: string; height?: number }) {
-  const [open, setOpen] = useState(false);
-  return (
-    <div className={`cx-pair${open && model && image ? ' both' : ''}`}>
-      {image && <AssetImage path={image} alt={alt} className="cx-plate" />}
-      {model && (open
-        ? <Suspense fallback={<div className="cx-banner">Loading 3D viewer…</div>}><ModelViewer path={model} title={title} height={height} /></Suspense>
-        : <button type="button" className="cx-btn" onClick={() => setOpen(true)}>Show in 3D</button>)}
-    </div>
-  );
-}
 
 type Plane = 'axial' | 'coronal' | 'sagittal';
 const signed = (v: number) => `${v < 0 ? 'm' : 'p'}${String(Math.abs(v)).padStart(2, '0')}`;
@@ -57,16 +43,6 @@ function Slices({ active }: { active: AnatomicalEntity | undefined }) {
   );
 }
 
-function Chooser({ label, options, value, onChange }: { label: string; options: readonly (readonly [string, string, ...unknown[]])[]; value: string; onChange: (v: string) => void }) {
-  return (
-    <label className="cx-chooser">{label}
-      <select className="cx-select" value={value} onChange={(e) => onChange(e.target.value)}>
-        {options.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
-      </select>
-    </label>
-  );
-}
-
 const SECTIONS = [
   ['midbrain-superior-colliculus', 'Midbrain, superior colliculus'], ['midbrain-inferior-colliculus', 'Midbrain, inferior colliculus'], ['pons-rostral-locus-coeruleus', 'Pons, upper part'], ['pons-caudal-facial-colliculus', 'Pons, lower part'],
   ['medulla-rostral-open-olive', 'Medulla, upper part'], ['medulla-caudal-pyramidal-decussation', 'Medulla, crossing of the pyramids'], ['spinal-cervical-c6', 'Spinal cord C6'], ['spinal-thoracic-t6', 'Spinal cord T6'], ['spinal-lumbar-l4', 'Spinal cord L4'], ['spinal-sacral-s2', 'Spinal cord S2'],
@@ -91,17 +67,6 @@ const PROJECTIONS = [
   ['rsn-dmn', 'Default mode network'], ['rsn-dan', 'Dorsal attention network'], ['dmn-dan-anticorr', 'Two alternating networks'], ['rsn-fpn', 'Frontoparietal network'], ['rsn-salience', 'Salience network'], ['rsn-limbic', 'Limbic network'], ['rsn-somatomotor', 'Somatomotor network'], ['rsn-visual', 'Visual network'],
   ['gradient-g1', 'Gradient: senses to thought'], ['myelin-t1t2', 'Myelin'], ['thickness-mm', 'Thickness'], ['alpha-power-10hz', 'Alpha rhythm'], ['gamma-binding-40hz', 'Gamma activity'], ['vascular-aca-mca-pca', 'Arteries'], ['rich-club-hubs', 'Best connected areas'], ['hub-lesion-delta', 'Loss of an area'], ['blank-4view-template', 'Blank template'],
 ] as const;
-
-function Picker({ label, options, image, model }: { label: string; options: readonly (readonly [string, string, string?])[]; image: (id: string) => string; model?: (o: readonly [string, string, string?]) => string | undefined }) {
-  const [id, setId] = useState<string>(options[0]![0]);
-  const item = options.find((o) => o[0] === id)!;
-  return (
-    <>
-      <Chooser label={label} options={options} value={id} onChange={setId} />
-      <Pair key={id} image={image(id)} alt={`${label}: ${item[1]}`} model={model?.(item)} title={item[1]} />
-    </>
-  );
-}
 
 const TABS = ['Slices', 'Cross-sections', 'Cortex', 'Blood supply', 'Development', 'Species'] as const;
 

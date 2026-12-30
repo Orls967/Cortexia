@@ -1,80 +1,85 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-whole-brain-lobes",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        3.2,
-        0.0,
-        0.0
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        0.455,
-        0.547,
-        3.167
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -3.07,
-        0.591,
-        0.902
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        -1.329,
-        0.093,
-        -2.911
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        2.692,
-        -0.491,
-        -1.73
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-whole-brain-lobes",
+ "studio": "A",
+ "title": "Around the lobes",
+ "interpolation": "CatmullRom",
+ "durationSec": 20,
+ "setup": {
+  "cortexOpacity": 1,
+  "explode": 0.6
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    17,
+    1.77,
+    0.99
+   ],
+   "lookAt": [
+    0,
+    0.77,
+    0.99
+   ],
+   "caption": "The right side: frontal lobe in front, occipital lobe at the back."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    12,
+    5.77,
+    -11.01
+   ],
+   "lookAt": [
+    1.65,
+    1.1,
+    -2.2
+   ],
+   "caption": "The frontal lobe plans and starts movement."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    0,
+    17.77,
+    -2.01
+   ],
+   "lookAt": [
+    0,
+    3.3,
+    1.65
+   ],
+   "caption": "From above: the central groove separates the frontal and parietal lobes."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    -12,
+    4.77,
+    11.99
+   ],
+   "lookAt": [
+    -1.65,
+    0.55,
+    4.4
+   ],
+   "caption": "The occipital lobe receives visual signals."
+  },
+  {
+   "timeSec": 20,
+   "position": [
+    -17,
+    -0.23,
+    0.99
+   ],
+   "lookAt": [
+    -2.75,
+    -0.55,
+    1.1
+   ],
+   "caption": "The temporal lobe handles hearing, language and memory."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

@@ -136,6 +136,7 @@ export function StudioDNetwork({ mode: initialMode = 'connectome68', externalGra
         presets={NETWORK_PRESETS}
         activePreset={preset}
         onSelectPreset={setPreset}
+        onTour={() => { if (!externalGraph) setMode('connectome68'); setLesionedNodes(new Set()); }}
         disclosure={
           mode === 'connectome68'
             ? 'SYNTHETIC_TOPOLOGY: 68 Desikan–Killiany labeled nodes placed at schematic coordinates with exponential distance-rule weights (not measured DTI tractography).'

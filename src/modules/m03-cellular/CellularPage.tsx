@@ -1,10 +1,13 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { EntityMedia } from '../../components/media/EntityMedia';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadRegistry } from '../../data/registry';
 import type { CellularEntity } from '../../data/types';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { CellAtlas, WholeCell } from './CellAtlas';
 import type { CellMorphologyId } from '../../studios/StudioBCellular';
 
 const StudioBCellular = lazy(() => import('../../studios/StudioBCellular').then((m) => ({ default: m.StudioBCellular })));
@@ -39,6 +42,7 @@ export function CellularPage() {
   const [cells, setCells] = useState<CellularEntity[]>([]);
   const [category, setCategory] = useState('ALL');
   const [chosenId, setChosenId] = useState<string | null>(null);
+  const [view, setView] = useState<'parts' | 'cell' | null>(null);
   const [compareId, setCompareId] = useState<string>('CELL-INTERNEURON-PV-BASKET');
   const selectEntity = useSelectionStore((s) => s.selectEntity);
   const activeId = chosenId ?? entityId ?? 'CELL-PYRAMIDAL-L5';
@@ -60,6 +64,10 @@ export function CellularPage() {
   const active = useMemo(() => cells.find((c) => c.id === activeId) ?? cells[0], [cells, activeId]);
   const compare = useMemo(() => cells.find((c) => c.id === compareId) ?? cells[1], [cells, compareId]);
   const studioCell: CellMorphologyId = resolveStudioCell(activeId, active);
+
+  // Ten cells have an interactive scene of their own. The others open with their own shape instead of a lookalike.
+  const mode = view ?? (STUDIO_IDS.has(activeId as CellMorphologyId) ? 'parts' : 'cell');
+  const pick = (id: string) => { setChosenId(id); selectEntity(id, { scale: 'L3', openInspector: false }); };
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -101,9 +109,16 @@ export function CellularPage() {
         </div>
 
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <Suspense fallback={<div className="cx-banner">Loading Cellular Studio B…</div>}>
-            <StudioBCellular cellId={studioCell} onSelectCell={(id) => setChosenId(id)} height={400} />
-          </Suspense>
+          <div className="cx-library-groups" role="group" aria-label="3D view">
+            <button type="button" aria-pressed={mode === 'parts'} className={`cx-btn cx-btn-sm${mode === 'parts' ? ' cx-btn-primary' : ''}`} onClick={() => setView('parts')}>Parts of a cell</button>
+            <button type="button" aria-pressed={mode === 'cell'} className={`cx-btn cx-btn-sm${mode === 'cell' ? ' cx-btn-primary' : ''}`} onClick={() => setView('cell')}>Whole cell</button>
+          </div>
+          {mode === 'cell' ? (active && <WholeCell key={active.id} id={active.id} name={active.canonicalName} height={400} />) : (
+            <Suspense fallback={<div className="cx-banner">Loading Cellular Studio B…</div>}>
+              {studioCell !== activeId && active && <p className="cx-note" style={{ margin: 0 }}>This scene shows a similar cell. Choose “Whole cell” for the shape of the {active.canonicalName}.</p>}
+              <StudioBCellular cellId={studioCell} onSelectCell={(id) => setChosenId(id)} height={400} />
+            </Suspense>
+          )}
 
           {active && (
             <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
@@ -132,6 +147,8 @@ export function CellularPage() {
             </div>
           )}
 
+          {active && <EntityMedia key={active.id} id={active.id} title={`${active.canonicalName}: pictures and data`} exclude={['3D', '3D light']} />}
+
           {/* Side-by-Side Cell Comparison */}
           {active && compare && (
             <div className="cx-card">
@@ -155,6 +172,9 @@ export function CellularPage() {
           )}
         </div>
       </div>
+
+      <CellAtlas activeId={active?.id ?? activeId} onSelect={pick} />
+      <VisualLibrary page="cellular" title="Cellular library" intro="Every drawing, card, model and texture of this module." />
     </div>
   );
 }

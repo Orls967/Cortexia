@@ -10,6 +10,7 @@ import { AssetIcon } from '../../components/media/AssetIcon';
 import { AssetImage } from '../../components/media/AssetImage';
 import { useLoaded } from '../../components/media/useLoaded';
 import { ensureBvh } from './bvh';
+import { DEFAULT_RIG, LIGHTING, TOURS, tourPath, type LightingRig, type StudioTour } from './tour';
 import { HudProbe, ViewportHud } from './ViewportHud';
 
 export interface CameraPreset {
@@ -24,8 +25,13 @@ export interface CameraPreset {
 function OrbitRig({
   preset,
   orbitDelta,
+  tour,
+  onTourStop,
 }: {
   preset: CameraPreset;
+  tour: StudioTour | null;
+  /** Called with the number of each stop, and with -1 at the end. */
+  onTourStop: (i: number) => void;
   orbitDelta: { dAzimuth: number; dPolar: number; dZoom: number; seq: number };
 }) {
   const { camera, gl } = useThree();
@@ -38,6 +44,10 @@ function OrbitRig({
     () => typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches,
     [],
   );
+
+  const path = useMemo(() => (tour ? tourPath(tour, reducedMotion) : null), [tour, reducedMotion]);
+  const clock = useRef({ t: 0, stop: -1 });
+  useEffect(() => { clock.current = { t: 0, stop: -1 }; if (path) flying.current = false; }, [path]);
 
   useEffect(() => {
     const ctrl = new OrbitControls(camera, gl.domElement);
@@ -83,9 +93,23 @@ function OrbitRig({
     ctrl.update();
   }, [orbitDelta, camera]);
 
-  useFrame(() => {
+  useFrame((_, delta) => {
     const ctrl = controlsRef.current;
     if (!ctrl) return;
+    if (path && clock.current.stop !== -2) {
+      const c = clock.current;
+      c.t += Math.min(delta, 0.1);
+      if (c.t >= path.end) { c.stop = -2; onTourStop(-1); return; }
+      path.at(c.t, desiredPos.current, desiredTarget.current);
+      // Ease in from wherever the reader left the camera.
+      const k = reducedMotion ? 1 : Math.min(1, 0.06 + c.t * 0.3);
+      camera.position.lerp(desiredPos.current, k);
+      ctrl.target.lerp(desiredTarget.current, k);
+      ctrl.update();
+      const i = path.stop(c.t);
+      if (i !== c.stop) { c.stop = i; onTourStop(i); }
+      return;
+    }
     if (flying.current) {
       camera.position.lerp(desiredPos.current, 0.14);
       ctrl.target.lerp(desiredTarget.current, 0.14);
@@ -111,6 +135,8 @@ interface StudioViewportProps {
   metresPerUnit?: number | undefined;
   /** Shows the anatomical axes (R/L, A/P, S/I). */
   anatomical?: boolean;
+  /** Prepares the scene for a guided tour (layers, cuts, cell). */
+  onTour?: ((setup: Record<string, unknown>) => void) | undefined;
 }
 
 export function StudioViewport({
@@ -125,6 +151,7 @@ export function StudioViewport({
   fallback2D,
   metresPerUnit,
   anatomical = false,
+  onTour,
 }: StudioViewportProps) {
   ensureBvh();
   const [contextLost, setContextLost] = useState(false);
@@ -137,6 +164,13 @@ export function StudioViewport({
   const letter = /^STUDIO ([A-D])/.exec(studioTag)?.[1];
   const { data: guides } = useLoaded(letter ? 'studio-guides' : null, () => loadAssetJson<{ entries: { id: string; longDescription: string }[] }>('accessibility/a11y-studios-4.json'));
   const guide = guides?.entries.find((g) => g.id === `STUDIO-${letter}`)?.longDescription;
+  const { data: rigFile } = useLoaded(letter ? `rig-${letter}` : null, () => loadAssetJson<LightingRig>(`config/studios/${LIGHTING[letter!]}.json`));
+  const rig = rigFile ?? DEFAULT_RIG;
+  const [tour, setTour] = useState<{ data: StudioTour; stop: number } | null>(null);
+  const startTour = (id: string) => {
+    if (!id) { setTour(null); return; }
+    loadAssetJson<StudioTour>(`config/studios/cam-tour-${id}.json`).then((data) => { setMode2D(false); onTour?.(data.setup); setTour({ data, stop: 0 }); }).catch(() => {});
+  };
   const hudRef = useRef<HTMLDivElement | null>(null);
   const [cursor, setCursor] = useState<'inspect-reticle' | 'orbit' | 'pan'>('inspect-reticle');
   // In flat mode (2D schematic or lost context) the header is part of the flow so it cannot cover the fallback content.
@@ -156,10 +190,16 @@ export function StudioViewport({
           </div>
           <div className="cx-studio-presets" data-tour="studio-layers" role="group" aria-label={`${title} camera views`}>
             {presets.map((p) => (
-              <button key={p.id} type="button" aria-pressed={!flat && activePreset.id === p.id} className={`cx-btn${!flat && activePreset.id === p.id ? ' cx-btn-primary' : ''}`} onClick={() => { setMode2D(false); onSelectPreset(p); }}>
+              <button key={p.id} type="button" aria-pressed={!flat && activePreset.id === p.id} className={`cx-btn${!flat && activePreset.id === p.id ? ' cx-btn-primary' : ''}`} onClick={() => { setMode2D(false); setTour(null); onSelectPreset(p); }}>
                 {p.icon && <AssetIcon path={p.icon} size={15} />}{p.label}
               </button>
             ))}
+            {letter && (
+              <select className="cx-select cx-studio-tour" aria-label="Guided camera tour" value={tour ? tour.data.tourId.replace('cam-tour-', '') : ''} onChange={(e) => startTour(e.target.value)}>
+                <option value="">{tour ? 'Stop the tour' : 'Guided tour…'}</option>
+                {TOURS[letter]!.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
+              </select>
+            )}
             {fallback2D && (
               <button type="button" className={`cx-btn${mode2D ? ' cx-btn-primary' : ''}`} onClick={() => setMode2D((m) => !m)}>
                 {mode2D ? '3D View' : '2D Schematic'}
@@ -180,10 +220,11 @@ export function StudioViewport({
           aria-label={`${title} 3D Interactive Viewport`}
           className="cx-studio-stage"
           {...(guide ? { 'aria-describedby': guideId } : {})}
-          onPointerDown={(e) => setCursor(e.button === 2 || e.shiftKey ? 'pan' : 'orbit')}
+          onPointerDown={(e) => { setTour(null); setCursor(e.button === 2 || e.shiftKey ? 'pan' : 'orbit'); }}
           onPointerUp={() => setCursor('inspect-reticle')}
           onPointerLeave={() => setCursor('inspect-reticle')}
           onKeyDown={(e) => {
+            if (e.key === 'Escape') setTour(null);
             const step = (5 * Math.PI) / 180;
             if (e.key === 'ArrowLeft') { e.preventDefault(); setOrbitDelta((d) => ({ dAzimuth: -step, dPolar: 0, dZoom: 0, seq: d.seq + 1 })); }
             else if (e.key === 'ArrowRight') { e.preventDefault(); setOrbitDelta((d) => ({ dAzimuth: step, dPolar: 0, dZoom: 0, seq: d.seq + 1 })); }
@@ -222,19 +263,22 @@ export function StudioViewport({
                 el.addEventListener('webglcontextrestored', () => { if (el.isConnected) setContextLost(false); });
               }}
             >
-              <color attach="background" args={['#080d17']} />
-              <ambientLight intensity={0.65} />
-              <directionalLight position={[12, 16, -10]} intensity={1.45} color="#f8fafc" />
-              <directionalLight position={[-12, 6, 12]} intensity={0.7} color="#7dd3fc" />
-              <directionalLight position={[0, -10, -12]} intensity={0.45} color="#a855f7" />
-              <hemisphereLight args={['#bae6fd', '#0f172a', 0.55]} />
-              <OrbitRig preset={activePreset} orbitDelta={orbitDelta} />
+              <color attach="background" args={[rig.background]} />
+              {rig.lights.map((l, i) => (l.type === 'AmbientLight' ? <ambientLight key={i} intensity={l.intensity} color={l.color ?? '#ffffff'} />
+                : l.type === 'HemisphereLight' ? <hemisphereLight key={i} args={[l.skyColor ?? '#ffffff', l.groundColor ?? '#000000', l.intensity]} />
+                : <directionalLight key={i} position={l.position ?? [0, 10, 0]} intensity={l.intensity} color={l.color ?? '#ffffff'} />))}
+              <OrbitRig preset={activePreset} orbitDelta={orbitDelta} tour={tour?.data ?? null} onTourStop={(i) => setTour((t) => (t && i >= 0 ? { ...t, stop: i } : null))} />
               <HudProbe hudRef={hudRef} target={activePreset.target} metresPerUnit={metresPerUnit} />
               {children}
             </Canvas>
           )}
           {!flat && <ViewportHud hudRef={hudRef} metresPerUnit={metresPerUnit} anatomical={anatomical} />}
-          {!flat && <div className="cx-studio-hint">Drag to orbit · scroll to zoom · arrow keys and +/− move the camera · hover or click a structure to explain it</div>}
+          {!flat && tour && (
+            <div className="cx-studio-caption" role="status">
+              <span className="tabular">{tour.stop + 1}/{tour.data.keyframes.length}</span> {tour.data.keyframes[tour.stop]?.caption}
+            </div>
+          )}
+          {!flat && !tour && <div className="cx-studio-hint">Drag to orbit · scroll to zoom · arrow keys and +/− move the camera · hover or click a structure to explain it</div>}
         </div>
       </div>
     </ErrorBoundary>

@@ -1,14 +1,18 @@
 {
-  "configType": "studio-clipping-plane",
-  "presetId": "clip-cortex-hemisphere-split",
-  "description": "Left Hemisphere Split View",
-  "planeNormal": [
-    -1,
-    0,
-    0
-  ],
-  "planeConstant": 0.02,
-  "capColor": "#1e293b",
-  "showHelperGrid": true,
-  "schemaVersion": "1.0.0"
+ "configType": "studio-clipping-plane",
+ "presetId": "clip-cortex-hemisphere-split",
+ "studio": "A",
+ "title": "Left hemisphere only",
+ "view": "right",
+ "cut": {
+  "x": -4
+ },
+ "corner": false,
+ "planeNormal": [
+  -1,
+  0,
+  0
+ ],
+ "planeConstant": -0.22,
+ "schemaVersion": "1.1.0"
 }

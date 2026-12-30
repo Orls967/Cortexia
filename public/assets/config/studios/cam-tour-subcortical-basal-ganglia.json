@@ -1,80 +1,70 @@
 {
-  "configType": "studio-camera-tour",
-  "tourId": "cam-tour-subcortical-basal-ganglia",
-  "interpolation": "CatmullRom",
-  "durationSec": 6.0,
-  "loop": true,
-  "keyframes": [
-    {
-      "timeSec": 0.0,
-      "position": [
-        3.423,
-        0.223,
-        1.87
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 1.5,
-      "position": [
-        -1.364,
-        0.634,
-        3.654
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 3.0,
-      "position": [
-        -3.811,
-        0.463,
-        -0.83
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    },
-    {
-      "timeSec": 4.5,
-      "position": [
-        0.279,
-        -0.134,
-        -3.89
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 38
-    },
-    {
-      "timeSec": 6.0,
-      "position": [
-        3.89,
-        -0.607,
-        -0.277
-      ],
-      "lookAt": [
-        0.0,
-        0.0,
-        0.0
-      ],
-      "fov": 42
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "configType": "studio-camera-tour",
+ "tourId": "cam-tour-subcortical-basal-ganglia",
+ "studio": "A",
+ "title": "Basal ganglia and thalamus",
+ "interpolation": "CatmullRom",
+ "durationSec": 15,
+ "setup": {
+  "cortexOpacity": 0.1
+ },
+ "keyframes": [
+  {
+   "timeSec": 0,
+   "position": [
+    11,
+    4.77,
+    -7.01
+   ],
+   "lookAt": [
+    0,
+    0.77,
+    0.99
+   ],
+   "caption": "Deep nuclei on both sides of the midline."
+  },
+  {
+   "timeSec": 5,
+   "position": [
+    6.5,
+    3.27,
+    -5.01
+   ],
+   "lookAt": [
+    1.1,
+    0.22,
+    -0.44
+   ],
+   "caption": "The caudate and the putamen receive input from the whole cortex."
+  },
+  {
+   "timeSec": 10,
+   "position": [
+    7,
+    1.27,
+    -0.01
+   ],
+   "lookAt": [
+    0.88,
+    0,
+    0.22
+   ],
+   "caption": "The globus pallidus sends the result onwards."
+  },
+  {
+   "timeSec": 15,
+   "position": [
+    4,
+    5.77,
+    5.99
+   ],
+   "lookAt": [
+    0.55,
+    0.44,
+    0.99
+   ],
+   "caption": "The thalamus passes signals back to the cortex."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

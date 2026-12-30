@@ -1,14 +1,18 @@
 {
-  "configType": "studio-clipping-plane",
-  "presetId": "clip-synaptic-bisect",
-  "description": "Synaptic Cleft Bisection",
-  "planeNormal": [
-    1,
-    0,
-    0
-  ],
-  "planeConstant": 0.0,
-  "capColor": "#1e293b",
-  "showHelperGrid": true,
-  "schemaVersion": "1.0.0"
+ "configType": "studio-clipping-plane",
+ "presetId": "clip-synaptic-bisect",
+ "studio": "C",
+ "title": "Synapse cut in half",
+ "view": "cleft",
+ "cut": {
+  "z": 0
+ },
+ "corner": false,
+ "planeNormal": [
+  0,
+  0,
+  -1
+ ],
+ "planeConstant": 0,
+ "schemaVersion": "1.1.0"
 }
