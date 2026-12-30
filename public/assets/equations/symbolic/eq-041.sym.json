@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-041",
+  "name": "Second-Order ODE Cascade for Alpha-Function Synapse",
+  "domain": "Synaptic Models",
+  "latex": "\\frac{dz}{dt} = -\\frac{z}{\\tau_\\alpha} + e \\sum_f \\delta(t - t^{(f)}), \\qquad \\frac{dg_{\\mathrm{syn}}}{dt} = \\frac{\\bar{g}_{\\mathrm{syn}}z - g_{\\mathrm{syn}}}{\\tau_\\alpha}",
+  "mathmlPath": "exports/mathml/eq-041.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "nS/ms",
+    "rhsUnit": "nS/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "z",
+      "meaning": "Auxiliary cascade state",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "g_syn",
+      "meaning": "Conductance",
+      "unit": "nS"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-012"
+  ],
+  "references": [
+    "REF-DESTEXHE-1994"
+  ],
+  "schemaVersion": "1.0.0"
+}

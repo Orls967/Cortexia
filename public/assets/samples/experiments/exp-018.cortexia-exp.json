@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-018",
+  "title": "Passive Dendritic Cable Spatial Attenuation & Temporal Filtering",
+  "experimentType": "EXP_SINGLE_PARAM",
+  "modelId": "MODEL-010",
+  "primaryScale": "L2",
+  "hypothesis": "Distal dendritic EPSPs attenuate exponentially with distance x/lambda and broaden temporally as they propagate to the soma.",
+  "executionConfig": {
+    "solverId": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "durationMs": 100.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Synapse distance x/lambda",
+    "lambda_cable (um)"
+  ],
+  "dependentMetrics": [
+    "Somatic EPSP peak (mV)",
+    "Somatic rise time (ms)"
+  ],
+  "validationCaseId": "VAL-CABLE-001",
+  "references": [
+    "REF-RALL-1962"
+  ]
+}

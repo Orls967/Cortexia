@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-077",
+  "name": "Rush-Larsen Exponential Euler Gating Update",
+  "domain": "Numerical Solvers",
+  "latex": "x_{n+1} = x_\\infty(V_n) + (x_n - x_\\infty(V_n))\\exp\\left(-\\frac{h}{\\tau_x(V_n)}\\right)",
+  "mathmlPath": "exports/mathml/eq-077.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "x_n",
+      "meaning": "Gating variable at step n",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "h",
+      "meaning": "Time step dt",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-001"
+  ],
+  "references": [
+    "REF-HH-1952"
+  ],
+  "schemaVersion": "1.0.0"
+}

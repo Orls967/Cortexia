@@ -1,0 +1,29 @@
+#separator:tab
+#html:false
+#tags column:4
+#deck:CORTEXIA::MOD-06
+Explain functional brain system Hypothalamic-Pituitary Neuroendocrine & Stress Axis System (SYS-NEUROENDOCRINE).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Visual System (SYS-VISUAL).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Auditory System (SYS-AUDITORY).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Somatosensory System (SYS-SOMATOSENSORY).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Vestibular Balance & Gaze Stabilization System (SYS-VESTIBULAR).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Olfactory Chemosensory System (SYS-OLFACTORY).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Gustatory & Viscerosensory Taste System (SYS-GUSTATORY).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Somatic Voluntary & Subcortical Motor Control System (SYS-MOTOR).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Autonomic Nervous System (Sympathetic, Parasympathetic & Enteric) (SYS-AUTONOMIC).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Nociceptive & Descending Pain Modulation System (SYS-PAIN).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Sleep, Wakefulness & Circadian Arousal System (SYS-SLEEP).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Emotion, Threat Valuation & Affective Regulation System (SYS-EMOTION).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Mesocorticolimbic Reward, Valuation & Reinforcement System (SYS-REWARD).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Declarative & Spatial Memory Consolidation System (SYS-MEMORY-CONSOLIDATION).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Dual-Stream Speech & Language System (SYS-LANGUAGE).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Frontoparietal Executive Control & Attention System (SYS-EXECUTIVE-CONTROL).		Scale L9	cortexia mod-06 systems
+Explain functional brain system Default Mode & Internal Mentation Network System (SYS-DEFAULT-MODE).		Scale L9	cortexia mod-06 systems
+Explain physiological mechanism Resting Membrane Potential Generation (MECH-001).	Establishment of negative intracellular potential (-65 to -75 mV) via K2P leak channels and Na+/K+-ATPase gradients.	Scale L2	cortexia mod-06 mechanisms
+Explain physiological mechanism Nernst Electrochemical Equilibrium Balance (MECH-002).	Thermodynamic balance between concentration gradient diffusion and electrical drift across a selective pore.	Scale L1	cortexia mod-06 mechanisms
+Explain physiological mechanism Electrogenic Na+/K+-ATPase Active Ion Pumping (MECH-003).	ATP-hydrolyzing extrusion of 3 Na+ for 2 K+ imported, maintaining ionic driving forces after spike trains.	Scale L1	cortexia mod-06 mechanisms
+Explain physiological mechanism Chloride Homeostasis & Developmental GABA Polarity Shift (NKCC1 to KCC2) (MECH-004).	Upregulation of KCC2 chloride extrusion lowers internal [Cl-], converting GABA_A responses from depolarizing to hyperpolarizing.	Scale L1	cortexia mod-06 mechanisms
+Explain physiological mechanism Membrane Capacitive Charging & RC Low-Pass Filtering (MECH-005).	Lipid bilayer capacitance integrates current inputs with characteristic time constant tau_m = R_m * C_m.	Scale L2	cortexia mod-06 mechanisms
+Explain physiological mechanism Voltage-Sensor S4 Helix Translocation (MECH-006).	Outward movement of positively charged arginine residues in S4 segments upon depolarization opens voltage-gated channel pores.	Scale L1	cortexia mod-06 mechanisms
+Explain physiological mechanism Action Potential Threshold & Regenerative Na+ Upstroke (MECH-007).	Positive Hodgkin cycle where depolarization opens NaV m-gates, driving rapid inward I_Na toward E_Na.	Scale L3	cortexia mod-06 mechanisms
+Explain physiological mechanism Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate) (MECH-008).	Intracellular III-IV linker IFM motif occludes the inner NaV pore shortly after activation, terminating the AP peak.	Scale L1	cortexia mod-06 mechanisms

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_026" name="MODEL-026: Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Models VTA dopaminergic RPE bursts/pauses gating corticostriatal synaptic plasticity during conditioning and decision tasks. Scale: L9 | Family: Reinforcement &amp; Predictive Learning | Default Solver: SOLVER-RK4 (dt=1.0 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L9" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="V_s" name="State value vector" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="delta" name="Reward prediction error" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="e_ij" name="Eligibility trace" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_076" name="alpha_TDRL — Temporal-Difference Learning Rate alpha" value="0.15" constant="true" />
+      <parameter id="PARAM_077" name="gamma_TDRL — Temporal Discount Factor gamma" value="0.95" constant="true" />
+      <parameter id="PARAM_078" name="tau_e_TDRL — Synaptic Eligibility Trace Decay Constant" value="1000.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="V_s">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>V_s</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="delta">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>delta</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="e_ij">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>e_ij</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

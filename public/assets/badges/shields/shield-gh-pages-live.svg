@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 193 22" width="193" height="22" role="img" aria-label="GITHUB PAGES: LIVE STATIC">
+  <rect width="100" height="22" rx="4" fill="#111827"/>
+  <rect x="100" width="93" height="22" rx="4" fill="#F59E0B"/>
+  <rect x="97" width="6" height="22" fill="#F59E0B"/>
+  <text x="50.0" y="14.5" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">GITHUB PAGES</text>
+  <text x="146.5" y="14.5" text-anchor="middle" fill="#0A0E17" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">LIVE STATIC</text>
+</svg>

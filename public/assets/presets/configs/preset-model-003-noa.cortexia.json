@@ -1,0 +1,52 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-003-noa",
+  "modelId": "MODEL-003",
+  "modelName": "Connor-Stevens Transient A-Current Conductance Model",
+  "presetId": "noA",
+  "label": "A-current removed",
+  "description": "ḡ_A = 0: firing onset jumps to a higher frequency.",
+  "sourceKernelFile": "src/kernels/models/conductance.ts",
+  "experimentId": "EXP-010",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "maxSafeDtMs": 0.025,
+    "durationMs": 500,
+    "seed": 4215
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V": -68.0,
+    "m": 0.01,
+    "h": 0.96,
+    "n": 0.15,
+    "a": 0.54,
+    "b": 0.29
+  },
+  "parameters": {
+    "PARAM-013": {
+      "symbol": "g_A_max",
+      "value": 47.7,
+      "unit": "mS/cm^2"
+    },
+    "PARAM-014": {
+      "symbol": "E_A",
+      "value": -75.0,
+      "unit": "mV"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 200,
+    "maxDurationMs": 2000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

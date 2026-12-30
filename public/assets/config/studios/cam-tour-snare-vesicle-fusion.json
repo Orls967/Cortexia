@@ -1,0 +1,80 @@
+{
+  "configType": "studio-camera-tour",
+  "tourId": "cam-tour-snare-vesicle-fusion",
+  "interpolation": "CatmullRom",
+  "durationSec": 6.0,
+  "loop": true,
+  "keyframes": [
+    {
+      "timeSec": 0.0,
+      "position": [
+        -3.168,
+        0.561,
+        0.452
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 1.5,
+      "position": [
+        -0.898,
+        0.027,
+        -3.071
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 3.0,
+      "position": [
+        2.912,
+        -0.532,
+        -1.326
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 4.5,
+      "position": [
+        1.727,
+        -0.602,
+        2.694
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 6.0,
+      "position": [
+        -2.421,
+        -0.119,
+        2.093
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

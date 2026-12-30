@@ -1,0 +1,23 @@
+{
+  "id": "REF-SQUIRE-2004",
+  "type": "article-journal",
+  "title": "Memory systems of the brain: a brief history and current perspective",
+  "author": [
+    {
+      "family": "Squire",
+      "given": "L. R."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2004
+      ]
+    ]
+  },
+  "container-title": "Neurobiology of Learning and Memory",
+  "DOI": "10.1016/j.nlm.2004.06.005",
+  "URL": "https://doi.org/10.1016/j.nlm.2004.06.005",
+  "note": "Taxonomy of declarative medial temporal vs non-declarative striatal/cerebellar/amygdala memory systems",
+  "keyword": "Memory Systems, Hippocampus, Striatum"
+}

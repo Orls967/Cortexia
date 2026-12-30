@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Simulator variables",
+  "slug": "simulator-variables",
+  "targetRegistryPrefix": "MODEL-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap variable chip opens state-variable Inspector & governing model page",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

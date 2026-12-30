@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-05",
+  "title": "MOD-05 · Local Microcircuits & Canonical Pathways",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-05-01",
+      "front": "Describe the wiring & functional role of circuit Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6) (CIRC-001).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L5",
+      "scale": "L5",
+      "entityId": "CIRC-001",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-02",
+      "front": "Describe the wiring & functional role of circuit Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal) (CIRC-002).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L5",
+      "scale": "L5",
+      "entityId": "CIRC-002",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-03",
+      "front": "Describe the wiring & functional role of circuit Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket) (CIRC-003).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L5",
+      "scale": "L5",
+      "entityId": "CIRC-003",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-04",
+      "front": "Describe the wiring & functional role of circuit Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft) (CIRC-004).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L5",
+      "scale": "L5",
+      "entityId": "CIRC-004",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-05",
+      "front": "Describe the wiring & functional role of circuit Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite) (CIRC-005).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L5",
+      "scale": "L5",
+      "entityId": "CIRC-005",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-06",
+      "front": "Describe the wiring & functional role of circuit Lateral Surround Inhibition Motif (CIRC-006).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L5",
+      "scale": "L5",
+      "entityId": "CIRC-006",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-07",
+      "front": "Describe the wiring & functional role of circuit Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum) (CIRC-007).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-007",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-08",
+      "front": "Describe the wiring & functional role of circuit Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft) (CIRC-008).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-008",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-09",
+      "front": "Describe the wiring & functional role of circuit Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC) (CIRC-009).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-009",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-10",
+      "front": "Describe the wiring & functional role of circuit Thalamocortical-Reticular (TC – TRN – Cortex) Loop (CIRC-010).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-010",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-11",
+      "front": "Describe the wiring & functional role of circuit Basal Ganglia Direct ('Go') Motor Loop (CIRC-011).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-011",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-12",
+      "front": "Describe the wiring & functional role of circuit Basal Ganglia Indirect ('No-Go') Suppressor Loop (CIRC-012).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-012",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-13",
+      "front": "Describe the wiring & functional role of circuit Basal Ganglia Hyperdirect ('Global Stop') Cortico-Subthalamic Pathway (CIRC-013).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-013",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-14",
+      "front": "Describe the wiring & functional role of circuit Cerebellar Cortico-Nuclear-Olivary Microzone Loop (CIRC-014).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-014",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-15",
+      "front": "Describe the wiring & functional role of circuit Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC) (CIRC-015).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-015",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-16",
+      "front": "Describe the wiring & functional role of circuit Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC) (CIRC-016).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-016",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-17",
+      "front": "Describe the wiring & functional role of circuit Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum) (CIRC-017).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-017",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-18",
+      "front": "Describe the wiring & functional role of circuit Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin) (CIRC-018).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L6",
+      "scale": "L6",
+      "entityId": "CIRC-018",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-19",
+      "front": "Describe the wiring & functional role of circuit Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1) (CIRC-019).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-019",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-20",
+      "front": "Describe the wiring & functional role of circuit Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF) (CIRC-020).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-020",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-21",
+      "front": "Describe the wiring & functional role of circuit Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT) (CIRC-021).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-021",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-22",
+      "front": "Describe the wiring & functional role of circuit Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1) (CIRC-022).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-022",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-23",
+      "front": "Describe the wiring & functional role of circuit Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway (CIRC-023).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-023",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-24",
+      "front": "Describe the wiring & functional role of circuit Anterolateral Spinothalamic Pain & Temperature Pathway (CIRC-024).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-024",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-05-25",
+      "front": "Describe the wiring & functional role of circuit Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway (CIRC-025).",
+      "back": "Canonical neural circuit motif.",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "CIRC-025",
+      "tags": [
+        "cortexia",
+        "mod-05",
+        "circuits"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

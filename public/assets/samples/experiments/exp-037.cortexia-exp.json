@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-037",
+  "title": "Kuramoto Synchronization Transition Across Critical Coupling K_c",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-027",
+  "primaryScale": "L8",
+  "hypothesis": "Sweeping global coupling K across K_c = 2*gamma transitions the oscillator population from incoherent drift (R ~ 0) to phase-locked coherence (R -> 1).",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 5000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "K_Kuramoto (0..10 rad/s)",
+    "gamma_Kuramoto"
+  ],
+  "dependentMetrics": [
+    "Steady-state order parameter R",
+    "Phase cluster count"
+  ],
+  "validationCaseId": "VAL-KURAMOTO-001",
+  "references": [
+    "REF-KURAMOTO-1984"
+  ]
+}

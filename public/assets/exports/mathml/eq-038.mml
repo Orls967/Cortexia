@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-038 Sub-Step Linear Threshold Crossing Time Interpolation: Eliminates grid-quantization artifacts in fixed-step integrate-and-fire simulations.">
+  <semantics>
+    <mrow><mrow><msub><mi>t</mi><mi>sp</mi></msub></mrow><mo>=</mo><mrow><msub><mi>t</mi><mi>n</mi></msub><mo>+</mo><mi>h</mi><mo>/</mo><msub><mi>V</mi><mi>th</mi></msub><mo>-</mo><msub><mi>V</mi><mi>n</mi></msub><msub><mi>V</mi><mi>n</mi></msub><mo>+</mo><mn>1</mn><mo>-</mo><msub><mi>V</mi><mi>n</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">t_{\mathrm{sp}} = t_n + h \frac{V_{\mathrm{th}} - V_n}{V_{n+1} - V_n}</annotation>
+  </semantics>
+</math>

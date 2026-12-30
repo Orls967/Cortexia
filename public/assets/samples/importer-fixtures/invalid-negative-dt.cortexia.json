@@ -1,0 +1,10 @@
+{
+  "_qaExpectedError": "ERR_SCHEMA_VALIDATION",
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "modelId": "MODEL-001",
+  "numerical": {
+    "dtMs": -0.05,
+    "durationMs": 100
+  }
+}

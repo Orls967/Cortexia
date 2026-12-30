@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-009",
+  "title": "NeuroMorpho Reconstructed Cerebellar Purkinje Neuron (SWC)",
+  "category": "MICROSCOPIC_MORPHOLOGY",
+  "sourceRepository": "NEUROMORPHO_ORG",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "CC-BY-4.0",
+  "attributionText": "NeuroMorpho.Org (Ascoli et al., 2007); planar cerebellar Purkinje cell arbor.",
+  "format": "SWC_ASCII",
+  "samplingRateHz": 256,
+  "channelCount": 1,
+  "units": "um",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": 0.4675
+    },
+    {
+      "index": 1,
+      "time_s": 0.00391,
+      "ch_1": 0.168
+    },
+    {
+      "index": 2,
+      "time_s": 0.00781,
+      "ch_1": 0.0942
+    },
+    {
+      "index": 3,
+      "time_s": 0.01172,
+      "ch_1": -0.1194
+    },
+    {
+      "index": 4,
+      "time_s": 0.01562,
+      "ch_1": -0.3587
+    },
+    {
+      "index": 5,
+      "time_s": 0.01953,
+      "ch_1": -0.5727
+    },
+    {
+      "index": 6,
+      "time_s": 0.02344,
+      "ch_1": -0.669
+    },
+    {
+      "index": 7,
+      "time_s": 0.02734,
+      "ch_1": -0.7581
+    },
+    {
+      "index": 8,
+      "time_s": 0.03125,
+      "ch_1": -0.705
+    },
+    {
+      "index": 9,
+      "time_s": 0.03516,
+      "ch_1": -0.8801
+    },
+    {
+      "index": 10,
+      "time_s": 0.03906,
+      "ch_1": -0.9019
+    },
+    {
+      "index": 11,
+      "time_s": 0.04297,
+      "ch_1": -0.6777
+    },
+    {
+      "index": 12,
+      "time_s": 0.04688,
+      "ch_1": -0.884
+    },
+    {
+      "index": 13,
+      "time_s": 0.05078,
+      "ch_1": -0.8004
+    },
+    {
+      "index": 14,
+      "time_s": 0.05469,
+      "ch_1": -0.6589
+    },
+    {
+      "index": 15,
+      "time_s": 0.05859,
+      "ch_1": -0.683
+    },
+    {
+      "index": 16,
+      "time_s": 0.0625,
+      "ch_1": -0.4565
+    },
+    {
+      "index": 17,
+      "time_s": 0.06641,
+      "ch_1": -0.2769
+    },
+    {
+      "index": 18,
+      "time_s": 0.07031,
+      "ch_1": 0.0326
+    },
+    {
+      "index": 19,
+      "time_s": 0.07422,
+      "ch_1": 0.1462
+    },
+    {
+      "index": 20,
+      "time_s": 0.07812,
+      "ch_1": 0.3664
+    },
+    {
+      "index": 21,
+      "time_s": 0.08203,
+      "ch_1": 0.6373
+    },
+    {
+      "index": 22,
+      "time_s": 0.08594,
+      "ch_1": 0.7705
+    },
+    {
+      "index": 23,
+      "time_s": 0.08984,
+      "ch_1": 0.7969
+    }
+  ]
+}

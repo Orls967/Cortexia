@@ -1,0 +1,27 @@
+{
+  "id": "REF-WILSON-COWAN-1972",
+  "type": "article-journal",
+  "title": "Excitatory and inhibitory interactions in localized populations of model neurons",
+  "author": [
+    {
+      "family": "Wilson",
+      "given": "H. R."
+    },
+    {
+      "family": "Cowan",
+      "given": "J. D."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1972
+      ]
+    ]
+  },
+  "container-title": "Biophysical Journal",
+  "DOI": "10.1016/S0006-3495(72)86068-5",
+  "URL": "https://doi.org/10.1016/S0006-3495(72)86068-5",
+  "note": "Coupled excitatory-inhibitory population rate ODEs, nullclines, bistability, and limit cycles",
+  "keyword": "Population Models, Wilson-Cowan"
+}

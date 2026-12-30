@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-020",
+  "title": "CORTEXIA Synthetic Ground-Truth Poisson, Refractory & Gamma-Modulated Spike Trains",
+  "category": "ELECTROPHYSIOLOGY_TRACE",
+  "sourceRepository": "CORTEXIA_SYNTHETIC_BENCHMARK",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "SYNTHETIC_BENCHMARK",
+  "license": "SYNTHETIC_INTERNAL",
+  "attributionText": "CORTEXIA deterministic spike-train verification generator (Seed 42).",
+  "format": "NWB_EXTRACTED_JSON",
+  "samplingRateHz": 10000.0,
+  "channelCount": 50,
+  "units": "ms",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": 0.9058,
+      "ch_2": 0.8077,
+      "ch_3": 0.852,
+      "ch_4": 1.0512
+    },
+    {
+      "index": 1,
+      "time_s": 0.0001,
+      "ch_1": 0.9352,
+      "ch_2": 0.8148,
+      "ch_3": 0.947,
+      "ch_4": 0.9026
+    },
+    {
+      "index": 2,
+      "time_s": 0.0002,
+      "ch_1": 1.2624,
+      "ch_2": 0.947,
+      "ch_3": 0.8819,
+      "ch_4": 1.0635
+    },
+    {
+      "index": 3,
+      "time_s": 0.0003,
+      "ch_1": 0.7349,
+      "ch_2": 0.9306,
+      "ch_3": 1.1228,
+      "ch_4": 0.9139
+    },
+    {
+      "index": 4,
+      "time_s": 0.0004,
+      "ch_1": 0.7476,
+      "ch_2": 0.8843,
+      "ch_3": 1.0722,
+      "ch_4": 0.9671
+    },
+    {
+      "index": 5,
+      "time_s": 0.0005,
+      "ch_1": 0.839,
+      "ch_2": 0.858,
+      "ch_3": 0.874,
+      "ch_4": 0.9695
+    },
+    {
+      "index": 6,
+      "time_s": 0.0006,
+      "ch_1": 1.0587,
+      "ch_2": 1.0343,
+      "ch_3": 0.9788,
+      "ch_4": 0.804
+    },
+    {
+      "index": 7,
+      "time_s": 0.0007,
+      "ch_1": 0.7939,
+      "ch_2": 0.9849,
+      "ch_3": 0.8018,
+      "ch_4": 0.9183
+    },
+    {
+      "index": 8,
+      "time_s": 0.0008,
+      "ch_1": 0.959,
+      "ch_2": 0.8203,
+      "ch_3": 0.837,
+      "ch_4": 0.935
+    },
+    {
+      "index": 9,
+      "time_s": 0.0009,
+      "ch_1": 0.9808,
+      "ch_2": 1.0427,
+      "ch_3": 1.0031,
+      "ch_4": 0.9553
+    },
+    {
+      "index": 10,
+      "time_s": 0.001,
+      "ch_1": 0.8577,
+      "ch_2": 0.8319,
+      "ch_3": 0.8942,
+      "ch_4": 0.9922
+    },
+    {
+      "index": 11,
+      "time_s": 0.0011,
+      "ch_1": 0.9678,
+      "ch_2": 0.7313,
+      "ch_3": 0.8695,
+      "ch_4": 1.0749
+    },
+    {
+      "index": 12,
+      "time_s": 0.0012,
+      "ch_1": 0.9438,
+      "ch_2": 0.8019,
+      "ch_3": 1.1864,
+      "ch_4": 0.9547
+    },
+    {
+      "index": 13,
+      "time_s": 0.0013,
+      "ch_1": 0.9761,
+      "ch_2": 0.9858,
+      "ch_3": 0.9168,
+      "ch_4": 0.8879
+    },
+    {
+      "index": 14,
+      "time_s": 0.0014,
+      "ch_1": 1.1515,
+      "ch_2": 1.0484,
+      "ch_3": 1.0384,
+      "ch_4": 1.0212
+    },
+    {
+      "index": 15,
+      "time_s": 0.0015,
+      "ch_1": 0.8408,
+      "ch_2": 1.078,
+      "ch_3": 0.8744,
+      "ch_4": 0.9947
+    },
+    {
+      "index": 16,
+      "time_s": 0.0016,
+      "ch_1": 0.7788,
+      "ch_2": 0.7483,
+      "ch_3": 0.993,
+      "ch_4": 0.8881
+    },
+    {
+      "index": 17,
+      "time_s": 0.0017,
+      "ch_1": 0.7455,
+      "ch_2": 1.0085,
+      "ch_3": 1.1756,
+      "ch_4": 1.1106
+    },
+    {
+      "index": 18,
+      "time_s": 0.0018,
+      "ch_1": 0.9204,
+      "ch_2": 0.9574,
+      "ch_3": 1.0546,
+      "ch_4": 1.0863
+    },
+    {
+      "index": 19,
+      "time_s": 0.0019,
+      "ch_1": 0.9133,
+      "ch_2": 0.9619,
+      "ch_3": 0.9982,
+      "ch_4": 1.0318
+    },
+    {
+      "index": 20,
+      "time_s": 0.002,
+      "ch_1": 0.936,
+      "ch_2": 0.9485,
+      "ch_3": 1.1083,
+      "ch_4": 1.0997
+    },
+    {
+      "index": 21,
+      "time_s": 0.0021,
+      "ch_1": 0.9986,
+      "ch_2": 1.1343,
+      "ch_3": 0.9337,
+      "ch_4": 1.1431
+    },
+    {
+      "index": 22,
+      "time_s": 0.0022,
+      "ch_1": 1.0067,
+      "ch_2": 1.2913,
+      "ch_3": 0.8551,
+      "ch_4": 0.9139
+    },
+    {
+      "index": 23,
+      "time_s": 0.0023,
+      "ch_1": 0.9958,
+      "ch_2": 1.0058,
+      "ch_3": 1.1713,
+      "ch_4": 0.9179
+    }
+  ]
+}

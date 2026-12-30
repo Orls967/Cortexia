@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-091 Short-Time Fourier Transform (STFT) Spectrogram: Sliding-window time-frequency power distribution subject to the Gabor-Heisenberg uncertainty limit.">
+  <semantics>
+    <mrow><mrow><msub><mi>S</mi><mi>xx</mi></msub><mo>(</mo><mi>m</mi><mo>,</mo><msub><mi>f</mi><mi>k</mi></msub><mo>)</mo></mrow><mo>=</mo><mrow><mo>≤</mo><mi>ft</mi><msub><mo>∑</mo><mi>n</mi></msub><mo>=</mo><msup><mn>0</mn><mi>L</mi></msup><mo>-</mo><mn>1</mn><mi>x</mi><mo>[</mo><mi>n</mi><mo>+</mo><mi>mH</mi><mo>]</mo><mo>,</mo><mi>w</mi><mo>[</mo><mi>n</mi><mo>]</mo><mo>,</mo><msup><mi>e</mi><mi>-</mi></msup><mi>j</mi><mn>2</mn><mi>π</mi><mi>kn</mi><mo>/</mo><msup><mi>L</mi><mn>2</mn></msup></mrow></mrow>
+    <annotation encoding="application/x-tex">S_{xx}(m, f_k) = \left|\sum_{n=0}^{L-1} x[n + mH]\,w[n]\,e^{-j2\pi kn/L}\right|^2</annotation>
+  </semantics>
+</math>

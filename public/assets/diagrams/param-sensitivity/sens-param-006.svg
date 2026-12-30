@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-006 sensitivity Potassium Reversal Potential">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-006 · MODEL-001 · E_K (mV)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Potassium Reversal Potential</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="239.1" y1="68" x2="239.1" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,74.0 L61.1,75.6 L68.2,78.2 L75.4,81.2 L82.5,84.4 L89.6,87.7 L96.7,91.0 L103.8,94.3 L111.0,97.5 L118.1,100.6 L125.2,103.7 L132.3,106.6 L139.4,109.4 L146.6,112.0 L153.7,114.6 L160.8,117.0 L167.9,119.3 L175.0,121.5 L182.2,123.5 L189.3,125.5 L196.4,127.4 L203.5,129.1 L210.6,130.8 L217.8,132.4 L224.9,133.9 L232.0,135.4 L239.1,136.7 L246.2,138.1 L253.4,139.3 L260.5,140.5 L267.6,141.6 L274.7,142.7 L281.8,143.7 L289.0,144.7 L296.1,145.6 L303.2,146.5 L310.3,147.4 L317.4,148.2 L324.6,149.0 L331.7,149.8 L338.8,150.5 L345.9,151.2 L353.0,151.8 L360.2,152.5 L367.3,153.1 L374.4,153.7 L381.5,154.3 L388.6,154.8 L395.8,155.3 L402.9,155.8 L410.0,156.3" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="239.1" cy="136.7" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=-95</text>
+  <text x="239.1" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=-77</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=-60</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">∂y/∂p &lt; 0 (Inhibitory / Damping) · 1D Local Sensitivity</text>
+</svg>

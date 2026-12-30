@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-039",
+  "title": "Synthetic Ground-Truth EEG Spectral & Wavelet Resolution Benchmark",
+  "experimentType": "EXP_TIME_SERIES",
+  "modelId": "MODEL-018",
+  "primaryScale": "L6",
+  "hypothesis": "Evaluates Butterworth filtering, Welch PSD, STFT, and Morlet wavelets on a multi-component chirp + 10 Hz alpha + 40 Hz gamma burst benchmark signal.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 10000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Window length L",
+    "Wavelet cycle count n_cycles"
+  ],
+  "dependentMetrics": [
+    "Peak frequency error (Hz)",
+    "Time-frequency resolution"
+  ],
+  "validationCaseId": "VAL-JR-001",
+  "references": [
+    "REF-WELCH-1967",
+    "REF-TALLON-BAUDRY-1996"
+  ]
+}

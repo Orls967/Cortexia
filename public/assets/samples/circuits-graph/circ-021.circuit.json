@@ -1,0 +1,74 @@
+{
+  "circuitId": "CIRC-021",
+  "name": "Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT)",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-CALCARINE-SULCUS",
+      "mniMm": [
+        12.0,
+        -84.0,
+        4.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-OCCIPITAL-LOBE",
+      "mniMm": [
+        18.0,
+        -82.0,
+        8.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-FUSIFORM-GYRUS",
+      "mniMm": [
+        38.0,
+        -52.0,
+        -18.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-TEMPORAL-LOBE",
+      "mniMm": [
+        48.0,
+        -18.0,
+        -12.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-CALCARINE-SULCUS",
+      "target": "ANAT-OCCIPITAL-LOBE",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.5
+    },
+    {
+      "source": "ANAT-OCCIPITAL-LOBE",
+      "target": "ANAT-FUSIFORM-GYRUS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.41
+    },
+    {
+      "source": "ANAT-FUSIFORM-GYRUS",
+      "target": "ANAT-TEMPORAL-LOBE",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.99
+    }
+  ],
+  "references": [
+    "REF-FELLEMAN-VANESSEN-1991"
+  ],
+  "schemaVersion": "1.0.0"
+}

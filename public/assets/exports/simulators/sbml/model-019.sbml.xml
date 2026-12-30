@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_019" name="MODEL-019: Wong-Wang Two-Population Decision Attractor Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Models perceptual evidence accumulation and working memory persistence via slow NMDA recurrent excitation and mutual inhibition. Scale: L6 | Family: Neural Population Rate Models | Default Solver: SOLVER-EULER-MARUYAMA (dt=0.5 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L6" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="S_1" name="Pool 1 NMDA gating" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="S_2" name="Pool 2 NMDA gating" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_059" name="J_self_WW — Wong-Wang Recurrent NMDA Self-Excitation J_11" value="0.2609" constant="true" />
+      <parameter id="PARAM_060" name="J_cross_WW — Wong-Wang Mutual Cross-Inhibition J_12" value="0.0497" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="S_1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>S_1</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="S_2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>S_2</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

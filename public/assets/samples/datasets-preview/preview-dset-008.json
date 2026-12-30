@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-008",
+  "title": "NeuroMorpho Reconstructed Parvalbumin Fast-Spiking Basket Interneuron (SWC)",
+  "category": "MICROSCOPIC_MORPHOLOGY",
+  "sourceRepository": "NEUROMORPHO_ORG",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "CC-BY-4.0",
+  "attributionText": "NeuroMorpho.Org (Ascoli et al., 2007); cortical PV+ basket interneuron SWC reconstruction.",
+  "format": "SWC_ASCII",
+  "samplingRateHz": 256,
+  "channelCount": 1,
+  "units": "um",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": 0.9075
+    },
+    {
+      "index": 1,
+      "time_s": 0.00391,
+      "ch_1": 1.05
+    },
+    {
+      "index": 2,
+      "time_s": 0.00781,
+      "ch_1": 0.8258
+    },
+    {
+      "index": 3,
+      "time_s": 0.01172,
+      "ch_1": 0.724
+    },
+    {
+      "index": 4,
+      "time_s": 0.01562,
+      "ch_1": 0.5592
+    },
+    {
+      "index": 5,
+      "time_s": 0.01953,
+      "ch_1": 0.2371
+    },
+    {
+      "index": 6,
+      "time_s": 0.02344,
+      "ch_1": 0.1309
+    },
+    {
+      "index": 7,
+      "time_s": 0.02734,
+      "ch_1": 0.1466
+    },
+    {
+      "index": 8,
+      "time_s": 0.03125,
+      "ch_1": -0.3565
+    },
+    {
+      "index": 9,
+      "time_s": 0.03516,
+      "ch_1": -0.4125
+    },
+    {
+      "index": 10,
+      "time_s": 0.03906,
+      "ch_1": -0.5529
+    },
+    {
+      "index": 11,
+      "time_s": 0.04297,
+      "ch_1": -0.4963
+    },
+    {
+      "index": 12,
+      "time_s": 0.04688,
+      "ch_1": -0.7258
+    },
+    {
+      "index": 13,
+      "time_s": 0.05078,
+      "ch_1": -0.9591
+    },
+    {
+      "index": 14,
+      "time_s": 0.05469,
+      "ch_1": -0.8393
+    },
+    {
+      "index": 15,
+      "time_s": 0.05859,
+      "ch_1": -1.0728
+    },
+    {
+      "index": 16,
+      "time_s": 0.0625,
+      "ch_1": -0.8884
+    },
+    {
+      "index": 17,
+      "time_s": 0.06641,
+      "ch_1": -1.0778
+    },
+    {
+      "index": 18,
+      "time_s": 0.07031,
+      "ch_1": -0.7511
+    },
+    {
+      "index": 19,
+      "time_s": 0.07422,
+      "ch_1": -0.7824
+    },
+    {
+      "index": 20,
+      "time_s": 0.07812,
+      "ch_1": -0.6997
+    },
+    {
+      "index": 21,
+      "time_s": 0.08203,
+      "ch_1": -0.4505
+    },
+    {
+      "index": 22,
+      "time_s": 0.08594,
+      "ch_1": -0.2163
+    },
+    {
+      "index": 23,
+      "time_s": 0.08984,
+      "ch_1": -0.1
+    }
+  ]
+}

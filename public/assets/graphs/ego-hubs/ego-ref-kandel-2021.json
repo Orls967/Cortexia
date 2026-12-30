@@ -1,0 +1,385 @@
+{
+  "hubId": "REF-KANDEL-2021",
+  "hubLabel": "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (2021)",
+  "category": "SCIENTIFIC_REFERENCE",
+  "scale": "L9",
+  "totalDegree": 113,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "REF-KANDEL-2021",
+      "label": "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (2021)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ASSET-SPINAL-CORD-3D",
+      "label": "Spinal Cord Cross-Section & Longitudinal Tract Assembly",
+      "category": "ASSET_3D",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-CRANIAL-NERVES-3D",
+      "label": "Twelve Cranial Nerves (CN I–XII), Retina & Cochlea Sensory Organs",
+      "category": "ASSET_3D",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-PNS-OVERVIEW",
+      "label": "Peripheral Nervous System (DRG, Sympathetic Chain & Parasympathetic/Enteric Plexuses)",
+      "category": "ASSET_3D",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-NEURON-CEREBELLAR-3D",
+      "label": "Cerebellar Purkinje, Granule & Golgi Cellular Assembly",
+      "category": "ASSET_3D",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-AIS-NODE-RANVIER-3D",
+      "label": "Axon Initial Segment (AIS), Myelin Internode & Node of Ranvier Cutaway",
+      "category": "ASSET_3D",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-DENDRITIC-SPINE-3D",
+      "label": "Dendritic Spine & Postsynaptic Density (PSD-95 / Actin / Spine Apparatus) Cutaway",
+      "category": "ASSET_3D",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-AXONAL-TRANSPORT-3D",
+      "label": "Microtubule Track with Kinesin (Anterograde) & Dynein (Retrograde) Cargo Transport",
+      "category": "ASSET_3D",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-ELECTRICAL-GAP-3D",
+      "label": "Electrical Synapse Connexon (Cx36) Gap-Junction Plaque",
+      "category": "ASSET_3D",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-INTRACELLULAR-CASCADE-3D",
+      "label": "Postsynaptic Ca2+ / Calmodulin / CaMKII vs Calcineurin & cAMP/PKA/CREB Signaling Scene",
+      "category": "ASSET_3D",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "label": "Human Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PNS",
+      "label": "Peripheral Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "label": "Neocortical Supragranular Layers (Layers I–III)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-MENINGES-BBB",
+      "label": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SPINAL-DORSAL-HORN",
+      "label": "Spinal Cord Dorsal Horn (Rexed Laminae I–VI)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SPINAL-VENTRAL-HORN",
+      "label": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORTICOSPINAL-TRACT",
+      "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SPINOTHALAMIC-TRACT",
+      "label": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DRG",
+      "label": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SYMPATHETIC-CHAIN",
+      "label": "Sympathetic Paravertebral & Prevertebral Ganglia",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARASYMPATHETIC-ENTERIC",
+      "label": "Parasympathetic Terminal Ganglia & Enteric Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L23",
+      "label": "Neocortical Layer 2/3 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L5",
+      "label": "Neocortical Layer 5 Thick-Tufted Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "CELL-STELLATE-L4",
+      "label": "Neocortical Layer 4 Spiny Stellate Neuron",
+      "category": "CELL_TYPE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L6",
+      "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA1",
+      "label": "Hippocampal CA1 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA3",
+      "label": "Hippocampal CA3 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-GRANULE-DG",
+      "label": "Dentate Gyrus Granule Neuron",
+      "category": "CELL_TYPE",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ASSET-SPINAL-CORD-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-CRANIAL-NERVES-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-PNS-OVERVIEW",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-NEURON-CEREBELLAR-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-AIS-NODE-RANVIER-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-DENDRITIC-SPINE-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-AXONAL-TRANSPORT-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-ELECTRICAL-GAP-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-INTRACELLULAR-CASCADE-3D",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-NERVOUS-SYSTEM",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PNS",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L23",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L456",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-MENINGES-BBB",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-SPINAL-DORSAL-HORN",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-SPINAL-VENTRAL-HORN",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-CORTICOSPINAL-TRACT",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-SPINOTHALAMIC-TRACT",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-DRG",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-SYMPATHETIC-CHAIN",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PARASYMPATHETIC-ENTERIC",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-L23",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-L5",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-STELLATE-L4",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-L6",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-CA1",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-CA3",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "CELL-GRANULE-DG",
+      "target": "REF-KANDEL-2021",
+      "relationType": "DOCUMENTED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

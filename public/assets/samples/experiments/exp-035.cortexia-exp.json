@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-035",
+  "title": "Multiplicative Homeostatic Scaling Under Chronic Deprivation / Hyperdrive",
+  "experimentType": "EXP_BASELINE_INTERVENTION",
+  "modelId": "MODEL-025",
+  "primaryScale": "L4",
+  "hypothesis": "Halving afferent input rate triggers slow multiplicative upscaling of all excitatory weights to restore target firing rate while preserving relative weight ratios.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "durationMs": 20000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Input rate perturbation",
+    "r_target_Homeo (Hz)"
+  ],
+  "dependentMetrics": [
+    "Mean firing rate trajectory (Hz)",
+    "Relative weight ratio invariance"
+  ],
+  "validationCaseId": "VAL-STDP-001",
+  "references": [
+    "REF-TURRIGIANO-2008"
+  ]
+}

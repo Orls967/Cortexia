@@ -1,0 +1,3 @@
+participant_id	age	sex	group	synthetic_seed
+sub-01	24	F	synthetic_rest	42
+sub-02	27	M	synthetic_oddball	108

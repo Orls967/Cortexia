@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-056 Jansen-Rit Population Firing-Rate Sigmoid: Converts net somatic membrane depolarization into mean population spike rate.">
+  <semantics>
+    <mrow><mrow><mi>Sigm</mi><mo>(</mo><mi>v</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>2</mn><msub><mi>e</mi><mn>0</mn></msub><mn>1</mn><mo>+</mo><mi>exp</mi><mo>[</mo><mi>r</mi><mo>(</mo><msub><mi>v</mi><mn>0</mn></msub><mo>-</mo><mi>v</mi><mo>)</mo><mo>]</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\mathrm{Sigm}(v) = \frac{2e_0}{1 + \exp[r(v_0 - v)]}</annotation>
+  </semantics>
+</math>

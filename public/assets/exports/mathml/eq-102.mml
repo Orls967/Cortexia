@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-102 Magnitude-Squared Spectral Coherence: Frequency-resolved linear phase and amplitude coupling between two neural signals.">
+  <semantics>
+    <mrow><mrow><msub><mi>C</mi><mi>xy</mi></msub><mo>(</mo><mi>f</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><msub><mi>P</mi><mi>xy</mi></msub><mo>(</mo><mi>f</mi><msup><mo>)</mo><mn>2</mn></msup><msub><mi>P</mi><mi>xx</mi></msub><mo>(</mo><mi>f</mi><mo>)</mo><mo>,</mo><msub><mi>P</mi><mi>yy</mi></msub><mo>(</mo><mi>f</mi><mo>)</mo><mi>in</mi><mo>[</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>]</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">C_{xy}(f) = \frac{|P_{xy}(f)|^2}{P_{xx}(f)\,P_{yy}(f)} \in [0, 1]</annotation>
+  </semantics>
+</math>

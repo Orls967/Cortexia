@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-009",
+  "name": "DSET-009",
+  "description": "Planar high-branching dendritic fan of a cerebellar Purkinje neuron demonstrating Rall branching geometry.",
+  "license": "CC-BY-4.0",
+  "modality": "Multimodal",
+  "provenance": "EMPIRICAL_CURATED_SUBSET",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

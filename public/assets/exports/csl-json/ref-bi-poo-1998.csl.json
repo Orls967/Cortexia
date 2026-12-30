@@ -1,0 +1,27 @@
+{
+  "id": "REF-BI-POO-1998",
+  "type": "article-journal",
+  "title": "Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type",
+  "author": [
+    {
+      "family": "Bi",
+      "given": "G. Q."
+    },
+    {
+      "family": "Poo",
+      "given": "M. M."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1998
+      ]
+    ]
+  },
+  "container-title": "The Journal of Neuroscience",
+  "DOI": "10.1523/JNEUROSCI.18-24-10464.1998",
+  "URL": "https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998",
+  "note": "Asymmetric millisecond timing window for LTP and LTD in pair-based STDP",
+  "keyword": "STDP, Synaptic Plasticity"
+}

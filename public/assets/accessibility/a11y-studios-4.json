@@ -1,0 +1,25 @@
+{
+  "manifestId": "a11y-studios-4",
+  "title": "Spatial Accessibility Guides for Studios A, B, C & D",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 4,
+  "entries": [
+    {
+      "id": "STUDIO-A",
+      "longDescription": "Whole-Brain 3D Atlas Studio in RAS+ stereotaxic space with clipping planes, subcortical glass mode, and 2D MNI slice fallback."
+    },
+    {
+      "id": "STUDIO-B",
+      "longDescription": "Cellular & Glial 3D Morphology Studio showcasing pyramidal, interneuron, Purkinje, and glial architectures with 2D Sholl fallback."
+    },
+    {
+      "id": "STUDIO-C",
+      "longDescription": "Synaptic & Molecular 3D Studio showing ion channel pores, vesicle exocytosis, and cleft signaling with 2D kinetic curve fallback."
+    },
+    {
+      "id": "STUDIO-D",
+      "longDescription": "Connectome & Network 3D Studio mapping 68 Desikan-Killiany regions, 12 resting-state networks, and 34 stereotaxic circuits."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

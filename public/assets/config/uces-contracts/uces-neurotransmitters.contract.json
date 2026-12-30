@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Neurotransmitters",
+  "slug": "neurotransmitters",
+  "targetRegistryPrefix": "MOL-NT-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects neurotransmitter or neuropeptide badge",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

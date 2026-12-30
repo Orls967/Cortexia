@@ -1,0 +1,27 @@
+{
+  "id": "REF-HODGKIN-KATZ-1949",
+  "type": "article-journal",
+  "title": "The effect of sodium ions on the electrical activity of the giant axon of the squid",
+  "author": [
+    {
+      "family": "Hodgkin",
+      "given": "A. L."
+    },
+    {
+      "family": "Katz",
+      "given": "B."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1949
+      ]
+    ]
+  },
+  "container-title": "The Journal of Physiology",
+  "DOI": "10.1113/jphysiol.1949.sp004310",
+  "URL": "https://doi.org/10.1113/jphysiol.1949.sp004310",
+  "note": "Goldman-Hodgkin-Katz voltage equation and role of Na+ permeability in action potential overshoot",
+  "keyword": "GHK Equation, Sodium Hypothesis"
+}

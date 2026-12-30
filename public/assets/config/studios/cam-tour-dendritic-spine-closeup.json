@@ -1,0 +1,80 @@
+{
+  "configType": "studio-camera-tour",
+  "tourId": "cam-tour-dendritic-spine-closeup",
+  "interpolation": "CatmullRom",
+  "durationSec": 6.0,
+  "loop": true,
+  "keyframes": [
+    {
+      "timeSec": 0.0,
+      "position": [
+        -2.23,
+        0.65,
+        2.762
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 1.5,
+      "position": [
+        -3.051,
+        0.349,
+        -1.814
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 3.0,
+      "position": [
+        1.361,
+        -0.273,
+        -3.279
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 4.5,
+      "position": [
+        3.439,
+        -0.644,
+        0.881
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 6.0,
+      "position": [
+        -0.383,
+        -0.424,
+        3.529
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_010">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model (Dendritic &amp; Cable Compartmental, scale L2). Models electrotonic distance attenuation, temporal low-pass filtering, and dendritic branch impedance matching. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_010" description="1D spatial PDE / N-compartment coupled ODE system">
+    <Parameter name="lambda_cable" dimension="um" description="PARAM-036: Dendritic Electrotonic Length Constant (default=250.0 um)" />
+    <Parameter name="N_comp_cable" dimension="dimensionless" description="PARAM-037: Number of Dendritic Cable Compartments (default=20.0 dimensionless)" />
+    <Dynamics>
+      <StateVariable name="V_k" dimension="mV" exposure="V_k" />
+      <OnStart>
+        <StateAssignment variable="V_1" value="-70.0" />
+        <StateAssignment variable="V_N" value="-70.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-010" solver="SOLVER-CRANK-NICOLSON" defaultDtMs="0.05">
+      <equation id="EQ-007" name="Passive Dendritic Electrotonic Space Constant" lhsUnit="um" rhsUnit="um">\lambda = \sqrt{\frac{r_m}{r_i}} = \sqrt{\frac{d R_m}{4 R_i}}</equation>
+      <equation id="EQ-008" name="One-Dimensional Passive Cable PDE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{\partial V}{\partial t} = \lambda^2 \frac{\partial^2 V}{\partial x^2} - (V - E_L) + r_m i_{\mathrm{ext}}(x,t)</equation>
+      <equation id="EQ-009" name="Rall 3/2 Power Law for Equivalent Dendritic Cylinder" lhsUnit="um^(3/2)" rhsUnit="um^(3/2)">d_{\mathrm{parent}}^{3/2} = \sum_{k} d_{\mathrm{daughter}, k}^{3/2}</equation>
+      <equation id="EQ-010" name="Multi-Compartment Coupled Membrane ODE" lhsUnit="pA" rhsUnit="pA">C_k \frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \sum_{j \in \mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\mathrm{syn},k}(t)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-RALL-1962" />
+      <reference id="REF-DAYAN-2001" />
+    </references>
+  </annotation>
+</neuroml>

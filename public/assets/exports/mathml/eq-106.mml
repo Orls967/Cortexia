@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-106 Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold: Controls expected proportion of false positives across multichannel or multi-edge connectome comparisons.">
+  <semantics>
+    <mrow><mrow><msub><mi>k</mi><mi>max</mi></msub></mrow><mo>=</mo><mrow><mi>max</mi><mo>≤</mo><mi>ft</mi><mi>k</mi><mi>in</mi><mn>1</mn><mo>,</mo><mi>dots</mi><mo>,</mo><mi>m</mi><msub><mi>p</mi><mi>(</mi></msub><mi>k</mi><mo>)</mo><mo>≤</mo><mo>/</mo><mi>k</mi><mi>m</mi><mo>,</mo><msub><mi>q</mi><mi>FDR</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">k_{\max} = \max\left\{k \in \{1,\dots,m\} : p_{(k)} \le \frac{k}{m}\,q_{\mathrm{FDR}}\right\}</annotation>
+  </semantics>
+</math>

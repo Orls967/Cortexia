@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-105 Efron Nonparametric Bootstrap Standard Error and Percentile CI: Distribution-free standard error and confidence interval estimation via resampling with replacement.">
+  <semantics>
+    <mrow><mrow><mi>widehat</mi><msub><mi>SE</mi><mi>boot</mi></msub></mrow><mo>=</mo><mrow><mo>√</mo><mo>/</mo><mn>1</mn><mi>B</mi><mo>-</mo><mn>1</mn><msub><mo>∑</mo><mi>b</mi></msub><mo>=</mo><msup><mn>1</mn><mi>B</mi></msup><mo>≤</mo><mi>ft</mi><mo>(</mo><mi>hat</mi><msup><mi>θ</mi><mi>*</mi></msup><mo>(</mo><mi>b</mi><mo>)</mo><mo>-</mo><msup><mi>θ</mi><mi>*</mi></msup><msup><mo>)</mo><mn>2</mn></msup></mrow></mrow>
+    <annotation encoding="application/x-tex">\widehat{\mathrm{SE}}_{\mathrm{boot}} = \sqrt{\frac{1}{B-1}\sum_{b=1}^{B}\left(\hat{\theta}^{*(b)} - \bar{\theta}^*\right)^2}</annotation>
+  </semantics>
+</math>

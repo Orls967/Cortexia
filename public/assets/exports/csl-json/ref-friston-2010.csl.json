@@ -1,0 +1,23 @@
+{
+  "id": "REF-FRISTON-2010",
+  "type": "article-journal",
+  "title": "The free-energy principle: a unified brain theory?",
+  "author": [
+    {
+      "family": "Friston",
+      "given": "K."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2010
+      ]
+    ]
+  },
+  "container-title": "Nature Reviews Neuroscience",
+  "DOI": "10.1038/nrn2787",
+  "URL": "https://doi.org/10.1038/nrn2787",
+  "note": "Hierarchical generative models, prediction error minimization, and active inference",
+  "keyword": "Predictive Coding, Free Energy Principle"
+}

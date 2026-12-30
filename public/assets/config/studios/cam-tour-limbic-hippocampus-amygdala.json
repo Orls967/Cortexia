@@ -1,0 +1,80 @@
+{
+  "configType": "studio-camera-tour",
+  "tourId": "cam-tour-limbic-hippocampus-amygdala",
+  "interpolation": "CatmullRom",
+  "durationSec": 6.0,
+  "loop": true,
+  "keyframes": [
+    {
+      "timeSec": 0.0,
+      "position": [
+        3.11,
+        0.326,
+        2.897
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 1.5,
+      "position": [
+        -2.425,
+        0.649,
+        3.49
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 3.0,
+      "position": [
+        -3.8,
+        0.376,
+        -1.904
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 4.5,
+      "position": [
+        1.343,
+        -0.242,
+        -4.032
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 6.0,
+      "position": [
+        4.182,
+        -0.638,
+        0.756
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

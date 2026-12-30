@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Stereotaxic Template Comparison: Talairach–Tournoux vs MNI152">
+  <rect width="960" height="540" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Stereotaxic Template Comparison: Talairach–Tournoux vs MNI152</text>
+  <text x="36" y="66" fill="#38BDF8" font-size="12" font-family="ui-monospace,monospace">AC-PC ORIGIN ALIGNMENT · SINGLE POST-MORTEM SPECIMEN VS 152-SUBJECT NONLINEAR AVERAGE</text>
+  <line x1="36" y1="80" x2="924" y2="80" stroke="#1E293B" stroke-width="1"/>
+  
+        <rect x="44" y="102" width="540" height="368" rx="12" fill="#0F172A" stroke="#334155"/>
+        <!-- Grid -->
+        <g stroke="#1E293B" stroke-width="1">
+          <line x1="90" y1="150" x2="540" y2="150"/><line x1="90" y1="220" x2="540" y2="220"/><line x1="90" y1="290" x2="540" y2="290"/><line x1="90" y1="360" x2="540" y2="360"/><line x1="90" y1="430" x2="540" y2="430"/>
+          <line x1="140" y1="130" x2="140" y2="440"/><line x1="240" y1="130" x2="240" y2="440"/><line x1="340" y1="130" x2="340" y2="440"/><line x1="440" y1="130" x2="440" y2="440"/>
+        </g>
+        <!-- MNI152 outer envelope (larger) -->
+        <ellipse cx="315" cy="276" rx="192" ry="132" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-width="2.2"/>
+        <!-- Talairach inner envelope (smaller) -->
+        <ellipse cx="310" cy="284" rx="168" ry="114" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-width="2" stroke-dasharray="6 4"/>
+        <!-- AC-PC Line -->
+        <line x1="115" y1="290" x2="515" y2="290" stroke="#10B981" stroke-width="1.8"/>
+        <circle cx="290" cy="290" r="6" fill="#10B981"/>
+        <text x="290" y="274" text-anchor="middle" fill="#6EE7B7" font-size="11" font-weight="700" font-family="ui-monospace,monospace">AC (0,0,0)</text>
+        <circle cx="348" cy="290" r="5" fill="#A855F7"/>
+        <text x="358" y="274" fill="#D8B4FE" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PC (0,-24,0)</text>
+        <text x="150" y="168" fill="#38BDF8" font-size="12" font-weight="700" font-family="ui-monospace,monospace">MNI152 (ICBM 2009c)</text>
+        <text x="172" y="200" fill="#FBBF24" font-size="12" font-weight="700" font-family="ui-monospace,monospace">Talairach (1988)</text>
+        <!-- Comparison Table -->
+        <rect x="608" y="102" width="312" height="368" rx="12" fill="#111827" stroke="#334155"/>
+        <text x="628" y="132" fill="#F8FAFC" font-size="15" font-weight="700" font-family="Inter,system-ui,sans-serif">Key Spatial Differences</text>
+        <text x="628" y="168" fill="#38BDF8" font-size="12" font-weight="700" font-family="ui-monospace,monospace">MNI152 (Default in CORTEXIA)</text>
+        <text x="628" y="190" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">• Population average (N = 152 scans)</text>
+        <text x="628" y="210" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">• ~5 mm taller &amp; ~10 mm longer</text>
+        <text x="628" y="230" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">• Smooth cortical-subcortical alignment</text>
+        <line x1="628" y1="254" x2="900" y2="254" stroke="#1E293B"/>
+        <text x="628" y="284" fill="#FBBF24" font-size="12" font-weight="700" font-family="ui-monospace,monospace">Talairach–Tournoux</text>
+        <text x="628" y="306" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">• Single 60-yr female left hemisphere</text>
+        <text x="628" y="326" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">• Piecewise affine 12-subvolume box</text>
+        <text x="628" y="346" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">• Requires Lancaster/Brett transform</text>
+        <rect x="628" y="382" width="272" height="66" rx="8" fill="#0A0E17" stroke="#10B981"/>
+        <text x="642" y="405" fill="#34D399" font-size="11" font-weight="700" font-family="ui-monospace,monospace">CORTEXIA RULE</text>
+        <text x="642" y="425" fill="#A7F3D0" font-size="11" font-family="Inter,system-ui,sans-serif">All 68 DK centroids use MNI152 RAS+ (mm).</text>
+        
+  <line x1="36" y1="496" x2="924" y2="496" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="520" fill="#64748B" font-size="11" font-family="ui-monospace,monospace">CORTEXIA ATLAS SPACE PLATE 02 · STEREOTAXIC TEMPLATE PROVENANCE</text>
+</svg>

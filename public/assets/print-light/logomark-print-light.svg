@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="CORTEXIA Print Logomark">
+  <rect x="6" y="6" width="108" height="108" rx="22" fill="#FFFFFF" stroke="#0F172A" stroke-width="3"/>
+  <path d="M60 22 C36 22 24 40 24 60 C24 80 38 96 60 96 C82 96 96 80 96 60 C96 40 84 22 60 22 Z" fill="none" stroke="#0369A1" stroke-width="3.5"/>
+  <path d="M60 22 V96 M36 46 Q60 36 84 46 M34 70 Q60 80 86 70" fill="none" stroke="#0F172A" stroke-width="2.4"/>
+  <circle cx="60" cy="60" r="7" fill="#0E7490" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="42" cy="48" r="4" fill="#0369A1"/><circle cx="78" cy="48" r="4" fill="#0369A1"/>
+  <circle cx="42" cy="72" r="4" fill="#6D28D9"/><circle cx="78" cy="72" r="4" fill="#6D28D9"/>
+</svg>

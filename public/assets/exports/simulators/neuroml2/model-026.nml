@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_026">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-026: Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model (Reinforcement &amp; Predictive Learning, scale L9). Models VTA dopaminergic RPE bursts/pauses gating corticostriatal synaptic plasticity during conditioning and decision tasks. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_026" description="Temporal-difference value learning and three-factor eligibility trace model">
+    <Parameter name="alpha_TDRL" dimension="dimensionless" description="PARAM-076: Temporal-Difference Learning Rate alpha (default=0.15 dimensionless)" />
+    <Parameter name="gamma_TDRL" dimension="dimensionless" description="PARAM-077: Temporal Discount Factor gamma (default=0.95 dimensionless)" />
+    <Parameter name="tau_e_TDRL" dimension="ms" description="PARAM-078: Synaptic Eligibility Trace Decay Constant (default=1000.0 ms)" />
+    <Dynamics>
+      <StateVariable name="V_s" dimension="reward_unit" exposure="V_s" />
+      <StateVariable name="delta" dimension="reward_unit" exposure="delta" />
+      <StateVariable name="e_ij" dimension="dimensionless" exposure="e_ij" />
+      <OnStart>
+        <StateAssignment variable="V_0" value="0.0" />
+        <StateAssignment variable="delta" value="0.0" />
+        <StateAssignment variable="e_ij" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-026" solver="SOLVER-RK4" defaultDtMs="1.0">
+      <equation id="EQ-074" name="Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE)" lhsUnit="reward_unit" rhsUnit="reward_unit">\delta_t = r_t + \gamma V(s_{t+1}) - V(s_t)</equation>
+      <equation id="EQ-075" name="Three-Factor Dopamine-Modulated Eligibility Trace Plasticity" lhsUnit="1/ms" rhsUnit="1/ms">\frac{de_{ij}}{dt} = -\frac{e_{ij}}{\tau_e} + \mathrm{Hebb}(r_j, r_i), \qquad \frac{dw_{ij}}{dt} = \eta_{\mathrm{DA}}\,\delta_{\mathrm{DA}}(t)\,e_{ij}(t)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-SCHULTZ-1997" />
+      <reference id="REF-SUTTON-BARTO-2018" />
+    </references>
+  </annotation>
+</neuroml>

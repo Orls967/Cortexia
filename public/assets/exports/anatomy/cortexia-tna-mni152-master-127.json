@@ -1,0 +1,1610 @@
+{
+  "atlas": "CORTEXIA-TNA-MNI152-127",
+  "count": 127,
+  "coordinateFrame": "MNI152_RAS_MM",
+  "items": [
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "canonicalName": "Human Nervous System",
+      "tnaLatinName": "Systema nervosum",
+      "division": "ROOT",
+      "parentId": null,
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-CNS",
+      "canonicalName": "Central Nervous System",
+      "tnaLatinName": "Systema nervosum centrale",
+      "division": "ROOT",
+      "parentId": "ANAT-NERVOUS-SYSTEM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -15.0,
+        10.0
+      ]
+    },
+    {
+      "id": "ANAT-PNS",
+      "canonicalName": "Peripheral Nervous System",
+      "tnaLatinName": "Systema nervosum periphericum",
+      "division": "PERIPHERAL_NERVOUS_SYSTEM",
+      "parentId": "ANAT-NERVOUS-SYSTEM",
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "canonicalName": "Brain (Encephalon)",
+      "tnaLatinName": "Encephalon",
+      "division": "ROOT",
+      "parentId": "ANAT-CNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -18.0,
+        15.0
+      ]
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "canonicalName": "Forebrain (Prosencephalon)",
+      "tnaLatinName": "Prosencephalon",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-ENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -10.0,
+        22.0
+      ]
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "canonicalName": "Telencephalon (Cerebrum)",
+      "tnaLatinName": "Telencephalon",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-FOREBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -8.0,
+        28.0
+      ]
+    },
+    {
+      "id": "ANAT-DIENCEPHALON",
+      "canonicalName": "Diencephalon",
+      "tnaLatinName": "Diencephalon",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-FOREBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -16.0,
+        6.0
+      ]
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "canonicalName": "Left Cerebral Hemisphere",
+      "tnaLatinName": "Hemispherium cerebri sinistrum",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -32.0,
+        -18.0,
+        28.0
+      ]
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "canonicalName": "Right Cerebral Hemisphere",
+      "tnaLatinName": "Hemispherium cerebri dextrum",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        32.0,
+        -18.0,
+        28.0
+      ]
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "canonicalName": "Corpus Callosum",
+      "tnaLatinName": "Corpus callosum",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -12.0,
+        22.0
+      ]
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "canonicalName": "Anterior Commissure",
+      "tnaLatinName": "Commissura anterior",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        2.0,
+        -4.0
+      ]
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "canonicalName": "Posterior Commissure",
+      "tnaLatinName": "Commissura posterior",
+      "division": "HEMISPHERES_COMMISSURES",
+      "parentId": "ANAT-DIENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -28.0,
+        -1.0
+      ]
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "canonicalName": "Frontal Lobe",
+      "tnaLatinName": "Lobus frontalis",
+      "division": "CEREBRAL_LOBES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        28.0,
+        28.0,
+        26.0
+      ]
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "canonicalName": "Parietal Lobe",
+      "tnaLatinName": "Lobus parietalis",
+      "division": "CEREBRAL_LOBES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        30.0,
+        -45.0,
+        48.0
+      ]
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "canonicalName": "Temporal Lobe",
+      "tnaLatinName": "Lobus temporalis",
+      "division": "CEREBRAL_LOBES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        48.0,
+        -18.0,
+        -12.0
+      ]
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "canonicalName": "Occipital Lobe",
+      "tnaLatinName": "Lobus occipitalis",
+      "division": "CEREBRAL_LOBES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        18.0,
+        -82.0,
+        8.0
+      ]
+    },
+    {
+      "id": "ANAT-INSULAR-LOBE",
+      "canonicalName": "Insular Cortex (Insula)",
+      "tnaLatinName": "Lobus insularis",
+      "division": "CEREBRAL_LOBES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        38.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "id": "ANAT-LIMBIC-LOBE",
+      "canonicalName": "Limbic Lobe",
+      "tnaLatinName": "Lobus limbicus",
+      "division": "CEREBRAL_LOBES",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        8.0,
+        -15.0,
+        24.0
+      ]
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "canonicalName": "Precentral Gyrus (Primary Motor Cortex, M1)",
+      "tnaLatinName": "Gyrus precentralis",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-FRONTAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -36.0,
+        -18.0,
+        56.0
+      ]
+    },
+    {
+      "id": "ANAT-POSTCENTRAL-GYRUS",
+      "canonicalName": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
+      "tnaLatinName": "Gyrus postcentralis",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-PARIETAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -42.0,
+        -28.0,
+        54.0
+      ]
+    },
+    {
+      "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "canonicalName": "Superior Frontal Gyrus",
+      "tnaLatinName": "Gyrus frontalis superior",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-FRONTAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -18.0,
+        32.0,
+        46.0
+      ]
+    },
+    {
+      "id": "ANAT-DLPFC",
+      "canonicalName": "Dorsolateral Prefrontal Cortex (dlPFC)",
+      "tnaLatinName": "Cortex praefrontalis dorsolateralis",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-FRONTAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -42.0,
+        34.0,
+        28.0
+      ]
+    },
+    {
+      "id": "ANAT-IFG-BROCA",
+      "canonicalName": "Inferior Frontal Gyrus (Pars Opercularis & Triangularis)",
+      "tnaLatinName": "Gyrus frontalis inferior",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-FRONTAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -48.0,
+        20.0,
+        14.0
+      ]
+    },
+    {
+      "id": "ANAT-OFC-VMPFC",
+      "canonicalName": "Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC)",
+      "tnaLatinName": "Cortex orbitofrontalis",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-FRONTAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        12.0,
+        42.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "canonicalName": "Superior Temporal Gyrus & Primary Auditory Cortex (A1)",
+      "tnaLatinName": "Gyrus temporalis superior",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-TEMPORAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -54.0,
+        -22.0,
+        6.0
+      ]
+    },
+    {
+      "id": "ANAT-FUSIFORM-GYRUS",
+      "canonicalName": "Fusiform (Occipitotemporal) Gyrus",
+      "tnaLatinName": "Gyrus occipitotemporalis lateralis",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-TEMPORAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        38.0,
+        -52.0,
+        -18.0
+      ]
+    },
+    {
+      "id": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "canonicalName": "Inferior Parietal Lobule (Angular & Supramarginal Gyri)",
+      "tnaLatinName": "Lobulus parietalis inferior",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-PARIETAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -46.0,
+        -54.0,
+        38.0
+      ]
+    },
+    {
+      "id": "ANAT-CINGULATE-GYRUS",
+      "canonicalName": "Cingulate Gyrus (Anterior & Posterior Cingulate)",
+      "tnaLatinName": "Gyrus cinguli",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-LIMBIC-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        10.0,
+        32.0
+      ]
+    },
+    {
+      "id": "ANAT-ACC",
+      "canonicalName": "Anterior Cingulate Cortex (ACC)",
+      "tnaLatinName": "Cortex cingularis anterior",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-CINGULATE-GYRUS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        26.0,
+        24.0
+      ]
+    },
+    {
+      "id": "ANAT-PCC",
+      "canonicalName": "Posterior Cingulate Cortex & Precuneus (PCC)",
+      "tnaLatinName": "Cortex cingularis posterior",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-CINGULATE-GYRUS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -52.0,
+        28.0
+      ]
+    },
+    {
+      "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "canonicalName": "Parahippocampal Gyrus",
+      "tnaLatinName": "Gyrus parahippocampalis",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-LIMBIC-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        24.0,
+        -28.0,
+        -16.0
+      ]
+    },
+    {
+      "id": "ANAT-CENTRAL-SULCUS",
+      "canonicalName": "Central Sulcus (of Rolando)",
+      "tnaLatinName": "Sulcus centralis",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -38.0,
+        -22.0,
+        52.0
+      ]
+    },
+    {
+      "id": "ANAT-LATERAL-SULCUS",
+      "canonicalName": "Lateral Sulcus (Sylvian Fissure)",
+      "tnaLatinName": "Sulcus lateralis",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -46.0,
+        4.0,
+        4.0
+      ]
+    },
+    {
+      "id": "ANAT-CALCARINE-SULCUS",
+      "canonicalName": "Calcarine Sulcus & Primary Visual Cortex (V1)",
+      "tnaLatinName": "Sulcus calcarinus",
+      "division": "GYRI_AND_SULCI",
+      "parentId": "ANAT-OCCIPITAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        12.0,
+        -84.0,
+        4.0
+      ]
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "canonicalName": "Neocortical Supragranular Layers (Layers I–III)",
+      "tnaLatinName": "Laminae I-III isocorticis",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L6",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "canonicalName": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+      "tnaLatinName": "Laminae IV-VI isocorticis",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L6",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-HIPPOCAMPAL-FORMATION",
+      "canonicalName": "Hippocampal Formation",
+      "tnaLatinName": "Formatio hippocampi",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-LIMBIC-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        26.0,
+        -20.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS",
+      "canonicalName": "Hippocampus Proper (Cornu Ammonis)",
+      "tnaLatinName": "Hippocampus proprius",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-HIPPOCAMPAL-FORMATION",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        26.0,
+        -21.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-DENTATE-GYRUS",
+      "canonicalName": "Dentate Gyrus (DG)",
+      "tnaLatinName": "Gyrus dentatus",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-HIPPOCAMPAL-FORMATION",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        25.0,
+        -19.0,
+        -15.0
+      ]
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA3",
+      "canonicalName": "Hippocampal Subfield CA3",
+      "tnaLatinName": "Regio III cornus ammonis (CA3)",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-HIPPOCAMPUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        24.0,
+        -18.0,
+        -13.0
+      ]
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA2",
+      "canonicalName": "Hippocampal Subfield CA2",
+      "tnaLatinName": "Regio II cornus ammonis (CA2)",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-HIPPOCAMPUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        26.0,
+        -19.0,
+        -12.0
+      ]
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA1",
+      "canonicalName": "Hippocampal Subfield CA1",
+      "tnaLatinName": "Regio I cornus ammonis (CA1)",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-HIPPOCAMPUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        27.0,
+        -23.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-SUBICULUM",
+      "canonicalName": "Subiculum",
+      "tnaLatinName": "Subiculum",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-HIPPOCAMPAL-FORMATION",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        23.0,
+        -25.0,
+        -16.0
+      ]
+    },
+    {
+      "id": "ANAT-ENTORHINAL-CORTEX",
+      "canonicalName": "Entorhinal Cortex (EC)",
+      "tnaLatinName": "Cortex entorhinalis",
+      "division": "HIPPOCAMPAL_FORMATION",
+      "parentId": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        22.0,
+        -10.0,
+        -26.0
+      ]
+    },
+    {
+      "id": "ANAT-AMYGDALA",
+      "canonicalName": "Amygdaloid Complex (Amygdala)",
+      "tnaLatinName": "Corpus amygdaloideum",
+      "division": "AMYGDALA_LIMBIC",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        22.0,
+        -4.0,
+        -18.0
+      ]
+    },
+    {
+      "id": "ANAT-AMYGDALA-BLA",
+      "canonicalName": "Basolateral Amygdala Complex (BLA)",
+      "tnaLatinName": "Complexus basolateralis amygdalae",
+      "division": "AMYGDALA_LIMBIC",
+      "parentId": "ANAT-AMYGDALA",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        25.0,
+        -4.0,
+        -20.0
+      ]
+    },
+    {
+      "id": "ANAT-AMYGDALA-CEA",
+      "canonicalName": "Central Nucleus of the Amygdala (CeA)",
+      "tnaLatinName": "Nucleus centralis amygdalae",
+      "division": "AMYGDALA_LIMBIC",
+      "parentId": "ANAT-AMYGDALA",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        20.0,
+        -3.0,
+        -15.0
+      ]
+    },
+    {
+      "id": "ANAT-SEPTAL-NUCLEI",
+      "canonicalName": "Septal Nuclei (Medial Septum & Diagonal Band)",
+      "tnaLatinName": "Nuclei septales",
+      "division": "AMYGDALA_LIMBIC",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        0.0,
+        4.0,
+        2.0
+      ]
+    },
+    {
+      "id": "ANAT-BASAL-GANGLIA",
+      "canonicalName": "Basal Ganglia Complex",
+      "tnaLatinName": "Nuclei basales",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        18.0,
+        2.0,
+        4.0
+      ]
+    },
+    {
+      "id": "ANAT-STRIATUM",
+      "canonicalName": "Striatum (Dorsal & Ventral)",
+      "tnaLatinName": "Striatum",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-BASAL-GANGLIA",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        18.0,
+        10.0,
+        6.0
+      ]
+    },
+    {
+      "id": "ANAT-CAUDATE-NUCLEUS",
+      "canonicalName": "Caudate Nucleus",
+      "tnaLatinName": "Nucleus caudatus",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-STRIATUM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        14.0,
+        12.0,
+        12.0
+      ]
+    },
+    {
+      "id": "ANAT-PUTAMEN",
+      "canonicalName": "Putamen",
+      "tnaLatinName": "Putamen",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-STRIATUM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        26.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "id": "ANAT-NUCLEUS-ACCUMBENS",
+      "canonicalName": "Nucleus Accumbens (Ventral Striatum, NAc)",
+      "tnaLatinName": "Nucleus accumbens",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-STRIATUM",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        10.0,
+        12.0,
+        -8.0
+      ]
+    },
+    {
+      "id": "ANAT-GPE",
+      "canonicalName": "Globus Pallidus Externus (GPe)",
+      "tnaLatinName": "Globus pallidus lateralis (externus)",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-BASAL-GANGLIA",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        20.0,
+        -2.0,
+        0.0
+      ]
+    },
+    {
+      "id": "ANAT-GPI",
+      "canonicalName": "Globus Pallidus Internus (GPi)",
+      "tnaLatinName": "Globus pallidus medialis (internus)",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-BASAL-GANGLIA",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        16.0,
+        -4.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "ANAT-STN",
+      "canonicalName": "Subthalamic Nucleus (STN)",
+      "tnaLatinName": "Nucleus subthalamicus",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-DIENCEPHALON",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        12.0,
+        -13.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "ANAT-SUBSTANTIA-NIGRA",
+      "canonicalName": "Substantia Nigra (SNc & SNr)",
+      "tnaLatinName": "Substantia nigra",
+      "division": "BASAL_GANGLIA",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        10.0,
+        -18.0,
+        -11.0
+      ]
+    },
+    {
+      "id": "ANAT-THALAMUS",
+      "canonicalName": "Thalamus",
+      "tnaLatinName": "Thalamus",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-DIENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        12.0,
+        -18.0,
+        8.0
+      ]
+    },
+    {
+      "id": "ANAT-THALAMUS-VPL",
+      "canonicalName": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
+      "tnaLatinName": "Nucleus ventralis posterolateralis",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        18.0,
+        -20.0,
+        6.0
+      ]
+    },
+    {
+      "id": "ANAT-THALAMUS-VPM",
+      "canonicalName": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
+      "tnaLatinName": "Nucleus ventralis posteromedialis",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        14.0,
+        -19.0,
+        5.0
+      ]
+    },
+    {
+      "id": "ANAT-THALAMUS-VL",
+      "canonicalName": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
+      "tnaLatinName": "Nuclei ventralis lateralis et anterior",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        14.0,
+        -12.0,
+        10.0
+      ]
+    },
+    {
+      "id": "ANAT-LGN",
+      "canonicalName": "Lateral Geniculate Nucleus (LGN)",
+      "tnaLatinName": "Corpus geniculatum laterale",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        22.0,
+        -24.0,
+        -2.0
+      ]
+    },
+    {
+      "id": "ANAT-MGN",
+      "canonicalName": "Medial Geniculate Nucleus (MGN)",
+      "tnaLatinName": "Corpus geniculatum mediale",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        16.0,
+        -26.0,
+        -4.0
+      ]
+    },
+    {
+      "id": "ANAT-THALAMUS-MD",
+      "canonicalName": "Mediodorsal Nucleus of Thalamus (MD)",
+      "tnaLatinName": "Nucleus mediodorsalis thalami",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        6.0,
+        -16.0,
+        10.0
+      ]
+    },
+    {
+      "id": "ANAT-PULVINAR",
+      "canonicalName": "Pulvinar Nucleus",
+      "tnaLatinName": "Pulvinar thalami",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        16.0,
+        -28.0,
+        8.0
+      ]
+    },
+    {
+      "id": "ANAT-TRN",
+      "canonicalName": "Thalamic Reticular Nucleus (TRN)",
+      "tnaLatinName": "Nucleus reticularis thalami",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-THALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        20.0,
+        -16.0,
+        8.0
+      ]
+    },
+    {
+      "id": "ANAT-HYPOTHALAMUS",
+      "canonicalName": "Hypothalamus",
+      "tnaLatinName": "Hypothalamus",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-DIENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        4.0,
+        -4.0,
+        -10.0
+      ]
+    },
+    {
+      "id": "ANAT-SCN",
+      "canonicalName": "Suprachiasmatic Nucleus (SCN)",
+      "tnaLatinName": "Nucleus suprachiasmaticus",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-HYPOTHALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        2.0,
+        2.0,
+        -10.0
+      ]
+    },
+    {
+      "id": "ANAT-PVN-HYPO",
+      "canonicalName": "Paraventricular Nucleus of Hypothalamus (PVN)",
+      "tnaLatinName": "Nucleus paraventricularis hypothalami",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-HYPOTHALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        3.0,
+        -2.0,
+        -6.0
+      ]
+    },
+    {
+      "id": "ANAT-PITUITARY-GLAND",
+      "canonicalName": "Pituitary Gland (Hypophysis & Infundibulum)",
+      "tnaLatinName": "Hypophysis (Glandula pituitaria)",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-HYPOTHALAMUS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        2.0,
+        -24.0
+      ]
+    },
+    {
+      "id": "ANAT-CEREBELLUM",
+      "canonicalName": "Cerebellum",
+      "tnaLatinName": "Cerebellum",
+      "division": "CEREBELLUM",
+      "parentId": "ANAT-HINDBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        22.0,
+        -60.0,
+        -32.0
+      ]
+    },
+    {
+      "id": "ANAT-CEREBELLAR-CORTEX",
+      "canonicalName": "Cerebellar Cortex (Molecular, Purkinje & Granule Layers)",
+      "tnaLatinName": "Cortex cerebelli",
+      "division": "CEREBELLUM",
+      "parentId": "ANAT-CEREBELLUM",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        24.0,
+        -62.0,
+        -30.0
+      ]
+    },
+    {
+      "id": "ANAT-CEREBELLAR-VERMIS",
+      "canonicalName": "Cerebellar Vermis & Fastigial Zone",
+      "tnaLatinName": "Vermis cerebelli",
+      "division": "CEREBELLUM",
+      "parentId": "ANAT-CEREBELLUM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -62.0,
+        -28.0
+      ]
+    },
+    {
+      "id": "ANAT-FLOCCULONODULAR-LOBE",
+      "canonicalName": "Flocculonodular Lobe (Vestibulocerebellum)",
+      "tnaLatinName": "Lobus flocculonodularis",
+      "division": "CEREBELLUM",
+      "parentId": "ANAT-CEREBELLUM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        20.0,
+        -48.0,
+        -42.0
+      ]
+    },
+    {
+      "id": "ANAT-DENTATE-NUCLEUS",
+      "canonicalName": "Deep Cerebellar Nuclei (Dentate, Interposed & Fastigial)",
+      "tnaLatinName": "Nuclei cerebelli (Nucleus dentatus)",
+      "division": "CEREBELLUM",
+      "parentId": "ANAT-CEREBELLUM",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        16.0,
+        -56.0,
+        -34.0
+      ]
+    },
+    {
+      "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "canonicalName": "Cerebellar Peduncles (Superior, Middle & Inferior)",
+      "tnaLatinName": "Pedunculi cerebellares",
+      "division": "CEREBELLUM",
+      "parentId": "ANAT-CEREBELLUM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        14.0,
+        -44.0,
+        -28.0
+      ]
+    },
+    {
+      "id": "ANAT-HINDBRAIN",
+      "canonicalName": "Hindbrain (Rhombencephalon)",
+      "tnaLatinName": "Rhombencephalon",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-ENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -38.0,
+        -32.0
+      ]
+    },
+    {
+      "id": "ANAT-MIDBRAIN",
+      "canonicalName": "Midbrain (Mesencephalon)",
+      "tnaLatinName": "Mesencephalon",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-ENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -22.0,
+        -10.0
+      ]
+    },
+    {
+      "id": "ANAT-SUPERIOR-COLLICULUS",
+      "canonicalName": "Superior Colliculus",
+      "tnaLatinName": "Colliculus superior",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        6.0,
+        -28.0,
+        -4.0
+      ]
+    },
+    {
+      "id": "ANAT-INFERIOR-COLLICULUS",
+      "canonicalName": "Inferior Colliculus",
+      "tnaLatinName": "Colliculus inferior",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        6.0,
+        -34.0,
+        -10.0
+      ]
+    },
+    {
+      "id": "ANAT-VTA",
+      "canonicalName": "Ventral Tegmental Area (VTA)",
+      "tnaLatinName": "Area tegmentalis ventralis",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        4.0,
+        -16.0,
+        -12.0
+      ]
+    },
+    {
+      "id": "ANAT-PAG",
+      "canonicalName": "Periaqueductal Gray (PAG)",
+      "tnaLatinName": "Substantia grisea centralis",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        0.0,
+        -28.0,
+        -8.0
+      ]
+    },
+    {
+      "id": "ANAT-PONS",
+      "canonicalName": "Pons",
+      "tnaLatinName": "Pons",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-HINDBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -28.0,
+        -28.0
+      ]
+    },
+    {
+      "id": "ANAT-LOCUS-COERULEUS",
+      "canonicalName": "Locus Coeruleus (LC)",
+      "tnaLatinName": "Locus caeruleus",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        4.0,
+        -36.0,
+        -24.0
+      ]
+    },
+    {
+      "id": "ANAT-RAPHE-NUCLEI",
+      "canonicalName": "Raphe Nuclei (Dorsal & Median Raphe)",
+      "tnaLatinName": "Nuclei raphes",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        0.0,
+        -28.0,
+        -18.0
+      ]
+    },
+    {
+      "id": "ANAT-MEDULLA-OBLONGATA",
+      "canonicalName": "Medulla Oblongata",
+      "tnaLatinName": "Medulla oblongata (Myelencephalon)",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-HINDBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -42.0,
+        -46.0
+      ]
+    },
+    {
+      "id": "ANAT-NTS",
+      "canonicalName": "Nucleus of the Solitary Tract (NTS)",
+      "tnaLatinName": "Nucleus tractus solitarii",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MEDULLA-OBLONGATA",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        4.0,
+        -42.0,
+        -44.0
+      ]
+    },
+    {
+      "id": "ANAT-VESTIBULAR-NUCLEI",
+      "canonicalName": "Vestibular Nuclear Complex (Superior, Lateral, Medial, Inferior)",
+      "tnaLatinName": "Nuclei vestibulares",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        10.0,
+        -40.0,
+        -36.0
+      ]
+    },
+    {
+      "id": "ANAT-VENTRICULAR-SYSTEM",
+      "canonicalName": "Ventricular System & Choroid Plexus",
+      "tnaLatinName": "Systema ventriculare encephali",
+      "division": "VENTRICULAR_MENINGEAL",
+      "parentId": "ANAT-ENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -18.0,
+        12.0
+      ]
+    },
+    {
+      "id": "ANAT-LATERAL-VENTRICLES",
+      "canonicalName": "Lateral Ventricles (Left & Right)",
+      "tnaLatinName": "Ventriculi laterales",
+      "division": "VENTRICULAR_MENINGEAL",
+      "parentId": "ANAT-VENTRICULAR-SYSTEM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        14.0,
+        -16.0,
+        18.0
+      ]
+    },
+    {
+      "id": "ANAT-THIRD-VENTRICLE",
+      "canonicalName": "Third Ventricle & Cerebral Aqueduct",
+      "tnaLatinName": "Ventriculus tertius et Aqueductus mesencephali",
+      "division": "VENTRICULAR_MENINGEAL",
+      "parentId": "ANAT-VENTRICULAR-SYSTEM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -14.0,
+        2.0
+      ]
+    },
+    {
+      "id": "ANAT-FOURTH-VENTRICLE",
+      "canonicalName": "Fourth Ventricle",
+      "tnaLatinName": "Ventriculus quartus",
+      "division": "VENTRICULAR_MENINGEAL",
+      "parentId": "ANAT-VENTRICULAR-SYSTEM",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -42.0,
+        -32.0
+      ]
+    },
+    {
+      "id": "ANAT-MENINGES-BBB",
+      "canonicalName": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",
+      "tnaLatinName": "Meninges",
+      "division": "VENTRICULAR_MENINGEAL",
+      "parentId": "ANAT-CNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-SPINAL-CORD",
+      "canonicalName": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
+      "tnaLatinName": "Medulla spinalis",
+      "division": "SPINAL_CORD",
+      "parentId": "ANAT-CNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        0.0,
+        -46.0,
+        -75.0
+      ]
+    },
+    {
+      "id": "ANAT-SPINAL-DORSAL-HORN",
+      "canonicalName": "Spinal Cord Dorsal Horn (Rexed Laminae I–VI)",
+      "tnaLatinName": "Cornu posterius medullae spinalis",
+      "division": "SPINAL_CORD",
+      "parentId": "ANAT-SPINAL-CORD",
+      "primaryScale": "L6",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-SPINAL-VENTRAL-HORN",
+      "canonicalName": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
+      "tnaLatinName": "Cornu anterius et laterale medullae spinalis",
+      "division": "SPINAL_CORD",
+      "parentId": "ANAT-SPINAL-CORD",
+      "primaryScale": "L6",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-CORTICOSPINAL-TRACT",
+      "canonicalName": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
+      "tnaLatinName": "Tractus corticospinalis",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-SPINAL-CORD",
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-SPINOTHALAMIC-TRACT",
+      "canonicalName": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts",
+      "tnaLatinName": "Tractus spinothalamicus et Lemniscus medialis",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-SPINAL-CORD",
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-DRG",
+      "canonicalName": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
+      "tnaLatinName": "Ganglia sensoria nervorum spinalium",
+      "division": "PERIPHERAL_NERVOUS_SYSTEM",
+      "parentId": "ANAT-PNS",
+      "primaryScale": "L6",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-SYMPATHETIC-CHAIN",
+      "canonicalName": "Sympathetic Paravertebral & Prevertebral Ganglia",
+      "tnaLatinName": "Truncus sympathicus",
+      "division": "PERIPHERAL_NERVOUS_SYSTEM",
+      "parentId": "ANAT-PNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-PARASYMPATHETIC-ENTERIC",
+      "canonicalName": "Parasympathetic Terminal Ganglia & Enteric Nervous System",
+      "tnaLatinName": " Pars parasympathica et Systema nervosum entericum",
+      "division": "PERIPHERAL_NERVOUS_SYSTEM",
+      "parentId": "ANAT-PNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": null
+    },
+    {
+      "id": "ANAT-CN-I",
+      "canonicalName": "Cranial Nerve I — Olfactory Nerve & Bulb",
+      "tnaLatinName": "Nervus olfactorius (I)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-PNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        8.0,
+        36.0,
+        -22.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-II",
+      "canonicalName": "Cranial Nerve II — Optic Nerve, Chiasm & Tract",
+      "tnaLatinName": "Nervus opticus (II)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-CNS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        8.0,
+        8.0,
+        -16.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-III",
+      "canonicalName": "Cranial Nerve III — Oculomotor Nerve",
+      "tnaLatinName": "Nervus oculomotorius (III)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        4.0,
+        -18.0,
+        -16.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-IV",
+      "canonicalName": "Cranial Nerve IV — Trochlear Nerve",
+      "tnaLatinName": "Nervus trochlearis (IV)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        4.0,
+        -28.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-V",
+      "canonicalName": "Cranial Nerve V — Trigeminal Nerve & Ganglion",
+      "tnaLatinName": "Nervus trigeminus (V)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        20.0,
+        -14.0,
+        -24.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-VI",
+      "canonicalName": "Cranial Nerve VI — Abducens Nerve",
+      "tnaLatinName": "Nervus abducens (VI)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        4.0,
+        -32.0,
+        -34.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-VII",
+      "canonicalName": "Cranial Nerve VII — Facial Nerve",
+      "tnaLatinName": "Nervus facialis (VII)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        14.0,
+        -34.0,
+        -36.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-VIII",
+      "canonicalName": "Cranial Nerve VIII — Vestibulocochlear Nerve",
+      "tnaLatinName": "Nervus vestibulocochlearis (VIII)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-PONS",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        18.0,
+        -36.0,
+        -36.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-IX",
+      "canonicalName": "Cranial Nerve IX — Glossopharyngeal Nerve",
+      "tnaLatinName": "Nervus glossopharyngeus (IX)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-MEDULLA-OBLONGATA",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        12.0,
+        -40.0,
+        -44.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-X",
+      "canonicalName": "Cranial Nerve X — Vagus Nerve",
+      "tnaLatinName": "Nervus vagus (X)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-MEDULLA-OBLONGATA",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        10.0,
+        -42.0,
+        -46.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-XI",
+      "canonicalName": "Cranial Nerve XI — Accessory Nerve",
+      "tnaLatinName": "Nervus accessorius (XI)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-SPINAL-CORD",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        8.0,
+        -44.0,
+        -54.0
+      ]
+    },
+    {
+      "id": "ANAT-CN-XII",
+      "canonicalName": "Cranial Nerve XII — Hypoglossal Nerve",
+      "tnaLatinName": "Nervus hypoglossus (XII)",
+      "division": "CRANIAL_NERVES",
+      "parentId": "ANAT-MEDULLA-OBLONGATA",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        4.0,
+        -42.0,
+        -48.0
+      ]
+    },
+    {
+      "id": "ANAT-INTERNAL-CAPSULE",
+      "canonicalName": "Internal Capsule (Anterior Limb, Genu & Posterior Limb)",
+      "tnaLatinName": "Capsula interna",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        20.0,
+        -8.0,
+        8.0
+      ]
+    },
+    {
+      "id": "ANAT-ARCUATE-FASCICULUS",
+      "canonicalName": "Arcuate Fasciculus & Superior Longitudinal Fasciculus (SLF)",
+      "tnaLatinName": "Fasciculus arcuatus et longitudinalis superior",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -38.0,
+        -24.0,
+        26.0
+      ]
+    },
+    {
+      "id": "ANAT-UNCINATE-FASCICULUS",
+      "canonicalName": "Uncinate Fasciculus",
+      "tnaLatinName": "Fasciculus uncinatus",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        30.0,
+        12.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-CINGULUM-BUNDLE",
+      "canonicalName": "Cingulum Bundle",
+      "tnaLatinName": "Cingulum",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-LIMBIC-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        8.0,
+        -18.0,
+        28.0
+      ]
+    },
+    {
+      "id": "ANAT-FORNIX",
+      "canonicalName": "Fornix (Crus, Body & Columns)",
+      "tnaLatinName": "Fornix",
+      "division": "WHITE_MATTER_TRACTS",
+      "parentId": "ANAT-LIMBIC-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        4.0,
+        -8.0,
+        10.0
+      ]
+    },
+    {
+      "id": "ANAT-MAMMILLARY-BODIES",
+      "canonicalName": "Mammillary Bodies & Mammillothalamic Tract",
+      "tnaLatinName": "Corpora mamillaria",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-HYPOTHALAMUS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        4.0,
+        -10.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-EPITHALAMUS-HABENULA",
+      "canonicalName": "Epithalamus (Pineal Gland & Lateral/Medial Habenula)",
+      "tnaLatinName": "Epithalamus (Habenula et Glandula pinealis)",
+      "division": "THALAMUS_HYPOTHALAMUS",
+      "parentId": "ANAT-DIENCEPHALON",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        4.0,
+        -24.0,
+        2.0
+      ]
+    },
+    {
+      "id": "ANAT-NUCLEUS-BASALIS",
+      "canonicalName": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert)",
+      "tnaLatinName": "Nucleus basalis (Meynert)",
+      "division": "AMYGDALA_LIMBIC",
+      "parentId": "ANAT-TELENCEPHALON",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        16.0,
+        0.0,
+        -8.0
+      ]
+    },
+    {
+      "id": "ANAT-RED-NUCLEUS",
+      "canonicalName": "Red Nucleus (Nucleus Ruber)",
+      "tnaLatinName": "Nucleus ruber",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MIDBRAIN",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        6.0,
+        -20.0,
+        -8.0
+      ]
+    },
+    {
+      "id": "ANAT-INFERIOR-OLIVE",
+      "canonicalName": "Inferior Olivary Complex",
+      "tnaLatinName": "Complexus olivaris inferior",
+      "division": "BRAINSTEM",
+      "parentId": "ANAT-MEDULLA-OBLONGATA",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        6.0,
+        -38.0,
+        -46.0
+      ]
+    },
+    {
+      "id": "ANAT-RETINA",
+      "canonicalName": "Neural Retina (Photoreceptor, Bipolar, Amacrine & Ganglion Layers)",
+      "tnaLatinName": "Retina ( Tunica interna bulbi)",
+      "division": "PERIPHERAL_NERVOUS_SYSTEM",
+      "parentId": "ANAT-CNS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        24.0,
+        56.0,
+        -14.0
+      ]
+    },
+    {
+      "id": "ANAT-COCHLEA-ORGAN-CORTI",
+      "canonicalName": "Cochlea & Organ of Corti",
+      "tnaLatinName": "Cochlea et Organum spirale",
+      "division": "PERIPHERAL_NERVOUS_SYSTEM",
+      "parentId": "ANAT-PNS",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        28.0,
+        -32.0,
+        -36.0
+      ]
+    },
+    {
+      "id": "ANAT-VISUAL-MT-V5",
+      "canonicalName": "Middle Temporal Visual Area (V5 / MT)",
+      "tnaLatinName": "Area visualis temporalis media (MT/V5)",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-OCCIPITAL-LOBE",
+      "primaryScale": "L6",
+      "mniCentroidMm": [
+        44.0,
+        -68.0,
+        4.0
+      ]
+    },
+    {
+      "id": "ANAT-FEF-IPS",
+      "canonicalName": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS)",
+      "tnaLatinName": "Campi oculares frontales et Sulcus intraparietalis",
+      "division": "CEREBRAL_CORTEX",
+      "parentId": "ANAT-FRONTAL-LOBE",
+      "primaryScale": "L7",
+      "mniCentroidMm": [
+        -30.0,
+        -6.0,
+        50.0
+      ]
+    }
+  ]
+}

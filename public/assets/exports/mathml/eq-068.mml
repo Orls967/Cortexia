@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-068 Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule: Activity-dependent crossover threshold theta_M between LTD (y &lt; theta_M) and LTP (y &gt; theta_M).">
+  <semantics>
+    <mrow><mrow><msub><mi>τ</mi><mi>w</mi></msub><mo>/</mo><mi>d</mi><mi>w</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mi>y</mi><mo>(</mo><mi>y</mi><mo>-</mo><msub><mi>θ</mi><mi>M</mi></msub><mo>)</mo><mi>x</mi><mo>,</mo><mi>qquad</mi><msub><mi>τ</mi><mi>θ</mi></msub><mo>/</mo><mi>d</mi><msub><mi>θ</mi><mi>M</mi></msub><mi>dt</mi><mo>=</mo><msup><mi>y</mi><mn>2</mn></msup><mo>-</mo><msub><mi>θ</mi><mi>M</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">\tau_w \frac{d\mathbf{w}}{dt} = y(y - \theta_M)\mathbf{x}, \qquad \tau_\theta \frac{d\theta_M}{dt} = y^2 - \theta_M</annotation>
+  </semantics>
+</math>

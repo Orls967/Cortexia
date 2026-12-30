@@ -1,0 +1,31 @@
+{
+  "validationCaseId": "VAL-OJA-001",
+  "modelId": "MODEL-023",
+  "modelName": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+  "defaultSolver": "SOLVER-RK4",
+  "defaultDtMs": 1.0,
+  "maxSafeDtMs": 5.0,
+  "dtConvergenceLadderMs": [
+    0.2,
+    0.1,
+    0.05,
+    0.025,
+    0.01,
+    0.005
+  ],
+  "acceptanceTolerances": {
+    "relativeL2ErrorMax": 0.005,
+    "spikeTimingErrorMsMax": 0.25,
+    "peakAmplitudeErrorPctMax": 1.5,
+    "expectedOrderFE": 1.0,
+    "expectedOrderRK2": 2.0,
+    "expectedOrderRK4": 4.0
+  },
+  "references": [
+    "REF-OJA-1982",
+    "REF-BCM-1982",
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0",
+  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+}

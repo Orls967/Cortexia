@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-009 Rall 3/2 Power Law for Equivalent Dendritic Cylinder: Impedance-matching condition allowing a branched dendritic tree to collapse into an equivalent cylinder.">
+  <semantics>
+    <mrow><mrow><msup><msub><mi>d</mi><mi>parent</mi></msub><mn>3</mn></msup><mo>/</mo><mn>2</mn></mrow><mo>=</mo><mrow><msub><mo>∑</mo><mi>k</mi></msub><msub><mi>d</mi><mi>daughter</mi></msub><mo>,</mo><msup><mi>k</mi><mn>3</mn></msup><mo>/</mo><mn>2</mn></mrow></mrow>
+    <annotation encoding="application/x-tex">d_{\mathrm{parent}}^{3/2} = \sum_{k} d_{\mathrm{daughter}, k}^{3/2}</annotation>
+  </semantics>
+</math>

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-030",
+  "title": "Brunel (g, eta) Phase Diagram: AI, SR, SI-Fast & SI-Slow Regimes",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-021",
+  "primaryScale": "L5",
+  "hypothesis": "Co-varying relative inhibition g and external drive eta across a 1000-neuron sparse network transitions dynamics from synchronous regular (g<4) to asynchronous irregular (g>4).",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "g_Brunel (2..8)",
+    "eta_Brunel (0.8..4.0)"
+  ],
+  "dependentMetrics": [
+    "Mean CV_ISI",
+    "Population synchrony chi",
+    "Mean firing rate (Hz)"
+  ],
+  "validationCaseId": "VAL-BRUNEL-001",
+  "references": [
+    "REF-BRUNEL-2000"
+  ]
+}

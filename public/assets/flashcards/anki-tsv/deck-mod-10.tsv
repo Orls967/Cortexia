@@ -1,0 +1,29 @@
+#separator:tab
+#html:false
+#tags column:4
+#deck:CORTEXIA::MOD-10
+When and how is analytics method Zero-Phase Butterworth IIR Bandpass/Lowpass/Highpass/Notch Filter (ANALYTIC-001) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Linear-Phase Windowed-Sinc FIR Digital Filter (ANALYTIC-002) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Discrete Fourier Transform (DFT / Radix-2 FFT) (ANALYTIC-003) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Welch Averaged Modified Periodogram Power Spectral Density (PSD) (ANALYTIC-004) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Short-Time Fourier Transform (STFT) Time-Frequency Spectrogram (ANALYTIC-005) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Complex Morlet Wavelet Time-Frequency Decomposition (ANALYTIC-006) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Event-Related Potential (ERP) Time-Locked Trial Averaging (ANALYTIC-007) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Signal Preprocessing, Common Average Reference & Artifact Rejection Pipeline (ANALYTIC-008) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
+When and how is analytics method Spike Train Raster & Gaussian-Kernel Population Firing Rate (ANALYTIC-009) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Inter-Spike Interval (ISI) Histogram, CV_ISI & Local CV2 (ANALYTIC-010) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Fano Factor Spike-Count Variability Analysis (ANALYTIC-011) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Peri-Stimulus Time Histogram (PSTH) (ANALYTIC-012) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Spike-Triggered Average (STA) Linear Filter Estimation (ANALYTIC-013) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Spike-Train Cross-Correlogram (CCG) & Auto-Correlogram (ACG) (ANALYTIC-014) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Population Synchrony (chi), Phase-Locking Value (PLV) & Coherence (ANALYTIC-015) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
+When and how is analytics method Node Degree, In/Out Strength & Density Distribution (ANALYTIC-016) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
+When and how is analytics method Clustering Coefficient, Triangles & Node Betweenness Centrality (ANALYTIC-017) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
+When and how is analytics method Characteristic Path Length, Global Efficiency & Small-Worldness (sigma_SW) (ANALYTIC-018) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
+When and how is analytics method Newman-Girvan Modularity Q, Community Detection & Lesion Robustness (ANALYTIC-019) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
+When and how is analytics method Descriptive Statistics, Quantiles & Parametric Distribution Fitting (ANALYTIC-020) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
+When and how is analytics method Pearson Linear & Spearman Rank Correlation Matrix (ANALYTIC-021) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
+When and how is analytics method Ordinary Least Squares (OLS) Regression & Residual Diagnostics (ANALYTIC-022) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
+When and how is analytics method Nonparametric Bootstrap Confidence Interval Estimation (ANALYTIC-023) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
+When and how is analytics method Two-Sample Permutation Test & Benjamini-Hochberg FDR Correction (ANALYTIC-024) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
+When and how is analytics method Nonlinear Least-Squares Parameter Estimation & Local Sensitivity Index (ANALYTIC-025) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics

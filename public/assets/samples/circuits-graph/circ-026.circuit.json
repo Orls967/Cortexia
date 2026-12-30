@@ -1,0 +1,123 @@
+{
+  "circuitId": "CIRC-026",
+  "name": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "Acetylcholine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-PRECENTRAL-GYRUS",
+      "mniMm": [
+        -36.0,
+        -18.0,
+        56.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-INTERNAL-CAPSULE",
+      "mniMm": [
+        20.0,
+        -8.0,
+        8.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-MIDBRAIN",
+      "mniMm": [
+        0.0,
+        -22.0,
+        -10.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-MEDULLA-OBLONGATA",
+      "mniMm": [
+        0.0,
+        -42.0,
+        -46.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-CORTICOSPINAL-TRACT",
+      "mniMm": [
+        33.7,
+        5.6,
+        -16.5
+      ]
+    },
+    {
+      "index": 5,
+      "entityId": "ANAT-SPINAL-VENTRAL-HORN",
+      "mniMm": [
+        9.0,
+        40.5,
+        -6.1
+      ]
+    },
+    {
+      "index": 6,
+      "entityId": "CELL-MOTOR-ALPHA",
+      "mniMm": [
+        -26.7,
+        26.0,
+        8.2
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-PRECENTRAL-GYRUS",
+      "target": "ANAT-INTERNAL-CAPSULE",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 12.41
+    },
+    {
+      "source": "ANAT-INTERNAL-CAPSULE",
+      "target": "ANAT-MIDBRAIN",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.06
+    },
+    {
+      "source": "ANAT-MIDBRAIN",
+      "target": "ANAT-MEDULLA-OBLONGATA",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.86
+    },
+    {
+      "source": "ANAT-MEDULLA-OBLONGATA",
+      "target": "ANAT-CORTICOSPINAL-TRACT",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 10.89
+    },
+    {
+      "source": "ANAT-CORTICOSPINAL-TRACT",
+      "target": "ANAT-SPINAL-VENTRAL-HORN",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.33
+    },
+    {
+      "source": "ANAT-SPINAL-VENTRAL-HORN",
+      "target": "CELL-MOTOR-ALPHA",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.85
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

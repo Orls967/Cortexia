@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_010" name="MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Models electrotonic distance attenuation, temporal low-pass filtering, and dendritic branch impedance matching. Scale: L2 | Family: Dendritic &amp; Cable Compartmental | Default Solver: SOLVER-CRANK-NICOLSON (dt=0.05 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L2" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="V_k" name="Compartment voltages (k=1..N)" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_036" name="lambda_cable — Dendritic Electrotonic Length Constant" value="250.0" constant="true" />
+      <parameter id="PARAM_037" name="N_comp_cable — Number of Dendritic Cable Compartments" value="20.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="V_k">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>V_k</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

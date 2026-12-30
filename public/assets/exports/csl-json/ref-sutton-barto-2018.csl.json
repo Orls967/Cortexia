@@ -1,0 +1,27 @@
+{
+  "id": "REF-SUTTON-BARTO-2018",
+  "type": "book",
+  "title": "Reinforcement Learning: An Introduction (2nd Edition)",
+  "author": [
+    {
+      "family": "Sutton",
+      "given": "R. S."
+    },
+    {
+      "family": "Barto",
+      "given": "A. G."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2018
+      ]
+    ]
+  },
+  "container-title": "MIT Press",
+  "DOI": null,
+  "URL": "http://incompleteideas.net/book/the-book-2nd.html",
+  "note": "Temporal-difference learning, value functions, eligibility traces, and dopamine RPE correspondence",
+  "keyword": "Reinforcement Learning, TD Learning"
+}

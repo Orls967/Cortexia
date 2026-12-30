@@ -1,0 +1,80 @@
+{
+  "configType": "studio-camera-tour",
+  "tourId": "cam-tour-nmda-mg-pore-flythrough",
+  "interpolation": "CatmullRom",
+  "durationSec": 6.0,
+  "loop": true,
+  "keyframes": [
+    {
+      "timeSec": 0.0,
+      "position": [
+        -3.529,
+        0.495,
+        -0.384
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 1.5,
+      "position": [
+        -0.122,
+        -0.086,
+        -3.548
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 3.0,
+      "position": [
+        3.494,
+        -0.589,
+        -0.626
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 4.5,
+      "position": [
+        1.117,
+        -0.55,
+        3.37
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 6.0,
+      "position": [
+        -3.177,
+        -0.006,
+        1.585
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
+  "notebooks": [
+    {
+      "id": "nb-02-izhikevich-firing-zoo",
+      "title": "Cortical Firing Phenotypes Zoo (RS, IB, CH, FS, LTS)",
+      "primaryModelOrMethod": "MODEL-009",
+      "linkedExperiments": [
+        "EXP-011"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "markdown": "# Cortical Firing Phenotypes Zoo (RS, IB, CH, FS, LTS)\n\n## Hypothesis\nExecute all five canonical Izhikevich parameter presets and classify inter-spike interval (ISI) adaptation and bursting behavior.\n\n## Protocol\n1. Open `/lab/MODEL-009` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
+    }
+  ],
+  "runs": []
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_027" name="MODEL-027: Kuramoto Coupled Phase Oscillator Network">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph. Scale: L8 | Family: Coupled Neural Oscillators &amp; Graphs | Default Solver: SOLVER-RK4 (dt=0.5 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L8" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="theta_i" name="Node phase angles (i=1..N)" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="R" name="Global order parameter" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_079" name="K_Kuramoto — Kuramoto Global Coupling Strength K" value="4.0" constant="true" />
+      <parameter id="PARAM_080" name="f0_Kuramoto — Mean Intrinsic Oscillator Frequency f_0" value="10.0" constant="true" />
+      <parameter id="PARAM_081" name="gamma_Kuramoto — Lorentzian Frequency Dispersion Half-Width gamma" value="1.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="theta_i">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>theta_i</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="R">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>R</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="Lateral Cerebral Cortex — Lobes, Gyri &amp; Functional Landmarks">
+  <rect width="720" height="460" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="24" y="30" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="16" font-weight="600">Lateral Cerebral Cortex — Lobes, Gyri &amp; Functional Landmarks</text>
+  <text x="24" y="48" fill="#94A3B8" font-family="JetBrains Mono, monospace" font-size="11">Click any lobe or landmark to inspect via UCES (ANAT-*)</text>
+  
+    <g id="ANAT-FRONTAL-LOBE" data-entity-id="ANAT-FRONTAL-LOBE"><path d="M120,250 C115,135 205,78 338,82 L318,225 C255,232 190,262 120,250 Z" fill="#5B9BD5" fill-opacity="0.34" stroke="#5B9BD5" stroke-width="2"/><text x="215" y="165" fill="#E0F2FE" font-family="Inter,sans-serif" font-size="13" font-weight="600">Frontal Lobe</text></g>
+    <g id="ANAT-PARIETAL-LOBE" data-entity-id="ANAT-PARIETAL-LOBE"><path d="M338,82 C448,84 525,132 548,204 L468,236 L318,225 Z" fill="#4FB6A8" fill-opacity="0.34" stroke="#4FB6A8" stroke-width="2"/><text x="420" y="152" fill="#CCFBF1" font-family="Inter,sans-serif" font-size="13" font-weight="600">Parietal Lobe</text></g>
+    <g id="ANAT-OCCIPITAL-LOBE" data-entity-id="ANAT-OCCIPITAL-LOBE"><path d="M548,204 C585,256 574,328 506,348 L452,324 L468,236 Z" fill="#B0739F" fill-opacity="0.38" stroke="#B0739F" stroke-width="2"/><text x="492" y="286" fill="#FCE7F3" font-family="Inter,sans-serif" font-size="12" font-weight="600">Occipital</text></g>
+    <g id="ANAT-TEMPORAL-LOBE" data-entity-id="ANAT-TEMPORAL-LOBE"><path d="M232,248 C302,226 392,222 468,236 L452,324 C368,358 242,350 226,286 Z" fill="#C9A24B" fill-opacity="0.36" stroke="#C9A24B" stroke-width="2"/><text x="330" y="294" fill="#FEF3C7" font-family="Inter,sans-serif" font-size="13" font-weight="600">Temporal Lobe</text></g>
+    <g id="ANAT-CEREBELLUM" data-entity-id="ANAT-CEREBELLUM"><ellipse cx="478" cy="378" rx="68" ry="38" fill="#FB7185" fill-opacity="0.34" stroke="#FB7185" stroke-width="2"/><text x="478" y="382" text-anchor="middle" fill="#FFE4E6" font-family="Inter,sans-serif" font-size="12" font-weight="600">Cerebellum</text></g>
+    <g id="ANAT-PONS" data-entity-id="ANAT-PONS"><path d="M368,340 L414,348 L404,428 L364,428 Z" fill="#60A5FA" fill-opacity="0.38" stroke="#60A5FA" stroke-width="1.8"/><text x="386" y="405" text-anchor="middle" fill="#DBEAFE" font-family="Inter,sans-serif" font-size="10">Brainstem</text></g>
+    <g id="ANAT-CENTRAL-SULCUS" data-entity-id="ANAT-CENTRAL-SULCUS"><path d="M338,84 L318,224" stroke="#F59E0B" stroke-width="3" stroke-dasharray="6 3"/></g>
+    <g id="ANAT-LATERAL-SULCUS" data-entity-id="ANAT-LATERAL-SULCUS"><path d="M236,248 Q350,224 468,236" stroke="#38BDF8" stroke-width="3"/></g>
+    <g id="ANAT-PRECENTRAL-GYRUS" data-entity-id="ANAT-PRECENTRAL-GYRUS"><circle cx="310" cy="148" r="10" fill="#38BDF8"/><text x="294" y="134" text-anchor="end" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="10">M1</text></g>
+    <g id="ANAT-POSTCENTRAL-GYRUS" data-entity-id="ANAT-POSTCENTRAL-GYRUS"><circle cx="352" cy="148" r="10" fill="#06B6D4"/><text x="368" y="134" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="10">S1</text></g>
+    <g id="ANAT-DLPFC" data-entity-id="ANAT-DLPFC"><circle cx="195" cy="138" r="9" fill="#38BDF8"/><text x="195" y="122" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="10">dlPFC</text></g>
+    <g id="ANAT-IFG-BROCA" data-entity-id="ANAT-IFG-BROCA"><circle cx="242" cy="212" r="9" fill="#A855F7"/><text x="218" y="216" text-anchor="end" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="10">Broca</text></g>
+    <g id="ANAT-SUPERIOR-TEMPORAL-GYRUS" data-entity-id="ANAT-SUPERIOR-TEMPORAL-GYRUS"><circle cx="364" cy="252" r="9" fill="#F59E0B"/><text x="364" y="272" text-anchor="middle" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="10">A1 / STG</text></g>
+    <g id="ANAT-CALCARINE-SULCUS" data-entity-id="ANAT-CALCARINE-SULCUS"><circle cx="545" cy="296" r="9" fill="#10B981"/><text x="562" y="300" fill="#F1F5F9" font-family="JetBrains Mono,monospace" font-size="10">V1</text></g>
+    
+  <text x="700" y="448" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="10">CORTEXIA Interactive 2D Plate · Educational Schematic (Non-Clinical)</text>
+</svg>

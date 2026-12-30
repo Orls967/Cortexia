@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_016">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP) (Short-Term Synaptic Dynamics, scale L4). Models short-term synaptic depression (vesicle depletion x) and facilitation (residual Ca2+ utilization u). Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_016" description="2D continuous-discrete vesicle depletion &amp; facilitation model">
+    <Parameter name="U0_STP" dimension="dimensionless" description="PARAM-049: Tsodyks-Markram Baseline Release Probability U0 (default=0.5 dimensionless)" />
+    <Parameter name="tau_rec_STP" dimension="ms" description="PARAM-050: Tsodyks-Markram Vesicle Recovery Time Constant (default=800.0 ms)" />
+    <Parameter name="tau_facil_STP" dimension="ms" description="PARAM-051: Tsodyks-Markram Facilitation Time Constant (default=20.0 ms)" />
+    <Dynamics>
+      <StateVariable name="u" dimension="dimensionless" exposure="u" />
+      <StateVariable name="x" dimension="dimensionless" exposure="x" />
+      <OnStart>
+        <StateAssignment variable="u" value="0.5" />
+        <StateAssignment variable="x" value="1.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-016" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-047" name="Tsodyks-Markram Inter-Spike Recovery ODEs" lhsUnit="1/ms" rhsUnit="1/ms">\frac{du}{dt} = \frac{U_0 - u}{\tau_{\mathrm{facil}}}, \qquad \frac{dx}{dt} = \frac{1 - x}{\tau_{\mathrm{rec}}}</equation>
+      <equation id="EQ-048" name="Tsodyks-Markram Spike-Arrival Jump Update" lhsUnit="dimensionless" rhsUnit="dimensionless">u^+ = u^- + U_0(1 - u^-), \qquad \Delta r = u^+ x^-, \qquad x^+ = x^- - \Delta r</equation>
+      <equation id="EQ-049" name="Steady-State Periodic Tsodyks-Markram Release Fraction" lhsUnit="dimensionless" rhsUnit="dimensionless">u_{\infty}(f) = \frac{U_0}{1 - (1 - U_0)\exp(-1/(f\tau_{\mathrm{facil}}))}, \qquad x_{\infty}(f) = \frac{1 - \exp(-1/(f\tau_{\mathrm{rec}}))}{1 - (1 - u_{\infty})\exp(-1/(f\tau_{\mathrm{rec}}))}</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-TSODYKS-1997" />
+    </references>
+  </annotation>
+</neuroml>

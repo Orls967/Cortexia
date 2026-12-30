@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-005",
+  "title": "Simulated TTX (g_Na Block) vs TEA (g_K Block) Channel Pharmacology",
+  "experimentType": "EXP_BASELINE_INTERVENTION",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Reducing g_Na_max mimics tetrodotoxin abolish of upstroke; reducing g_K_max mimics tetraethylammonium broadening of action potential duration.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 50.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "g_Na_max",
+    "g_K_max"
+  ],
+  "dependentMetrics": [
+    "Action potential half-width (ms)",
+    "Peak overshoot (mV)"
+  ],
+  "validationCaseId": "VAL-HH-002",
+  "references": [
+    "REF-HH-1952",
+    "REF-HILLE-2001"
+  ]
+}

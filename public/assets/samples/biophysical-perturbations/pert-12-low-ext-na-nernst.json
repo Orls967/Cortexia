@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-12-LOW-EXT-NA-NERNST",
+  "targetModelId": "MODEL-001",
+  "description": "Reduced Extracellular [Na+]_o Lowering AP Overshoot",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

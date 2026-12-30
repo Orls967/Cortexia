@@ -1,0 +1,18 @@
+# CORTEXIA Curated Educational SWC Morphology (MIT_PROCEDURAL / Non-Experimental)
+# Entity ID: CELL-COMP-AIS
+# Canonical Name: Axon Initial Segment (AIS) & Node of Ranvier Compartment
+# Category: SUBCELLULAR_COMPARTMENT
+# Columns: n T x y z R P (coordinates and radius in micrometers)
+1 1 0.0 0.0 0.0 2.0 -1
+2 2 0.054 -14.995 0.368 1.367 1
+3 2 -0.735 -29.966 0.864 1.333 2
+4 2 -2.016 -44.907 1.228 1.3 3
+5 2 -2.787 -59.879 1.736 1.267 4
+6 2 -3.669 -74.831 2.545 1.233 5
+7 2 -4.623 -89.746 3.819 1.2 6
+8 2 -5.653 -104.665 4.992 1.167 7
+9 2 -6.955 -119.557 6.228 1.133 8
+10 2 -7.844 -134.499 7.208 1.1 9
+11 2 -9.002 -149.419 8.226 1.067 10
+12 2 -9.914 -164.35 9.336 1.033 11
+13 2 -10.568 -179.288 10.527 1.0 12

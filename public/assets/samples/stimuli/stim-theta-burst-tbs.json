@@ -1,0 +1,14 @@
+{
+  "stimulusId": "STIM-THETA-BURST-TBS",
+  "title": "Theta-Burst Stimulation (5 Hz Bursts of 100 Hz — LTP Induction)",
+  "kind": "pulse-train",
+  "baseline": 0.0,
+  "amplitude": 10.0,
+  "startMs": 20.0,
+  "durationMs": 200.0,
+  "frequencyHz": 5.0,
+  "tauMs": null,
+  "sigma": null,
+  "seed": 1008,
+  "schemaVersion": "1.0.0"
+}

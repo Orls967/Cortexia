@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-080 Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance: Predicts functional covariance and correlation matrix analytically from structural connectivity W.">
+  <semantics>
+    <mrow><mrow><mi>C</mi></mrow><mo>=</mo><mrow><mo>/</mo><msup><mi>σ</mi><mn>2</mn></msup><msub><mi>τ</mi><mi>x</mi></msub><mn>2</mn><mo>(</mo><mi>I</mi><mo>-</mo><mi>G</mi><mi>tilde</mi><mi>W</mi><msup><mo>)</mo><mi>-</mi></msup><mn>1</mn><mo>(</mo><mi>I</mi><mo>-</mo><mi>G</mi><mi>tilde</mi><msup><mi>W</mi><mi>→</mi></msup><mi>p</mi><msup><mo>)</mo><mi>-</mi></msup><mn>1</mn></mrow></mrow>
+    <annotation encoding="application/x-tex">\mathbf{C} = \frac{\sigma^2 \tau_x}{2}(\mathbf{I} - G\tilde{\mathbf{W}})^{-1}(\mathbf{I} - G\tilde{\mathbf{W}}^\top)^{-1}</annotation>
+  </semantics>
+</math>

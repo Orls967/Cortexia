@@ -1,0 +1,30 @@
+{
+  "validationCaseId": "VAL-LIF-001",
+  "modelId": "MODEL-005",
+  "modelName": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
+  "defaultSolver": "SOLVER-EXACT-LIF",
+  "defaultDtMs": 0.1,
+  "maxSafeDtMs": 0.5,
+  "dtConvergenceLadderMs": [
+    0.2,
+    0.1,
+    0.05,
+    0.025,
+    0.01,
+    0.005
+  ],
+  "acceptanceTolerances": {
+    "relativeL2ErrorMax": 0.005,
+    "spikeTimingErrorMsMax": 0.25,
+    "peakAmplitudeErrorPctMax": 1.5,
+    "expectedOrderFE": 1.0,
+    "expectedOrderRK2": 2.0,
+    "expectedOrderRK4": 4.0
+  },
+  "references": [
+    "REF-ABBOTT-1999",
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0",
+  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+}

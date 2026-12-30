@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use CORTEXIA in academic teaching or computational neuroscience workflows, please cite it as below."
+title: "CORTEXIA: Computational Neuroscience & Brain Systems Platform"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+url: "https://orls967.github.io/Cortexia/"
+repository-code: "https://github.com/orls967/Cortexia"
+keywords:
+  - computational-neuroscience
+  - hodgkin-huxley
+  - connectomics
+  - desikan-killiany
+  - threejs
+  - educational-digital-twin
+authors:
+  - name: "CORTEXIA Contributors"

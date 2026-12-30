@@ -1,0 +1,141 @@
+{
+  "quizId": "QUIZ-MOD-04",
+  "moduleId": "MOD-04",
+  "title": "Synaptic Transmission, Receptors & Plasticity",
+  "scaleFocus": "L2",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-04-01",
+      "difficulty": "foundational",
+      "stem": "Which biophysical property makes the NMDA receptor a molecular coincidence detector?",
+      "options": [
+        "It binds dopamine and GABA simultaneously",
+        "Voltage-dependent extracellular Mg2+ pore block that relieves only during postsynaptic depolarization while glutamate is bound",
+        "It is completely impermeable to Ca2+",
+        "It requires electrical gap junctions"
+      ],
+      "correctIndex": 1,
+      "rationale": "Both presynaptic glutamate release and postsynaptic depolarization (relieving Mg2+ block) are needed for Ca2+ influx through NMDA channels.",
+      "linkedEntities": [
+        "MODEL-014"
+      ],
+      "linkedEquations": [
+        "EQ-034"
+      ],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-04-02",
+      "difficulty": "foundational",
+      "stem": "What triggers SNARE-mediated synaptic vesicle fusion at the presynaptic active zone?",
+      "options": [
+        "K+ efflux through leak channels",
+        "Rapid Ca2+ nanodomain influx through Cav2.1/2.2 channels binding synaptotagmin-1",
+        "Cl- influx through GABA_A receptors",
+        "Astrocytic ATP release"
+      ],
+      "correctIndex": 1,
+      "rationale": "Action potential arrival opens P/Q- and N-type Ca2+ channels; micromolar Ca2+ binds synaptotagmin-1 C2 domains to trigger fusion.",
+      "linkedEntities": [
+        "MOL-SYT1"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-SUDHOF-2013"
+      ]
+    },
+    {
+      "id": "Q-MOD-04-03",
+      "difficulty": "intermediate",
+      "stem": "In the Tsodyks-Markram short-term plasticity model, a synapse with high initial release probability U (e.g. 0.65) typically shows:",
+      "options": [
+        "Paired-pulse facilitation (PPR > 1)",
+        "Paired-pulse depression (PPR < 1) due to rapid vesicle resource depletion",
+        "Zero postsynaptic current",
+        "Permanent LTP after one spike"
+      ],
+      "correctIndex": 1,
+      "rationale": "High U depletes available vesicle resources x on the first pulse, reducing the second response until recovery (tau_rec).",
+      "linkedEntities": [
+        "MODEL-016"
+      ],
+      "linkedEquations": [
+        "EQ-038"
+      ],
+      "references": [
+        "REF-TSODYKS-1997"
+      ]
+    },
+    {
+      "id": "Q-MOD-04-04",
+      "difficulty": "intermediate",
+      "stem": "In canonical Hebbian asymmetric STDP at cortical/hippocampal synapses, pre-before-post timing (Δt = t_post - t_pre ≈ +10 ms) induces:",
+      "options": [
+        "Long-Term Depression (LTD)",
+        "Long-Term Potentiation (LTP)",
+        "Synaptic silence",
+        "Immediate axonal demyelination"
+      ],
+      "correctIndex": 1,
+      "rationale": "Causal pre→post pairing within ~20 ms drives supralinear NMDA Ca2+ elevation and CaMKII-dependent LTP.",
+      "linkedEntities": [
+        "MODEL-024"
+      ],
+      "linkedEquations": [
+        "EQ-065"
+      ],
+      "references": [
+        "REF-BI-POO-1998"
+      ]
+    },
+    {
+      "id": "Q-MOD-04-05",
+      "difficulty": "advanced",
+      "stem": "How does homeostatic synaptic scaling (MODEL-025) stabilize Hebbian/STDP runaway excitation?",
+      "options": [
+        "By deleting all excitatory synapses every minute",
+        "By multiplicatively rescaling all synaptic weights to preserve relative weight ratios while restoring target firing rate r_0",
+        "By flipping excitatory synapses into GABAergic ones",
+        "By freezing voltage-gated channels"
+      ],
+      "correctIndex": 1,
+      "rationale": "Multiplicative scaling adjusts global gain up or down over slow timescales to maintain network firing homeostasis without erasing learned weight patterns.",
+      "linkedEntities": [
+        "MODEL-025"
+      ],
+      "linkedEquations": [
+        "EQ-068"
+      ],
+      "references": [
+        "REF-TURRIGIANO-2008"
+      ]
+    },
+    {
+      "id": "Q-MOD-04-06",
+      "difficulty": "advanced",
+      "stem": "What role does the sliding modification threshold θ_M play in the Bienenstock-Cooper-Munro (BCM) rule?",
+      "options": [
+        "It fixes firing rate to zero",
+        "It rises super-linearly with recent postsynaptic activity, ensuring self-stabilizing competition between LTP and LTD",
+        "It controls axonal conduction delay",
+        "It determines resting blood flow"
+      ],
+      "correctIndex": 1,
+      "rationale": "Because θ_M tracks the time-averaged square of postsynaptic activity, high firing shifts synapses toward LTD and prevents unbounded weight growth.",
+      "linkedEntities": [
+        "MODEL-023"
+      ],
+      "linkedEquations": [
+        "EQ-062"
+      ],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    }
+  ]
+}

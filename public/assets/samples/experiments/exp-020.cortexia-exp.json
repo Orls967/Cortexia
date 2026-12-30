@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-020",
+  "title": "Single-Neuron Model Family Benchmark (HH vs AdEx vs LIF)",
+  "experimentType": "EXP_MODEL_COMPARISON",
+  "modelId": "MODEL-008",
+  "primaryScale": "L3",
+  "hypothesis": "Compares action potential waveform, adaptation trajectory, and computational runtime across HH, AdEx, and LIF under matched drive.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.02,
+    "durationMs": 300.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Model family selection",
+    "Step current amplitude"
+  ],
+  "dependentMetrics": [
+    "Firing rate (Hz)",
+    "Compute time (ms)"
+  ],
+  "validationCaseId": "VAL-ADEX-001",
+  "references": [
+    "REF-GERSTNER-2014"
+  ]
+}

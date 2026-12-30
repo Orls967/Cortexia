@@ -1,0 +1,334 @@
+{
+  "manifestId": "a11y-molecules-65",
+  "title": "Channel, Receptor & Transmitter Descriptions for 65 MOL-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 65,
+  "entries": [
+    {
+      "id": "MOL-CH-NAV1-1",
+      "altText": "Voltage-Gated Sodium Channel NaV1.1",
+      "longDescription": "Rapid voltage-activated Na+ channel enriched on fast-spiking PV+ GABAergic interneuron axons; sustains high-frequency inhibitory firing."
+    },
+    {
+      "id": "MOL-CH-NAV1-2",
+      "altText": "Voltage-Gated Sodium Channel NaV1.2",
+      "longDescription": "Somatodendritic and proximal AIS voltage-gated Na+ channel supporting action potential backpropagation into pyramidal dendrites."
+    },
+    {
+      "id": "MOL-CH-NAV1-6",
+      "altText": "Voltage-Gated Sodium Channel NaV1.6",
+      "longDescription": "Low-threshold voltage-gated Na+ channel concentrated at the distal AIS and Nodes of Ranvier; primary initiator of action potentials and saltatory conduction."
+    },
+    {
+      "id": "MOL-CH-NAV1-7",
+      "altText": "Peripheral Nociceptive Sodium Channel NaV1.7",
+      "longDescription": "Threshold-amplifying ramp Na+ channel expressed in DRG nociceptors and sympathetic ganglia."
+    },
+    {
+      "id": "MOL-CH-KV1-1",
+      "altText": "Low-Threshold Delayed-Rectifier Potassium Channel Kv1.1",
+      "longDescription": "Juxtaparanodal and axonal low-threshold K+ channel dampening hyperexcitability and regulating spike timing precision."
+    },
+    {
+      "id": "MOL-CH-KV2-1",
+      "altText": "Somatic Delayed-Rectifier Potassium Channel Kv2.1",
+      "longDescription": "High-threshold somatodendritic delayed-rectifier K+ channel mediating action potential repolarization during repetitive firing."
+    },
+    {
+      "id": "MOL-CH-KV3-1",
+      "altText": "Ultra-Fast Repolarizing Potassium Channel Kv3.1",
+      "longDescription": "High-voltage-activating, rapidly deactivating K+ channel enabling sub-millisecond spike widths and >200 Hz firing in PV+ interneurons."
+    },
+    {
+      "id": "MOL-CH-KV4-2",
+      "altText": "Transient A-Type Potassium Channel Kv4.2 (I_A)",
+      "longDescription": "Fast-inactivating somatodendritic K+ channel enabling continuous low-frequency Type I firing and attenuating backpropagating dendritic spikes."
+    },
+    {
+      "id": "MOL-CH-KV7-2",
+      "altText": "Muscarinic-Sensitive M-Current Channel Kv7.2/7.3 (I_M)",
+      "longDescription": "Non-inactivating subthreshold K+ channel mediating spike-frequency adaptation; inhibited by muscarinic Gq/PIP2 depletion."
+    },
+    {
+      "id": "MOL-CH-CAV1-2",
+      "altText": "L-Type Voltage-Gated Calcium Channel CaV1.2",
+      "longDescription": "High-voltage-activated somatodendritic Ca2+ channel coupling postsynaptic depolarization to CaMKII/CREB gene transcription and dendritic plateaus."
+    },
+    {
+      "id": "MOL-CH-CAV2-1",
+      "altText": "P/Q-Type Presynaptic Calcium Channel CaV2.1",
+      "longDescription": "Active-zone high-voltage Ca2+ channel tightly coupled to SNARE/synaptotagmin complexes to trigger fast synchronous vesicle exocytosis."
+    },
+    {
+      "id": "MOL-CH-CAV2-2",
+      "altText": "N-Type Presynaptic Calcium Channel CaV2.2",
+      "longDescription": "Presynaptic Ca2+ channel mediating neurotransmitter release at central and primary nociceptive dorsal-horn synapses; inhibited by Gi/o GPCR beta-gamma subunits."
+    },
+    {
+      "id": "MOL-CH-CAV3-1",
+      "altText": "Low-Threshold T-Type Calcium Channel CaV3.1 (I_T)",
+      "longDescription": "Transient low-voltage-activated Ca2+ channel de-inactivated by hyperpolarization, driving rebound burst firing in thalamocortical and TRN neurons."
+    },
+    {
+      "id": "MOL-CH-HCN1",
+      "altText": "Hyperpolarization-Activated Cyclic-Nucleotide Channel HCN1/2 (I_h)",
+      "longDescription": "Pacemaker channel activated by hyperpolarization and facilitated by cAMP; stabilizes resting potential, generates rhythmic bursting, and shapes dendritic resonance."
+    },
+    {
+      "id": "MOL-CH-K2P-LEAK",
+      "altText": "Two-Pore-Domain Background Leak Potassium Channel (K2P / TREK / TASK)",
+      "longDescription": "Voltage-independent background K+ channel establishing baseline membrane leak conductance g_L and negative resting membrane potential."
+    },
+    {
+      "id": "MOL-REC-AMPAR",
+      "altText": "AMPA Ionotropic Glutamate Receptor (GluA1–GluA4)",
+      "longDescription": "Tetrameric glutamate-gated cation channel mediating fast excitatory postsynaptic currents (rise ~0.4 ms, decay ~2 ms); dynamic PSD trafficking underlies LTP/LTD expression."
+    },
+    {
+      "id": "MOL-REC-NMDAR",
+      "altText": "NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B)",
+      "longDescription": "Heterotetrameric receptor requiring both glutamate binding and postsynaptic depolarization to expel extracellular Mg2+ block, gating Ca2+ influx for LTP/STDP."
+    },
+    {
+      "id": "MOL-REC-KAINATE",
+      "altText": "Kainate Ionotropic Glutamate Receptor (GluK1–GluK5)",
+      "longDescription": "Ionotropic glutamate receptor expressed postsynaptically at hippocampal mossy-fiber CA3 synapses and presynaptically to modulate transmitter release."
+    },
+    {
+      "id": "MOL-REC-GABAA",
+      "altText": "GABA_A Ionotropic Chloride Receptor Channel",
+      "longDescription": "Pentameric Cys-loop ligand-gated Cl- channel mediating fast phasic (synaptic) and tonic (extrasynaptic) hyperpolarizing and shunting inhibition."
+    },
+    {
+      "id": "MOL-REC-NACHR-A7",
+      "altText": "Nicotinic Acetylcholine Receptor (Alpha-7 & Alpha4-Beta2)",
+      "longDescription": "Pentameric ACh-gated cation channel mediating fast neuromuscular transmission and presynaptic/interneuronal attentional gain in cortex."
+    },
+    {
+      "id": "MOL-REC-5HT3",
+      "altText": "Ionotropic Serotonin 5-HT3 Receptor",
+      "longDescription": "Only ionotropic monoamine receptor; mediates fast serotonergic excitation of superficial cortical VIP+/5-HT3aR+ interneurons and vagal afferents."
+    },
+    {
+      "id": "MOL-REC-GLYCINE",
+      "altText": "Inhibitory Glycine Receptor Channel (GlyR)",
+      "longDescription": "Pentameric Cl- channel mediating fast postsynaptic reciprocal and Renshaw inhibition in spinal cord and brainstem motor circuits."
+    },
+    {
+      "id": "MOL-REC-P2X7",
+      "altText": "Purinergic ATP-Gated Ionotropic Receptor (P2X4 / P2X7)",
+      "longDescription": "Trimeric ATP-gated cation channel expressed on microglia and astrocytes sensing activity-dependent or injury-induced purinergic signals."
+    },
+    {
+      "id": "MOL-REC-MGLUR1-5",
+      "altText": "Group I Metabotropic Glutamate Receptors (mGluR1 / mGluR5)",
+      "longDescription": "Perisynaptic Gq-coupled glutamate receptors triggering intracellular ER Ca2+ release, endocannabinoid synthesis, and mGluR-dependent LTD."
+    },
+    {
+      "id": "MOL-REC-MGLUR2-3",
+      "altText": "Group II/III Presynaptic Metabotropic Glutamate Receptors (mGluR2/3)",
+      "longDescription": "Presynaptic autoreceptors suppressing excess glutamate release Probability during high-frequency stimulation."
+    },
+    {
+      "id": "MOL-REC-GABAB",
+      "altText": "Metabotropic GABA_B Receptor (GABBR1 / GABBR2)",
+      "longDescription": "Obligate heterodimeric GPCR mediating slow (100–300 ms) postsynaptic K+ hyperpolarization and presynaptic release inhibition."
+    },
+    {
+      "id": "MOL-REC-DRD1",
+      "altText": "Dopamine D1-Class Receptor (D1 / D5)",
+      "longDescription": "Activates PKA and DARPP-32 signaling in direct-pathway striatal dMSNs and prefrontal pyramidal cells to enhance excitability and LTP."
+    },
+    {
+      "id": "MOL-REC-DRD2",
+      "altText": "Dopamine D2-Class Receptor (D2 / D3 / D4)",
+      "longDescription": "Suppresses indirect-pathway striatal iMSN excitability and acts as a somatodendritic/presynaptic dopamine autoreceptor."
+    },
+    {
+      "id": "MOL-REC-ADRENERGIC-B1",
+      "altText": "Noradrenergic Beta-1 & Alpha-2 Receptors",
+      "longDescription": "Mediate locus coeruleus neuromodulation: Alpha-2A closes HCN channels in dlPFC spines to strengthen working memory; Beta-1 facilitates hippocampal LTP."
+    },
+    {
+      "id": "MOL-REC-MUSCARINIC-M1",
+      "altText": "Muscarinic Acetylcholine Receptors (M1 Gq / M2 Gi)",
+      "longDescription": "M1 activation suppresses Kv7 M-current to boost cortical pyramidal excitability and learning; M2 mediates vagal cardiac slowing and presynaptic inhibition."
+    },
+    {
+      "id": "MOL-REC-5HT1A-2A",
+      "altText": "Serotonergic 5-HT1A (Gi) & 5-HT2A (Gq) Receptors",
+      "longDescription": "5-HT1A hyperpolarizes raphe and hippocampal somata via GIRK channels; 5-HT2A excites Layer 5 cortical apical dendrites."
+    },
+    {
+      "id": "MOL-REC-CB1",
+      "altText": "Endocannabinoid CB1 Presynaptic Receptor",
+      "longDescription": "Abundant CNS presynaptic GPCR mediating retrograde depolarization-induced suppression of inhibition/excitation (DSI/DSE) and endocannabinoid LTD."
+    },
+    {
+      "id": "MOL-REC-MOR-OREXIN",
+      "altText": "Mu-Opioid (MOR Gi) & Orexin (OX1/OX2 Gq) Peptide GPCRs",
+      "longDescription": "MOR inhibits nociceptive neurotransmitter release and disinhibits PAG analgesia; OX1/OX2 excite monoaminergic arousal nuclei to stabilize wakefulness."
+    },
+    {
+      "id": "MOL-NT-GLUTAMATE",
+      "altText": "L-Glutamate (Primary Excitatory Neurotransmitter)",
+      "longDescription": "Principal fast excitatory amino acid neurotransmitter across >80% of cortical and hippocampal synapses; synthesized from glutamine via phosphate-activated glutaminase."
+    },
+    {
+      "id": "MOL-NT-GABA",
+      "altText": "Gamma-Aminobutyric Acid (GABA, Primary Inhibitory Neurotransmitter)",
+      "longDescription": "Principal inhibitory neurotransmitter of the adult mammalian brain, synthesized from glutamate by GAD65 and GAD67."
+    },
+    {
+      "id": "MOL-NT-DOPAMINE",
+      "altText": "Dopamine (Catecholamine Neuromodulator)",
+      "longDescription": "Catecholamine synthesized from L-tyrosine via tyrosine hydroxylase and AADC; signals reward prediction errors, motivational vigor, and prefrontal gain."
+    },
+    {
+      "id": "MOL-NT-SEROTONIN",
+      "altText": "Serotonin (5-Hydroxytryptamine, 5-HT)",
+      "longDescription": "Indolamine synthesized from L-tryptophan via TPH2 in brainstem raphe nuclei; regulates sleep-wake states, affective processing, and sensory modulation."
+    },
+    {
+      "id": "MOL-NT-ACETYLCHOLINE",
+      "altText": "Acetylcholine (ACh)",
+      "longDescription": "Synthesized from choline and acetyl-CoA by ChAT; mediates neuromuscular transmission, autonomic pre/parasympathetic signaling, and cortical attentional arousal."
+    },
+    {
+      "id": "MOL-NT-NOREPINEPHRINE",
+      "altText": "Norepinephrine (Noradrenaline, NE)",
+      "longDescription": "Synthesized from dopamine by dopamine beta-hydroxylase in locus coeruleus and sympathetic neurons; controls vigilance, network gain, and sympathetic tone."
+    },
+    {
+      "id": "MOL-NT-HISTAMINE",
+      "altText": "Histamine (Wake-Promoting Monoamine)",
+      "longDescription": "Synthesized from L-histidine by histidine decarboxylase exclusively in hypothalamic tuberomammillary nucleus neurons; promotes cortical wakefulness."
+    },
+    {
+      "id": "MOL-NT-GLYCINE-ATP",
+      "altText": "Glycine & Purinergic ATP Cotransmitters",
+      "longDescription": "Glycine serves both as the primary spinal inhibitory neurotransmitter and an obligatory co-agonist at NMDA receptors; ATP mediates fast purinergic gliotransmission."
+    },
+    {
+      "id": "MOL-PEP-OREXIN",
+      "altText": "Orexin-A & Orexin-B (Hypocretin-1 / 2)",
+      "longDescription": "Lateral hypothalamic neuropeptides stabilizing the wakefulness flip-flop switch; loss of orexin neurons causes narcolepsy instability."
+    },
+    {
+      "id": "MOL-PEP-ENDORPHIN-ENK",
+      "altText": "Endogenous Opioids (Beta-Endorphin, Enkephalin, Dynorphin)",
+      "longDescription": "Peptide neuromodulators suppressing nociceptive transmission in the spinal dorsal horn and gating striatal direct/indirect pathways."
+    },
+    {
+      "id": "MOL-PEP-SUBSTANCE-P",
+      "altText": "Substance P & CGRP (Nociceptive Tachykinin/Peptide)",
+      "longDescription": "Co-released with glutamate from peptidergic C-fiber nociceptors in Dorsal Horn Lamina I to drive slow sustained depolarization and neurogenic inflammation."
+    },
+    {
+      "id": "MOL-PEP-OXYTOCIN-AVP",
+      "altText": "Oxytocin & Arginine Vasopressin (AVP)",
+      "longDescription": "Nonapeptides synthesized in hypothalamic PVN and supraoptic nuclei acting both as central social/autonomic neuromodulators and posterior pituitary hormones."
+    },
+    {
+      "id": "MOL-PEP-NPY-VIP",
+      "altText": "Neuropeptide Y (NPY) & Vasoactive Intestinal Peptide (VIP)",
+      "longDescription": "GABAergic interneuron co-transmitters: NPY dampens epileptic hyperexcitability and stimulates arcuate feeding; VIP mediates cortical disinhibition and vasodilation."
+    },
+    {
+      "id": "MOL-PEP-BDNF",
+      "altText": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
+      "longDescription": "Activity-dependent neurotrophin secreted during high-frequency stimulation; activates Ras-MAPK, PI3K-Akt, and PLCgamma to consolidate Late-LTP and spine growth."
+    },
+    {
+      "id": "MOL-PUMP-NAK-ATPASE",
+      "altText": "Electrogenic Na+/K+-ATPase Pump (Alpha-3 Neuronal / Alpha-2 Glial)",
+      "longDescription": "Consumes ~50% of brain ATP to maintain transmembrane Na+ and K+ concentration gradients required for Nernst potentials and secondary active transport."
+    },
+    {
+      "id": "MOL-PUMP-PMCA-NCX",
+      "altText": "Plasma Membrane Ca2+-ATPase (PMCA) & Na+/Ca2+ Exchanger (NCX)",
+      "longDescription": "Rapidly restores intracellular free [Ca2+] back to ~100 nM basal levels following action potentials and NMDA/CaV influx."
+    },
+    {
+      "id": "MOL-TRANS-KCC2-NKCC1",
+      "altText": "Cation-Chloride Cotransporters KCC2 & NKCC1",
+      "longDescription": "Developmental upregulation of KCC2 lowers intracellular [Cl-], shifting E_GABA from depolarizing in immature neurons to hyperpolarizing (-75 mV) in mature CNS."
+    },
+    {
+      "id": "MOL-TRANS-EAAT2",
+      "altText": "Excitatory Amino Acid Transporters EAAT1 (GLAST) & EAAT2 (GLT-1)",
+      "longDescription": "Astrocytic perisynaptic glutamate uptake transporters clearing >90% of cleft glutamate within milliseconds to preserve point-to-point specificity and prevent excitotoxicity."
+    },
+    {
+      "id": "MOL-TRANS-GAT1",
+      "altText": "GABA Plasma-Membrane Transporters GAT-1 & GAT-3",
+      "longDescription": "Neuronal (GAT-1) and astrocytic (GAT-3) transporters terminating synaptic GABA signaling and regulating tonic extrasynaptic inhibition."
+    },
+    {
+      "id": "MOL-TRANS-MONOAMINE",
+      "altText": "Monoamine Plasma-Membrane Transporters (DAT, SERT, NET)",
+      "longDescription": "High-affinity presynaptic transporters clearing released monoamines from the extracellular space to control volume transmission duration."
+    },
+    {
+      "id": "MOL-TRANS-VESICULAR",
+      "altText": "Vesicular Neurotransmitter Transporters (VGLUT1/2, VGAT, VMAT2, VAChT)",
+      "longDescription": "Driven by vesicular V-ATPase proton pumps to concentrate neurotransmitters inside 40 nm synaptic vesicles up to 100 mM."
+    },
+    {
+      "id": "MOL-VES-SNARE",
+      "altText": "Core SNARE Fusion Complex (Synaptobrevin/VAMP2, Syntaxin-1, SNAP-25)",
+      "longDescription": "Zippers from N- to C-terminus to overcome hydration repulsion and fuse docked synaptic vesicles with the presynaptic active-zone plasma membrane."
+    },
+    {
+      "id": "MOL-VES-SYT1",
+      "altText": "Synaptotagmin-1 (Fast Synchronous Ca2+ Sensor)",
+      "longDescription": "Transmembrane vesicle protein that triggers sub-millisecond SNARE-mediated pore opening upon local CaV2 microdomain Ca2+ influx."
+    },
+    {
+      "id": "MOL-VES-ACHE",
+      "altText": "Synaptic Cleft Acetylcholinesterase (AChE)",
+      "longDescription": "Catalytically near-diffusion-limited enzyme anchored in the synaptic cleft that terminates nicotinic and muscarinic ACh signaling in <1 ms."
+    },
+    {
+      "id": "MOL-SIG-CALMODULIN",
+      "altText": "Calmodulin (CaM) Intracellular Ca2+ Sensor",
+      "longDescription": "Ubiquitous Ca2+-binding transducer that conformationally activates CaMKII, calcineurin, adenylyl cyclase 1/8, and CaV channel CDI feedback."
+    },
+    {
+      "id": "MOL-SIG-CAMKII",
+      "altText": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
+      "longDescription": "Dodecameric holoenzyme comprising ~1–2% of total PSD protein; high-frequency Ca2+ influx triggers autonomous Thr286 phosphorylation, trapping GluA1 AMPARs at PSD-95 for LTP."
+    },
+    {
+      "id": "MOL-SIG-CALCINEURIN",
+      "altText": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
+      "longDescription": "Activated by prolonged modest Ca2+ elevations during low-frequency stimulation; dephosphorylates Inhibitor-1 to activate PP1 and drive AMPAR endocytosis in LTD."
+    },
+    {
+      "id": "MOL-SIG-CAMP-PKA",
+      "altText": "Adenylyl Cyclase – cAMP – Protein Kinase A (PKA) Cascade",
+      "longDescription": "Activated by Gs-coupled GPCRs (D1, Beta-1) and inhibited by Gi/o (D2, Alpha-2, mGluR2); phosphorylates GluA1 Ser845, ion channels, and DARPP-32."
+    },
+    {
+      "id": "MOL-SIG-PLC-IP3-PKC",
+      "altText": "Phospholipase C-Beta (PLCbeta) – IP3 / DAG – PKC Cascade",
+      "longDescription": "Activated by Gq-coupled receptors (mGluR1/5, M1, 5-HT2A, Alpha-1); mobilizes intracellular ER calcium waves and modulates TRP/K+ channels."
+    },
+    {
+      "id": "MOL-SIG-CREB",
+      "altText": "cAMP Response Element-Binding Protein (CREB1) & IEGs (c-Fos, Arc)",
+      "longDescription": "Nuclear transcription factor phosphorylated by PKA, CaMKIV, and MAPK/ERK to induce immediate-early genes (Arc, c-Fos, BDNF) required for Late-LTP and memory consolidation."
+    },
+    {
+      "id": "MOL-SIG-PSD95",
+      "altText": "Postsynaptic Density Protein 95 (PSD-95 / DLG4) MAGUK Scaffold",
+      "longDescription": "Master structural organizer of the excitatory postsynaptic density aligning postsynaptic receptors opposite presynaptic active-zone nanocolumns."
+    },
+    {
+      "id": "MOL-SIG-CLOCK-BMAL1",
+      "altText": "Circadian Transcriptional Oscillator Complex (CLOCK:BMAL1 & PER:CRY)",
+      "longDescription": "Core molecular clockwork inside SCN neurons regulating circadian firing-rate rhythms via daily transcription and feedback repression of Per and Cry genes."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

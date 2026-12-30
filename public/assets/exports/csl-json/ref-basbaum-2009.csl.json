@@ -1,0 +1,27 @@
+{
+  "id": "REF-BASBAUM-2009",
+  "type": "article-journal",
+  "title": "Cellular and molecular mechanisms of pain",
+  "author": [
+    {
+      "family": "Basbaum",
+      "given": "A. I., Bautista, D. M., Scherrer, G."
+    },
+    {
+      "family": "Julius",
+      "given": "D."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2009
+      ]
+    ]
+  },
+  "container-title": "Cell",
+  "DOI": "10.1016/j.cell.2009.09.028",
+  "URL": "https://doi.org/10.1016/j.cell.2009.09.028",
+  "note": "Peripheral TRP/NaV nociceptors, dorsal horn sensitization, and descending PAG-RVM pain modulation",
+  "keyword": "Pain Processing, Nociception"
+}

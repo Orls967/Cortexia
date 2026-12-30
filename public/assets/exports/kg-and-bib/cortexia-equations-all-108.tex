@@ -1,0 +1,896 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs,geometry}
+\geometry{margin=2.2cm}
+\title{CORTEXIA v1.0.0 — Complete Compendium of 108 Governing Equations}
+\author{CORTEXIA Computational Neuroscience Registry}
+\date{2026}
+\begin{document}
+\maketitle
+\tableofcontents
+\newpage
+\section{Thermodynamics}
+\subsection*{EQ-001: Nernst Equilibrium Potential}
+\begin{equation}
+E_X = \frac{RT}{zF} \ln\left(\frac{[X]_{\mathrm{out}}}{[X]_{\mathrm{in}}}\right)
+\end{equation}
+\noindent\textbf{Description:} Reversal potential where net electrochemical flux of ion X is zero. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-001, MODEL-002} \quad \textbf{References:} \texttt{REF-HILLE-2001}
+
+\subsection*{EQ-002: Goldman-Hodgkin-Katz (GHK) Voltage Equation}
+\begin{equation}
+V_m = \frac{RT}{F} \ln\left(\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}\right)
+\end{equation}
+\noindent\textbf{Description:} Steady-state membrane potential governed by multi-ion permeabilities and concentration gradients. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-GOLDMAN-1943, REF-HODGKIN-KATZ-1949}
+
+\subsection*{EQ-003: GHK Constant-Field Ionic Current Equation}
+\begin{equation}
+I_X = P_X z^2 \frac{V F^2}{RT} \frac{[X]_i - [X]_o \exp(-zVF/RT)}{1 - \exp(-zVF/RT)}
+\end{equation}
+\noindent\textbf{Description:} Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-GOLDMAN-1943, REF-HILLE-2001}
+
+\section{Membrane Biophysics}
+\subsection*{EQ-004: Capacitive Transmembrane Current}
+\begin{equation}
+I_C = C_m \frac{dV}{dt}
+\end{equation}
+\noindent\textbf{Description:} Current required to charge the lipid bilayer membrane capacitance. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001, MODEL-005} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-005: Ohmic Chord-Conductance Ionic Current}
+\begin{equation}
+I_{\mathrm{ion}} = g_{\mathrm{ion}}(V, t)\,(V - E_{\mathrm{ion}})
+\end{equation}
+\noindent\textbf{Description:} Ionic current driven by conductance and electrochemical driving force (V - E\_ion). \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001, MODEL-002} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-006: Passive Membrane Time Constant}
+\begin{equation}
+\tau_m = R_m C_m = \frac{C_m}{g_L}
+\end{equation}
+\noindent\textbf{Description:} Characteristic exponential relaxation time of passive membrane voltage. \\
+\textbf{Units:} LHS = \texttt{ms}, RHS = \texttt{ms} \\
+\textbf{Models:} \texttt{MODEL-005, MODEL-010} \quad \textbf{References:} \texttt{REF-RALL-1962}
+
+\section{Dendritic Cable}
+\subsection*{EQ-007: Passive Dendritic Electrotonic Space Constant}
+\begin{equation}
+\lambda = \sqrt{\frac{r_m}{r_i}} = \sqrt{\frac{d R_m}{4 R_i}}
+\end{equation}
+\noindent\textbf{Description:} Characteristic distance over which steady-state subthreshold voltage decays by 1/e. \\
+\textbf{Units:} LHS = \texttt{um}, RHS = \texttt{um} \\
+\textbf{Models:} \texttt{MODEL-010} \quad \textbf{References:} \texttt{REF-RALL-1962}
+
+\subsection*{EQ-008: One-Dimensional Passive Cable PDE}
+\begin{equation}
+\tau_m \frac{\partial V}{\partial t} = \lambda^2 \frac{\partial^2 V}{\partial x^2} - (V - E_L) + r_m i_{\mathrm{ext}}(x,t)
+\end{equation}
+\noindent\textbf{Description:} Spatiotemporal diffusion and leak decay of subthreshold potential along a cylindrical neurite. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-010} \quad \textbf{References:} \texttt{REF-RALL-1962}
+
+\subsection*{EQ-009: Rall 3/2 Power Law for Equivalent Dendritic Cylinder}
+\begin{equation}
+d_{\mathrm{parent}}^{3/2} = \sum_{k} d_{\mathrm{daughter}, k}^{3/2}
+\end{equation}
+\noindent\textbf{Description:} Impedance-matching condition allowing a branched dendritic tree to collapse into an equivalent cylinder. \\
+\textbf{Units:} LHS = \texttt{um\textasciicircum{}(3/2)}, RHS = \texttt{um\textasciicircum{}(3/2)} \\
+\textbf{Models:} \texttt{MODEL-010} \quad \textbf{References:} \texttt{REF-RALL-1962}
+
+\subsection*{EQ-010: Multi-Compartment Coupled Membrane ODE}
+\begin{equation}
+C_k \frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \sum_{j \in \mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\mathrm{syn},k}(t)
+\end{equation}
+\noindent\textbf{Description:} Discrete spatial compartmentalization of the cable equation for branched neuron morphologies. \\
+\textbf{Units:} LHS = \texttt{pA}, RHS = \texttt{pA} \\
+\textbf{Models:} \texttt{MODEL-010} \quad \textbf{References:} \texttt{REF-RALL-1962, REF-DAYAN-2001}
+
+\section{Hodgkin-Huxley}
+\subsection*{EQ-011: Hodgkin-Huxley Master Membrane Balance Equation}
+\begin{equation}
+C_m \frac{dV}{dt} = I_{\mathrm{ext}}(t) - \bar{g}_{Na} m^3 h (V - E_{Na}) - \bar{g}_K n^4 (V - E_K) - \bar{g}_L (V - E_L)
+\end{equation}
+\noindent\textbf{Description:} Four-variable conductance-based differential equation for squid giant axon excitability. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-012: Hodgkin-Huxley Sodium Current}
+\begin{equation}
+I_{Na} = \bar{g}_{Na} m^3 h (V - E_{Na})
+\end{equation}
+\noindent\textbf{Description:} Fast inward regeneratively activating and inactivating sodium current. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-013: Hodgkin-Huxley Delayed-Rectifier Potassium Current}
+\begin{equation}
+I_K = \bar{g}_K n^4 (V - E_K)
+\end{equation}
+\noindent\textbf{Description:} Outward delayed-rectifier potassium current repolarizing the action potential. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-014: Hodgkin-Huxley Ohmic Leak Current}
+\begin{equation}
+I_L = \bar{g}_L (V - E_L)
+\end{equation}
+\noindent\textbf{Description:} Voltage-independent background chloride/potassium leak current. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-015: First-Order Hodgkin-Huxley Gating Kinetic ODE}
+\begin{equation}
+\frac{dx}{dt} = \phi_T \left[\alpha_x(V)(1 - x) - \beta_x(V)x\right] = \phi_T \frac{x_\infty(V) - x}{\tau_x(V)}
+\end{equation}
+\noindent\textbf{Description:} Two-state Markov transition kinetics for voltage-dependent ion channel gates. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-001, MODEL-003} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-016: Steady-State Gating Activation and Time Constant}
+\begin{equation}
+x_\infty(V) = \frac{\alpha_x(V)}{\alpha_x(V) + \beta_x(V)}, \qquad \tau_x(V) = \frac{1}{\alpha_x(V) + \beta_x(V)}
+\end{equation}
+\noindent\textbf{Description:} Equilibrium open probability and voltage-dependent time constant of a gating particle. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-017: Hodgkin-Huxley Sodium Activation Rates (alpha\_m, beta\_m)}
+\begin{equation}
+\alpha_m(V) = \frac{0.1(V+40)}{1 - \exp(-(V+40)/10)}, \qquad \beta_m(V) = 4.0\exp(-(V+65)/18)
+\end{equation}
+\noindent\textbf{Description:} Voltage-dependent transition rate constants for sodium m gates. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952, REF-DAYAN-2001}
+
+\subsection*{EQ-018: Hodgkin-Huxley Sodium Inactivation Rates (alpha\_h, beta\_h)}
+\begin{equation}
+\alpha_h(V) = 0.07\exp(-(V+65)/20), \qquad \beta_h(V) = \frac{1}{1 + \exp(-(V+35)/10)}
+\end{equation}
+\noindent\textbf{Description:} Voltage-dependent transition rate constants for sodium inactivation h gate. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952, REF-DAYAN-2001}
+
+\subsection*{EQ-019: Hodgkin-Huxley Potassium Activation Rates (alpha\_n, beta\_n)}
+\begin{equation}
+\alpha_n(V) = \frac{0.01(V+55)}{1 - \exp(-(V+55)/10)}, \qquad \beta_n(V) = 0.125\exp(-(V+65)/80)
+\end{equation}
+\noindent\textbf{Description:} Voltage-dependent transition rate constants for potassium n gates. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952, REF-DAYAN-2001}
+
+\subsection*{EQ-020: Q10 Temperature Scaling Factor for Channel Kinetics}
+\begin{equation}
+\phi_T = Q_{10}^{(T - T_0)/10}
+\end{equation}
+\noindent\textbf{Description:} Arrhenius-like thermal acceleration of channel opening and closing rates. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952, REF-HILLE-2001}
+
+\section{Conductance Models}
+\subsection*{EQ-021: Morris-Lecar Membrane Voltage ODE}
+\begin{equation}
+C_m \frac{dV}{dt} = I_{\mathrm{ext}} - \bar{g}_{Ca} M_\infty(V)(V - E_{Ca}) - \bar{g}_K W(V - E_K) - \bar{g}_L(V - E_L)
+\end{equation}
+\noindent\textbf{Description:} planar conductance-based membrane equation with instantaneous Ca2+ activation and slow K+ recovery. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-002} \quad \textbf{References:} \texttt{REF-MORRIS-LECAR-1981}
+
+\subsection*{EQ-022: Morris-Lecar Slow Potassium Recovery ODE}
+\begin{equation}
+\frac{dW}{dt} = \phi \frac{W_\infty(V) - W}{\tau_W(V)}, \qquad \tau_W(V) = \left[\cosh\left(\frac{V - V_3}{2V_4}\right)\right]^{-1}
+\end{equation}
+\noindent\textbf{Description:} Slow potassium activation kinetics governing Type I SNIC vs Type II Hopf regimes. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-002} \quad \textbf{References:} \texttt{REF-MORRIS-LECAR-1981}
+
+\subsection*{EQ-023: Morris-Lecar Hyperbolic Tangent Steady-State Curves}
+\begin{equation}
+M_\infty(V) = \frac{1}{2}\left[1 + \tanh\left(\frac{V - V_1}{V_2}\right)\right], \qquad W_\infty(V) = \frac{1}{2}\left[1 + \tanh\left(\frac{V - V_3}{V_4}\right)\right]
+\end{equation}
+\noindent\textbf{Description:} Boltzmann sigmoidal activation curves expressed in hyperbolic tangent form. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-002} \quad \textbf{References:} \texttt{REF-MORRIS-LECAR-1981}
+
+\subsection*{EQ-024: Connor-Stevens Transient A-Type Potassium Current (I\_A)}
+\begin{equation}
+I_A = \bar{g}_A a^3 b (V - E_A)
+\end{equation}
+\noindent\textbf{Description:} Inactivating potassium current linearizing the f-I curve to enable low-frequency Type I spiking. \\
+\textbf{Units:} LHS = \texttt{uA/cm\textasciicircum{}2}, RHS = \texttt{uA/cm\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-003} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\section{Reduced Excitable}
+\subsection*{EQ-025: FitzHugh-Nagumo Fast Activator-Slow Recovery System}
+\begin{equation}
+\frac{dv}{dt} = v - \frac{v^3}{3} - w + I_{\mathrm{ext}}, \qquad \frac{dw}{dt} = \epsilon(v + a - bw)
+\end{equation}
+\noindent\textbf{Description:} Canonical 2D cubic phase-plane reduction of neuronal excitability and relaxation oscillations. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-004} \quad \textbf{References:} \texttt{REF-FITZHUGH-1961, REF-NAGUMO-1962}
+
+\subsection*{EQ-026: FitzHugh-Nagumo Cubic and Linear Nullclines}
+\begin{equation}
+w = v - \frac{v^3}{3} + I_{\mathrm{ext}} \quad (\dot{v}=0), \qquad w = \frac{v + a}{b} \quad (\dot{w}=0)
+\end{equation}
+\noindent\textbf{Description:} Phase-plane curves whose intersection determines fixed-point stability and Hopf bifurcations. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-004} \quad \textbf{References:} \texttt{REF-FITZHUGH-1961}
+
+\section{Spiking Neurons}
+\subsection*{EQ-027: Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE}
+\begin{equation}
+\tau_m \frac{dV}{dt} = -(V - E_L) + R_m I_{\mathrm{ext}}(t)
+\end{equation}
+\noindent\textbf{Description:} Subthreshold linear RC membrane integration prior to threshold crossing. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-005} \quad \textbf{References:} \texttt{REF-ABBOTT-1999, REF-DAYAN-2001}
+
+\subsection*{EQ-028: Integrate-and-Fire Threshold Reset and Refractory Rule}
+\begin{equation}
+V(t^-) \ge V_{\mathrm{th}} \implies t_{\mathrm{sp}} = t, \quad V(t^+) \leftarrow V_{\mathrm{reset}}, \quad V(t) = V_{\mathrm{reset}} \ \forall t \in (t_{\mathrm{sp}}, t_{\mathrm{sp}}+\tau_{\mathrm{ref}}]
+\end{equation}
+\noindent\textbf{Description:} Discontinuous spike emission, reset, and absolute refractory clamping rule. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-005, MODEL-006} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-029: Analytical CUBA-LIF Steady-State f-I Curve}
+\begin{equation}
+f(I_0) = \left[\tau_{\mathrm{ref}} + \tau_m \ln\left(\frac{R_m I_0 + E_L - V_{\mathrm{reset}}}{R_m I_0 + E_L - V_{\mathrm{th}}}\right)\right]^{-1} \Theta(I_0 - I_{\mathrm{rh}})
+\end{equation}
+\noindent\textbf{Description:} Exact closed-form firing frequency of a leaky integrate-and-fire neuron under constant current. \\
+\textbf{Units:} LHS = \texttt{Hz}, RHS = \texttt{Hz} \\
+\textbf{Models:} \texttt{MODEL-005} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-030: Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE}
+\begin{equation}
+C_m \frac{dV}{dt} = -g_L(V - E_L) - g_E(t)(V - E_E) - g_I(t)(V - E_I) + I_{\mathrm{ext}}(t)
+\end{equation}
+\noindent\textbf{Description:} LIF neuron where synaptic inputs modulate total membrane conductance and effective time constant. \\
+\textbf{Units:} LHS = \texttt{pA}, RHS = \texttt{pA} \\
+\textbf{Models:} \texttt{MODEL-006} \quad \textbf{References:} \texttt{REF-DESTEXHE-1994, REF-GERSTNER-2014}
+
+\subsection*{EQ-031: Effective Time Constant of Conductance-Driven Membrane}
+\begin{equation}
+\tau_{\mathrm{eff}}(t) = \frac{C_m}{g_L + g_E(t) + g_I(t)}
+\end{equation}
+\noindent\textbf{Description:} High-conductance synaptic bombardment shortens the membrane integration window. \\
+\textbf{Units:} LHS = \texttt{ms}, RHS = \texttt{ms} \\
+\textbf{Models:} \texttt{MODEL-006} \quad \textbf{References:} \texttt{REF-DESTEXHE-1994}
+
+\subsection*{EQ-032: Quadratic Integrate-and-Fire (QIF) Normal Form ODE}
+\begin{equation}
+\tau_m \frac{dV}{dt} = a_0(V - V_{\mathrm{rest}})(V - V_c) + R_m I_{\mathrm{ext}}(t)
+\end{equation}
+\noindent\textbf{Description:} Canonical normal form of a Type I neuron near a saddle-node on invariant circle (SNIC) bifurcation. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-007} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-033: Ermentrout-Kopell Theta-Neuron Phase Transformation}
+\begin{equation}
+\frac{d\theta}{dt} = (1 - \cos\theta) + (1 + \cos\theta)\,\beta I_{\mathrm{ext}}(t)
+\end{equation}
+\noindent\textbf{Description:} Exact trigonometric transformation mapping QIF voltage (-inf, +inf) onto phase circle [-pi, pi]. \\
+\textbf{Units:} LHS = \texttt{rad/ms}, RHS = \texttt{rad/ms} \\
+\textbf{Models:} \texttt{MODEL-007} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-034: Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE}
+\begin{equation}
+C_m \frac{dV}{dt} = -g_L(V - E_L) + g_L \Delta_T \exp\left(\frac{V - V_T}{\Delta_T}\right) - w + I_{\mathrm{ext}}(t)
+\end{equation}
+\noindent\textbf{Description:} Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w. \\
+\textbf{Units:} LHS = \texttt{pA}, RHS = \texttt{pA} \\
+\textbf{Models:} \texttt{MODEL-008} \quad \textbf{References:} \texttt{REF-BRETTE-GERSTNER-2005}
+
+\subsection*{EQ-035: AdEx Adaptation Current ODE and Spike Jump}
+\begin{equation}
+\tau_w \frac{dw}{dt} = a(V - E_L) - w, \qquad V \ge V_{\mathrm{peak}} \implies V \leftarrow V_{\mathrm{reset}}, \ w \leftarrow w + b
+\end{equation}
+\noindent\textbf{Description:} Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments. \\
+\textbf{Units:} LHS = \texttt{pA/ms}, RHS = \texttt{pA/ms} \\
+\textbf{Models:} \texttt{MODEL-008} \quad \textbf{References:} \texttt{REF-BRETTE-GERSTNER-2005}
+
+\subsection*{EQ-036: Izhikevich 2D Phenomenological Spiking Voltage ODE}
+\begin{equation}
+\frac{dv}{dt} = 0.04v^2 + 5v + 140 - u + I_{\mathrm{ext}}(t)
+\end{equation}
+\noindent\textbf{Description:} Quadratic voltage upswing reproducing realistic spike initiation latency and threshold variability. \\
+\textbf{Units:} LHS = \texttt{mV/ms}, RHS = \texttt{mV/ms} \\
+\textbf{Models:} \texttt{MODEL-009} \quad \textbf{References:} \texttt{REF-IZHIKEVICH-2003}
+
+\subsection*{EQ-037: Izhikevich Recovery Variable ODE and After-Spike Reset}
+\begin{equation}
+\frac{du}{dt} = a(bv - u), \qquad v \ge 30\,\mathrm{mV} \implies v \leftarrow c, \ u \leftarrow u + d
+\end{equation}
+\noindent\textbf{Description:} Four-parameter (a,b,c,d) reset law generating RS, IB, CH, FS, and LTS cortical firing classes. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-009} \quad \textbf{References:} \texttt{REF-IZHIKEVICH-2003}
+
+\section{Numerical Solvers}
+\subsection*{EQ-038: Sub-Step Linear Threshold Crossing Time Interpolation}
+\begin{equation}
+t_{\mathrm{sp}} = t_n + h \frac{V_{\mathrm{th}} - V_n}{V_{n+1} - V_n}
+\end{equation}
+\noindent\textbf{Description:} Eliminates grid-quantization artifacts in fixed-step integrate-and-fire simulations. \\
+\textbf{Units:} LHS = \texttt{ms}, RHS = \texttt{ms} \\
+\textbf{Models:} \texttt{MODEL-005, MODEL-008} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-076: Classical Fourth-Order Runge-Kutta (RK4) Step Update}
+\begin{equation}
+\mathbf{y}_{n+1} = \mathbf{y}_n + \frac{h}{6}(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4)
+\end{equation}
+\noindent\textbf{Description:} Fourth-order accurate explicit ODE integrator with local truncation error O(h\textasciicircum{}5) and global error O(h\textasciicircum{}4). \\
+\textbf{Units:} LHS = \texttt{state\_unit}, RHS = \texttt{state\_unit} \\
+\textbf{Models:} \texttt{MODEL-001, MODEL-002, MODEL-017} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-077: Rush-Larsen Exponential Euler Gating Update}
+\begin{equation}
+x_{n+1} = x_\infty(V_n) + (x_n - x_\infty(V_n))\exp\left(-\frac{h}{\tau_x(V_n)}\right)
+\end{equation}
+\noindent\textbf{Description:} Analytically integrates stiff linear gating equations over step h while holding voltage constant. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-001} \quad \textbf{References:} \texttt{REF-HH-1952}
+
+\subsection*{EQ-078: Euler-Maruyama Stochastic Differential Equation Update}
+\begin{equation}
+\mathbf{y}_{n+1} = \mathbf{y}_n + \mathbf{f}(t_n, \mathbf{y}_n)h + \mathbf{G}(t_n, \mathbf{y}_n)\sqrt{h}\,\boldsymbol{\xi}_n, \qquad \boldsymbol{\xi}_n \sim \mathcal{N}(\mathbf{0}, \mathbf{I})
+\end{equation}
+\noindent\textbf{Description:} First-order Ito stochastic integrator scaling Wiener increments by sqrt(h). \\
+\textbf{Units:} LHS = \texttt{state\_unit}, RHS = \texttt{state\_unit} \\
+\textbf{Models:} \texttt{MODEL-019, MODEL-027} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\section{Synaptic Models}
+\subsection*{EQ-039: Single-Exponential Current-Based Synaptic Filter}
+\begin{equation}
+\frac{ds}{dt} = -\frac{s}{\tau_{\mathrm{syn}}} + \sum_f \delta(t - t^{(f)} - \tau_d), \qquad I_{\mathrm{syn}}(t) = w s(t)
+\end{equation}
+\noindent\textbf{Description:} First-order instantaneous-rise exponential decay synaptic current filter. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-011} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-040: Alpha-Function Postsynaptic Conductance Kernel}
+\begin{equation}
+g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \frac{t - t_0}{\tau_\alpha} \exp\left(1 - \frac{t - t_0}{\tau_\alpha}\right) \Theta(t - t_0)
+\end{equation}
+\noindent\textbf{Description:} Smooth synaptic conductance waveform peaking at t - t\_0 = tau\_alpha. \\
+\textbf{Units:} LHS = \texttt{nS}, RHS = \texttt{nS} \\
+\textbf{Models:} \texttt{MODEL-012} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-041: Second-Order ODE Cascade for Alpha-Function Synapse}
+\begin{equation}
+\frac{dz}{dt} = -\frac{z}{\tau_\alpha} + e \sum_f \delta(t - t^{(f)}), \qquad \frac{dg_{\mathrm{syn}}}{dt} = \frac{\bar{g}_{\mathrm{syn}}z - g_{\mathrm{syn}}}{\tau_\alpha}
+\end{equation}
+\noindent\textbf{Description:} Markov state-variable representation of alpha-function synapses for arbitrary spike trains. \\
+\textbf{Units:} LHS = \texttt{nS/ms}, RHS = \texttt{nS/ms} \\
+\textbf{Models:} \texttt{MODEL-012} \quad \textbf{References:} \texttt{REF-DESTEXHE-1994}
+
+\subsection*{EQ-042: Bi-Exponential Difference-of-Exponentials Synaptic Conductance}
+\begin{equation}
+g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \mathcal{N} \left[\exp\left(-\frac{\Delta t}{\tau_d}\right) - \exp\left(-\frac{\Delta t}{\tau_r}\right)\right] \Theta(\Delta t)
+\end{equation}
+\noindent\textbf{Description:} Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay. \\
+\textbf{Units:} LHS = \texttt{nS}, RHS = \texttt{nS} \\
+\textbf{Models:} \texttt{MODEL-013} \quad \textbf{References:} \texttt{REF-DESTEXHE-1994}
+
+\subsection*{EQ-043: Bi-Exponential Peak Normalization Factor}
+\begin{equation}
+\mathcal{N} = \left[\left(\frac{\tau_r}{\tau_d}\right)^{\frac{\tau_r}{\tau_d - \tau_r}} - \left(\frac{\tau_r}{\tau_d}\right)^{\frac{\tau_d}{\tau_d - \tau_r}}\right]^{-1}, \qquad t_{\mathrm{peak}} = \frac{\tau_r \tau_d}{\tau_d - \tau_r}\ln\left(\frac{\tau_d}{\tau_r}\right)
+\end{equation}
+\noindent\textbf{Description:} Exact normalization ensuring peak conductance equals g\_bar\_syn for a single spike. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-013, MODEL-014} \quad \textbf{References:} \texttt{REF-DESTEXHE-1994}
+
+\subsection*{EQ-044: Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors}
+\begin{equation}
+B(V) = \frac{1}{1 + \frac{[\mathrm{Mg}^{2+}]_{\mathrm{out}}}{3.57\,\mathrm{mM}} \exp(-0.062\,\mathrm{mV}^{-1}\,V)}
+\end{equation}
+\noindent\textbf{Description:} Voltage-dependent relief of Mg2+ pore block endowing NMDARs with coincidence detection. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-014} \quad \textbf{References:} \texttt{REF-TRAYNELIS-2010, REF-DESTEXHE-1994}
+
+\subsection*{EQ-045: NMDA Voltage- and Ligand-Gated Synaptic Current}
+\begin{equation}
+I_{\mathrm{NMDA}}(V, t) = g_{\mathrm{NMDA}}(t)\,B(V)\,(V - E_{\mathrm{NMDA}})
+\end{equation}
+\noindent\textbf{Description:} Full NMDA postsynaptic current exhibiting negative slope conductance below -30 mV. \\
+\textbf{Units:} LHS = \texttt{pA}, RHS = \texttt{pA} \\
+\textbf{Models:} \texttt{MODEL-014} \quad \textbf{References:} \texttt{REF-TRAYNELIS-2010}
+
+\subsection*{EQ-046: Electrical Gap-Junction Ohmic Coupling Current}
+\begin{equation}
+I_{\mathrm{gap}, i} = \sum_{j} g_{\mathrm{gap}, ij}(V_j - V_i)
+\end{equation}
+\noindent\textbf{Description:} Bidirectional symmetric current across connexin-36 hemichannel gap junctions. \\
+\textbf{Units:} LHS = \texttt{pA}, RHS = \texttt{pA} \\
+\textbf{Models:} \texttt{MODEL-015} \quad \textbf{References:} \texttt{REF-KANDEL-2021}
+
+\subsection*{EQ-050: Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE}
+\begin{equation}
+dI_{\mathrm{OU}}(t) = -\frac{I_{\mathrm{OU}}(t) - \mu_I}{\tau_{\mathrm{OU}}}\,dt + \sigma_I \sqrt{\frac{2}{\tau_{\mathrm{OU}}}}\,dW_t
+\end{equation}
+\noindent\textbf{Description:} Stochastic colored-noise approximation of in-vivo cortical synaptic bombardment. \\
+\textbf{Units:} LHS = \texttt{pA}, RHS = \texttt{pA} \\
+\textbf{Models:} \texttt{MODEL-005, MODEL-008} \quad \textbf{References:} \texttt{REF-DESTEXHE-1994, REF-GERSTNER-2014}
+
+\section{Short-Term Plasticity}
+\subsection*{EQ-047: Tsodyks-Markram Inter-Spike Recovery ODEs}
+\begin{equation}
+\frac{du}{dt} = \frac{U_0 - u}{\tau_{\mathrm{facil}}}, \qquad \frac{dx}{dt} = \frac{1 - x}{\tau_{\mathrm{rec}}}
+\end{equation}
+\noindent\textbf{Description:} Continuous relaxation of presynaptic Ca2+ utilization u and vesicle pool recovery x between spikes. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-016} \quad \textbf{References:} \texttt{REF-TSODYKS-1997}
+
+\subsection*{EQ-048: Tsodyks-Markram Spike-Arrival Jump Update}
+\begin{equation}
+u^+ = u^- + U_0(1 - u^-), \qquad \Delta r = u^+ x^-, \qquad x^+ = x^- - \Delta r
+\end{equation}
+\noindent\textbf{Description:} Discrete facilitation jump and vesicle pool depletion at each presynaptic action potential. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-016} \quad \textbf{References:} \texttt{REF-TSODYKS-1997}
+
+\subsection*{EQ-049: Steady-State Periodic Tsodyks-Markram Release Fraction}
+\begin{equation}
+u_{\infty}(f) = \frac{U_0}{1 - (1 - U_0)\exp(-1/(f\tau_{\mathrm{facil}}))}, \qquad x_{\infty}(f) = \frac{1 - \exp(-1/(f\tau_{\mathrm{rec}}))}{1 - (1 - u_{\infty})\exp(-1/(f\tau_{\mathrm{rec}}))}
+\end{equation}
+\noindent\textbf{Description:} Analytical stationary synaptic response under periodic spike train of frequency f. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-016} \quad \textbf{References:} \texttt{REF-TSODYKS-1997}
+
+\section{Population Models}
+\subsection*{EQ-051: Wilson-Cowan Excitatory Population Rate ODE}
+\begin{equation}
+\tau_E \frac{dE}{dt} = -E + (1 - r_E E)\,\mathcal{S}_E(w_{EE}E - w_{EI}I + P_{\mathrm{ext}}(t))
+\end{equation}
+\noindent\textbf{Description:} Mean-field rate dynamics of a localized excitatory neuronal population. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-017} \quad \textbf{References:} \texttt{REF-WILSON-COWAN-1972}
+
+\subsection*{EQ-052: Wilson-Cowan Inhibitory Population Rate ODE}
+\begin{equation}
+\tau_I \frac{dI}{dt} = -I + (1 - r_I I)\,\mathcal{S}_I(w_{IE}E - w_{II}I + Q_{\mathrm{ext}}(t))
+\end{equation}
+\noindent\textbf{Description:} Mean-field rate dynamics of the coupled inhibitory interneuron population. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-017} \quad \textbf{References:} \texttt{REF-WILSON-COWAN-1972}
+
+\subsection*{EQ-053: Wilson-Cowan Zero-Baseline Logistic Transfer Function}
+\begin{equation}
+\mathcal{S}_k(x) = \frac{1}{1 + \exp[-a_k(x - \theta_k)]} - \frac{1}{1 + \exp(a_k \theta_k)}
+\end{equation}
+\noindent\textbf{Description:} Population response function shifted so zero net input produces zero baseline rate. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-017} \quad \textbf{References:} \texttt{REF-WILSON-COWAN-1972}
+
+\subsection*{EQ-054: 2D Dynamical System Jacobian Trace-Determinant Stability}
+\begin{equation}
+\lambda_{1,2} = \frac{\mathrm{Tr}(\mathbf{J}) \pm \sqrt{\mathrm{Tr}(\mathbf{J})^2 - 4\det(\mathbf{J})}}{2}
+\end{equation}
+\noindent\textbf{Description:} Classifies fixed points as stable/unstable nodes, spirals, saddles, or Hopf bifurcations. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-002, MODEL-004, MODEL-017} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-058: Wong-Wang Competing NMDA Decision Attractor SDE}
+\begin{equation}
+\frac{dS_i}{dt} = -\frac{S_i}{\tau_S} + (1 - S_i)\gamma H(x_i), \qquad i \in \{1, 2\}
+\end{equation}
+\noindent\textbf{Description:} Slow NMDA-mediated recurrent reverberation underlying perceptual decision accumulation. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-019} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-059: Abbott-Chance Gain-Modulated Population Input-Output Function}
+\begin{equation}
+H(x_i) = \frac{a x_i - b}{1 - \exp[-d(a x_i - b)]}
+\end{equation}
+\noindent\textbf{Description:} Smooth threshold-linear transfer function approximating a noisy LIF neuron population. \\
+\textbf{Units:} LHS = \texttt{Hz}, RHS = \texttt{Hz} \\
+\textbf{Models:} \texttt{MODEL-019} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\section{Neural Mass}
+\subsection*{EQ-055: Jansen-Rit Postsynaptic Potential Second-Order ODE Operator}
+\begin{equation}
+\ddot{y}_k(t) + 2a\dot{y}_k(t) + a^2 y_k(t) = A a\,\mathrm{Sigm}(v_k(t))
+\end{equation}
+\noindent\textbf{Description:} Second-order linear differential operator converting firing rates into alpha-kernel PSPs. \\
+\textbf{Units:} LHS = \texttt{mV/s\textasciicircum{}2}, RHS = \texttt{mV/s\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-JANSEN-RIT-1995}
+
+\subsection*{EQ-056: Jansen-Rit Population Firing-Rate Sigmoid}
+\begin{equation}
+\mathrm{Sigm}(v) = \frac{2e_0}{1 + \exp[r(v_0 - v)]}
+\end{equation}
+\noindent\textbf{Description:} Converts net somatic membrane depolarization into mean population spike rate. \\
+\textbf{Units:} LHS = \texttt{Hz}, RHS = \texttt{Hz} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-JANSEN-RIT-1995}
+
+\subsection*{EQ-057: Jansen-Rit Pyramidal EEG Dipole Proxy Signal}
+\begin{equation}
+V_{\mathrm{EEG}}(t) = y_1(t) - y_2(t)
+\end{equation}
+\noindent\textbf{Description:} Net pyramidal apical-soma transmembrane potential proxy proportional to local EEG/VEP. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-JANSEN-RIT-1995, REF-BUZSAKI-2012}
+
+\section{Oscillators}
+\subsection*{EQ-060: Kuramoto Coupled Phase Oscillator Network Equation}
+\begin{equation}
+\frac{d\theta_i}{dt} = \omega_i + \frac{K}{N}\sum_{j=1}^{N} A_{ij} \sin\left(\theta_j(t - \tau_{ij}) - \theta_i(t)\right) + \sigma\xi_i(t)
+\end{equation}
+\noindent\textbf{Description:} Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. \\
+\textbf{Units:} LHS = \texttt{rad/s}, RHS = \texttt{rad/s} \\
+\textbf{Models:} \texttt{MODEL-027} \quad \textbf{References:} \texttt{REF-KURAMOTO-1984, REF-BREAKSPEAR-2017}
+
+\subsection*{EQ-061: Kuramoto Complex Macroscopic Order Parameter}
+\begin{equation}
+R(t)\,e^{i\Psi(t)} = \frac{1}{N}\sum_{j=1}^{N} e^{i\theta_j(t)}
+\end{equation}
+\noindent\textbf{Description:} Centroid of phases on the complex unit circle quantifying global network synchronization. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-027} \quad \textbf{References:} \texttt{REF-KURAMOTO-1984}
+
+\subsection*{EQ-062: Kuramoto Critical Coupling and Order Parameter Bifurcation}
+\begin{equation}
+K_c = 2\gamma, \qquad R_{\infty}(K) = \sqrt{1 - \frac{K_c}{K}} \quad (K \ge K_c)
+\end{equation}
+\noindent\textbf{Description:} Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-027} \quad \textbf{References:} \texttt{REF-KURAMOTO-1984}
+
+\section{Spiking Networks}
+\subsection*{EQ-063: Brunel Balanced Recurrent E/I Network Synaptic Drive}
+\begin{equation}
+R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)
+\end{equation}
+\noindent\textbf{Description:} Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. \\
+\textbf{Units:} LHS = \texttt{mV*ms}, RHS = \texttt{mV*ms} \\
+\textbf{Models:} \texttt{MODEL-021} \quad \textbf{References:} \texttt{REF-BRUNEL-2000}
+
+\subsection*{EQ-064: Balanced Network Mean and Variance of Synaptic Input}
+\begin{equation}
+\mu_V = \tau_m J_E (C_E \nu_E - g C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}}), \qquad \sigma_V^2 = \tau_m J_E^2 (C_E \nu_E + g^2 C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}})
+\end{equation}
+\noindent\textbf{Description:} Diffusion approximation showing how g > 4 cancels mean drift while maintaining large fluctuations. \\
+\textbf{Units:} LHS = \texttt{mV}, RHS = \texttt{mV} \\
+\textbf{Models:} \texttt{MODEL-021} \quad \textbf{References:} \texttt{REF-BRUNEL-2000, REF-VANVREESWIJK-1996}
+
+\section{Plasticity}
+\subsection*{EQ-065: Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update}
+\begin{equation}
+\Delta w_{ij}^{IE}(\Delta t) = \eta_{\mathrm{iSTDP}}\left(\exp\left(-\frac{|\Delta t|}{\tau_{\mathrm{STDP}}}\right) - \alpha\right), \qquad \alpha = 2\rho_0 \tau_{\mathrm{STDP}}
+\end{equation}
+\noindent\textbf{Description:} Potentiates inhibition for near-coincident E/I spikes and depresses inhibition when E firing drops below rho\_0. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-022} \quad \textbf{References:} \texttt{REF-VOGELS-2011}
+
+\subsection*{EQ-066: Basic Rate-Based Correlation Hebbian Learning Rule}
+\begin{equation}
+\tau_w \frac{dw_{ij}}{dt} = x_j y_i
+\end{equation}
+\noindent\textbf{Description:} Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-023} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-067: Oja Multiplicatively Normalized Hebbian PCA Rule}
+\begin{equation}
+\tau_w \frac{d\mathbf{w}}{dt} = y\,\mathbf{x} - \alpha y^2 \mathbf{w}
+\end{equation}
+\noindent\textbf{Description:} Stabilizes Hebbian learning so weight vector norm converges to 1/sqrt(alpha) along the first principal component. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-023} \quad \textbf{References:} \texttt{REF-OJA-1982}
+
+\subsection*{EQ-068: Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule}
+\begin{equation}
+\tau_w \frac{d\mathbf{w}}{dt} = y(y - \theta_M)\mathbf{x}, \qquad \tau_\theta \frac{d\theta_M}{dt} = y^2 - \theta_M
+\end{equation}
+\noindent\textbf{Description:} Activity-dependent crossover threshold theta\_M between LTD (y < theta\_M) and LTP (y > theta\_M). \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-023} \quad \textbf{References:} \texttt{REF-BCM-1982}
+
+\subsection*{EQ-069: Bi \& Poo Pair-Based STDP Exponential Timing Window}
+\begin{equation}
+\Delta w(\Delta t) = \begin{cases} +A_+(w)\exp(-\Delta t/\tau_+), & \Delta t = t_{\mathrm{post}} - t_{\mathrm{pre}} > 0 \\ -A_-(w)\exp(+\Delta t/\tau_-), & \Delta t < 0 \end{cases}
+\end{equation}
+\noindent\textbf{Description:} Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-024} \quad \textbf{References:} \texttt{REF-BI-POO-1998}
+
+\subsection*{EQ-070: Online Local Eligibility Trace ODEs for Pair STDP}
+\begin{equation}
+\frac{dx_{\mathrm{pre}}}{dt} = -\frac{x_{\mathrm{pre}}}{\tau_+} + \sum_f \delta(t - t_{\mathrm{pre}}^{(f)}), \qquad \frac{dy_{\mathrm{post}}}{dt} = -\frac{y_{\mathrm{post}}}{\tau_-} + \sum_f \delta(t - t_{\mathrm{post}}^{(f)})
+\end{equation}
+\noindent\textbf{Description:} Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-024} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-071: Multiplicative Soft-Bound STDP Weight Dependence}
+\begin{equation}
+A_+(w) = \eta_+(w_{\max} - w), \qquad A_-(w) = \eta_-(w - w_{\min})
+\end{equation}
+\noindent\textbf{Description:} State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-024} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-072: Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule}
+\begin{equation}
+\Delta w_+^{\mathrm{triplet}} = x_{\mathrm{pre}}(t)\left(A_2^+ + A_3^+ y_{\mathrm{slow}}(t^-)\right)
+\end{equation}
+\noindent\textbf{Description:} Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-024} \quad \textbf{References:} \texttt{REF-GERSTNER-2014}
+
+\subsection*{EQ-073: Turrigiano Multiplicative Homeostatic Synaptic Scaling}
+\begin{equation}
+\tau_r \frac{d\bar{r}_i}{dt} = -\bar{r}_i + S_i(t), \qquad \tau_H \frac{dw_{ij}}{dt} = \gamma_H(r_{\mathrm{target}} - \bar{r}_i)w_{ij}
+\end{equation}
+\noindent\textbf{Description:} Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-025} \quad \textbf{References:} \texttt{REF-TURRIGIANO-2008}
+
+\section{Reinforcement Learning}
+\subsection*{EQ-074: Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE)}
+\begin{equation}
+\delta_t = r_t + \gamma V(s_{t+1}) - V(s_t)
+\end{equation}
+\noindent\textbf{Description:} Difference between received plus discounted future value and expected value encoded by VTA dopamine bursts/pauses. \\
+\textbf{Units:} LHS = \texttt{reward\_unit}, RHS = \texttt{reward\_unit} \\
+\textbf{Models:} \texttt{MODEL-026} \quad \textbf{References:} \texttt{REF-SCHULTZ-1997, REF-SUTTON-BARTO-2018}
+
+\subsection*{EQ-075: Three-Factor Dopamine-Modulated Eligibility Trace Plasticity}
+\begin{equation}
+\frac{de_{ij}}{dt} = -\frac{e_{ij}}{\tau_e} + \mathrm{Hebb}(r_j, r_i), \qquad \frac{dw_{ij}}{dt} = \eta_{\mathrm{DA}}\,\delta_{\mathrm{DA}}(t)\,e_{ij}(t)
+\end{equation}
+\noindent\textbf{Description:} Bridges millisecond Hebbian spike coincidence with delayed behavioral reward via decaying eligibility traces. \\
+\textbf{Units:} LHS = \texttt{1/ms}, RHS = \texttt{1/ms} \\
+\textbf{Models:} \texttt{MODEL-026} \quad \textbf{References:} \texttt{REF-SCHULTZ-1997, REF-GERSTNER-2014}
+
+\section{Network Science}
+\subsection*{EQ-079: Normalized Symmetric Graph Laplacian Matrix}
+\begin{equation}
+\mathbf{L}_{\mathrm{sym}} = \mathbf{I} - \mathbf{D}^{-1/2}\mathbf{W}\mathbf{D}^{-1/2}, \qquad D_{ii} = \sum_{j=1}^N W_{ij}
+\end{equation}
+\noindent\textbf{Description:} Operator governing diffusive eigenmodes and heat propagation across a structural connectome. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-BULLMORE-2009}
+
+\subsection*{EQ-080: Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance}
+\begin{equation}
+\mathbf{C} = \frac{\sigma^2 \tau_x}{2}(\mathbf{I} - G\tilde{\mathbf{W}})^{-1}(\mathbf{I} - G\tilde{\mathbf{W}}^\top)^{-1}
+\end{equation}
+\noindent\textbf{Description:} Predicts functional covariance and correlation matrix analytically from structural connectivity W. \\
+\textbf{Units:} LHS = \texttt{activity\textasciicircum{}2}, RHS = \texttt{activity\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-BREAKSPEAR-2017, REF-SANZ-LEON-2013}
+
+\subsection*{EQ-081: Node Degree and Weighted Node Strength}
+\begin{equation}
+k_i = \sum_{j=1}^N A_{ij}, \qquad s_i^{\mathrm{out}} = \sum_{j=1}^N W_{ij}, \qquad s_i^{\mathrm{in}} = \sum_{j=1}^N W_{ji}
+\end{equation}
+\noindent\textbf{Description:} Fundamental local connectivity centrality of brain network node i. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-RUBINOV-2010}
+
+\subsection*{EQ-082: Watts-Strogatz Local and Global Clustering Coefficient}
+\begin{equation}
+C_i = \frac{2t_i}{k_i(k_i - 1)}, \qquad t_i = \frac{1}{2}\sum_{j,h} A_{ij}A_{ih}A_{jh}, \qquad C = \frac{1}{N}\sum_{i=1}^N C_i
+\end{equation}
+\noindent\textbf{Description:} Fraction of a node's neighbors that are also directly connected to each other (cliquishness). \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-WATTS-STROGATZ-1998, REF-RUBINOV-2010}
+
+\subsection*{EQ-083: Characteristic Path Length and Global Efficiency}
+\begin{equation}
+L = \frac{1}{N(N-1)}\sum_{i \neq j} d_{ij}, \qquad E_{\mathrm{glob}} = \frac{1}{N(N-1)}\sum_{i \neq j} \frac{1}{d_{ij}}
+\end{equation}
+\noindent\textbf{Description:} Quantifies global functional integration capacity across connected and disconnected graphs. \\
+\textbf{Units:} LHS = \texttt{steps}, RHS = \texttt{steps} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-RUBINOV-2010}
+
+\subsection*{EQ-084: Node Betweenness Centrality}
+\begin{equation}
+b_i = \frac{1}{(N-1)(N-2)}\sum_{\substack{s \neq i \neq t \\ s \neq t}} \frac{\sigma_{st}(i)}{\sigma_{st}}
+\end{equation}
+\noindent\textbf{Description:} Identifies connector hubs acting as bridges along shortest communication paths. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-RUBINOV-2010}
+
+\subsection*{EQ-085: Newman-Girvan Network Modularity Q}
+\begin{equation}
+Q = \frac{1}{2m}\sum_{i,j}\left[W_{ij} - \gamma_{\mathrm{res}}\frac{s_i s_j}{2m}\right]\delta(c_i, c_j)
+\end{equation}
+\noindent\textbf{Description:} Measures segregation of a brain network into densely intra-connected modules relative to a null model. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-NEWMAN-2006}
+
+\subsection*{EQ-086: Humphries-Gurney Small-Worldness Index (sigma\_SW)}
+\begin{equation}
+\sigma_{\mathrm{SW}} = \frac{C / C_{\mathrm{rand}}}{L / L_{\mathrm{rand}}}
+\end{equation}
+\noindent\textbf{Description:} Ratio of normalized clustering to normalized path length benchmarked against degree-preserving random graphs. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-WATTS-STROGATZ-1998, REF-BULLMORE-2009}
+
+\section{Signal Processing}
+\subsection*{EQ-087: Squared Magnitude Response of Nth-Order Butterworth Filter}
+\begin{equation}
+|H(j\omega)|^2 = \frac{1}{1 + (\omega / \omega_c)^{2N}}
+\end{equation}
+\noindent\textbf{Description:} Maximally flat passband IIR filter response applied zero-phase via forward-backward filtering. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-WELCH-1967}
+
+\subsection*{EQ-088: Linear-Phase Windowed-Sinc FIR Filter Convolution}
+\begin{equation}
+y[n] = \sum_{k=0}^{M} b_k x[n - k]
+\end{equation}
+\noindent\textbf{Description:} Finite impulse response convolution guaranteeing constant group delay across all frequencies. \\
+\textbf{Units:} LHS = \texttt{uV}, RHS = \texttt{uV} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-WELCH-1967}
+
+\subsection*{EQ-089: Discrete Fourier Transform (DFT)}
+\begin{equation}
+X[k] = \sum_{n=0}^{N-1} w[n]\,x[n]\,\exp\left(-j\frac{2\pi kn}{N}\right), \qquad f_k = \frac{k f_s}{N}
+\end{equation}
+\noindent\textbf{Description:} Decomposes a finite discrete-time neural signal into orthogonal complex sinusoids. \\
+\textbf{Units:} LHS = \texttt{uV}, RHS = \texttt{uV} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-WELCH-1967}
+
+\subsection*{EQ-090: Welch Averaged Modified Periodogram Power Spectral Density (PSD)}
+\begin{equation}
+\hat{P}_{xx}(f_k) = \frac{1}{K f_s L U}\sum_{m=1}^{K}\left|\sum_{n=0}^{L-1} w[n]\,x_m[n]\,e^{-j2\pi kn/L}\right|^2
+\end{equation}
+\noindent\textbf{Description:} Variance-reduced spectral power estimator averaging windowed periodograms across overlapped segments. \\
+\textbf{Units:} LHS = \texttt{uV\textasciicircum{}2/Hz}, RHS = \texttt{uV\textasciicircum{}2/Hz} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-WELCH-1967}
+
+\subsection*{EQ-091: Short-Time Fourier Transform (STFT) Spectrogram}
+\begin{equation}
+S_{xx}(m, f_k) = \left|\sum_{n=0}^{L-1} x[n + mH]\,w[n]\,e^{-j2\pi kn/L}\right|^2
+\end{equation}
+\noindent\textbf{Description:} Sliding-window time-frequency power distribution subject to the Gabor-Heisenberg uncertainty limit. \\
+\textbf{Units:} LHS = \texttt{uV\textasciicircum{}2}, RHS = \texttt{uV\textasciicircum{}2} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-WELCH-1967}
+
+\subsection*{EQ-092: Complex Morlet Wavelet Kernel and Time-Frequency Transform}
+\begin{equation}
+\psi(t, f_0) = A \exp\left(-\frac{t^2}{2\sigma_t^2}\right)\exp(j2\pi f_0 t), \qquad \sigma_t = \frac{n_{\mathrm{cycles}}}{2\pi f_0}
+\end{equation}
+\noindent\textbf{Description:} Multi-resolution wavelet scaling temporal bandwidth inversely with frequency f\_0. \\
+\textbf{Units:} LHS = \texttt{1/sqrt(s)}, RHS = \texttt{1/sqrt(s)} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-TALLON-BAUDRY-1996}
+
+\subsection*{EQ-093: Event-Related Potential (ERP) Trial Average and SEM}
+\begin{equation}
+\bar{v}_{\mathrm{ERP}}(\tau) = \frac{1}{M}\sum_{m=1}^{M}\left(v_m(t_m^{\mathrm{trig}} + \tau) - \mu_{\mathrm{base}, m}\right), \qquad \mathrm{SEM}(\tau) = \frac{s(\tau)}{\sqrt{M}}
+\end{equation}
+\noindent\textbf{Description:} Extracts phase-locked evoked neural responses while suppressing background noise by 1/sqrt(M). \\
+\textbf{Units:} LHS = \texttt{uV}, RHS = \texttt{uV} \\
+\textbf{Models:} \texttt{MODEL-018} \quad \textbf{References:} \texttt{REF-BUZSAKI-2012}
+
+\subsection*{EQ-101: Phase-Locking Value (PLV)}
+\begin{equation}
+\mathrm{PLV}_{xy} = \left|\frac{1}{N_t}\sum_{n=1}^{N_t} \exp\left(j(\phi_x[n] - \phi_y[n])\right)\right| \in [0, 1]
+\end{equation}
+\noindent\textbf{Description:} Amplitude-independent measure of inter-site phase synchronization. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-027, MODEL-028} \quad \textbf{References:} \texttt{REF-LACHAUX-1999}
+
+\subsection*{EQ-102: Magnitude-Squared Spectral Coherence}
+\begin{equation}
+C_{xy}(f) = \frac{|P_{xy}(f)|^2}{P_{xx}(f)\,P_{yy}(f)} \in [0, 1]
+\end{equation}
+\noindent\textbf{Description:} Frequency-resolved linear phase and amplitude coupling between two neural signals. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-018, MODEL-028} \quad \textbf{References:} \texttt{REF-WELCH-1967}
+
+\section{Spike Analytics}
+\subsection*{EQ-094: Mean Firing Rate and Gaussian-Smoothed Population Rate}
+\begin{equation}
+r_i = \frac{N_{\mathrm{sp}, i}}{T}, \qquad R_{\mathrm{pop}}(t) = \frac{1}{N}\sum_{i=1}^{N}\sum_{f} \frac{1}{\sqrt{2\pi}\sigma_K}\exp\left(-\frac{(t - t_i^{(f)})^2}{2\sigma_K^2}\right)
+\end{equation}
+\noindent\textbf{Description:} Converts discrete point-process spike times into continuous firing-rate trajectories. \\
+\textbf{Units:} LHS = \texttt{Hz}, RHS = \texttt{Hz} \\
+\textbf{Models:} \texttt{MODEL-005, MODEL-021} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-095: Inter-Spike Interval Coefficient of Variation (CV\_ISI and Local CV2)}
+\begin{equation}
+\mathrm{CV}_{\mathrm{ISI}} = \frac{\sigma_{\mathrm{ISI}}}{\mu_{\mathrm{ISI}}}, \qquad \mathrm{CV}_2 = \frac{2|\Delta t_{k+1} - \Delta t_k|}{\Delta t_{k+1} + \Delta t_k}
+\end{equation}
+\noindent\textbf{Description:} Distinguishes regular pacemaker firing (CV -> 0) from irregular Poisson-like spiking (CV -> 1). \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-021} \quad \textbf{References:} \texttt{REF-DAYAN-2001, REF-BRUNEL-2000}
+
+\subsection*{EQ-096: Fano Factor of Spike-Count Variability}
+\begin{equation}
+F(W) = \frac{\mathrm{Var}(N_{\mathrm{sp}}(W))}{\mathbb{E}[N_{\mathrm{sp}}(W)]}
+\end{equation}
+\noindent\textbf{Description:} Ratio of spike-count variance to mean across trials or non-overlapping windows (F = 1 for homogeneous Poisson). \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-021} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-097: Peri-Stimulus Time Histogram (PSTH)}
+\begin{equation}
+r_{\mathrm{PSTH}}(k\Delta_{\mathrm{bin}}) = \frac{n_k}{M_{\mathrm{trials}}\,\Delta_{\mathrm{bin}}}
+\end{equation}
+\noindent\textbf{Description:} Empirical trial-averaged firing rate time-locked to stimulus onset. \\
+\textbf{Units:} LHS = \texttt{Hz}, RHS = \texttt{Hz} \\
+\textbf{Models:} \texttt{MODEL-005, MODEL-021} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-098: Spike-Triggered Average (STA) Reverse Correlation}
+\begin{equation}
+\mathrm{STA}(\tau) = \frac{1}{N_{\mathrm{sp}}}\sum_{f=1}^{N_{\mathrm{sp}}} s(t^{(f)} - \tau)
+\end{equation}
+\noindent\textbf{Description:} Estimates the linear receptive-field filter of a spiking neuron under white-noise stimulation. \\
+\textbf{Units:} LHS = \texttt{stimulus\_unit}, RHS = \texttt{stimulus\_unit} \\
+\textbf{Models:} \texttt{MODEL-005} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-099: Normalized Spike-Train Cross-Correlogram (CCG)}
+\begin{equation}
+C_{ij}(\tau) = \frac{1}{T\sqrt{r_i r_j}}\sum_{f,g} \mathbb{I}\!\left(\tau - \frac{\Delta}{2} \le t_i^{(f)} - t_j^{(g)} < \tau + \frac{\Delta}{2}\right)
+\end{equation}
+\noindent\textbf{Description:} Measures millisecond spike timing correlation and putative monosynaptic delay peaks between neuron pairs. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-021} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-100: Golomb-Rinzel Population Voltage Synchrony Index (chi)}
+\begin{equation}
+\chi = \sqrt{\frac{\sigma_{V_{\mathrm{pop}}}^2}{\frac{1}{N}\sum_{i=1}^{N}\sigma_{V_i}^2}} \in [0, 1]
+\end{equation}
+\noindent\textbf{Description:} Zero-lag network synchrony index scaling from O(N\textasciicircum{}-1/2) in asynchronous states to 1 in full synchrony. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-021} \quad \textbf{References:} \texttt{REF-BRUNEL-2000}
+
+\section{Statistics}
+\subsection*{EQ-103: Pearson Sample Linear Correlation Coefficient}
+\begin{equation}
+r_{xy} = \frac{\sum_{i=1}^n (x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum_{i=1}^n (x_i - \bar{x})^2 \sum_{i=1}^n (y_i - \bar{y})^2}} \in [-1, 1]
+\end{equation}
+\noindent\textbf{Description:} Normalized covariance measuring linear association (explicitly non-causal). \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-RUBINOV-2010}
+
+\subsection*{EQ-104: Ordinary Least Squares (OLS) Linear Regression Estimator}
+\begin{equation}
+\hat{\boldsymbol{\beta}} = (\mathbf{X}^\top\mathbf{X})^{-1}\mathbf{X}^\top\mathbf{y}, \qquad R^2 = 1 - \frac{\sum_i (y_i - \hat{y}_i)^2}{\sum_i (y_i - \bar{y})^2}
+\end{equation}
+\noindent\textbf{Description:} Linear model fit and explained variance fraction accompanied by residual diagnostics. \\
+\textbf{Units:} LHS = \texttt{parameter\_unit}, RHS = \texttt{parameter\_unit} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-EFRON-1979}
+
+\subsection*{EQ-105: Efron Nonparametric Bootstrap Standard Error and Percentile CI}
+\begin{equation}
+\widehat{\mathrm{SE}}_{\mathrm{boot}} = \sqrt{\frac{1}{B-1}\sum_{b=1}^{B}\left(\hat{\theta}^{*(b)} - \bar{\theta}^*\right)^2}
+\end{equation}
+\noindent\textbf{Description:} Distribution-free standard error and confidence interval estimation via resampling with replacement. \\
+\textbf{Units:} LHS = \texttt{metric\_unit}, RHS = \texttt{metric\_unit} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-EFRON-1979}
+
+\subsection*{EQ-106: Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold}
+\begin{equation}
+k_{\max} = \max\left\{k \in \{1,\dots,m\} : p_{(k)} \le \frac{k}{m}\,q_{\mathrm{FDR}}\right\}
+\end{equation}
+\noindent\textbf{Description:} Controls expected proportion of false positives across multichannel or multi-edge connectome comparisons. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-BENJAMINI-HOCHBERG-1995}
+
+\subsection*{EQ-107: Normalized Local Parameter Sensitivity Index}
+\begin{equation}
+S_{p_k}^{M} = \frac{p_{k,0}}{M(\mathbf{p}_0)} \cdot \frac{M(p_{k,0} + \Delta p_k) - M(p_{k,0} - \Delta p_k)}{2\Delta p_k}
+\end{equation}
+\noindent\textbf{Description:} Quantifies relative percentage change in model output metric per percentage change in parameter p\_k. \\
+\textbf{Units:} LHS = \texttt{dimensionless}, RHS = \texttt{dimensionless} \\
+\textbf{Models:} \texttt{MODEL-001, MODEL-017} \quad \textbf{References:} \texttt{REF-DAYAN-2001}
+
+\subsection*{EQ-108: Akaike and Bayesian Information Criteria (AIC \& BIC)}
+\begin{equation}
+\mathrm{AIC} = 2k - 2\ln(\hat{L}), \qquad \mathrm{BIC} = k\ln(n) - 2\ln(\hat{L})
+\end{equation}
+\noindent\textbf{Description:} Penalized log-likelihood criteria balancing goodness-of-fit against model complexity. \\
+\textbf{Units:} LHS = \texttt{nats}, RHS = \texttt{nats} \\
+\textbf{Models:} \texttt{MODEL-028} \quad \textbf{References:} \texttt{REF-EFRON-1979}
+
+\end{document}

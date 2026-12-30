@@ -1,0 +1,149 @@
+{
+  "manifestId": "a11y-models-28",
+  "title": "Spoken Behavior & Phase-Space Descriptions for MODEL-001..028",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 28,
+  "entries": [
+    {
+      "id": "MODEL-001",
+      "altText": "MODEL-001 Hodgkin-Huxley Conductance-Based Membrane Model",
+      "longDescription": "Space-clamped squid giant axon membrane patch with voltage-gated Na+, K+, and leak channels. Operates at scale L3 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-002",
+      "altText": "MODEL-002 Morris-Lecar Ca2+/K+ Conductance Model",
+      "longDescription": "Excitable membrane driven by instantaneous voltage-gated Ca2+ activation and slow K+ recovery. Operates at scale L3 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-003",
+      "altText": "MODEL-003 Connor-Stevens Transient A-Current Conductance Model",
+      "longDescription": "Extends Hodgkin-Huxley with fast-inactivating A-type K+ conductance enabling Type I continuous firing onset. Operates at scale L3 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-004",
+      "altText": "MODEL-004 FitzHugh-Nagumo Phase-Plane Excitable Model",
+      "longDescription": "Minimal phase-plane reduction capturing cubic fast excitation and linear slow recovery. Operates at scale L3 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-005",
+      "altText": "MODEL-005 Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
+      "longDescription": "Passive RC membrane integrating current inputs up to a fixed threshold followed by reset and refractory period. Operates at scale L3 with default solver SOLVER-EXACT-LIF."
+    },
+    {
+      "id": "MODEL-006",
+      "altText": "MODEL-006 Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)",
+      "longDescription": "Integrates excitatory and inhibitory conductances that dynamically modulate effective membrane resistance and time constant. Operates at scale L3 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-007",
+      "altText": "MODEL-007 Quadratic Integrate-and-Fire (QIF / Theta-Neuron)",
+      "longDescription": "Canonical quadratic normal form of Type I excitability with true action potential upswing. Operates at scale L3 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-008",
+      "altText": "MODEL-008 Adaptive Exponential Integrate-and-Fire (AdEx)",
+      "longDescription": "Captures exponential Na+ spike initiation and subthreshold/spike-triggered adaptation across cortical cell classes. Operates at scale L3 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-009",
+      "altText": "MODEL-009 Izhikevich 2D Phenomenological Spiking Model",
+      "longDescription": "Computationally efficient two-variable model reproducing cortical regular, bursting, chattering, and fast-spiking regimes. Operates at scale L3 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-010",
+      "altText": "MODEL-010 Passive Cable & Multi-Compartment Rall Dendritic Model",
+      "longDescription": "Models electrotonic distance attenuation, temporal low-pass filtering, and dendritic branch impedance matching. Operates at scale L2 with default solver SOLVER-CRANK-NICOLSON."
+    },
+    {
+      "id": "MODEL-011",
+      "altText": "MODEL-011 Single-Exponential Current-Based Synapse",
+      "longDescription": "Instantaneous post-spike jump followed by single-exponential current decay independent of postsynaptic voltage. Operates at scale L4 with default solver SOLVER-EXACT-LIF."
+    },
+    {
+      "id": "MODEL-012",
+      "altText": "MODEL-012 Alpha-Function Postsynaptic Conductance Model",
+      "longDescription": "Models finite synaptic rise time peaking at t = tau_alpha and voltage-dependent driving force. Operates at scale L4 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-013",
+      "altText": "MODEL-013 Bi-Exponential AMPA & GABA_A Conductance Synapse",
+      "longDescription": "Captures distinct transmitter binding rise time (tau_r) and unbinding/desensitization decay time (tau_d) for AMPA and GABA_A. Operates at scale L4 with default solver SOLVER-EXACT-LIF."
+    },
+    {
+      "id": "MODEL-014",
+      "altText": "MODEL-014 Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse",
+      "longDescription": "Requires simultaneous presynaptic glutamate release and postsynaptic depolarization to expel Mg2+ and pass Ca2+/Na+. Operates at scale L4 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-015",
+      "altText": "MODEL-015 Electrical Gap-Junction Ohmic Coupling Model",
+      "longDescription": "Direct bidirectional current flow across connexin-36 gap junctions synchronizing interneuron and olivary networks. Operates at scale L4 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-016",
+      "altText": "MODEL-016 Tsodyks-Markram Short-Term Synaptic Plasticity (STP)",
+      "longDescription": "Models short-term synaptic depression (vesicle depletion x) and facilitation (residual Ca2+ utilization u). Operates at scale L4 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-017",
+      "altText": "MODEL-017 Wilson-Cowan Excitatory-Inhibitory Population Model",
+      "longDescription": "Coarse-grained firing rates of interacting excitatory and inhibitory populations exhibiting bistability and limit cycles. Operates at scale L6 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-018",
+      "altText": "MODEL-018 Jansen-Rit Cortical Column Neural Mass Model",
+      "longDescription": "Couples pyramidal cells, excitatory stellate cells, and inhibitory interneurons to generate EEG alpha rhythms and VEPs. Operates at scale L6 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-019",
+      "altText": "MODEL-019 Wong-Wang Two-Population Decision Attractor Model",
+      "longDescription": "Models perceptual evidence accumulation and working memory persistence via slow NMDA recurrent excitation and mutual inhibition. Operates at scale L6 with default solver SOLVER-EULER-MARUYAMA."
+    },
+    {
+      "id": "MODEL-020",
+      "altText": "MODEL-020 Feedforward Spiking Cascade / Synfire Network",
+      "longDescription": "Investigates synchronous pulse-packet propagation vs asynchronous rate transmission across layered cortical stages. Operates at scale L5 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-021",
+      "altText": "MODEL-021 Brunel Sparse Balanced Recurrent E/I Spiking Network",
+      "longDescription": "Reproduces Asynchronous Irregular (AI), Synchronous Regular (SR), and Synchronous Irregular (SI) cortical microcircuit states. Operates at scale L5 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-022",
+      "altText": "MODEL-022 Vogels Inhibitory-Plasticity Balanced E/I Network",
+      "longDescription": "Demonstrates how symmetric inhibitory STDP on I-to-E synapses establishes detailed E/I balance and cortical memory stability. Operates at scale L5 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-023",
+      "altText": "MODEL-023 Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+      "longDescription": "Compares unstable correlation Hebbian learning against Oja multiplicative normalization (PCA) and BCM sliding-threshold selectivity. Operates at scale L4 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-024",
+      "altText": "MODEL-024 Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+      "longDescription": "Modifies synaptic weights based on millisecond pre- and postsynaptic spike timing differences with additive, multiplicative, or triplet rules. Operates at scale L4 with default solver SOLVER-HYBRID-SPIKE."
+    },
+    {
+      "id": "MODEL-025",
+      "altText": "MODEL-025 Multiplicative Homeostatic Synaptic Scaling Model",
+      "longDescription": "Stabilizes mean neuronal firing rate around a biological set-point while preserving relative Hebbian weight differences. Operates at scale L4 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-026",
+      "altText": "MODEL-026 Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
+      "longDescription": "Models VTA dopaminergic RPE bursts/pauses gating corticostriatal synaptic plasticity during conditioning and decision tasks. Operates at scale L9 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-027",
+      "altText": "MODEL-027 Kuramoto Coupled Phase Oscillator Network",
+      "longDescription": "Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph. Operates at scale L8 with default solver SOLVER-RK4."
+    },
+    {
+      "id": "MODEL-028",
+      "altText": "MODEL-028 Connectome Graph Diffusion & Structural-to-Functional Model",
+      "longDescription": "Propagates activity over a parcellated structural connectome W, predicting functional connectivity FC and lesion robustness. Operates at scale L8 with default solver SOLVER-RK4."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-024 Connor-Stevens Transient A-Type Potassium Current (I_A): Inactivating potassium current linearizing the f-I curve to enable low-frequency Type I spiking.">
+  <semantics>
+    <mrow><mrow><msub><mi>I</mi><mi>A</mi></msub></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>A</mi></msub><msup><mi>a</mi><mn>3</mn></msup><mi>b</mi><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>A</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">I_A = \bar{g}_A a^3 b (V - E_A)</annotation>
+  </semantics>
+</math>

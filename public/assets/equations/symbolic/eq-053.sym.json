@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-053",
+  "name": "Wilson-Cowan Zero-Baseline Logistic Transfer Function",
+  "domain": "Population Models",
+  "latex": "\\mathcal{S}_k(x) = \\frac{1}{1 + \\exp[-a_k(x - \\theta_k)]} - \\frac{1}{1 + \\exp(a_k \\theta_k)}",
+  "mathmlPath": "exports/mathml/eq-053.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "a_k",
+      "meaning": "Gain slope",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "theta_k",
+      "meaning": "Threshold offset",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-017"
+  ],
+  "references": [
+    "REF-WILSON-COWAN-1972"
+  ],
+  "schemaVersion": "1.0.0"
+}

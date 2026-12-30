@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" role="img" aria-label="SOLVER-EULER-MARUYAMA Euler–Maruyama Stochastic SDE">
+  <rect x="1" y="1" width="518" height="238" rx="10" fill="#111827" stroke="#334155"/>
+  <rect x="16" y="12" width="152" height="22" rx="4" fill="#0D1422" stroke="#EAB308"/>
+  <text x="92" y="27" text-anchor="middle" fill="#EAB308" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">SOLVER-EULER-MARUYAMA</text>
+  <text x="178" y="27" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Euler–Maruyama Stochastic SDE</text>
+  <rect x="434" y="12" width="70" height="22" rx="4" fill="#0D1422" stroke="#1E293B"/>
+  <text x="469" y="27" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">Strong O(h^½)</text>
+
+  <rect x="18" y="54" width="240" height="150" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="28" y="70" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">TIME-STEP STENCIL (tₙ → tₙ₊₁)</text>
+  <polyline points="42,135 86,120 130,104 174,116 218,92" fill="none" stroke="#EAB308" stroke-width="2"/><polyline points="42,135 86,144 130,136 174,154 218,142" fill="none" stroke="#06B6D4" stroke-width="1.5" stroke-dasharray="3 2"/><polyline points="42,135 86,128 130,122 174,108 218,118" fill="none" stroke="#F59E0B" stroke-width="1.5" stroke-dasharray="3 2"/><text x="130" y="184" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Δy = f·Δt + σ√Δt·ξ</text>
+
+  <rect x="274" y="54" width="228" height="150" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="284" y="70" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">STABILITY REGION (hλ-PLANE)</text>
+  <line x1="282" y1="129.0" x2="494" y2="129.0" stroke="#334155"/>
+  <line x1="429.0" y1="76" x2="429.0" y2="196" stroke="#334155"/>
+  <ellipse cx="403.0" cy="129.0" rx="34" ry="24" fill="#EAB308" fill-opacity="0.22" stroke="#EAB308" stroke-width="2"/><text x="403.0" y="133.0" text-anchor="middle" fill="#EAB308" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">Mean-Sq</text>
+  <text x="492" y="125.0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">Re</text>
+  <text x="433.0" y="84" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">Im</text>
+
+  <text x="18" y="224" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Seeded √Δt · N(0,1) Wiener step</text>
+</svg>

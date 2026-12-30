@@ -1,0 +1,23 @@
+{
+  "id": "REF-TURRIGIANO-2008",
+  "type": "article-journal",
+  "title": "The self-tuning neuron: synaptic scaling of excitatory synapses",
+  "author": [
+    {
+      "family": "Turrigiano",
+      "given": "G. G."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2008
+      ]
+    ]
+  },
+  "container-title": "Cell",
+  "DOI": "10.1016/j.cell.2008.10.008",
+  "URL": "https://doi.org/10.1016/j.cell.2008.10.008",
+  "note": "Multiplicative homeostatic synaptic scaling stabilizing firing rates against Hebbian runaway",
+  "keyword": "Homeostatic Plasticity, Synaptic Scaling"
+}

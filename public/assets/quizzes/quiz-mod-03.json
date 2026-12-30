@@ -1,0 +1,144 @@
+{
+  "quizId": "QUIZ-MOD-03",
+  "moduleId": "MOD-03",
+  "title": "Membrane Biophysics, Ion Channels & Electrophysiology",
+  "scaleFocus": "L3",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-03-01",
+      "difficulty": "foundational",
+      "stem": "According to the Nernst equation, what happens to the K+ reversal potential E_K if extracellular [K+]_o doubles?",
+      "options": [
+        "E_K becomes more negative (hyperpolarized)",
+        "E_K becomes less negative (depolarized by ~18 mV at 37°C)",
+        "E_K remains unchanged",
+        "E_K flips to +50 mV"
+      ],
+      "correctIndex": 1,
+      "rationale": "At 37°C, (RT/F)ln(2) ≈ +18.5 mV; raising [K+]_o reduces the outward K+ gradient and depolarizes E_K.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-001"
+      ],
+      "references": [
+        "REF-HILLE-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-03-02",
+      "difficulty": "foundational",
+      "stem": "In the Hodgkin-Huxley model, what do the gating exponents m^3 h and n^4 represent?",
+      "options": [
+        "Number of ATP molecules hydrolyzed per spike",
+        "Independent activation/inactivation gating subunits required to open Na+ (m^3 h) and K+ (n^4) pores",
+        "Membrane capacitance ratios",
+        "Dendritic compartment indices"
+      ],
+      "correctIndex": 1,
+      "rationale": "Hodgkin and Huxley fitted sigmoidal activation delays using 3 Na+ activation gates (m), 1 Na+ inactivation gate (h), and 4 K+ activation gates (n).",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-011",
+        "EQ-012"
+      ],
+      "references": [
+        "REF-HH-1952"
+      ]
+    },
+    {
+      "id": "Q-MOD-03-03",
+      "difficulty": "intermediate",
+      "stem": "What causes the absolute refractory period immediately following an action potential peak?",
+      "options": [
+        "Complete depletion of intracellular Na+",
+        "Inactivation of voltage-gated Na+ channels (h → 0) combined with elevated K+ conductance",
+        "Closure of leak channels",
+        "Blockade of NMDA receptors by Mg2+"
+      ],
+      "correctIndex": 1,
+      "rationale": "While the Na+ inactivation gate h remains near zero, no amount of depolarizing current can trigger a second spike.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-012"
+      ],
+      "references": [
+        "REF-HH-1952"
+      ]
+    },
+    {
+      "id": "Q-MOD-03-04",
+      "difficulty": "intermediate",
+      "stem": "Why does the Rush-Larsen solver outperform Forward Euler for stiff Hodgkin-Huxley gating ODEs?",
+      "options": [
+        "It removes all exponential evaluations",
+        "It integrates linear gating equations analytically over each dt step, preventing numerical oscillation",
+        "It ignores membrane voltage V_m",
+        "It uses random Monte Carlo sampling"
+      ],
+      "correctIndex": 1,
+      "rationale": "Rush-Larsen exploits exact exponential relaxation of each gate x(t+dt) = x_inf - (x_inf - x)*exp(-dt/tau_x), remaining stable at larger dt.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-013"
+      ],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-03-05",
+      "difficulty": "advanced",
+      "stem": "In the passive cable equation, how does the electrotonic length constant λ scale with axon diameter d?",
+      "options": [
+        "λ ∝ 1/d",
+        "λ ∝ sqrt(d)",
+        "λ ∝ d^2",
+        "λ is independent of d"
+      ],
+      "correctIndex": 1,
+      "rationale": "Since λ = sqrt(d * R_m / (4 * R_i)), doubling diameter increases λ by sqrt(2), speeding passive spread.",
+      "linkedEntities": [
+        "MODEL-010"
+      ],
+      "linkedEquations": [
+        "EQ-025"
+      ],
+      "references": [
+        "REF-KOCH-1999"
+      ]
+    },
+    {
+      "id": "Q-MOD-03-06",
+      "difficulty": "advanced",
+      "stem": "What distinguishes Class I (SNIC bifurcation) from Class II (Hopf bifurcation) neuronal excitability?",
+      "options": [
+        "Class I fires down to arbitrarily low frequencies near rheobase; Class II jumps discontinuously to a nonzero minimum frequency",
+        "Class I only occurs in inhibitory neurons",
+        "Class II never produces repetitive spiking",
+        "Class I lacks Na+ channels"
+      ],
+      "correctIndex": 0,
+      "rationale": "A saddle-node on invariant circle (SNIC) yields continuous f-I onset from 0 Hz, whereas a subcritical Hopf onset jumps to a finite frequency band.",
+      "linkedEntities": [
+        "MODEL-002"
+      ],
+      "linkedEquations": [
+        "EQ-020"
+      ],
+      "references": [
+        "REF-IZHIKEVICH-2007"
+      ]
+    }
+  ]
+}

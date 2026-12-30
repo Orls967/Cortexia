@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-015",
+  "name": "DSET-015",
+  "description": "16-channel 10-20 scalp EEG epoch showing strong posterior 8–12 Hz alpha rhythm during eyes-closed relaxation vs Berger suppression on eye opening.",
+  "license": "CC0-1.0",
+  "modality": "Multimodal",
+  "provenance": "EMPIRICAL_CURATED_SUBSET",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

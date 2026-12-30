@@ -1,0 +1,42 @@
+{
+  "equationId": "EQ-012",
+  "name": "Hodgkin-Huxley Sodium Current",
+  "domain": "Hodgkin-Huxley",
+  "latex": "I_{Na} = \\bar{g}_{Na} m^3 h (V - E_{Na})",
+  "mathmlPath": "exports/mathml/eq-012.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "uA/cm^2",
+    "rhsUnit": "uA/cm^2",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "I_Na",
+      "meaning": "Sodium current",
+      "unit": "uA/cm^2"
+    },
+    {
+      "symbol": "g_Na",
+      "meaning": "Max Na conductance",
+      "unit": "mS/cm^2"
+    },
+    {
+      "symbol": "m",
+      "meaning": "Activation gate",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "h",
+      "meaning": "Inactivation gate",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-001"
+  ],
+  "references": [
+    "REF-HH-1952"
+  ],
+  "schemaVersion": "1.0.0"
+}

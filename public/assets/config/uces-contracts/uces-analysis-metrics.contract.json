@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Analysis metrics",
+  "slug": "analysis-metrics",
+  "targetRegistryPrefix": "ANALYTIC-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap metric card opens mathematical definition Inspector & method page",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

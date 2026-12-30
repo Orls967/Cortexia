@@ -1,0 +1,23 @@
+{
+  "id": "REF-SANZ-LEON-2013",
+  "type": "article-journal",
+  "title": "The Virtual Brain: a simulator of primate brain network dynamics",
+  "author": [
+    {
+      "family": "Sanz-Leon",
+      "given": "P., Knock, S. A., Woodman, M. M., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2013
+      ]
+    ]
+  },
+  "container-title": "Frontiers in Neuroinformatics",
+  "DOI": "10.3389/fninf.2013.00010",
+  "URL": "https://doi.org/10.3389/fninf.2013.00010",
+  "note": "Connectome-based neural mass coupling with tract delays and forward EEG/fMRI projections",
+  "keyword": "Brain Network Simulation, Connectome Coupling"
+}

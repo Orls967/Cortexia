@@ -1,0 +1,27 @@
+{
+  "id": "REF-FELLEMAN-VANESSEN-1991",
+  "type": "article-journal",
+  "title": "Distributed hierarchical processing in the primate cerebral cortex",
+  "author": [
+    {
+      "family": "Felleman",
+      "given": "D. J."
+    },
+    {
+      "family": "Van Essen",
+      "given": "D. C."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1991
+      ]
+    ]
+  },
+  "container-title": "Cerebral Cortex",
+  "DOI": "10.1093/cercor/1.1.1",
+  "URL": "https://doi.org/10.1093/cercor/1.1.1",
+  "note": "Laminar rules for feedforward vs feedback connections across hierarchical visual areas",
+  "keyword": "Visual System, Cortical Hierarchy"
+}

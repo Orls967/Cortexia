@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-010 Multi-Compartment Coupled Membrane ODE: Discrete spatial compartmentalization of the cable equation for branched neuron morphologies.">
+  <semantics>
+    <mrow><mrow><msub><mi>C</mi><mi>k</mi></msub><mo>/</mo><msub><mi>dV</mi><mi>k</mi></msub><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><msub><mi>g</mi><mi>L</mi></msub><mo>,</mo><mi>k</mi><mo>(</mo><msub><mi>V</mi><mi>k</mi></msub><mo>-</mo><msub><mi>E</mi><mi>L</mi></msub><mo>)</mo><mo>+</mo><msub><mo>∑</mo><mi>j</mi></msub><mi>in</mi><mi>mathcal</mi><mi>N</mi><mo>(</mo><mi>k</mi><mo>)</mo><msub><mi>g</mi><mi>k</mi></msub><mo>,</mo><mi>j</mi><mo>(</mo><msub><mi>V</mi><mi>j</mi></msub><mo>-</mo><msub><mi>V</mi><mi>k</mi></msub><mo>)</mo><mo>+</mo><msub><mi>I</mi><mi>syn</mi></msub><mo>,</mo><mi>k</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">C_k \frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \sum_{j \in \mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\mathrm{syn},k}(t)</annotation>
+  </semantics>
+</math>

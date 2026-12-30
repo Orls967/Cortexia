@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-029",
+  "name": "Analytical CUBA-LIF Steady-State f-I Curve",
+  "domain": "Spiking Neurons",
+  "latex": "f(I_0) = \\left[\\tau_{\\mathrm{ref}} + \\tau_m \\ln\\left(\\frac{R_m I_0 + E_L - V_{\\mathrm{reset}}}{R_m I_0 + E_L - V_{\\mathrm{th}}}\\right)\\right]^{-1} \\Theta(I_0 - I_{\\mathrm{rh}})",
+  "mathmlPath": "exports/mathml/eq-029.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "Hz",
+    "rhsUnit": "Hz",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "f",
+      "meaning": "Firing rate",
+      "unit": "Hz"
+    },
+    {
+      "symbol": "I_0",
+      "meaning": "Constant current",
+      "unit": "pA"
+    },
+    {
+      "symbol": "I_rh",
+      "meaning": "Rheobase current",
+      "unit": "pA"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-005"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

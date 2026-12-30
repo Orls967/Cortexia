@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-021",
+  "title": "Current-Based vs Conductance-Based Synaptic Saturation",
+  "experimentType": "EXP_MODEL_COMPARISON",
+  "modelId": "MODEL-011",
+  "primaryScale": "L4",
+  "hypothesis": "High-rate excitatory input drives unbounded depolarization in CUBA synapses (`MODEL-011`) but saturates asymptotically at E_rev = 0 mV in COBA synapses (`MODEL-012`).",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 500.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Presynaptic Poisson rate (Hz)"
+  ],
+  "dependentMetrics": [
+    "Mean postsynaptic voltage (mV)"
+  ],
+  "validationCaseId": "VAL-SYN-001",
+  "references": [
+    "REF-DAYAN-2001"
+  ]
+}

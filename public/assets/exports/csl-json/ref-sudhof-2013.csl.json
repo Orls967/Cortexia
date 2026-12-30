@@ -1,0 +1,23 @@
+{
+  "id": "REF-SUDHOF-2013",
+  "type": "article-journal",
+  "title": "Neurotransmitter release: the last millisecond in the life of a synaptic vesicle",
+  "author": [
+    {
+      "family": "Südhof",
+      "given": "T. C."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2013
+      ]
+    ]
+  },
+  "container-title": "Neuron",
+  "DOI": "10.1016/j.neuron.2013.10.022",
+  "URL": "https://doi.org/10.1016/j.neuron.2013.10.022",
+  "note": "Molecular machinery of active zone docking, SNARE assembly, and Ca2+-triggered synaptotagmin fusion",
+  "keyword": "Synaptic Vesicle Cycle, SNARE, Synaptotagmin"
+}

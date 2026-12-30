@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 28" width="180" height="28" role="img" aria-label="THEORETICAL MODEL">
+  <rect x="1" y="1" width="178" height="26" rx="13" fill="#3B0764" stroke="#A855F7" stroke-width="1.4"/>
+  <circle cx="16" cy="14" r="4" fill="#A855F7"/>
+  <text x="97" y="18" text-anchor="middle" fill="#A855F7" font-size="10.2" font-weight="700" font-family="ui-monospace,monospace" letter-spacing="0.4">THEORETICAL MODEL</text>
+</svg>

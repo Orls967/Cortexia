@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-063 sensitivity Brunel Relative Inhibitory Synaptic Strength g = J_I/J_E">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-063 · MODEL-021 · g_Brunel (dimensionless)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Brunel Relative Inhibitory Synaptic Strength</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="210.6" y1="68" x2="210.6" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,166.4 L61.1,163.9 L68.2,161.1 L75.4,157.9 L82.5,154.2 L89.6,150.2 L96.7,145.7 L103.8,140.9 L111.0,135.7 L118.1,130.2 L125.2,124.5 L132.3,118.6 L139.4,112.6 L146.6,106.7 L153.7,101.0 L160.8,95.5 L167.9,90.4 L175.0,85.9 L182.2,81.9 L189.3,78.7 L196.4,76.3 L203.5,74.7 L210.6,74.0 L217.8,74.3 L224.9,75.5 L232.0,77.5 L239.1,80.4 L246.2,84.0 L253.4,88.3 L260.5,93.2 L267.6,98.5 L274.7,104.2 L281.8,110.0 L289.0,115.9 L296.1,121.9 L303.2,127.7 L310.3,133.3 L317.4,138.6 L324.6,143.6 L331.7,148.2 L338.8,152.5 L345.9,156.3 L353.0,159.7 L360.2,162.7 L367.3,165.4 L374.4,167.6 L381.5,169.6 L388.6,171.2 L395.8,172.6 L402.9,173.7 L410.0,174.6" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="210.6" cy="74.0" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=1</text>
+  <text x="210.6" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=5</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=10</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">∂y/∂p = 0 at Optimum (Resonant) · 1D Local Sensitivity</text>
+</svg>

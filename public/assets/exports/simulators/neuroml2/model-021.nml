@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_021">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-021: Brunel Sparse Balanced Recurrent E/I Spiking Network (Spiking Neural Networks (SNN), scale L5). Reproduces Asynchronous Irregular (AI), Synchronous Regular (SR), and Synchronous Irregular (SI) cortical microcircuit states. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_021" description="Sparse recurrent 80% E / 20% I LIF network with axonal delays">
+    <Parameter name="g_Brunel" dimension="dimensionless" description="PARAM-063: Brunel Relative Inhibitory Synaptic Strength g = J_I/J_E (default=5.0 dimensionless)" />
+    <Parameter name="eta_Brunel" dimension="dimensionless" description="PARAM-064: Brunel External Poisson Drive Ratio nu_ext/nu_thr (default=2.0 dimensionless)" />
+    <Parameter name="D_Brunel" dimension="ms" description="PARAM-065: Brunel Recurrent Axonal Transmission Delay D (default=1.5 ms)" />
+    <Dynamics>
+      <StateVariable name="V_i" dimension="mV" exposure="V_i" />
+      <OnStart>
+        <StateAssignment variable="V_mean" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-021" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-063" name="Brunel Balanced Recurrent E/I Network Synaptic Drive" lhsUnit="mV*ms" rhsUnit="mV*ms">R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)</equation>
+      <equation id="EQ-064" name="Balanced Network Mean and Variance of Synaptic Input" lhsUnit="mV" rhsUnit="mV">\mu_V = \tau_m J_E (C_E \nu_E - g C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}}), \qquad \sigma_V^2 = \tau_m J_E^2 (C_E \nu_E + g^2 C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}})</equation>
+      <equation id="EQ-100" name="Golomb-Rinzel Population Voltage Synchrony Index (chi)" lhsUnit="dimensionless" rhsUnit="dimensionless">\chi = \sqrt{\frac{\sigma_{V_{\mathrm{pop}}}^2}{\frac{1}{N}\sum_{i=1}^{N}\sigma_{V_i}^2}} \in [0, 1]</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-BRUNEL-2000" />
+      <reference id="REF-VANVREESWIJK-1996" />
+    </references>
+  </annotation>
+</neuroml>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-021 Morris-Lecar Membrane Voltage ODE: planar conductance-based membrane equation with instantaneous Ca2+ activation and slow K+ recovery.">
+  <semantics>
+    <mrow><mrow><msub><mi>C</mi><mi>m</mi></msub><mo>/</mo><mi>dV</mi><mi>dt</mi></mrow><mo>=</mo><mrow><msub><mi>I</mi><mi>ext</mi></msub><mo>-</mo><msub><mi>g</mi><mi>Ca</mi></msub><msub><mi>M</mi><mi>(</mi></msub><mi>V</mi><mo>)</mo><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>Ca</mi></msub><mo>)</mo><mo>-</mo><msub><mi>g</mi><mi>K</mi></msub><mi>W</mi><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>K</mi></msub><mo>)</mo><mo>-</mo><msub><mi>g</mi><mi>L</mi></msub><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>L</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">C_m \frac{dV}{dt} = I_{\mathrm{ext}} - \bar{g}_{Ca} M_\infty(V)(V - E_{Ca}) - \bar{g}_K W(V - E_K) - \bar{g}_L(V - E_L)</annotation>
+  </semantics>
+</math>

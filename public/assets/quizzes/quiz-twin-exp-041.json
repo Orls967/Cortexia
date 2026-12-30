@@ -1,0 +1,141 @@
+{
+  "quizId": "QUIZ-TWIN-EXP-041",
+  "moduleId": "TWIN-EXP-041",
+  "title": "Digital Twin Assessment · 68-Region Connectome PLV & Lesioning (EXP-041)",
+  "scaleFocus": "L7",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-TWIN-EXP-041-01",
+      "difficulty": "foundational",
+      "stem": "What parcellation defines the 68 cortical oscillator nodes in EXP-041?",
+      "options": [
+        "Brodmann 52",
+        "Desikan-Killiany 68 (34 LH + 34 RH)",
+        "AAL-116",
+        "Yeo-7 only"
+      ],
+      "correctIndex": 1,
+      "rationale": "EXP-041 couples 68 oscillators mapped 1-to-1 onto the bilateral Desikan-Killiany cortical parcels.",
+      "linkedEntities": [
+        "MODEL-027"
+      ],
+      "linkedEquations": [
+        "EQ-077"
+      ],
+      "references": [
+        "REF-DESIKAN-2006"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-041-02",
+      "difficulty": "foundational",
+      "stem": "Which network metric drops sharply when rich-club connector hubs (e.g., bilateral precuneus) are virtually ablated?",
+      "options": [
+        "Global Efficiency (E_glob)",
+        "Sampling frequency",
+        "Membrane capacitance",
+        "Number of RGB channels"
+      ],
+      "correctIndex": 0,
+      "rationale": "Connector hubs shorten topological path lengths across modules; lesioning them disproportionately impairs E_glob.",
+      "linkedEntities": [
+        "MODEL-028"
+      ],
+      "linkedEquations": [
+        "EQ-080"
+      ],
+      "references": [
+        "REF-SPORNS-2010"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-041-03",
+      "difficulty": "intermediate",
+      "stem": "How do axonal conduction delays τ_ij influence whole-brain Kuramoto coupling at alpha/gamma frequencies?",
+      "options": [
+        "Delays have zero impact on phase dynamics",
+        "Non-zero delays shift effective phase coupling and can induce clustered synchrony, traveling waves, or metastable states",
+        "Delays convert oscillators into static numbers",
+        "Delays always force R = 1"
+      ],
+      "correctIndex": 1,
+      "rationale": "Finite white-matter conduction velocities (~5–10 m/s) introduce non-negligible phase lags across long-range cortical tracts.",
+      "linkedEntities": [
+        "MODEL-027"
+      ],
+      "linkedEquations": [
+        "EQ-077"
+      ],
+      "references": [
+        "REF-DECO-2011"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-041-04",
+      "difficulty": "intermediate",
+      "stem": "Comparing peripheral node ablation vs rich-club hub ablation of equal edge count demonstrates:",
+      "options": [
+        "Identical global impact",
+        "Scale-free/rich-club vulnerability: targeted hub lesions disrupt inter-module integration far more than random peripheral lesions",
+        "Peripheral lesions double global efficiency",
+        "Hubs have zero structural degree"
+      ],
+      "correctIndex": 1,
+      "rationale": "Hubs carry high betweenness centrality across resting-state communities, making global integration selectively sensitive to hub damage.",
+      "linkedEntities": [
+        "MODEL-028"
+      ],
+      "linkedEquations": [
+        "EQ-080"
+      ],
+      "references": [
+        "REF-SPORNS-2010"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-041-05",
+      "difficulty": "advanced",
+      "stem": "How is pairwise Phase-Locking Value (PLV_ij) computed between two cortical oscillator phase trajectories θ_i(t) and θ_j(t)?",
+      "options": [
+        "PLV_ij = |(1/T) Σ_t exp(i (θ_i(t) - θ_j(t)))|",
+        "PLV_ij = mean(θ_i) * mean(θ_j)",
+        "PLV_ij = max(θ_i) - min(θ_j)",
+        "PLV_ij = var(θ_i) / var(θ_j)"
+      ],
+      "correctIndex": 0,
+      "rationale": "PLV averages unit complex vectors of phase differences across time, yielding 1 for constant phase lag and 0 for uniform phase drift.",
+      "linkedEntities": [
+        "MODEL-027"
+      ],
+      "linkedEquations": [
+        "EQ-086"
+      ],
+      "references": [
+        "REF-COHEN-2014"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-041-06",
+      "difficulty": "advanced",
+      "stem": "Why must virtual lesion simulations in EXP-041 never be used to plan neurosurgery?",
+      "options": [
+        "They are too slow",
+        "Simplified phase oscillators ignore white-matter microstructure, neuroplastic recovery, edema, and patient-specific functional anatomy",
+        "Three.js uses right-handed coordinates",
+        "JSON files are human-readable"
+      ],
+      "correctIndex": 1,
+      "rationale": "Whole-brain toy/mesoscale models illuminate network-theoretic principles but are strictly non-clinical.",
+      "linkedEntities": [
+        "MODEL-028"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-SPORNS-2010"
+      ]
+    }
+  ]
+}

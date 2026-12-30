@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "format": "cortexia-research-bundle",
+  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
+  "exportedAt": "2026-12-29T00:00:00.000Z",
+  "runs": [
+    {
+      "runId": "RUN-STARTER-IZH-RS",
+      "modelId": "MODEL-009",
+      "modelName": "Izhikevich 2D Phenomenological Spiking Model",
+      "timestamp": "2026-12-29T00:00:00.000Z",
+      "status": "COMPLETED",
+      "config": {
+        "solver": "rk4",
+        "dtMs": 0.05,
+        "durationMs": 100,
+        "seed": 42,
+        "params": {
+          "a": 0.02,
+          "b": 0.2,
+          "c": -65,
+          "d": 8
+        },
+        "initial": {},
+        "stimulus": {
+          "kind": "step",
+          "amplitude": 10,
+          "startMs": 10,
+          "durationMs": 60
+        }
+      },
+      "metrics": {
+        "firing_rate_hz": 18.5
+      }
+    },
+    {
+      "runId": "RUN-STARTER-IZH-FS",
+      "modelId": "MODEL-009",
+      "modelName": "Izhikevich 2D Phenomenological Spiking Model",
+      "timestamp": "2026-12-29T00:00:00.000Z",
+      "status": "COMPLETED",
+      "config": {
+        "solver": "rk4",
+        "dtMs": 0.05,
+        "durationMs": 100,
+        "seed": 42,
+        "params": {
+          "a": 0.1,
+          "b": 0.2,
+          "c": -65,
+          "d": 2
+        },
+        "initial": {},
+        "stimulus": {
+          "kind": "step",
+          "amplitude": 10,
+          "startMs": 10,
+          "durationMs": 60
+        }
+      },
+      "metrics": {
+        "firing_rate_hz": 74.0
+      }
+    }
+  ],
+  "notebooks": [
+    {
+      "id": "nb-starter-izhikevich-5-firing-classes",
+      "title": "Izhikevich 5-Class Cortical Firing Patterns (RS, IB, CH, FS, LTS)",
+      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "linkedEntityIds": [
+        "CELL-PYRAMIDAL-L5",
+        "CELL-INTERNEURON-PV-BASKET",
+        "MODEL-009",
+        "EXP-016"
+      ],
+      "content": "# Izhikevich 5-Class Cortical Firing Patterns (RS, IB, CH, FS, LTS)\n\n## Objective\nReproducible educational starter notebook for **MODEL-009** (Izhikevich 2D Phenomenological Spiking Model).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
+    }
+  ]
+}

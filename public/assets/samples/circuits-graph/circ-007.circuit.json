@@ -1,0 +1,92 @@
+{
+  "circuitId": "CIRC-007",
+  "name": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-ENTORHINAL-CORTEX",
+      "mniMm": [
+        22.0,
+        -10.0,
+        -26.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-DENTATE-GYRUS",
+      "mniMm": [
+        25.0,
+        -19.0,
+        -15.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-HIPPOCAMPUS-CA3",
+      "mniMm": [
+        24.0,
+        -18.0,
+        -13.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-HIPPOCAMPUS-CA1",
+      "mniMm": [
+        27.0,
+        -23.0,
+        -14.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-SUBICULUM",
+      "mniMm": [
+        23.0,
+        -25.0,
+        -16.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-ENTORHINAL-CORTEX",
+      "target": "ANAT-DENTATE-GYRUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 2.42
+    },
+    {
+      "source": "ANAT-DENTATE-GYRUS",
+      "target": "ANAT-HIPPOCAMPUS-CA3",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.5
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS-CA3",
+      "target": "ANAT-HIPPOCAMPUS-CA1",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.5
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS-CA1",
+      "target": "ANAT-SUBICULUM",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.5
+    }
+  ],
+  "references": [
+    "REF-SQUIRE-2004",
+    "REF-BLISS-LOMO-1973"
+  ],
+  "schemaVersion": "1.0.0"
+}

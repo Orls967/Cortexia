@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-038",
+  "title": "Connectome Structural-to-Functional Correlation & Rich-Club Hub Lesion",
+  "experimentType": "EXP_NETWORK_TOPOLOGY",
+  "modelId": "MODEL-028",
+  "primaryScale": "L8",
+  "hypothesis": "Targeted removal of high-betweenness rich-club connector hubs degrades global efficiency E_glob and FC modularity far faster than random node lesions.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 5000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Lesion strategy (Targeted Hub vs Random)",
+    "Lesion fraction f (0..0.5)"
+  ],
+  "dependentMetrics": [
+    "Global efficiency E_glob(f)",
+    "SC-FC Pearson correlation r"
+  ],
+  "validationCaseId": "VAL-GRAPH-001",
+  "references": [
+    "REF-BULLMORE-2009",
+    "REF-RUBINOV-2010"
+  ]
+}

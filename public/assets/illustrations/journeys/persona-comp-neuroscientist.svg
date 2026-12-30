@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Computational Researcher">
+  <rect x="2" y="2" width="116" height="116" rx="18" fill="#111827" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="60" cy="56" r="34" fill="#A855F7" fill-opacity="0.14"/>
+  <path d="M36 74 L48 48 L58 64 L68 38 L84 74" fill="none" stroke="#A855F7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="106" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700">Sweeps &amp; Digital T</text>
+</svg>

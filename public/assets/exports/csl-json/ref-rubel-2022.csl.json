@@ -1,0 +1,23 @@
+{
+  "id": "REF-RUBEL-2022",
+  "type": "dataset",
+  "title": "The Neurodata Without Borders ecosystem for neurophysiological data science",
+  "author": [
+    {
+      "family": "Rübel",
+      "given": "O., Tritt, A., Ly, R., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2022
+      ]
+    ]
+  },
+  "container-title": "eLife",
+  "DOI": "10.7554/eLife.78362",
+  "URL": "https://doi.org/10.7554/eLife.78362",
+  "note": "NWB data standard and DANDI archive integration",
+  "keyword": "NWB, DANDI Archive"
+}

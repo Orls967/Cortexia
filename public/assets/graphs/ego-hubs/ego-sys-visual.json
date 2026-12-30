@@ -1,0 +1,385 @@
+{
+  "hubId": "SYS-VISUAL",
+  "hubLabel": "Visual System",
+  "category": "FUNCTIONAL_SYSTEM",
+  "scale": "L9",
+  "totalDegree": 39,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "SYS-VISUAL",
+      "label": "Visual System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "label": "Human Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "label": "Brain (Encephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "label": "Forebrain (Prosencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "label": "Telencephalon (Cerebrum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "label": "Right Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "label": "Corpus Callosum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "label": "Posterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "label": "Parietal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "label": "Occipital Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FUSIFORM-GYRUS",
+      "label": "Fusiform (Occipitotemporal) Gyrus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CALCARINE-SULCUS",
+      "label": "Calcarine Sulcus & Primary Visual Cortex (V1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "label": "Neocortical Supragranular Layers (Layers I–III)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-THALAMUS",
+      "label": "Thalamus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LGN",
+      "label": "Lateral Geniculate Nucleus (LGN)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PULVINAR",
+      "label": "Pulvinar Nucleus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TRN",
+      "label": "Thalamic Reticular Nucleus (TRN)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-MIDBRAIN",
+      "label": "Midbrain (Mesencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-COLLICULUS",
+      "label": "Superior Colliculus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-II",
+      "label": "Cranial Nerve II — Optic Nerve, Chiasm & Tract",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-III",
+      "label": "Cranial Nerve III — Oculomotor Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RETINA",
+      "label": "Neural Retina (Photoreceptor, Bipolar, Amacrine & Ganglion Layers)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-VISUAL-MT-V5",
+      "label": "Middle Temporal Visual Area (V5 / MT)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FEF-IPS",
+      "label": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-019",
+      "label": "Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1)",
+      "category": "NEURAL_PATHWAY",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-020",
+      "label": "Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF)",
+      "category": "NEURAL_PATHWAY",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-021",
+      "label": "Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT)",
+      "category": "NEURAL_PATHWAY",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-022",
+      "label": "Fast AMPA-Mediated Excitatory Postsynaptic Transmission (EPSP)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-NERVOUS-SYSTEM",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-ENCEPHALON",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-FOREBRAIN",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-RIGHT-HEMISPHERE",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CORPUS-CALLOSUM",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-POSTERIOR-COMMISSURE",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PARIETAL-LOBE",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-OCCIPITAL-LOBE",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-FUSIFORM-GYRUS",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CALCARINE-SULCUS",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L23",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L456",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-THALAMUS",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-LGN",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PULVINAR",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-TRN",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-MIDBRAIN",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-SUPERIOR-COLLICULUS",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CN-II",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CN-III",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-RETINA",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-VISUAL-MT-V5",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-FEF-IPS",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "SYS-VISUAL",
+      "target": "CIRC-019",
+      "relationType": "PARTICIPATES_IN"
+    },
+    {
+      "source": "SYS-VISUAL",
+      "target": "CIRC-020",
+      "relationType": "PARTICIPATES_IN"
+    },
+    {
+      "source": "SYS-VISUAL",
+      "target": "CIRC-021",
+      "relationType": "PARTICIPATES_IN"
+    },
+    {
+      "source": "SYS-VISUAL",
+      "target": "MECH-022",
+      "relationType": "PARTICIPATES_IN"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

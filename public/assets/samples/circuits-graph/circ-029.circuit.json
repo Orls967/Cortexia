@@ -1,0 +1,75 @@
+{
+  "circuitId": "CIRC-029",
+  "name": "Default Mode Network (DMN: PCC/Precuneus, vmPFC, Angular Gyrus, Hippocampus)",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-PCC",
+      "mniMm": [
+        0.0,
+        -52.0,
+        28.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-OFC-VMPFC",
+      "mniMm": [
+        12.0,
+        42.0,
+        -14.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "mniMm": [
+        -46.0,
+        -54.0,
+        38.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-HIPPOCAMPAL-FORMATION",
+      "mniMm": [
+        26.0,
+        -20.0,
+        -14.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-PCC",
+      "target": "ANAT-OFC-VMPFC",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 17.28
+    },
+    {
+      "source": "ANAT-OFC-VMPFC",
+      "target": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 20.6
+    },
+    {
+      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "target": "ANAT-HIPPOCAMPAL-FORMATION",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 15.85
+    }
+  ],
+  "references": [
+    "REF-RAICHLE-2015"
+  ],
+  "schemaVersion": "1.0.0"
+}

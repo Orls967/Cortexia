@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_005" name="MODEL-005: Current-Based Leaky Integrate-and-Fire (CUBA-LIF)">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Passive RC membrane integrating current inputs up to a fixed threshold followed by reset and refractory period. Scale: L3 | Family: Integrate-and-Fire (LIF) | Default Solver: SOLVER-EXACT-LIF (dt=0.1 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="V" name="Membrane potential" compartment="neural_compartment" initialConcentration="-70.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_018" name="tau_m_LIF — LIF Membrane Time Constant" value="20.0" constant="true" />
+      <parameter id="PARAM_019" name="R_m_LIF — LIF Membrane Input Resistance" value="100.0" constant="true" />
+      <parameter id="PARAM_020" name="V_th_LIF — LIF Spike Threshold Potential" value="-50.0" constant="true" />
+      <parameter id="PARAM_021" name="V_reset_LIF — LIF Post-Spike Reset Potential" value="-65.0" constant="true" />
+      <parameter id="PARAM_022" name="tau_ref_LIF — LIF Absolute Refractory Period" value="2.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="V">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>V</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

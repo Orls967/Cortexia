@@ -1,0 +1,133 @@
+{
+  "quizId": "QUIZ-MOD-02",
+  "moduleId": "MOD-02",
+  "title": "Cellular & Glial Neurobiology",
+  "scaleFocus": "L4",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-02-01",
+      "difficulty": "foundational",
+      "stem": "Which CNS glial cell type synthesizes and wraps multi-internode myelin sheaths around central axons?",
+      "options": [
+        "Schwann cell",
+        "Oligodendrocyte",
+        "Microglia",
+        "Ependymal cell"
+      ],
+      "correctIndex": 1,
+      "rationale": "Oligodendrocytes myelinate multiple CNS axon segments simultaneously, whereas Schwann cells myelinate single PNS internodes.",
+      "linkedEntities": [
+        "CELL-OLIGODENDROCYTE"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-02-02",
+      "difficulty": "foundational",
+      "stem": "Where does action potential initiation typically occur in a cortical Layer 5 pyramidal neuron?",
+      "options": [
+        "Apical tuft",
+        "Axon initial segment (AIS)",
+        "Basal dendritic spine",
+        "Presynaptic bouton"
+      ],
+      "correctIndex": 1,
+      "rationale": "The AIS possesses the highest density of Nav1.6 voltage-gated sodium channels, lowering local spike threshold.",
+      "linkedEntities": [
+        "CELL-PYRAMIDAL-L5"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KOCH-1999"
+      ]
+    },
+    {
+      "id": "Q-MOD-02-03",
+      "difficulty": "intermediate",
+      "stem": "Which astrocyte role is essential to the tripartite synapse and glutamate homeostasis?",
+      "options": [
+        "Synthesizing voltage-gated Na+ channels for axons",
+        "Uptake of synaptic glutamate via EAAT2 and recycling to glutamine",
+        "Phagocytosing myelin sheaths during rest",
+        "Generating saltatory conduction"
+      ],
+      "correctIndex": 1,
+      "rationale": "Perisynaptic astrocytic processes rapidly clear glutamate via EAAT2/GLT-1 and shuttle glutamine back to neurons.",
+      "linkedEntities": [
+        "CELL-ASTROCYTE"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-02-04",
+      "difficulty": "intermediate",
+      "stem": "Fast-spiking parvalbumin-positive (PV+) cortical interneurons primarily exert which circuit influence?",
+      "options": [
+        "Slow neuromodulatory dopamine release",
+        "Perisomatic feedforward & feedback inhibition pacing gamma rhythms",
+        "Long-range callosal excitation",
+        "Cerebrospinal fluid secretion"
+      ],
+      "correctIndex": 1,
+      "rationale": "PV+ basket cells target pyramidal somata with fast GABA_A kinetics, gating spike timing and gamma oscillations.",
+      "linkedEntities": [
+        "CELL-PV-BASKET"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-BUZSAKI-2006"
+      ]
+    },
+    {
+      "id": "Q-MOD-02-05",
+      "difficulty": "advanced",
+      "stem": "What makes cerebellar Purkinje cells morphologically and computationally distinctive?",
+      "options": [
+        "Unipolar morphology without dendrites",
+        "Massive planar dendritic arbor receiving ~150,000 parallel fibers plus 1 climbing fiber",
+        "Excitatory glutamatergic output to deep cerebellar nuclei",
+        "Complete absence of voltage-gated Ca2+ channels"
+      ],
+      "correctIndex": 1,
+      "rationale": "Purkinje cells integrate vast parallel fiber inputs with an all-or-none climbing fiber error signal and send inhibitory GABAergic output.",
+      "linkedEntities": [
+        "CELL-PURKINJE"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-02-06",
+      "difficulty": "advanced",
+      "stem": "Why do CNS axons myelinated by oligodendrocytes exhibit saltatory conduction?",
+      "options": [
+        "Myelin increases membrane capacitance C_m tenfold",
+        "Myelin increases transverse membrane resistance R_m and lowers C_m, increasing length constant λ between nodes of Ranvier",
+        "Nodes of Ranvier lack Na+ channels",
+        "Internodes actively pump action potentials via ATPase"
+      ],
+      "correctIndex": 1,
+      "rationale": "By elevating R_m and decreasing C_m, myelin lengthens λ so depolarization spreads rapidly across internodes to regenerate at Nav-dense nodes.",
+      "linkedEntities": [
+        "CELL-OLIGODENDROCYTE"
+      ],
+      "linkedEquations": [
+        "EQ-025"
+      ],
+      "references": [
+        "REF-KOCH-1999"
+      ]
+    }
+  ]
+}

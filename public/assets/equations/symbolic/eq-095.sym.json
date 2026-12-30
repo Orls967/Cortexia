@@ -1,0 +1,33 @@
+{
+  "equationId": "EQ-095",
+  "name": "Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2)",
+  "domain": "Spike Analytics",
+  "latex": "\\mathrm{CV}_{\\mathrm{ISI}} = \\frac{\\sigma_{\\mathrm{ISI}}}{\\mu_{\\mathrm{ISI}}}, \\qquad \\mathrm{CV}_2 = \\frac{2|\\Delta t_{k+1} - \\Delta t_k|}{\\Delta t_{k+1} + \\Delta t_k}",
+  "mathmlPath": "exports/mathml/eq-095.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "CV_ISI",
+      "meaning": "Global ISI variability",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "CV_2",
+      "meaning": "Local rate-modulation-robust variability",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-021"
+  ],
+  "references": [
+    "REF-DAYAN-2001",
+    "REF-BRUNEL-2000"
+  ],
+  "schemaVersion": "1.0.0"
+}

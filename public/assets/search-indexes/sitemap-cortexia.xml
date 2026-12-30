@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://orls967.github.io/Cortexia/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/observatory</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/anatomy</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/cellular</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/molecular</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/synapses</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/connectomics</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/neurophysiology</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/systems</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/cognitive</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/lab/MODEL-001</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin/EXP-040</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin/EXP-041</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin/EXP-042</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/analytics/signals</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/analytics/spikes</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/analytics/networks</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/analytics/stats</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/research</loc><changefreq>monthly</changefreq></url>
+</urlset>

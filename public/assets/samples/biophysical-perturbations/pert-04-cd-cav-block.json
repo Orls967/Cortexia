@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-04-CD-CAV-BLOCK",
+  "targetModelId": "MODEL-002",
+  "description": "Cd2+ Block of Voltage-Gated Ca2+ Channels (g_Ca \u00d7 0.15)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 0.1
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

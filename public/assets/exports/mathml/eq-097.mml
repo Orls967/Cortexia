@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-097 Peri-Stimulus Time Histogram (PSTH): Empirical trial-averaged firing rate time-locked to stimulus onset.">
+  <semantics>
+    <mrow><mrow><msub><mi>r</mi><mi>PSTH</mi></msub><mo>(</mo><mi>k</mi><msub><mi>Δ</mi><mi>bin</mi></msub><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><msub><mi>n</mi><mi>k</mi></msub><msub><mi>M</mi><mi>trials</mi></msub><mo>,</mo><msub><mi>Δ</mi><mi>bin</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">r_{\mathrm{PSTH}}(k\Delta_{\mathrm{bin}}) = \frac{n_k}{M_{\mathrm{trials}}\,\Delta_{\mathrm{bin}}}</annotation>
+  </semantics>
+</math>

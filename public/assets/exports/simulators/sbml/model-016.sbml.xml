@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_016" name="MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP)">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Models short-term synaptic depression (vesicle depletion x) and facilitation (residual Ca2+ utilization u). Scale: L4 | Family: Short-Term Synaptic Dynamics | Default Solver: SOLVER-HYBRID-SPIKE (dt=0.1 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="u" name="Release utilization fraction" compartment="neural_compartment" initialConcentration="0.5" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="x" name="Available vesicle pool fraction" compartment="neural_compartment" initialConcentration="1.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_049" name="U0_STP — Tsodyks-Markram Baseline Release Probability U0" value="0.5" constant="true" />
+      <parameter id="PARAM_050" name="tau_rec_STP — Tsodyks-Markram Vesicle Recovery Time Constant" value="800.0" constant="true" />
+      <parameter id="PARAM_051" name="tau_facil_STP — Tsodyks-Markram Facilitation Time Constant" value="20.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="u">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>u</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="x">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>x</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

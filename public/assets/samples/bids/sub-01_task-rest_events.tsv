@@ -1,0 +1,5 @@
+onset	duration	trial_type	value
+0.0	15.0	eyes_open	1
+15.0	15.0	eyes_closed_alpha	2
+30.0	15.0	eyes_open	1
+45.0	15.0	eyes_closed_alpha	2

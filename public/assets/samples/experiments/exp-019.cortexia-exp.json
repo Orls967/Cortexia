@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-019",
+  "title": "Rall 3/2 Dendritic Branch Impedance Matching Test",
+  "experimentType": "EXP_BASELINE_INTERVENTION",
+  "modelId": "MODEL-010",
+  "primaryScale": "L2",
+  "hypothesis": "Action potential or subthreshold wave propagates smoothly across a bifurcation when d_parent^(3/2) = sum d_child^(3/2), but reflects/fails when mismatched.",
+  "executionConfig": {
+    "solverId": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "durationMs": 100.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Daughter branch diameter ratio"
+  ],
+  "dependentMetrics": [
+    "Branch transmission ratio"
+  ],
+  "validationCaseId": "VAL-CABLE-001",
+  "references": [
+    "REF-RALL-1962"
+  ]
+}

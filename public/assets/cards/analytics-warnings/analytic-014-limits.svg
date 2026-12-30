@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 200" width="540" height="200" role="img" aria-label="ANALYTIC-014 assumptions and causal warning">
+  <rect x="1" y="1" width="538" height="198" rx="9" fill="#111827" stroke="#334155"/>
+  <rect x="14" y="12" width="98" height="20" rx="4" fill="#0D1422" stroke="#06B6D4"/>
+  <text x="63" y="25" text-anchor="middle" fill="#06B6D4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="800">ANALYTIC-014</text>
+  <text x="122" y="26" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Spike-Train Cross-Correlogram (CCG) &amp; Auto</text>
+  <text x="526" y="26" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">SPIKE_TRAIN_ANAL</text>
+
+  <text x="14" y="54" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">IN → OUT: <tspan fill="#38BDF8">Spike trains of neuron pair (i</tspan> → <tspan fill="#10B981">Normalized coincidence rate C_</tspan></text>
+  <text x="14" y="74" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">Assumptions: Stationary firing rates over recording epoch T</text>
+
+  <rect x="14" y="90" width="512" height="72" rx="7" fill="#0A0E17" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="26" y="110" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="800">⚠ CAUSAL INFERENCE &amp; INTERPRETATION GUARDRAIL</text>
+  <text x="26" y="130" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Statistical associations, spectral coherence, and functional connectivity me</text>
+  <text x="26" y="148" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">trics do not establish causal direction or monosynaptic wiring.</text>
+
+  <text x="14" y="184" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">EQ: EQ-099 · MOD-11 Scientific Method Card</text>
+</svg>

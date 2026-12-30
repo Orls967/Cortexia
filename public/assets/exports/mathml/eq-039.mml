@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-039 Single-Exponential Current-Based Synaptic Filter: First-order instantaneous-rise exponential decay synaptic current filter.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>ds</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mo>/</mo><mi>s</mi><msub><mi>τ</mi><mi>syn</mi></msub><mo>+</mo><msub><mo>∑</mo><mi>f</mi></msub><mi>δ</mi><mo>(</mo><mi>t</mi><mo>-</mo><msup><mi>t</mi><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>-</mo><msub><mi>τ</mi><mi>d</mi></msub><mo>)</mo><mo>,</mo><mi>qquad</mi><msub><mi>I</mi><mi>syn</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><mi>w</mi><mi>s</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{ds}{dt} = -\frac{s}{\tau_{\mathrm{syn}}} + \sum_f \delta(t - t^{(f)} - \tau_d), \qquad I_{\mathrm{syn}}(t) = w s(t)</annotation>
+  </semantics>
+</math>

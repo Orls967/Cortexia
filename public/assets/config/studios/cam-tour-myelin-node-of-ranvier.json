@@ -1,0 +1,80 @@
+{
+  "configType": "studio-camera-tour",
+  "tourId": "cam-tour-myelin-node-of-ranvier",
+  "interpolation": "CatmullRom",
+  "durationSec": 6.0,
+  "loop": true,
+  "keyframes": [
+    {
+      "timeSec": 0.0,
+      "position": [
+        -3.124,
+        0.64,
+        2.334
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 1.5,
+      "position": [
+        -2.755,
+        0.248,
+        -2.76
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 3.0,
+      "position": [
+        2.34,
+        -0.371,
+        -3.12
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    },
+    {
+      "timeSec": 4.5,
+      "position": [
+        3.421,
+        -0.65,
+        1.873
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 38
+    },
+    {
+      "timeSec": 6.0,
+      "position": [
+        -1.367,
+        -0.331,
+        3.653
+      ],
+      "lookAt": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fov": 42
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

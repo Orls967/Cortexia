@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-06-CNQX-AMPAR-BLOCK",
+  "targetModelId": "MODEL-013",
+  "description": "CNQX Antagonism of Fast AMPA Synaptic Conductance",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 0.1
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

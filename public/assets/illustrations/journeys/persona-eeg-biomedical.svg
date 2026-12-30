@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="EEG / Biomedical Analyst">
+  <rect x="2" y="2" width="116" height="116" rx="18" fill="#111827" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="60" cy="56" r="34" fill="#F59E0B" fill-opacity="0.14"/>
+  <path d="M34 60 Q44 40 54 60 T74 60 T86 60" fill="none" stroke="#F59E0B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="60" y="106" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700">BIDS, Wavelets &amp; G</text>
+</svg>

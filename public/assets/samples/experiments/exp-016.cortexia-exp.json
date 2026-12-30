@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-016",
+  "title": "Izhikevich 5-Class Firing Pattern Taxonomy (RS, IB, CH, FS, LTS)",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-009",
+  "primaryScale": "L3",
+  "hypothesis": "Switching canonical (a,b,c,d) parameter quadruplets reproduces distinct cortical and thalamic spiking signatures.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 400.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "a_Izh",
+    "b_Izh",
+    "c_Izh",
+    "d_Izh"
+  ],
+  "dependentMetrics": [
+    "ISI sequence",
+    "Burst frequency (Hz)"
+  ],
+  "validationCaseId": "VAL-IZH-001",
+  "references": [
+    "REF-IZHIKEVICH-2003"
+  ]
+}

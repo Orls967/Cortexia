@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-056",
+  "name": "Jansen-Rit Population Firing-Rate Sigmoid",
+  "domain": "Neural Mass",
+  "latex": "\\mathrm{Sigm}(v) = \\frac{2e_0}{1 + \\exp[r(v_0 - v)]}",
+  "mathmlPath": "exports/mathml/eq-056.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "Hz",
+    "rhsUnit": "Hz",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "2e_0",
+      "meaning": "Maximum firing rate (5 Hz)",
+      "unit": "Hz"
+    },
+    {
+      "symbol": "v_0",
+      "meaning": "PSP at half-max rate (6 mV)",
+      "unit": "mV"
+    },
+    {
+      "symbol": "r",
+      "meaning": "Steepness (0.56 mV^-1)",
+      "unit": "1/mV"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-018"
+  ],
+  "references": [
+    "REF-JANSEN-RIT-1995"
+  ],
+  "schemaVersion": "1.0.0"
+}

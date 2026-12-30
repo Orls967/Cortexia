@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380" role="img" aria-label="Spinal Cord — Cervical Enlargement (C6)">
+  <rect width="740" height="380" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="28" y="38" fill="#F8FAFC" font-size="18" font-weight="700" font-family="Inter,system-ui,sans-serif">Spinal Cord — Cervical Enlargement (C6)</text>
+  <text x="28" y="60" fill="#38BDF8" font-size="11" font-family="ui-monospace,monospace">AXIAL HISTOLOGICAL CROSS-SECTION · PAIRED 3D SLAB: xsec-spinal-cervical-c6.glb</text>
+  <line x1="28" y1="76" x2="712" y2="76" stroke="#1E293B"/>
+  <ellipse cx="230" cy="224" rx="145" ry="104" fill="#1E293B" stroke="#94A3B8" stroke-width="2.5"/><path d="M168,158 C186,158 192,196 230,196 C268,196 274,158 292,158 C306,158 312,216 296,276 C284,300 264,296 254,254 L206,254 C196,296 176,300 164,276 C148,216 154,158 168,158 Z" fill="#475569" stroke="#38BDF8" stroke-width="2"/><circle cx="230" cy="224" r="6" fill="#0A0E17" stroke="#F59E0B" stroke-width="1.6"/><text x="230" y="106" text-anchor="middle" fill="#7DD3FC" font-size="10.5" font-family="ui-monospace,monospace">DORSAL (POSTERIOR)</text><text x="230" y="346" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-family="ui-monospace,monospace">VENTRAL (ANTERIOR)</text>
+  <rect x="456" y="96" width="256" height="248" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="476" y="114" fill="#94A3B8" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">KEY ANATOMICAL LANDMARKS</text>
+  <circle cx="480" cy="134" r="5" fill="#38BDF8"/><text x="496" y="138" fill="#E2E8F0" font-size="12" font-family="Inter,system-ui,sans-serif">Large ventral motor horn</text><circle cx="480" cy="168" r="5" fill="#F59E0B"/><text x="496" y="172" fill="#E2E8F0" font-size="12" font-family="Inter,system-ui,sans-serif">Fasciculus gracilis &amp; cuneatus</text>
+</svg>

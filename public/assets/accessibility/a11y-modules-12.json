@@ -1,0 +1,57 @@
+{
+  "manifestId": "a11y-modules-12",
+  "title": "Screen-Reader Long Descriptions for All 12 CORTEXIA Modules",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 12,
+  "entries": [
+    {
+      "id": "MOD-01",
+      "longDescription": "CORTEXIA Module 01 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-02",
+      "longDescription": "CORTEXIA Module 02 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-03",
+      "longDescription": "CORTEXIA Module 03 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-04",
+      "longDescription": "CORTEXIA Module 04 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-05",
+      "longDescription": "CORTEXIA Module 05 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-06",
+      "longDescription": "CORTEXIA Module 06 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-07",
+      "longDescription": "CORTEXIA Module 07 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-08",
+      "longDescription": "CORTEXIA Module 08 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-09",
+      "longDescription": "CORTEXIA Module 09 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-10",
+      "longDescription": "CORTEXIA Module 10 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-11",
+      "longDescription": "CORTEXIA Module 11 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    },
+    {
+      "id": "MOD-12",
+      "longDescription": "CORTEXIA Module 12 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

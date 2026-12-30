@@ -1,0 +1,7 @@
+# CORTEXIA v1.0.0 Wavefront Material — Whole Human Brain Pial Surface Assembly
+newmtl mat_whole-brain-pial
+Ka 0.08 0.10 0.14
+Kd 0.2196 0.7412 0.9725
+Ks 0.25 0.25 0.25
+Ns 48.0
+d 1.0

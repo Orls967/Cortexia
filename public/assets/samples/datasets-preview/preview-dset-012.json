@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-012",
+  "title": "Allen Cell Types Human Cortical L2/3 & L5 Patch-Clamp Step Responses",
+  "category": "ELECTROPHYSIOLOGY_TRACE",
+  "sourceRepository": "ALLEN_BRAIN_ATLAS",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "ALLEN_NONCOMMERCIAL",
+  "attributionText": "Allen Cell Types Database (brain-map.org); de-identified human surgical tissue whole-cell patch-clamp recordings.",
+  "format": "NWB_EXTRACTED_JSON",
+  "samplingRateHz": 20000.0,
+  "channelCount": 2,
+  "units": "mV, pA",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": -0.6778,
+      "ch_2": -0.6681
+    },
+    {
+      "index": 1,
+      "time_s": 5e-05,
+      "ch_1": -0.6726,
+      "ch_2": -0.4845
+    },
+    {
+      "index": 2,
+      "time_s": 0.0001,
+      "ch_1": -0.3259,
+      "ch_2": -0.3945
+    },
+    {
+      "index": 3,
+      "time_s": 0.00015,
+      "ch_1": -0.7198,
+      "ch_2": -0.3857
+    },
+    {
+      "index": 4,
+      "time_s": 0.0002,
+      "ch_1": -0.4344,
+      "ch_2": -0.6794
+    },
+    {
+      "index": 5,
+      "time_s": 0.00025,
+      "ch_1": -0.5562,
+      "ch_2": -0.4124
+    },
+    {
+      "index": 6,
+      "time_s": 0.0003,
+      "ch_1": -0.4687,
+      "ch_2": -0.6499
+    },
+    {
+      "index": 7,
+      "time_s": 0.00035,
+      "ch_1": -0.4606,
+      "ch_2": -0.7298
+    },
+    {
+      "index": 8,
+      "time_s": 0.0004,
+      "ch_1": -0.5418,
+      "ch_2": -0.3992
+    },
+    {
+      "index": 9,
+      "time_s": 0.00045,
+      "ch_1": -0.5155,
+      "ch_2": -0.56
+    },
+    {
+      "index": 10,
+      "time_s": 0.0005,
+      "ch_1": -0.4263,
+      "ch_2": -0.4096
+    },
+    {
+      "index": 11,
+      "time_s": 0.00055,
+      "ch_1": -0.382,
+      "ch_2": -0.4167
+    },
+    {
+      "index": 12,
+      "time_s": 0.0006,
+      "ch_1": -0.4027,
+      "ch_2": -0.4278
+    },
+    {
+      "index": 13,
+      "time_s": 0.00065,
+      "ch_1": -0.4822,
+      "ch_2": -0.4892
+    },
+    {
+      "index": 14,
+      "time_s": 0.0007,
+      "ch_1": -0.5303,
+      "ch_2": -0.6164
+    },
+    {
+      "index": 15,
+      "time_s": 0.00075,
+      "ch_1": -0.5999,
+      "ch_2": -0.5203
+    },
+    {
+      "index": 16,
+      "time_s": 0.0008,
+      "ch_1": -0.4781,
+      "ch_2": -0.345
+    },
+    {
+      "index": 17,
+      "time_s": 0.00085,
+      "ch_1": -0.5042,
+      "ch_2": -0.3858
+    },
+    {
+      "index": 18,
+      "time_s": 0.0009,
+      "ch_1": -0.3899,
+      "ch_2": -0.5062
+    },
+    {
+      "index": 19,
+      "time_s": 0.00095,
+      "ch_1": -0.4362,
+      "ch_2": -0.5044
+    },
+    {
+      "index": 20,
+      "time_s": 0.001,
+      "ch_1": -0.3613,
+      "ch_2": -0.4134
+    },
+    {
+      "index": 21,
+      "time_s": 0.00105,
+      "ch_1": -0.6104,
+      "ch_2": -0.4578
+    },
+    {
+      "index": 22,
+      "time_s": 0.0011,
+      "ch_1": -0.3243,
+      "ch_2": -0.4891
+    },
+    {
+      "index": 23,
+      "time_s": 0.00115,
+      "ch_1": -0.4422,
+      "ch_2": -0.4133
+    }
+  ]
+}

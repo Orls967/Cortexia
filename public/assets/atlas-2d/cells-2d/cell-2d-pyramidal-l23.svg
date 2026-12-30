@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" width="440" height="360" role="img" aria-label="Neocortical Layer 2/3 Pyramidal Neuron">
+  <rect width="440" height="360" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <g id="CELL-PYRAMIDAL-L23" data-entity-id="CELL-PYRAMIDAL-L23"><polygon points="220,165 196,210 244,210" fill="#38BDF8" fill-opacity="0.75" stroke="#38BDF8" stroke-width="2"/><path d="M220,165 V68 M220,86 L186,52 M220,86 L254,52 M220,115 L178,96 M220,122 L262,102" stroke="#38BDF8" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M196,210 L150,238 M204,210 L176,250 M244,210 L290,238 M236,210 L264,250" stroke="#06B6D4" stroke-width="2" fill="none"/><path d="M220,210 V318" stroke="#94A3B8" stroke-width="2.2"/><rect x="213" y="218" width="14" height="20" rx="4" fill="#F59E0B" id="CELL-COMP-AIS"/><rect x="211" y="246" width="18" height="22" rx="7" fill="#A855F7" fill-opacity="0.65" stroke="#C084FC"/><rect x="211" y="278" width="18" height="22" rx="7" fill="#A855F7" fill-opacity="0.65" stroke="#C084FC"/></g>
+  <line x1="335" y1="322" x2="410" y2="322" stroke="#94A3B8" stroke-width="2"/>
+  <text x="372" y="314" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">50 µm (schematic)</text>
+  <text x="18" y="26" fill="#F1F5F9" font-family="Inter,sans-serif" font-size="13.5" font-weight="600">Neocortical Layer 2/3 Pyramidal Neuron</text>
+  <text x="18" y="44" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="10.5">CELL-PYRAMIDAL-L23 · EXCITATORY_NEURON · Glutamate</text>
+</svg>

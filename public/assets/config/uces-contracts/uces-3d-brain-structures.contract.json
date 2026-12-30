@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "3D brain structures",
+  "slug": "3d-brain-structures",
+  "targetRegistryPrefix": "ANAT-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Single tap highlights mesh and opens bottom-sheet Inspector",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

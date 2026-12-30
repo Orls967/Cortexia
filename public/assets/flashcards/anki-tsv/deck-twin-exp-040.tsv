@@ -1,0 +1,29 @@
+#separator:tab
+#html:false
+#tags column:4
+#deck:CORTEXIA::TWIN-EXP-040
+[EXP-040] Explain EQ-001 (Nernst Equilibrium Potential) in membrane excitability.	Reversal potential where net electrochemical flux of ion X is zero. | E_X = \frac{RT}{zF} \ln\left(\frac{[X]_{\mathrm{out}}}{[X]_{\mathrm{in}}}\right)	Units: mV	cortexia twin exp-040
+[EXP-040] Explain EQ-002 (Goldman-Hodgkin-Katz (GHK) Voltage Equation) in membrane excitability.	Steady-state membrane potential governed by multi-ion permeabilities and concentration gradients. | V_m = \frac{RT}{F} \ln\left(\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}\right)	Units: mV	cortexia twin exp-040
+[EXP-040] Explain EQ-003 (GHK Constant-Field Ionic Current Equation) in membrane excitability.	Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane. | I_X = P_X z^2 \frac{V F^2}{RT} \frac{[X]_i - [X]_o \exp(-zVF/RT)}{1 - \exp(-zVF/RT)}	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-004 (Capacitive Transmembrane Current) in membrane excitability.	Current required to charge the lipid bilayer membrane capacitance. | I_C = C_m \frac{dV}{dt}	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-005 (Ohmic Chord-Conductance Ionic Current) in membrane excitability.	Ionic current driven by conductance and electrochemical driving force (V - E_ion). | I_{\mathrm{ion}} = g_{\mathrm{ion}}(V, t)\,(V - E_{\mathrm{ion}})	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-006 (Passive Membrane Time Constant) in membrane excitability.	Characteristic exponential relaxation time of passive membrane voltage. | \tau_m = R_m C_m = \frac{C_m}{g_L}	Units: ms	cortexia twin exp-040
+[EXP-040] Explain EQ-007 (Passive Dendritic Electrotonic Space Constant) in membrane excitability.	Characteristic distance over which steady-state subthreshold voltage decays by 1/e. | \lambda = \sqrt{\frac{r_m}{r_i}} = \sqrt{\frac{d R_m}{4 R_i}}	Units: um	cortexia twin exp-040
+[EXP-040] Explain EQ-008 (One-Dimensional Passive Cable PDE) in membrane excitability.	Spatiotemporal diffusion and leak decay of subthreshold potential along a cylindrical neurite. | \tau_m \frac{\partial V}{\partial t} = \lambda^2 \frac{\partial^2 V}{\partial x^2} - (V - E_L) + r_m i_{\mathrm{ext}}(x,t)	Units: mV	cortexia twin exp-040
+[EXP-040] Explain EQ-009 (Rall 3/2 Power Law for Equivalent Dendritic Cylinder) in membrane excitability.	Impedance-matching condition allowing a branched dendritic tree to collapse into an equivalent cylinder. | d_{\mathrm{parent}}^{3/2} = \sum_{k} d_{\mathrm{daughter}, k}^{3/2}	Units: um^(3/2)	cortexia twin exp-040
+[EXP-040] Explain EQ-010 (Multi-Compartment Coupled Membrane ODE) in membrane excitability.	Discrete spatial compartmentalization of the cable equation for branched neuron morphologies. | C_k \frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \sum_{j \in \mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\mathrm{syn},k}(t)	Units: pA	cortexia twin exp-040
+[EXP-040] Explain EQ-011 (Hodgkin-Huxley Master Membrane Balance Equation) in membrane excitability.	Four-variable conductance-based differential equation for squid giant axon excitability. | C_m \frac{dV}{dt} = I_{\mathrm{ext}}(t) - \bar{g}_{Na} m^3 h (V - E_{Na}) - \bar{g}_K n^4 (V - E_K) - \bar{g}_L (V - E_L)	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-012 (Hodgkin-Huxley Sodium Current) in membrane excitability.	Fast inward regeneratively activating and inactivating sodium current. | I_{Na} = \bar{g}_{Na} m^3 h (V - E_{Na})	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-013 (Hodgkin-Huxley Delayed-Rectifier Potassium Current) in membrane excitability.	Outward delayed-rectifier potassium current repolarizing the action potential. | I_K = \bar{g}_K n^4 (V - E_K)	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-014 (Hodgkin-Huxley Ohmic Leak Current) in membrane excitability.	Voltage-independent background chloride/potassium leak current. | I_L = \bar{g}_L (V - E_L)	Units: uA/cm^2	cortexia twin exp-040
+[EXP-040] Explain EQ-015 (First-Order Hodgkin-Huxley Gating Kinetic ODE) in membrane excitability.	Two-state Markov transition kinetics for voltage-dependent ion channel gates. | \frac{dx}{dt} = \phi_T \left[\alpha_x(V)(1 - x) - \beta_x(V)x\right] = \phi_T \frac{x_\infty(V) - x}{\tau_x(V)}	Units: 1/ms	cortexia twin exp-040
+[EXP-040] Role & canonical value of C_m (PARAM-001)?	Specific Membrane Capacitance = 1.0 uF/cm^2.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of g_Na_max (PARAM-002)?	Maximum Sodium Conductance = 120.0 mS/cm^2.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of g_K_max (PARAM-003)?	Maximum Delayed-Rectifier Potassium Conductance = 36.0 mS/cm^2.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of g_L (PARAM-004)?	Membrane Leak Conductance = 0.3 mS/cm^2.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of E_Na (PARAM-005)?	Sodium Reversal Potential = 50.0 mV.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of E_K (PARAM-006)?	Potassium Reversal Potential = -77.0 mV.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of E_L (PARAM-007)?	Leak Reversal Potential = -54.387 mV.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of T_celsius (PARAM-008)?	Operating Temperature = 6.3 degC.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of C_m_ML (PARAM-009)?	Morris-Lecar Membrane Capacitance = 20.0 uF/cm^2.	Biophysics	cortexia twin exp-040
+[EXP-040] Role & canonical value of g_Ca_ML (PARAM-010)?	Morris-Lecar Calcium Conductance = 4.4 mS/cm^2.	Biophysics	cortexia twin exp-040

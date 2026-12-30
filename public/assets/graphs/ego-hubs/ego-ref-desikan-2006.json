@@ -1,0 +1,385 @@
+{
+  "hubId": "REF-DESIKAN-2006",
+  "hubLabel": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+  "category": "SCIENTIFIC_REFERENCE",
+  "scale": "L9",
+  "totalDegree": 123,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "REF-DESIKAN-2006",
+      "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ASSET-BRAIN-WHOLE",
+      "label": "Whole Human Brain Pial & White-Matter Reference Assembly",
+      "category": "ASSET_3D",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-HEMISPHERES-3D",
+      "label": "Left & Right Cerebral Hemispheres with Split Sagittal Seam",
+      "category": "ASSET_3D",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-LOBES-CORTEX-3D",
+      "label": "Six Cerebral Lobes (Frontal, Parietal, Temporal, Occipital, Insular, Limbic)",
+      "category": "ASSET_3D",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-CORTICAL-GYRI-3D",
+      "label": "Major Cortical Gyri, Sulci & Functional Landmarks (M1, S1, V1, A1, Broca, dlPFC)",
+      "category": "ASSET_3D",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-NET-CONNECTOME-68",
+      "label": "Whole-Brain 68-Region Structural & Functional Connectome 3D Graph",
+      "category": "ASSET_3D",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CNS",
+      "label": "Central Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "label": "Brain (Encephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "label": "Forebrain (Prosencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "label": "Telencephalon (Cerebrum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DIENCEPHALON",
+      "label": "Diencephalon",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "label": "Left Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "label": "Right Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "label": "Corpus Callosum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "label": "Anterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "label": "Posterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "label": "Frontal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "label": "Parietal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "label": "Temporal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "label": "Occipital Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-INSULAR-LOBE",
+      "label": "Insular Cortex (Insula)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LIMBIC-LOBE",
+      "label": "Limbic Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-POSTCENTRAL-GYRUS",
+      "label": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "label": "Superior Frontal Gyrus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DLPFC",
+      "label": "Dorsolateral Prefrontal Cortex (dlPFC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-IFG-BROCA",
+      "label": "Inferior Frontal Gyrus (Pars Opercularis & Triangularis)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-OFC-VMPFC",
+      "label": "Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "label": "Superior Temporal Gyrus & Primary Auditory Cortex (A1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ASSET-BRAIN-WHOLE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-HEMISPHERES-3D",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-LOBES-CORTEX-3D",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-CORTICAL-GYRI-3D",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-NET-CONNECTOME-68",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-CNS",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-ENCEPHALON",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-FOREBRAIN",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-DIENCEPHALON",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-LEFT-HEMISPHERE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-RIGHT-HEMISPHERE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-CORPUS-CALLOSUM",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-ANTERIOR-COMMISSURE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-POSTERIOR-COMMISSURE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-FRONTAL-LOBE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PARIETAL-LOBE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-TEMPORAL-LOBE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-OCCIPITAL-LOBE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-INSULAR-LOBE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-LIMBIC-LOBE",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PRECENTRAL-GYRUS",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-POSTCENTRAL-GYRUS",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-DLPFC",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-IFG-BROCA",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-OFC-VMPFC",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

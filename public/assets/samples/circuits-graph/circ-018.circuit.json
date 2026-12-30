@@ -1,0 +1,62 @@
+{
+  "circuitId": "CIRC-018",
+  "name": "Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "GABA",
+    "Norepinephrine",
+    "Serotonin",
+    "Histamine",
+    "Orexin"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-HYPOTHALAMUS",
+      "mniMm": [
+        4.0,
+        -4.0,
+        -10.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-LOCUS-COERULEUS",
+      "mniMm": [
+        4.0,
+        -36.0,
+        -24.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-RAPHE-NUCLEI",
+      "mniMm": [
+        0.0,
+        -28.0,
+        -18.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-HYPOTHALAMUS",
+      "target": "ANAT-LOCUS-COERULEUS",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "estimatedDelayMs": 5.82
+    },
+    {
+      "source": "ANAT-LOCUS-COERULEUS",
+      "target": "ANAT-RAPHE-NUCLEI",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "estimatedDelayMs": 1.8
+    }
+  ],
+  "references": [
+    "REF-SCAMMELL-2017"
+  ],
+  "schemaVersion": "1.0.0"
+}

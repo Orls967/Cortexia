@@ -1,0 +1,52 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-021-sislow",
+  "modelId": "MODEL-021",
+  "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+  "presetId": "SIslow",
+  "label": "Synchronous irregular, slow (g = 4.5, η = 0.9)",
+  "description": "Low-rate slow oscillation near threshold.",
+  "sourceKernelFile": "src/kernels/models/networks.ts",
+  "experimentId": "EXP-030",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.2,
+    "durationMs": 500,
+    "seed": 4246
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V_mean": 0.0
+  },
+  "parameters": {
+    "PARAM-063": {
+      "symbol": "g_Brunel",
+      "value": 5.0,
+      "unit": "dimensionless"
+    },
+    "PARAM-064": {
+      "symbol": "eta_Brunel",
+      "value": 2.0,
+      "unit": "dimensionless"
+    },
+    "PARAM-065": {
+      "symbol": "D_Brunel",
+      "value": 1.5,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 4000,
+    "maxDurationMs": 5000,
+    "workerMemoryBudgetMb": 192
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

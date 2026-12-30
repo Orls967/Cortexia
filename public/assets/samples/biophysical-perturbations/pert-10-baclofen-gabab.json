@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-10-BACLOFEN-GABAB",
+  "targetModelId": "MODEL-017",
+  "description": "GABA_B Slow Hyperpolarizing Modulatory Dampening",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

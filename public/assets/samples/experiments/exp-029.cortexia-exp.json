@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-029",
+  "title": "Feedforward Synfire Pulse-Packet Survival vs Dispersion Map",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-020",
+  "primaryScale": "L5",
+  "hypothesis": "Initial synchronous spike packets (a_1, sigma_1) above the separatrix converge to a stable sub-millisecond synfire wave across 8 layers.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 200.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Initial packet size a_1",
+    "Initial jitter sigma_1 (ms)"
+  ],
+  "dependentMetrics": [
+    "Final layer packet survival",
+    "Output jitter sigma_L (ms)"
+  ],
+  "validationCaseId": "VAL-BRUNEL-001",
+  "references": [
+    "REF-DAYAN-2001"
+  ]
+}

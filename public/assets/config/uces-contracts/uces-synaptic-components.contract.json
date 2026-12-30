@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Synaptic components",
+  "slug": "synaptic-components",
+  "targetRegistryPrefix": "MECH-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects active zone, vesicle, cleft, or PSD in Studio C",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

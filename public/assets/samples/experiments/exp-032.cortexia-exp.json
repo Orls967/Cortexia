@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-032",
+  "title": "Oja Normalized Hebbian Rule vs Unbounded Hebbian PCA Convergence",
+  "experimentType": "EXP_MODEL_COMPARISON",
+  "modelId": "MODEL-023",
+  "primaryScale": "L4",
+  "hypothesis": "Unbounded correlation Hebbian weights diverge to saturation, whereas Oja's rule converges smoothly to the unit-norm first principal eigenvector.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "durationMs": 5000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "alpha_Oja",
+    "Input correlation r"
+  ],
+  "dependentMetrics": [
+    "Weight norm ||w||_2",
+    "Principal eigenvector angle error (deg)"
+  ],
+  "validationCaseId": "VAL-OJA-001",
+  "references": [
+    "REF-OJA-1982"
+  ]
+}

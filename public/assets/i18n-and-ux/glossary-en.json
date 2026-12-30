@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "language": "English",
+  "schemaVersion": "1.0.0",
+  "terms": {
+    "appTagline": "Computational Neuroscience & Brain Systems Platform",
+    "disclaimer": "Educational & theoretical scope only; non-clinical and non-diagnostic.",
+    "actionPotential": "Action Potential",
+    "synapticPlasticity": "Synaptic Plasticity (STDP / LTP / LTD)",
+    "connectome": "Structural & Functional Brain Connectome",
+    "restingStateNetwork": "Resting-State Functional Network (RSN)",
+    "numericalSolver": "Numerical ODE/SDE Solver",
+    "phaseLockingValue": "Phase-Locking Value (PLV)",
+    "hoverTooltip": "Hover Preview",
+    "inspectorDrawer": "UCES Inspector",
+    "detailPage": "Full Entity Detail Page"
+  }
+}

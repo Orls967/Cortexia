@@ -1,0 +1,59 @@
+{
+  "circuitId": "CIRC-010",
+  "name": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-THALAMUS",
+      "mniMm": [
+        12.0,
+        -18.0,
+        8.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-TRN",
+      "mniMm": [
+        20.0,
+        -16.0,
+        8.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "mniMm": [
+        0.4,
+        -42.0,
+        12.8
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-THALAMUS",
+      "target": "ANAT-TRN",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.5
+    },
+    {
+      "source": "ANAT-TRN",
+      "target": "ANAT-NEOCORTEX-L456",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.49
+    }
+  ],
+  "references": [
+    "REF-JANSEN-RIT-1995"
+  ],
+  "schemaVersion": "1.0.0"
+}

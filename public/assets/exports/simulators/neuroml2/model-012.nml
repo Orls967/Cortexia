@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_012">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-012: Alpha-Function Postsynaptic Conductance Model (Conductance-Based Synapses, scale L4). Models finite synaptic rise time peaking at t = tau_alpha and voltage-dependent driving force. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_012" description="2-state linear ODE cascade conductance">
+    <Parameter name="g_max_alpha" dimension="nS" description="PARAM-040: Alpha-Synapse Peak Conductance (default=2.0 nS)" />
+    <Parameter name="tau_alpha" dimension="ms" description="PARAM-041: Alpha-Synapse Time-to-Peak Constant (default=2.0 ms)" />
+    <Dynamics>
+      <StateVariable name="z" dimension="dimensionless" exposure="z" />
+      <StateVariable name="g_syn" dimension="nS" exposure="g_syn" />
+      <OnStart>
+        <StateAssignment variable="z" value="0.0" />
+        <StateAssignment variable="g_syn" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-012" solver="SOLVER-RK4" defaultDtMs="0.1">
+      <equation id="EQ-040" name="Alpha-Function Postsynaptic Conductance Kernel" lhsUnit="nS" rhsUnit="nS">g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \frac{t - t_0}{\tau_\alpha} \exp\left(1 - \frac{t - t_0}{\tau_\alpha}\right) \Theta(t - t_0)</equation>
+      <equation id="EQ-041" name="Second-Order ODE Cascade for Alpha-Function Synapse" lhsUnit="nS/ms" rhsUnit="nS/ms">\frac{dz}{dt} = -\frac{z}{\tau_\alpha} + e \sum_f \delta(t - t^{(f)}), \qquad \frac{dg_{\mathrm{syn}}}{dt} = \frac{\bar{g}_{\mathrm{syn}}z - g_{\mathrm{syn}}}{\tau_\alpha}</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-DAYAN-2001" />
+      <reference id="REF-DESTEXHE-1994" />
+    </references>
+  </annotation>
+</neuroml>

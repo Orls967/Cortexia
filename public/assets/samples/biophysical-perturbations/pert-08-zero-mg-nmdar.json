@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-08-ZERO-MG-NMDAR",
+  "targetModelId": "MODEL-014",
+  "description": "Zero Extracellular [Mg2+]_o Relieving NMDA Pore Block",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

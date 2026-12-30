@@ -1,0 +1,27 @@
+{
+  "id": "REF-KURAMOTO-1984",
+  "type": "article-journal",
+  "title": "Cooperative phenomena in coupled oscillator systems under external fields",
+  "author": [
+    {
+      "family": "Kuramoto",
+      "given": "Y."
+    },
+    {
+      "family": "Acebrón",
+      "given": "J. A. et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2005
+      ]
+    ]
+  },
+  "container-title": "Reviews of Modern Physics",
+  "DOI": "10.1103/RevModPhys.77.137",
+  "URL": "https://doi.org/10.1103/RevModPhys.77.137",
+  "note": "Canonical coupled phase-oscillator equations and order parameter synchronization threshold",
+  "keyword": "Kuramoto Model, Synchronization"
+}

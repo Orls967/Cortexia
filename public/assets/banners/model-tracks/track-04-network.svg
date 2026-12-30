@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" width="920" height="210" role="img" aria-label="4 · Spiking Networks">
+  <rect width="920" height="210" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="9" height="210" rx="4" fill="#EF4444"/>
+  <text x="36" y="42" fill="#EF4444" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">CORTEXIA MODEL TRACK · RECOMMENDED START: MODEL-021 · 3 MODELS</text>
+  <text x="36" y="84" fill="#F8FAFC" font-size="28" font-weight="800" font-family="Inter,system-ui,sans-serif">4 · Spiking Networks</text>
+  <text x="36" y="116" fill="#CBD5E1" font-size="15" font-family="Inter,system-ui,sans-serif">Circuits of excitatory and inhibitory neurons</text>
+  <rect x="36" y="152" width="76" height="28" rx="6" fill="#1E293B" fill-opacity="1.0" stroke="#334155"/><text x="74" y="170" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-020</text><rect x="120" y="152" width="76" height="28" rx="6" fill="#EF4444" fill-opacity="0.26" stroke="#EF4444"/><text x="158" y="170" text-anchor="middle" fill="#EF4444" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-021</text><rect x="204" y="152" width="76" height="28" rx="6" fill="#1E293B" fill-opacity="1.0" stroke="#334155"/><text x="242" y="170" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-022</text>
+</svg>

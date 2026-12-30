@@ -1,0 +1,44 @@
+{
+  "circuitId": "CIRC-003",
+  "name": "Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket)",
+  "category": "LOCAL_MICROCIRCUIT_MOTIF",
+  "primaryScale": "L5",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "CELL-PYRAMIDAL-L23",
+      "mniMm": [
+        22.0,
+        -32.0,
+        17.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "CELL-INTERNEURON-PV-BASKET",
+      "mniMm": [
+        32.4,
+        12.6,
+        7.3
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "CELL-PYRAMIDAL-L23",
+      "target": "CELL-INTERNEURON-PV-BASKET",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.8
+    }
+  ],
+  "references": [
+    "REF-BUZSAKI-2012",
+    "REF-WILSON-COWAN-1972"
+  ],
+  "schemaVersion": "1.0.0"
+}

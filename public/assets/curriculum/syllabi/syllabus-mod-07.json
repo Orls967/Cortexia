@@ -1,0 +1,48 @@
+{
+  "syllabusId": "SYLLABUS-MOD-07",
+  "moduleId": "MOD-07",
+  "weekNumber": 7,
+  "title": "Oscillations, Neural Mass Models & Whole-Brain Connectomics",
+  "scaleFocus": "L7",
+  "primaryRoute": "/explore/connectomics",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L7.",
+    "Execute and perturb MODEL-018, MODEL-027, MODEL-028 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-018",
+      "MODEL-027",
+      "MODEL-028"
+    ],
+    "experiments": [
+      "EXP-036",
+      "EXP-041"
+    ],
+    "quiz": "quizzes/quiz-mod-07.json",
+    "flashcardsJson": "flashcards/json/deck-mod-07.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-07.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-018.ipynb",
+      "notebooks-ipynb/nb-model-027.ipynb",
+      "notebooks-ipynb/nb-model-028.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

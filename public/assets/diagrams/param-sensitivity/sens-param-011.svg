@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-011 sensitivity Morris-Lecar Potassium Conductance">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-011 · MODEL-002 · g_K_ML (mS/cm^2)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Morris-Lecar Potassium Conductance</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="182.2" y1="68" x2="182.2" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,155.0 L61.1,151.0 L68.2,146.6 L75.4,141.9 L82.5,136.7 L89.6,131.3 L96.7,125.6 L103.8,119.8 L111.0,113.8 L118.1,107.9 L125.2,102.1 L132.3,96.6 L139.4,91.4 L146.6,86.7 L153.7,82.7 L160.8,79.3 L167.9,76.7 L175.0,74.9 L182.2,74.1 L189.3,74.2 L196.4,75.1 L203.5,77.0 L210.6,79.8 L217.8,83.3 L224.9,87.4 L232.0,92.2 L239.1,97.4 L246.2,103.0 L253.4,108.8 L260.5,114.8 L267.6,120.7 L274.7,126.5 L281.8,132.2 L289.0,137.6 L296.1,142.6 L303.2,147.3 L310.3,151.7 L317.4,155.6 L324.6,159.1 L331.7,162.2 L338.8,164.9 L345.9,167.2 L353.0,169.2 L360.2,170.9 L367.3,172.3 L374.4,173.5 L381.5,174.5 L388.6,175.2 L395.8,175.9 L402.9,176.4 L410.0,176.8" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="182.2" cy="74.1" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=1</text>
+  <text x="182.2" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=8</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=20</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">∂y/∂p = 0 at Optimum (Resonant) · 1D Local Sensitivity</text>
+</svg>

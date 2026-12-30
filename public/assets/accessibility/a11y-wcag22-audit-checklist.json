@@ -1,0 +1,34 @@
+{
+  "manifestId": "a11y-wcag22-audit-checklist",
+  "title": "Machine-Readable WCAG 2.2 AA/AAA Conformance Checklist",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 5,
+  "entries": [
+    {
+      "criterion": "1.1.1 Non-text Content",
+      "level": "A",
+      "assetSupport": "All SVGs include role='img' + aria-label; 14 long-description manifests."
+    },
+    {
+      "criterion": "1.4.3 / 1.4.6 Contrast",
+      "level": "AA/AAA",
+      "assetSupport": "Dedicated WCAG AAA >= 7:1 CSS theme + Deuteranopia/Tritanopia overrides + GPU daltonization shader."
+    },
+    {
+      "criterion": "1.4.11 Non-text Contrast & Colorblind Patterns",
+      "level": "AA",
+      "assetSupport": "16 hatch/dot a11y SVG fill patterns + perceptual colormaps (zero rainbow/jet)."
+    },
+    {
+      "criterion": "2.1.1 Keyboard Navigation",
+      "level": "A",
+      "assetSupport": "4 visual shortcut & gesture maps + full focus-visible spec."
+    },
+    {
+      "criterion": "Math Accessibility (MathML 3.0)",
+      "level": "AAA",
+      "assetSupport": "108 W3C MathML .mml files + 108 ClearSpeak spoken-math strings."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="BM-001 Cold Boot &amp; Observatory Render">
+  <rect width="640" height="240" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="22" width="76" height="26" rx="6" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8"/>
+  <text x="62" y="39" text-anchor="middle" fill="#38BDF8" font-size="12" font-weight="700" font-family="ui-monospace,monospace">BM-001</text>
+  <text x="114" y="40" fill="#F8FAFC" font-size="15" font-weight="700" font-family="Inter,system-ui,sans-serif">Cold Boot &amp; Observatory Render</text>
+  <!-- Desktop budget -->
+  <text x="24" y="86" fill="#94A3B8" font-size="11" font-weight="600" font-family="ui-monospace,monospace">DESKTOP TARGET</text>
+  <text x="616" y="86" text-anchor="end" fill="#34D399" font-size="12" font-weight="700" font-family="ui-monospace,monospace">FCP ≤ 1.2 s, TTI ≤ 1.8 s</text>
+  <rect x="24" y="96" width="592" height="16" rx="8" fill="#1E293B"/>
+  <rect x="24" y="96" width="421" height="16" rx="8" fill="#10B981"/>
+  <!-- Mobile / Tablet budget -->
+  <text x="24" y="144" fill="#94A3B8" font-size="11" font-weight="600" font-family="ui-monospace,monospace">MOBILE / TABLET TARGET</text>
+  <text x="616" y="144" text-anchor="end" fill="#38BDF8" font-size="12" font-weight="700" font-family="ui-monospace,monospace">FCP ≤ 1.8 s, TTI ≤ 2.8 s</text>
+  <rect x="24" y="154" width="592" height="16" rx="8" fill="#1E293B"/>
+  <rect x="24" y="154" width="313" height="16" rx="8" fill="#38BDF8"/>
+  <!-- Footer -->
+  <line x1="24" y1="194" x2="616" y2="194" stroke="#1E293B"/>
+  <text x="24" y="218" fill="#64748B" font-size="10.5" font-family="ui-monospace,monospace">CORTEXIA PERFORMANCE BUDGET · ADR-006 / ADR-013 · CI TELEMETRY GATE</text>
+</svg>

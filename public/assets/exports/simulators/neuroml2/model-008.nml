@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_008">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-008: Adaptive Exponential Integrate-and-Fire (AdEx) (Adaptive Spiking Neuron, scale L3). Captures exponential Na+ spike initiation and subthreshold/spike-triggered adaptation across cortical cell classes. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_008" description="2D conductance-calibrated spiking neuron model">
+    <Parameter name="Delta_T_AdEx" dimension="mV" description="PARAM-027: AdEx Exponential Slope Factor (default=2.0 mV)" />
+    <Parameter name="V_T_AdEx" dimension="mV" description="PARAM-028: AdEx Effective Rheobase Threshold (default=-50.4 mV)" />
+    <Parameter name="a_AdEx" dimension="nS" description="PARAM-029: AdEx Subthreshold Adaptation Conductance (default=4.0 nS)" />
+    <Parameter name="b_AdEx" dimension="pA" description="PARAM-030: AdEx Spike-Triggered Adaptation Increment (default=80.5 pA)" />
+    <Parameter name="tau_w_AdEx" dimension="ms" description="PARAM-031: AdEx Adaptation Time Constant (default=144.0 ms)" />
+    <Dynamics>
+      <StateVariable name="V" dimension="mV" exposure="V" />
+      <StateVariable name="w" dimension="pA" exposure="w" />
+      <OnStart>
+        <StateAssignment variable="V" value="-70.6" />
+        <StateAssignment variable="w" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-008" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.05">
+      <equation id="EQ-034" name="Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE" lhsUnit="pA" rhsUnit="pA">C_m \frac{dV}{dt} = -g_L(V - E_L) + g_L \Delta_T \exp\left(\frac{V - V_T}{\Delta_T}\right) - w + I_{\mathrm{ext}}(t)</equation>
+      <equation id="EQ-035" name="AdEx Adaptation Current ODE and Spike Jump" lhsUnit="pA/ms" rhsUnit="pA/ms">\tau_w \frac{dw}{dt} = a(V - E_L) - w, \qquad V \ge V_{\mathrm{peak}} \implies V \leftarrow V_{\mathrm{reset}}, \ w \leftarrow w + b</equation>
+      <equation id="EQ-038" name="Sub-Step Linear Threshold Crossing Time Interpolation" lhsUnit="ms" rhsUnit="ms">t_{\mathrm{sp}} = t_n + h \frac{V_{\mathrm{th}} - V_n}{V_{n+1} - V_n}</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-BRETTE-GERSTNER-2005" />
+      <reference id="REF-GERSTNER-2014" />
+    </references>
+  </annotation>
+</neuroml>

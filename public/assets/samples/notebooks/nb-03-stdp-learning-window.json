@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
+  "notebooks": [
+    {
+      "id": "nb-03-stdp-learning-window",
+      "title": "Pair vs Triplet Spike-Timing-Dependent Plasticity",
+      "primaryModelOrMethod": "MODEL-024",
+      "linkedExperiments": [
+        "EXP-033"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "markdown": "# Pair vs Triplet Spike-Timing-Dependent Plasticity\n\n## Hypothesis\nSweep pre–post timing Δt from −50 ms to +50 ms and contrast asymmetric pair STDP against high-frequency triplet LTP facilitation.\n\n## Protocol\n1. Open `/lab/MODEL-024` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
+    }
+  ],
+  "runs": []
+}

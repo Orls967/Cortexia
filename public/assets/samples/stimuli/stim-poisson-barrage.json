@@ -1,0 +1,14 @@
+{
+  "stimulusId": "STIM-POISSON-BARRAGE",
+  "title": "Stochastic Poisson Excitatory/Inhibitory Spike Barrage",
+  "kind": "ou-noise",
+  "baseline": 0.0,
+  "amplitude": 10.0,
+  "startMs": 20.0,
+  "durationMs": 200.0,
+  "frequencyHz": 5.0,
+  "tauMs": 3.0,
+  "sigma": 2.5,
+  "seed": 1009,
+  "schemaVersion": "1.0.0"
+}

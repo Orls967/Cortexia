@@ -1,0 +1,139 @@
+{
+  "manifestId": "a11y-analytics-26",
+  "title": "Statistical & Spectral Method Spoken Interpretations for 26 ANALYTIC-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 26,
+  "entries": [
+    {
+      "id": "ANALYTIC-001",
+      "altText": "Zero-Phase Butterworth IIR Bandpass/Lowpass/Highpass/Notch Filter",
+      "longDescription": "Input: Time-series array x[n], sampling rate fs (Hz), cutoff frequencies [f_low, f_high], order N (2 or 4). Output: Zero-phase filtered signal y[n] (uV/mV) and magnitude/phase Bode response"
+    },
+    {
+      "id": "ANALYTIC-002",
+      "altText": "Linear-Phase Windowed-Sinc FIR Digital Filter",
+      "longDescription": "Input: Time-series array x[n], fs (Hz), cutoff frequency, Hann/Hamming tap count M. Output: Filtered signal y[n] with exact constant group delay"
+    },
+    {
+      "id": "ANALYTIC-003",
+      "altText": "Discrete Fourier Transform (DFT / Radix-2 FFT)",
+      "longDescription": "Input: Windowed time-series segment x[n] of length N, sampling rate fs (Hz). Output: Complex spectrum X[k], one-sided amplitude spectrum |X(f)|, and phase angle arg X(f)"
+    },
+    {
+      "id": "ANALYTIC-004",
+      "altText": "Welch Averaged Modified Periodogram Power Spectral Density (PSD)",
+      "longDescription": "Input: Time series x[n], fs (Hz), segment length L, overlap fraction (50%), Hann window. Output: Power spectral density P_xx(f) (uV^2/Hz) and canonical delta/theta/alpha/beta/gamma band powers"
+    },
+    {
+      "id": "ANALYTIC-005",
+      "altText": "Short-Time Fourier Transform (STFT) Time-Frequency Spectrogram",
+      "longDescription": "Input: Time series x[n], fs (Hz), sliding window length L, hop size H. Output: 2D time-frequency power matrix S_xx(t, f) (dB or uV^2/Hz)"
+    },
+    {
+      "id": "ANALYTIC-006",
+      "altText": "Complex Morlet Wavelet Time-Frequency Decomposition",
+      "longDescription": "Input: Time series x[n], fs (Hz), center frequency vector f_0, cycle count n_cycles (~7). Output: Instantaneous power |W(t,f)|^2, analytic phase phi(t,f), and Cone-of-Influence (COI) boundary"
+    },
+    {
+      "id": "ANALYTIC-007",
+      "altText": "Event-Related Potential (ERP) Time-Locked Trial Averaging",
+      "longDescription": "Input: Continuous signal x[n], event trigger timestamps t_m, pre/post epoch window [-200, +800 ms]. Output: Baseline-corrected mean ERP waveform v_ERP(tau) and +/- 1 SEM ribbon"
+    },
+    {
+      "id": "ANALYTIC-008",
+      "altText": "Signal Preprocessing, Common Average Reference & Artifact Rejection Pipeline",
+      "longDescription": "Input: Multichannel matrix X[c, n], channel status metadata, amplitude threshold (uV). Output: Re-referenced, demeaned, artifact-masked multichannel signal matrix"
+    },
+    {
+      "id": "ANALYTIC-009",
+      "altText": "Spike Train Raster & Gaussian-Kernel Population Firing Rate",
+      "longDescription": "Input: Array of neuron spike-time lists {t_i^(f)}, duration T (ms), kernel bandwidth sigma_K (ms). Output: 2D spike raster coordinates and continuous population firing rate R_pop(t) (Hz)"
+    },
+    {
+      "id": "ANALYTIC-010",
+      "altText": "Inter-Spike Interval (ISI) Histogram, CV_ISI & Local CV2",
+      "longDescription": "Input: Ordered spike times t^(1) < t^(2) < ... < t^(N_sp) with N_sp >= 5. Output: ISI distribution histogram, mean ISI (ms), global CV_ISI, and local rate-robust CV2"
+    },
+    {
+      "id": "ANALYTIC-011",
+      "altText": "Fano Factor Spike-Count Variability Analysis",
+      "longDescription": "Input: Spike counts N_sp across M trials or non-overlapping counting windows of width W (ms). Output: Fano factor F(W) = Var(N_sp)/E[N_sp] across window sizes"
+    },
+    {
+      "id": "ANALYTIC-012",
+      "altText": "Peri-Stimulus Time Histogram (PSTH)",
+      "longDescription": "Input: Multi-trial spike times aligned to stimulus onset, bin width Delta_bin (ms). Output: Time-resolved trial-averaged firing rate histogram r_PSTH(t) (Hz)"
+    },
+    {
+      "id": "ANALYTIC-013",
+      "altText": "Spike-Triggered Average (STA) Linear Filter Estimation",
+      "longDescription": "Input: Continuous stimulus waveform s(t) and spike times {t^(f)}, pre-spike lag window [0, tau_max]. Output: Average pre-spike stimulus waveform STA(tau)"
+    },
+    {
+      "id": "ANALYTIC-014",
+      "altText": "Spike-Train Cross-Correlogram (CCG) & Auto-Correlogram (ACG)",
+      "longDescription": "Input: Spike trains of neuron pair (i, j), max lag +/- tau_max (ms), bin width Delta (ms). Output: Normalized coincidence rate C_ij(tau) and jitter/shift-predictor baseline"
+    },
+    {
+      "id": "ANALYTIC-015",
+      "altText": "Population Synchrony (chi), Phase-Locking Value (PLV) & Coherence",
+      "longDescription": "Input: Population voltages V_i(t) or narrowband Hilbert/wavelet phases phi_x(t), phi_y(t). Output: Golomb-Rinzel synchrony chi in [0,1], pairwise PLV matrix, and spectral coherence C_xy(f)"
+    },
+    {
+      "id": "ANALYTIC-016",
+      "altText": "Node Degree, In/Out Strength & Density Distribution",
+      "longDescription": "Input: Directed or undirected adjacency matrix A_ij / W_ij (N x N). Output: Per-node degree k_i, in/out strength s_i, graph density, and degree distribution P(k)"
+    },
+    {
+      "id": "ANALYTIC-017",
+      "altText": "Clustering Coefficient, Triangles & Node Betweenness Centrality",
+      "longDescription": "Input: Adjacency matrix A_ij / W_ij (N x N). Output: Local clustering C_i, global clustering C, and Brandes shortest-path betweenness centrality b_i"
+    },
+    {
+      "id": "ANALYTIC-018",
+      "altText": "Characteristic Path Length, Global Efficiency & Small-Worldness (sigma_SW)",
+      "longDescription": "Input: Adjacency matrix A_ij / W_ij and M=20 degree-preserving Maslov-Sneppen null graphs. Output: Characteristic path length L, global efficiency E_glob, normalized gamma=C/C_rand, lambda=L/L_rand, and sigma_SW"
+    },
+    {
+      "id": "ANALYTIC-019",
+      "altText": "Newman-Girvan Modularity Q, Community Detection & Lesion Robustness",
+      "longDescription": "Input: Weighted matrix W_ij, resolution parameter gamma_res, lesion fraction schedule f. Output: Optimal partition assignments c_i, modularity score Q, and LCC(f)/E_glob(f) robustness curves"
+    },
+    {
+      "id": "ANALYTIC-020",
+      "altText": "Descriptive Statistics, Quantiles & Parametric Distribution Fitting",
+      "longDescription": "Input: 1D sample vector x (n >= 5). Output: Mean, SD, SEM, median, IQR, skewness, kurtosis, ECDF, and Gaussian/Poisson/Log-Normal MLE fits"
+    },
+    {
+      "id": "ANALYTIC-021",
+      "altText": "Pearson Linear & Spearman Rank Correlation Matrix",
+      "longDescription": "Input: Paired sample vectors (x, y) or multichannel matrix X. Output: Pearson r, Spearman rho, p-values, and 95% Fisher-z confidence intervals"
+    },
+    {
+      "id": "ANALYTIC-022",
+      "altText": "Ordinary Least Squares (OLS) Regression & Residual Diagnostics",
+      "longDescription": "Input: Design matrix X (n x p) and response vector y (n x 1). Output: Coefficient vector beta_hat, standard errors, R^2, adjusted R^2, Durbin-Watson statistic, and residual plots"
+    },
+    {
+      "id": "ANALYTIC-023",
+      "altText": "Nonparametric Bootstrap Confidence Interval Estimation",
+      "longDescription": "Input: Sample vector(s), target estimator theta(x), resample count B (1000..5000), PRNG seed. Output: Bootstrap standard error SE_boot, bias estimate, and 95% percentile confidence interval"
+    },
+    {
+      "id": "ANALYTIC-024",
+      "altText": "Two-Sample Permutation Test & Benjamini-Hochberg FDR Correction",
+      "longDescription": "Input: Two sample groups (A, B) or vector of m hypothesis p-values, target q_FDR (0.05). Output: Exact/Monte-Carlo permutation p-value, BH critical thresholds, and FDR-adjusted q-values"
+    },
+    {
+      "id": "ANALYTIC-025",
+      "altText": "Nonlinear Least-Squares Parameter Estimation & Local Sensitivity Index",
+      "longDescription": "Input: Model function M(p), empirical target vector y, baseline parameter vector p_0. Output: Best-fit parameter vector p_hat, residual RMSE, and dimensionless sensitivity matrix S_pk^M"
+    },
+    {
+      "id": "ANALYTIC-026",
+      "altText": "Akaike & Bayesian Information Criterion (AIC / BIC) Model Selection",
+      "longDescription": "Input: Competing fitted models {M_1, M_2, ...} with parameter counts k_i, sample size n, and log-likelihoods. Output: AIC, finite-sample AICc, BIC, Delta_AIC, and Akaike model weights"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

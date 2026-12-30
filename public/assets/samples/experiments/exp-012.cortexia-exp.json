@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-012",
+  "title": "CUBA-LIF Analytical vs Numerical f-I Curve Verification",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-005",
+  "primaryScale": "L3",
+  "hypothesis": "Simulated LIF firing rates across suprathreshold currents match the logarithmic analytical solution within <0.2%.",
+  "executionConfig": {
+    "solverId": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 500.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "I_ext (200..600 pA)"
+  ],
+  "dependentMetrics": [
+    "Simulated vs analytical firing rate (Hz)"
+  ],
+  "validationCaseId": "VAL-LIF-001",
+  "references": [
+    "REF-ABBOTT-1999",
+    "REF-DAYAN-2001"
+  ]
+}

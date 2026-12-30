@@ -1,0 +1,27 @@
+{
+  "id": "REF-SIGEL-2012",
+  "type": "article-journal",
+  "title": "Structure, function, and modulation of GABAA receptors",
+  "author": [
+    {
+      "family": "Sigel",
+      "given": "E."
+    },
+    {
+      "family": "Steinmann",
+      "given": "M. E."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2012
+      ]
+    ]
+  },
+  "container-title": "Journal of Biological Chemistry",
+  "DOI": "10.1074/jbc.R112.386664",
+  "URL": "https://doi.org/10.1074/jbc.R112.386664",
+  "note": "Pentameric structure and chloride conductance gating of GABAA receptors",
+  "keyword": "GABA_A Receptor, Chloride Inhibition"
+}

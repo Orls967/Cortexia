@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
+  "notebooks": [
+    {
+      "id": "nb-06-digital-twin-ablation-study",
+      "title": "Cross-Scale Digital Twin & Virtual Hub Lesion Study",
+      "primaryModelOrMethod": "MODEL-028",
+      "linkedExperiments": [
+        "EXP-040",
+        "EXP-041",
+        "EXP-042"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "markdown": "# Cross-Scale Digital Twin & Virtual Hub Lesion Study\n\n## Hypothesis\nRun baseline vs intervention across EXP-040/041/042 and test hub vs random lesion robustness in 68-region connectome.\n\n## Protocol\n1. Open `/lab/MODEL-028` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
+    }
+  ],
+  "runs": []
+}

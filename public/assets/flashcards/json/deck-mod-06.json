@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-06",
+  "title": "MOD-06 · Sensory, Motor & Autonomic Functional Systems",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-06-01",
+      "front": "Explain functional brain system Hypothalamic-Pituitary Neuroendocrine & Stress Axis System (SYS-NEUROENDOCRINE).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-NEUROENDOCRINE",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-02",
+      "front": "Explain functional brain system Visual System (SYS-VISUAL).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-VISUAL",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-03",
+      "front": "Explain functional brain system Auditory System (SYS-AUDITORY).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-AUDITORY",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-04",
+      "front": "Explain functional brain system Somatosensory System (SYS-SOMATOSENSORY).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-SOMATOSENSORY",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-05",
+      "front": "Explain functional brain system Vestibular Balance & Gaze Stabilization System (SYS-VESTIBULAR).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-VESTIBULAR",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-06",
+      "front": "Explain functional brain system Olfactory Chemosensory System (SYS-OLFACTORY).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-OLFACTORY",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-07",
+      "front": "Explain functional brain system Gustatory & Viscerosensory Taste System (SYS-GUSTATORY).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-GUSTATORY",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-08",
+      "front": "Explain functional brain system Somatic Voluntary & Subcortical Motor Control System (SYS-MOTOR).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-MOTOR",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-09",
+      "front": "Explain functional brain system Autonomic Nervous System (Sympathetic, Parasympathetic & Enteric) (SYS-AUTONOMIC).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-AUTONOMIC",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-10",
+      "front": "Explain functional brain system Nociceptive & Descending Pain Modulation System (SYS-PAIN).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-PAIN",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-11",
+      "front": "Explain functional brain system Sleep, Wakefulness & Circadian Arousal System (SYS-SLEEP).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-SLEEP",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-12",
+      "front": "Explain functional brain system Emotion, Threat Valuation & Affective Regulation System (SYS-EMOTION).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-EMOTION",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-13",
+      "front": "Explain functional brain system Mesocorticolimbic Reward, Valuation & Reinforcement System (SYS-REWARD).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-REWARD",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-14",
+      "front": "Explain functional brain system Declarative & Spatial Memory Consolidation System (SYS-MEMORY-CONSOLIDATION).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-MEMORY-CONSOLIDATION",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-15",
+      "front": "Explain functional brain system Dual-Stream Speech & Language System (SYS-LANGUAGE).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-LANGUAGE",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-16",
+      "front": "Explain functional brain system Frontoparietal Executive Control & Attention System (SYS-EXECUTIVE-CONTROL).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-EXECUTIVE-CONTROL",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-17",
+      "front": "Explain functional brain system Default Mode & Internal Mentation Network System (SYS-DEFAULT-MODE).",
+      "back": "",
+      "hint": "Scale L9",
+      "scale": "L9",
+      "entityId": "SYS-DEFAULT-MODE",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "systems"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-18",
+      "front": "Explain physiological mechanism Resting Membrane Potential Generation (MECH-001).",
+      "back": "Establishment of negative intracellular potential (-65 to -75 mV) via K2P leak channels and Na+/K+-ATPase gradients.",
+      "hint": "Scale L2",
+      "scale": "L2",
+      "entityId": "MECH-001",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-19",
+      "front": "Explain physiological mechanism Nernst Electrochemical Equilibrium Balance (MECH-002).",
+      "back": "Thermodynamic balance between concentration gradient diffusion and electrical drift across a selective pore.",
+      "hint": "Scale L1",
+      "scale": "L1",
+      "entityId": "MECH-002",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-20",
+      "front": "Explain physiological mechanism Electrogenic Na+/K+-ATPase Active Ion Pumping (MECH-003).",
+      "back": "ATP-hydrolyzing extrusion of 3 Na+ for 2 K+ imported, maintaining ionic driving forces after spike trains.",
+      "hint": "Scale L1",
+      "scale": "L1",
+      "entityId": "MECH-003",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-21",
+      "front": "Explain physiological mechanism Chloride Homeostasis & Developmental GABA Polarity Shift (NKCC1 to KCC2) (MECH-004).",
+      "back": "Upregulation of KCC2 chloride extrusion lowers internal [Cl-], converting GABA_A responses from depolarizing to hyperpolarizing.",
+      "hint": "Scale L1",
+      "scale": "L1",
+      "entityId": "MECH-004",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-22",
+      "front": "Explain physiological mechanism Membrane Capacitive Charging & RC Low-Pass Filtering (MECH-005).",
+      "back": "Lipid bilayer capacitance integrates current inputs with characteristic time constant tau_m = R_m * C_m.",
+      "hint": "Scale L2",
+      "scale": "L2",
+      "entityId": "MECH-005",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-23",
+      "front": "Explain physiological mechanism Voltage-Sensor S4 Helix Translocation (MECH-006).",
+      "back": "Outward movement of positively charged arginine residues in S4 segments upon depolarization opens voltage-gated channel pores.",
+      "hint": "Scale L1",
+      "scale": "L1",
+      "entityId": "MECH-006",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-24",
+      "front": "Explain physiological mechanism Action Potential Threshold & Regenerative Na+ Upstroke (MECH-007).",
+      "back": "Positive Hodgkin cycle where depolarization opens NaV m-gates, driving rapid inward I_Na toward E_Na.",
+      "hint": "Scale L3",
+      "scale": "L3",
+      "entityId": "MECH-007",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-06-25",
+      "front": "Explain physiological mechanism Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate) (MECH-008).",
+      "back": "Intracellular III-IV linker IFM motif occludes the inner NaV pore shortly after activation, terminating the AP peak.",
+      "hint": "Scale L1",
+      "scale": "L1",
+      "entityId": "MECH-008",
+      "tags": [
+        "cortexia",
+        "mod-06",
+        "mechanisms"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

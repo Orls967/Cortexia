@@ -1,0 +1,27 @@
+{
+  "id": "REF-JANSEN-RIT-1995",
+  "type": "article-journal",
+  "title": "Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns",
+  "author": [
+    {
+      "family": "Jansen",
+      "given": "B. H."
+    },
+    {
+      "family": "Rit",
+      "given": "V. G."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1995
+      ]
+    ]
+  },
+  "container-title": "Biological Cybernetics",
+  "DOI": "10.1007/BF00199471",
+  "URL": "https://doi.org/10.1007/BF00199471",
+  "note": "Three-population cortical column neural mass model generating alpha rhythms and VEPs",
+  "keyword": "Neural Mass, EEG Alpha, Jansen-Rit"
+}

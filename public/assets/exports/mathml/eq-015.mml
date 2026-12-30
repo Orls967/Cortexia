@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-015 First-Order Hodgkin-Huxley Gating Kinetic ODE: Two-state Markov transition kinetics for voltage-dependent ion channel gates.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>dx</mi><mi>dt</mi></mrow><mo>=</mo><mrow><msub><mi>φ</mi><mi>T</mi></msub><mo>≤</mo><mi>ft</mi><mo>[</mo><msub><mi>α</mi><mi>x</mi></msub><mo>(</mo><mi>V</mi><mo>)</mo><mo>(</mo><mn>1</mn><mo>-</mo><mi>x</mi><mo>)</mo><mo>-</mo><msub><mi>β</mi><mi>x</mi></msub><mo>(</mo><mi>V</mi><mo>)</mo><mi>x</mi><mo>]</mo><mo>=</mo><msub><mi>φ</mi><mi>T</mi></msub><mo>/</mo><msub><mi>x</mi><mi>(</mi></msub><mi>V</mi><mo>)</mo><mo>-</mo><mi>x</mi><msub><mi>τ</mi><mi>x</mi></msub><mo>(</mo><mi>V</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{dx}{dt} = \phi_T \left[\alpha_x(V)(1 - x) - \beta_x(V)x\right] = \phi_T \frac{x_\infty(V) - x}{\tau_x(V)}</annotation>
+  </semantics>
+</math>

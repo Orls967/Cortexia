@@ -1,0 +1,35 @@
+{
+  "name": "CORTEXIA \u2014 Computational Neuroscience & Brain Systems Platform",
+  "short_name": "CORTEXIA",
+  "description": "Explore the Brain. Decode Its Dynamics. Model Its Intelligence. Educational and research use only; not a clinical tool.",
+  "start_url": "/Cortexia/",
+  "scope": "/Cortexia/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0A0E17",
+  "theme_color": "#0A0E17",
+  "categories": [
+    "education",
+    "science"
+  ],
+  "icons": [
+    {
+      "src": "/Cortexia/assets/icons/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Cortexia/assets/icons/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Cortexia/assets/icons/pwa/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

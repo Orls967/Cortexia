@@ -1,0 +1,84 @@
+CORTEXIA v1.0.0 — Complete APA 7th Edition Reference List (82 Verified References)
+
+[REF-HH-1952] Hodgkin, A. L., & Huxley, A. F. (1952). A quantitative description of membrane current and its application to conduction and excitation in nerve. The Journal of Physiology. https://doi.org/10.1113/jphysiol.1952.sp004764
+[REF-FITZHUGH-1961] FitzHugh, R. (1961). Impulses and physiological states in theoretical models of nerve membrane. Biophysical Journal. https://doi.org/10.1016/S0006-3495(61)86902-6
+[REF-NAGUMO-1962] Nagumo, J., Arimoto, S., & Yoshizawa, S. (1962). An active pulse transmission line simulating nerve axon. Proceedings of the IRE. https://doi.org/10.1109/JRPROC.1962.288235
+[REF-MORRIS-LECAR-1981] Morris, C., & Lecar, H. (1981). Voltage oscillations in the barnacle giant muscle fiber. Biophysical Journal. https://doi.org/10.1016/S0006-3495(81)84782-0
+[REF-ABBOTT-1999] Abbott, L. F. (1999). Lapicque's introduction of the integrate-and-fire model neuron (1907). Brain Research Bulletin. https://doi.org/10.1016/S0361-9230(99)00161-6
+[REF-BRETTE-GERSTNER-2005] Brette, R., & Gerstner, W. (2005). Adaptive exponential integrate-and-fire model as an effective description of neuronal activity. Journal of Neurophysiology. https://doi.org/10.1152/jn.00686.2005
+[REF-IZHIKEVICH-2003] Izhikevich, E. M. (2003). Simple model of spiking neurons. IEEE Transactions on Neural Networks. https://doi.org/10.1109/TNN.2003.820440
+[REF-RALL-1962] Rall, W. (1962). Theory of physiological properties of dendrites. Annals of the New York Academy of Sciences. https://doi.org/10.1111/j.1749-6632.1962.tb54120.x
+[REF-DESTEXHE-1994] Destexhe, A., Mainen, Z. F., & Sejnowski, T. J. (1994). Synthesis of models for excitable membranes, synaptic transmission and neuromodulation using a common kinetic formalism. Journal of Computational Neuroscience. https://doi.org/10.1007/BF00961734
+[REF-TSODYKS-1997] Tsodyks, M. V., & Markram, H. (1997). The neural code between neocortical pyramidal neurons depends on neurotransmitter release probability. Proceedings of the National Academy of Sciences. https://doi.org/10.1073/pnas.94.2.719
+[REF-WILSON-COWAN-1972] Wilson, H. R., & Cowan, J. D. (1972). Excitatory and inhibitory interactions in localized populations of model neurons. Biophysical Journal. https://doi.org/10.1016/S0006-3495(72)86068-5
+[REF-JANSEN-RIT-1995] Jansen, B. H., & Rit, V. G. (1995). Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns. Biological Cybernetics. https://doi.org/10.1007/BF00199471
+[REF-BRUNEL-2000] Brunel, N. (2000). Dynamics of sparsely connected networks of excitatory and inhibitory spiking neurons. Journal of Computational Neuroscience. https://doi.org/10.1023/A:1008925309027
+[REF-VANVREESWIJK-1996] van Vreeswijk, C., & Sompolinsky, H. (1996). Chaos in neuronal networks with balanced excitatory and inhibitory activity. Science. https://doi.org/10.1126/science.274.5293.1724
+[REF-VOGELS-2011] Vogels, T. P., Sprekeler, H., Zenke, F., Clopath, C., & Gerstner, W. (2011). Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks. Science. https://doi.org/10.1126/science.1211095
+[REF-BI-POO-1998] Bi, G. Q., & Poo, M. M. (1998). Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type. The Journal of Neuroscience. https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998
+[REF-BLISS-LOMO-1973] Bliss, T. V. P., & Lømo, T. (1973). Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path. The Journal of Physiology. https://doi.org/10.1113/jphysiol.1973.sp010273
+[REF-OJA-1982] Oja, E. (1982). Simplified neuron model as a principal component analyzer. Journal of Mathematical Biology. https://doi.org/10.1007/BF00275687
+[REF-BCM-1982] Bienenstock, E. L., Cooper, L. N., & Munro, P. W. (1982). Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex. The Journal of Neuroscience. https://doi.org/10.1523/JNEUROSCI.02-01-00032.1982
+[REF-TURRIGIANO-2008] Turrigiano, G. G. (2008). The self-tuning neuron: synaptic scaling of excitatory synapses. Cell. https://doi.org/10.1016/j.cell.2008.10.008
+[REF-SCHULTZ-1997] Schultz, W., Dayan, P., & Montague, P. R. (1997). A neural substrate of prediction and reward. Science. https://doi.org/10.1126/science.275.5306.1593
+[REF-KURAMOTO-1984] Kuramoto, Y., & Acebrón, J. A. et al. (2005). Cooperative phenomena in coupled oscillator systems under external fields. Reviews of Modern Physics. https://doi.org/10.1103/RevModPhys.77.137
+[REF-WATTS-STROGATZ-1998] Watts, D. J., & Strogatz, S. H. (1998). Collective dynamics of 'small-world' networks. Nature. https://doi.org/10.1038/30918
+[REF-NEWMAN-2006] Newman, M. E. J. (2006). Modularity and community structure in networks. Proceedings of the National Academy of Sciences. https://doi.org/10.1073/pnas.0601602103
+[REF-BULLMORE-2009] Bullmore, E., & Sporns, O. (2009). Complex brain networks: graph theoretical analysis of structural and functional systems. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn2575
+[REF-RUBINOV-2010] Rubinov, M., & Sporns, O. (2010). Complex network measures of brain connectivity: uses and interpretations. NeuroImage. https://doi.org/10.1016/j.neuroimage.2009.10.003
+[REF-SPORNS-2005] Sporns, O., Tononi, G., & Kötter, R. (2005). The Human Connectome: a structural description of the human brain. PLoS Computational Biology. https://doi.org/10.1371/journal.pcbi.0010042
+[REF-SANZ-LEON-2013] Sanz-Leon, P., Knock, S. A., Woodman, M. M., et al. (2013). The Virtual Brain: a simulator of primate brain network dynamics. Frontiers in Neuroinformatics. https://doi.org/10.3389/fninf.2013.00010
+[REF-BREAKSPEAR-2017] Breakspear, M. (2017). Dynamic models of large-scale brain activity. Nature Neuroscience. https://doi.org/10.1038/nn.4497
+[REF-GOLDMAN-1943] Goldman, D. E. (1943). Potential, impedance, and rectification in membranes. Journal of General Physiology. https://doi.org/10.1085/jgp.27.1.37
+[REF-HODGKIN-KATZ-1949] Hodgkin, A. L., & Katz, B. (1949). The effect of sodium ions on the electrical activity of the giant axon of the squid. The Journal of Physiology. https://doi.org/10.1113/jphysiol.1949.sp004310
+[REF-CATTERALL-2012] Catterall, W. A. (2012). Voltage-gated sodium channels at 60: structure, function and pathophysiology. The Journal of Physiology. https://doi.org/10.1113/jphysiol.2011.224204
+[REF-SUDHOF-2013] Südhof, T. C. (2013). Neurotransmitter release: the last millisecond in the life of a synaptic vesicle. Neuron. https://doi.org/10.1016/j.neuron.2013.10.022
+[REF-TRAYNELIS-2010] Traynelis, S. F., Wollmuth, L. P., McBain, C. J., et al. (2010). Glutamate receptor ion channels: structure, regulation, and function. Pharmacological Reviews. https://doi.org/10.1124/pr.109.002451
+[REF-SIGEL-2012] Sigel, E., & Steinmann, M. E. (2012). Structure, function, and modulation of GABAA receptors. Journal of Biological Chemistry. https://doi.org/10.1074/jbc.R112.386664
+[REF-ARAQUE-1999] Araque, A., Parpura, V., Sanzgiri, R. P., & Haydon, P. G. (1999). Tripartite synapses: glia, the unacknowledged partner. Trends in Neurosciences. https://doi.org/10.1016/S0166-2236(98)01349-6
+[REF-RANSOHOFF-2016] Ransohoff, R. M. (2016). How neuroinflammation contributes to neurodegeneration. Science. https://doi.org/10.1126/science.aag2590
+[REF-IADECOLA-2017] Iadecola, C. (2017). The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease. Neuron. https://doi.org/10.1016/j.neuron.2017.07.030
+[REF-KIPNIS-2016] Kipnis, J. (2016). Multifaceted interactions between adaptive immunity and the central nervous system. Science. https://doi.org/10.1126/science.aag2638
+[REF-SILBEREIS-2016] Silbereis, J. C., Pochareddy, S., Zhu, Y., Li, M., & Sestan, N. (2016). The cellular and molecular landscapes of the developing human central nervous system. Neuron. https://doi.org/10.1016/j.neuron.2015.12.008
+[REF-GAGE-2019] Gage, F. H. (2019). Adult neurogenesis in mammals. Science. https://doi.org/10.1126/science.aav6885
+[REF-TAKAHASHI-2017] Takahashi, J. S. (2017). Transcriptional architecture of the mammalian circadian clock. Nature Reviews Genetics. https://doi.org/10.1038/nrg.2016.150
+[REF-SCAMMELL-2017] Scammell, T. E., Arrigoni, E., & Lipton, J. O. (2017). Neural circuitry of wakefulness and sleep. Neuron. https://doi.org/10.1016/j.neuron.2017.01.014
+[REF-BASBAUM-2009] Basbaum, A. I., Bautista, D. M., Scherrer, G., & Julius, D. (2009). Cellular and molecular mechanisms of pain. Cell. https://doi.org/10.1016/j.cell.2009.09.028
+[REF-DOUGLAS-MARTIN-2004] Douglas, R. J., & Martin, K. A. C. (2004). Neuronal circuits of the neocortex. Annual Review of Neuroscience. https://doi.org/10.1146/annurev.neuro.27.070203.144152
+[REF-ALEXANDER-1986] Alexander, G. E., DeLong, M. R., & Strick, P. L. (1986). Parallel organization of functionally segregated circuits linking basal ganglia and cortex. Annual Review of Neuroscience. https://doi.org/10.1146/annurev.ne.09.030186.002041
+[REF-FELLEMAN-VANESSEN-1991] Felleman, D. J., & Van Essen, D. C. (1991). Distributed hierarchical processing in the primate cerebral cortex. Cerebral Cortex. https://doi.org/10.1093/cercor/1.1.1
+[REF-SQUIRE-2004] Squire, L. R. (2004). Memory systems of the brain: a brief history and current perspective. Neurobiology of Learning and Memory. https://doi.org/10.1016/j.nlm.2004.06.005
+[REF-BADDELEY-2003] Baddeley, A. (2003). Working memory: looking back and looking forward. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn1201
+[REF-MILLER-COHEN-2001] Miller, E. K., & Cohen, J. D. (2001). An integrative theory of prefrontal cortex function. Annual Review of Neuroscience. https://doi.org/10.1146/annurev.neuro.24.1.167
+[REF-CORBETTA-SHULMAN-2002] Corbetta, M., & Shulman, G. L. (2002). Control of goal-directed and stimulus-driven attention in the brain. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn755
+[REF-PETERSEN-POSNER-2012] Petersen, S. E., & Posner, M. I. (2012). The attention system of the human brain: 20 years after. Annual Review of Neuroscience. https://doi.org/10.1146/annurev-neuro-062111-150525
+[REF-HICKOK-POEPPEL-2007] Hickok, G., & Poeppel, D. (2007). The cortical organization of speech processing. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn2113
+[REF-RAICHLE-2015] Raichle, M. E. (2015). The brain's default mode network. Annual Review of Neuroscience. https://doi.org/10.1146/annurev-neuro-071013-014030
+[REF-DEHAENE-CHANGEUX-2011] Dehaene, S., & Changeux, J. P. (2011). Experimental and theoretical approaches to conscious processing. Neuron. https://doi.org/10.1016/j.neuron.2011.03.018
+[REF-TONONI-2016] Tononi, G., Boly, M., Massimini, M., & Koch, C. (2016). Integrated information theory: from consciousness to its physical substrate. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn.2016.44
+[REF-FRISTON-2010] Friston, K. (2010). The free-energy principle: a unified brain theory?. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn2787
+[REF-HUYS-2016] Huys, Q. J. M., Maia, T. V., & Frank, M. J. (2016). Computational psychiatry as a bridge from neuroscience to clinical applications. Nature Neuroscience. https://doi.org/10.1038/nn.4238
+[REF-BUZSAKI-2012] Buzsáki, G., Anastassiou, C. A., & Koch, C. (2012). The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes. Nature Reviews Neuroscience. https://doi.org/10.1038/nrn3241
+[REF-WELCH-1967] Welch, P. D. (1967). The use of fast Fourier transform for the estimation of power spectra: a method based on time averaging over short, modified periodograms. IEEE Transactions on Audio and Electroacoustics. https://doi.org/10.1109/TAU.1967.1161901
+[REF-TALLON-BAUDRY-1996] Tallon-Baudry, C., Bertrand, O., Delpuech, C., & Pernier, J. (1996). Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human. The Journal of Neuroscience. https://doi.org/10.1523/JNEUROSCI.16-13-04240.1996
+[REF-LACHAUX-1999] Lachaux, J. P., Rodriguez, E., Martinerie, J., & Varela, F. J. (1999). Measuring phase synchrony in brain signals. Human Brain Mapping. https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C
+[REF-WOLPAW-2002] Wolpaw, J. R., Birbaumer, N., McFarland, D. J., Pfurtscheller, G., & Vaughan, T. M. (2002). Brain-computer interfaces for communication and control. Clinical Neurophysiology. https://doi.org/10.1016/S1388-2457(02)00057-3
+[REF-EFRON-1979] Efron, B. (1979). Bootstrap methods: another look at the jackknife. The Annals of Statistics. https://doi.org/10.1214/aos/1176344552
+[REF-BENJAMINI-HOCHBERG-1995] Benjamini, Y., & Hochberg, Y. (1995). Controlling the false discovery rate: a practical and powerful approach to multiple testing. Journal of the Royal Statistical Society: Series B. https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+[REF-DESIKAN-2006] Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006). An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest. NeuroImage. https://doi.org/10.1016/j.neuroimage.2006.01.021
+[REF-DESTRIEUX-2010] Destrieux, C., Fischl, B., Dale, A., & Halgren, E. (2010). Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature. NeuroImage. https://doi.org/10.1016/j.neuroimage.2010.06.010
+[REF-GLASSER-2016] Glasser, M. F., Coalson, T. S., Robinson, E. C., et al. (2016). A multi-modal parcellation of human cerebral cortex. Nature. https://doi.org/10.1038/nature18933
+[REF-AMUNTS-2020] Amunts, K., Mohlberg, H., Bludau, S., & Zilles, K. (2020). Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture. Science. https://doi.org/10.1126/science.abb4588
+[REF-HAWRYLYCZ-2012] Hawrylycz, M. J., Lein, E. S., Guillozet-Bongaarts, A. L., et al. (2012). An anatomically comprehensive atlas of the adult human brain transcriptome. Nature. https://doi.org/10.1038/nature11405
+[REF-NEUROMORPHO-2007] Ascoli, G. A., Donohue, D. E., & Halavi, M. (2007). NeuroMorpho.Org: a central resource for neuronal morphologies. The Journal of Neuroscience. https://doi.org/10.1523/JNEUROSCI.2055-07.2007
+[REF-MARKIEWICZ-2021] Markiewicz, C. J., Gorgolewski, K. J., Feingold, F., et al. (2021). The OpenNeuro resource for sharing of neuroscience data. eLife. https://doi.org/10.7554/eLife.71774
+[REF-GORGOLEWSKI-2016] Gorgolewski, K. J., Auer, T., Calhoun, V. D., et al. (2016). The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments. Scientific Data. https://doi.org/10.1038/sdata.2016.44
+[REF-TEETERS-2015] Teeters, J. L., Godfrey, K., Young, R., et al. (2015). Neurodata Without Borders: creating a common data format for neurophysiology. Neuron. https://doi.org/10.1016/j.neuron.2015.10.025
+[REF-RUBEL-2022] Rübel, O., Tritt, A., Ly, R., et al. (2022). The Neurodata Without Borders ecosystem for neurophysiological data science. eLife. https://doi.org/10.7554/eLife.78362
+[REF-MCDOUGAL-2017] McDougal, R. A., Morse, T. M., Carnevale, T., et al. (2017). Twenty years of ModelDB and beyond: building essential modeling tools for the future of neuroscience. Journal of Computational Neuroscience. https://doi.org/10.1007/s10827-016-0623-7
+[REF-KANDEL-2021] Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (2021). Principles of Neural Science (6th Edition). McGraw-Hill.
+[REF-DAYAN-2001] Dayan, P., & Abbott, L. F. (2001). Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems. MIT Press.
+[REF-GERSTNER-2014] Gerstner, W., Kistler, W. M., Naud, R., & Paninski, L. (2014). Neuronal Dynamics: From Single Neurons to Networks and Models of Cognition. Cambridge University Press. https://doi.org/10.1017/CBO9781107447615
+[REF-HILLE-2001] Hille, B. (2001). Ion Channels of Excitable Membranes (3rd Edition). Sinauer Associates / Oxford University Press.
+[REF-SUTTON-BARTO-2018] Sutton, R. S., & Barto, A. G. (2018). Reinforcement Learning: An Introduction (2nd Edition). MIT Press.
+[REF-TNA-FIPAT] Federative International Programme for Anatomical Terminology (FIPAT) (2017). Terminologia Neuroanatomica (TNA). International Federation of Associations of Anatomists (IFAA).

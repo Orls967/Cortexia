@@ -1,0 +1,42 @@
+{
+  "equationId": "EQ-022",
+  "name": "Morris-Lecar Slow Potassium Recovery ODE",
+  "domain": "Conductance Models",
+  "latex": "\\frac{dW}{dt} = \\phi \\frac{W_\\infty(V) - W}{\\tau_W(V)}, \\qquad \\tau_W(V) = \\left[\\cosh\\left(\\frac{V - V_3}{2V_4}\\right)\\right]^{-1}",
+  "mathmlPath": "exports/mathml/eq-022.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "W",
+      "meaning": "Recovery variable",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "phi",
+      "meaning": "Rate scaling factor",
+      "unit": "1/ms"
+    },
+    {
+      "symbol": "V_3",
+      "meaning": "Half-activation voltage",
+      "unit": "mV"
+    },
+    {
+      "symbol": "V_4",
+      "meaning": "Slope factor",
+      "unit": "mV"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-002"
+  ],
+  "references": [
+    "REF-MORRIS-LECAR-1981"
+  ],
+  "schemaVersion": "1.0.0"
+}

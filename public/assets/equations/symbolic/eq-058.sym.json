@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-058",
+  "name": "Wong-Wang Competing NMDA Decision Attractor SDE",
+  "domain": "Population Models",
+  "latex": "\\frac{dS_i}{dt} = -\\frac{S_i}{\\tau_S} + (1 - S_i)\\gamma H(x_i), \\qquad i \\in \\{1, 2\\}",
+  "mathmlPath": "exports/mathml/eq-058.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "S_i",
+      "meaning": "NMDA synaptic gating variable",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "tau_S",
+      "meaning": "NMDA decay constant (100 ms)",
+      "unit": "ms"
+    },
+    {
+      "symbol": "gamma",
+      "meaning": "Saturation factor",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-019"
+  ],
+  "references": [
+    "REF-GERSTNER-2014"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-070",
+  "name": "Online Local Eligibility Trace ODEs for Pair STDP",
+  "domain": "Plasticity",
+  "latex": "\\frac{dx_{\\mathrm{pre}}}{dt} = -\\frac{x_{\\mathrm{pre}}}{\\tau_+} + \\sum_f \\delta(t - t_{\\mathrm{pre}}^{(f)}), \\qquad \\frac{dy_{\\mathrm{post}}}{dt} = -\\frac{y_{\\mathrm{post}}}{\\tau_-} + \\sum_f \\delta(t - t_{\\mathrm{post}}^{(f)})",
+  "mathmlPath": "exports/mathml/eq-070.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "x_pre",
+      "meaning": "Presynaptic trace",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "y_post",
+      "meaning": "Postsynaptic trace",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-024"
+  ],
+  "references": [
+    "REF-GERSTNER-2014"
+  ],
+  "schemaVersion": "1.0.0"
+}

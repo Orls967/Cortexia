@@ -1,0 +1,27 @@
+{
+  "id": "REF-MILLER-COHEN-2001",
+  "type": "article-journal",
+  "title": "An integrative theory of prefrontal cortex function",
+  "author": [
+    {
+      "family": "Miller",
+      "given": "E. K."
+    },
+    {
+      "family": "Cohen",
+      "given": "J. D."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2001
+      ]
+    ]
+  },
+  "container-title": "Annual Review of Neuroscience",
+  "DOI": "10.1146/annurev.neuro.24.1.167",
+  "URL": "https://doi.org/10.1146/annurev.neuro.24.1.167",
+  "note": "Top-down active maintenance of task rules biasing competition in posterior pathways",
+  "keyword": "Prefrontal Cortex, Cognitive Control"
+}

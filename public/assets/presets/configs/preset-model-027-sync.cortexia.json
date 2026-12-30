@@ -1,0 +1,52 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-027-sync",
+  "modelId": "MODEL-027",
+  "modelName": "Kuramoto Coupled Phase Oscillator Network",
+  "presetId": "sync",
+  "label": "Above critical coupling (K = 2 K_c)",
+  "description": "Partial synchronization, R ≈ 0.71.",
+  "sourceKernelFile": "src/kernels/models/populations.ts",
+  "experimentId": "EXP-037",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "maxSafeDtMs": 2.0,
+    "durationMs": 500,
+    "seed": 4280
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "R": 0.1
+  },
+  "parameters": {
+    "PARAM-079": {
+      "symbol": "K_Kuramoto",
+      "value": 4.0,
+      "unit": "rad/s"
+    },
+    "PARAM-080": {
+      "symbol": "f0_Kuramoto",
+      "value": 10.0,
+      "unit": "Hz"
+    },
+    "PARAM-081": {
+      "symbol": "gamma_Kuramoto",
+      "value": 1.0,
+      "unit": "rad/s"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 200,
+    "maxDurationMs": 30000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

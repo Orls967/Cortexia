@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Network nodes",
+  "slug": "network-nodes",
+  "targetRegistryPrefix": "ANAT-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects connectome region or spiking neuron node in Studio D",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

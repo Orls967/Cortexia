@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="MOL-CH-NAV1-7 kinetics Peripheral Nociceptive Sodium Channel NaV1.7">
+  <rect width="720" height="340" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="20" width="146" height="24" rx="6" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8"/>
+  <text x="97" y="36" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">MOL-CH-NAV1-7</text>
+  <text x="184" y="37" fill="#F8FAFC" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">Peripheral Nociceptive Sodium Channel NaV1.7</text>
+  <text x="24" y="64" fill="#94A3B8" font-size="11.5" font-family="ui-monospace,monospace">Category: VOLTAGE_GATED_CHANNEL · Specificity: Na+ (Inward) · Subunits: SCN9A</text>
+  <line x1="24" y1="80" x2="696" y2="80" stroke="#1E293B"/>
+  
+            <!-- Left: Boltzmann Gating -->
+            <rect x="44" y="102" width="302" height="178" rx="8" fill="#0F172A" stroke="#1E293B"/>
+            <text x="64" y="120" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">BOLTZMANN GATING m∞(V) &amp; h∞(V)</text>
+            <line x1="64" y1="256" x2="324" y2="256" stroke="#475569"/>
+            <line x1="64" y1="120" x2="64" y2="256" stroke="#475569"/>
+            <path d="M64.0,256.0 L68.3,256.0 L72.7,256.0 L77.0,256.0 L81.3,256.0 L85.7,256.0 L90.0,256.0 L94.3,256.0 L98.7,256.0 L103.0,256.0 L107.3,255.9 L111.7,255.9 L116.0,255.9 L120.3,255.8 L124.7,255.7 L129.0,255.6 L133.3,255.4 L137.7,255.2 L142.0,254.8 L146.3,254.2 L150.7,253.4 L155.0,252.2 L159.3,250.4 L163.7,248.0 L168.0,244.5 L172.3,239.8 L176.7,233.4 L181.0,225.3 L185.3,215.2 L189.7,203.4 L194.0,190.6 L198.3,177.6 L202.7,165.4 L207.0,154.6 L211.3,145.6 L215.7,138.5 L220.0,133.2 L224.3,129.3 L228.7,126.4 L233.0,124.5 L237.3,123.1 L241.7,122.1 L246.0,121.4 L250.3,121.0 L254.7,120.7 L259.0,120.5 L263.3,120.3 L267.7,120.2 L272.0,120.1 L276.3,120.1 L280.7,120.1 L285.0,120.0 L289.3,120.0 L293.7,120.0 L298.0,120.0 L302.3,120.0 L306.7,120.0 L311.0,120.0 L315.3,120.0 L319.7,120.0 L324.0,120.0" fill="none" stroke="#38BDF8" stroke-width="2.4"/>
+            <path d="M64.0,120.0 L68.3,120.1 L72.7,120.1 L77.0,120.1 L81.3,120.2 L85.7,120.3 L90.0,120.4 L94.3,120.6 L98.7,120.8 L103.0,121.3 L107.3,121.9 L111.7,122.8 L116.0,124.1 L120.3,126.1 L124.7,128.9 L129.0,132.9 L133.3,138.4 L137.7,145.8 L142.0,155.3 L146.3,166.8 L150.7,179.8 L155.0,193.5 L159.3,206.7 L163.7,218.6 L168.0,228.5 L172.3,236.3 L176.7,242.2 L181.0,246.4 L185.3,249.5 L189.7,251.6 L194.0,253.0 L198.3,254.0 L202.7,254.6 L207.0,255.1 L211.3,255.4 L215.7,255.6 L220.0,255.7 L224.3,255.8 L228.7,255.9 L233.0,255.9 L237.3,255.9 L241.7,256.0 L246.0,256.0 L250.3,256.0 L254.7,256.0 L259.0,256.0 L263.3,256.0 L267.7,256.0 L272.0,256.0 L276.3,256.0 L280.7,256.0 L285.0,256.0 L289.3,256.0 L293.7,256.0 L298.0,256.0 L302.3,256.0 L306.7,256.0 L311.0,256.0 L315.3,256.0 L319.7,256.0 L324.0,256.0" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 3"/>
+            <text x="64" y="271" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">-100 mV</text>
+            <text x="192" y="271" text-anchor="middle" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">-25 mV</text>
+            <text x="324" y="271" text-anchor="end" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">+50 mV</text>
+
+            <!-- Right: Macroscopic I-V Curve -->
+            <rect x="386" y="102" width="306" height="178" rx="8" fill="#0F172A" stroke="#1E293B"/>
+            <text x="412" y="120" fill="#10B981" font-size="11" font-weight="700" font-family="ui-monospace,monospace">CURRENT–VOLTAGE (I–V) · E_rev = +55 mV</text>
+            <line x1="412" y1="188" x2="678" y2="188" stroke="#475569" stroke-dasharray="3 3"/>
+            <line x1="678.0" y1="124" x2="678.0" y2="254" stroke="#A855F7" stroke-width="1.2" stroke-dasharray="4 3"/>
+            <path d="M412.0,188.0 L416.4,188.0 L420.9,188.0 L425.3,188.0 L429.7,188.0 L434.2,188.0 L438.6,188.0 L443.0,188.0 L447.5,188.0 L451.9,188.0 L456.3,188.1 L460.8,188.1 L465.2,188.1 L469.6,188.2 L474.1,188.2 L478.5,188.3 L482.9,188.4 L487.4,188.6 L491.8,188.8 L496.2,189.1 L500.7,189.5 L505.1,189.9 L509.5,190.5 L514.0,191.2 L518.4,192.1 L522.8,193.3 L527.3,194.8 L531.7,196.6 L536.1,198.8 L540.6,201.2 L545.0,203.7 L549.4,206.0 L553.9,208.0 L558.3,209.5 L562.7,210.5 L567.2,211.1 L571.6,211.2 L576.0,211.0 L580.5,210.5 L584.9,209.9 L589.3,209.2 L593.8,208.4 L598.2,207.5 L602.6,206.6 L607.1,205.6 L611.5,204.7 L615.9,203.7 L620.4,202.7 L624.8,201.8 L629.2,200.8 L633.7,199.8 L638.1,198.8 L642.5,197.8 L647.0,196.9 L651.4,195.9 L655.8,194.9 L660.3,193.9 L664.7,192.9 L669.1,191.9 L673.6,191.0 L678.0,190.0" fill="none" stroke="#10B981" stroke-width="2.5"/>
+            <circle cx="678.0" cy="188" r="4.5" fill="#A855F7"/>
+            <text x="412" y="271" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">-100 mV (Inward ↓)</text>
+            <text x="678" y="271" text-anchor="end" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">+50 mV (Outward ↑)</text>
+            
+  <text x="24" y="314" fill="#64748B" font-size="10.5" font-family="ui-monospace,monospace">CORTEXIA BIOPHYSICAL KINETICS · NON-CLINICAL MECHANISTIC REFERENCE · REF-HILLE-2001, REF-CATTERALL-2012</text>
+</svg>

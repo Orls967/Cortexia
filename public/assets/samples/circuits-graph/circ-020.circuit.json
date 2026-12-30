@@ -1,0 +1,74 @@
+{
+  "circuitId": "CIRC-020",
+  "name": "Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF)",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-CALCARINE-SULCUS",
+      "mniMm": [
+        12.0,
+        -84.0,
+        4.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-VISUAL-MT-V5",
+      "mniMm": [
+        44.0,
+        -68.0,
+        4.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-PARIETAL-LOBE",
+      "mniMm": [
+        30.0,
+        -45.0,
+        48.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-FEF-IPS",
+      "mniMm": [
+        -30.0,
+        -6.0,
+        50.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-CALCARINE-SULCUS",
+      "target": "ANAT-VISUAL-MT-V5",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.96
+    },
+    {
+      "source": "ANAT-VISUAL-MT-V5",
+      "target": "ANAT-PARIETAL-LOBE",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 8.6
+    },
+    {
+      "source": "ANAT-PARIETAL-LOBE",
+      "target": "ANAT-FEF-IPS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 11.93
+    }
+  ],
+  "references": [
+    "REF-FELLEMAN-VANESSEN-1991"
+  ],
+  "schemaVersion": "1.0.0"
+}

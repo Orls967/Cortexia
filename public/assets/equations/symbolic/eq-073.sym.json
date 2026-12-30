@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-073",
+  "name": "Turrigiano Multiplicative Homeostatic Synaptic Scaling",
+  "domain": "Plasticity",
+  "latex": "\\tau_r \\frac{d\\bar{r}_i}{dt} = -\\bar{r}_i + S_i(t), \\qquad \\tau_H \\frac{dw_{ij}}{dt} = \\gamma_H(r_{\\mathrm{target}} - \\bar{r}_i)w_{ij}",
+  "mathmlPath": "exports/mathml/eq-073.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "r_bar_i",
+      "meaning": "Filtered postsynaptic firing rate",
+      "unit": "Hz"
+    },
+    {
+      "symbol": "r_target",
+      "meaning": "Homeostatic set-point rate",
+      "unit": "Hz"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-025"
+  ],
+  "references": [
+    "REF-TURRIGIANO-2008"
+  ],
+  "schemaVersion": "1.0.0"
+}

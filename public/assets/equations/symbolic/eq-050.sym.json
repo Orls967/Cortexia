@@ -1,0 +1,39 @@
+{
+  "equationId": "EQ-050",
+  "name": "Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE",
+  "domain": "Synaptic Models",
+  "latex": "dI_{\\mathrm{OU}}(t) = -\\frac{I_{\\mathrm{OU}}(t) - \\mu_I}{\\tau_{\\mathrm{OU}}}\\,dt + \\sigma_I \\sqrt{\\frac{2}{\\tau_{\\mathrm{OU}}}}\\,dW_t",
+  "mathmlPath": "exports/mathml/eq-050.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "pA",
+    "rhsUnit": "pA",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "mu_I",
+      "meaning": "Mean background current",
+      "unit": "pA"
+    },
+    {
+      "symbol": "sigma_I",
+      "meaning": "Stationary standard deviation",
+      "unit": "pA"
+    },
+    {
+      "symbol": "tau_OU",
+      "meaning": "Correlation time constant",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-005",
+    "MODEL-008"
+  ],
+  "references": [
+    "REF-DESTEXHE-1994",
+    "REF-GERSTNER-2014"
+  ],
+  "schemaVersion": "1.0.0"
+}

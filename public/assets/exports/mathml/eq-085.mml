@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-085 Newman-Girvan Network Modularity Q: Measures segregation of a brain network into densely intra-connected modules relative to a null model.">
+  <semantics>
+    <mrow><mrow><mi>Q</mi></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mn>2</mn><mi>m</mi><msub><mo>∑</mo><mi>i</mi></msub><mo>,</mo><mi>j</mi><mo>≤</mo><mi>ft</mi><mo>[</mo><msub><mi>W</mi><mi>ij</mi></msub><mo>-</mo><msub><mi>γ</mi><mi>res</mi></msub><mo>/</mo><msub><mi>s</mi><mi>i</mi></msub><msub><mi>s</mi><mi>j</mi></msub><mn>2</mn><mi>m</mi><mo>]</mo><mi>δ</mi><mo>(</mo><msub><mi>c</mi><mi>i</mi></msub><mo>,</mo><msub><mi>c</mi><mi>j</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">Q = \frac{1}{2m}\sum_{i,j}\left[W_{ij} - \gamma_{\mathrm{res}}\frac{s_i s_j}{2m}\right]\delta(c_i, c_j)</annotation>
+  </semantics>
+</math>

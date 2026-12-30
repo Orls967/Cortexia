@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-057 Jansen-Rit Pyramidal EEG Dipole Proxy Signal: Net pyramidal apical-soma transmembrane potential proxy proportional to local EEG/VEP.">
+  <semantics>
+    <mrow><mrow><msub><mi>V</mi><mi>EEG</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><msub><mi>y</mi><mn>1</mn></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>-</mo><msub><mi>y</mi><mn>2</mn></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">V_{\mathrm{EEG}}(t) = y_1(t) - y_2(t)</annotation>
+  </semantics>
+</math>

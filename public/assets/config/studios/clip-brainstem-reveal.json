@@ -1,0 +1,14 @@
+{
+  "configType": "studio-clipping-plane",
+  "presetId": "clip-brainstem-reveal",
+  "description": "Inferior Brainstem Reveal",
+  "planeNormal": [
+    0,
+    0.2,
+    0.98
+  ],
+  "planeConstant": -0.25,
+  "capColor": "#1e293b",
+  "showHelperGrid": true,
+  "schemaVersion": "1.0.0"
+}

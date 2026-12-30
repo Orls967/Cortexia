@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 68" width="380" height="68" role="img" aria-label="CORTEXIA Horizontal Wordmark">
+  <defs>
+    <linearGradient id="cxArcH" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(2,2)">
+    <rect width="64" height="64" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+    <path d="M46 18 A18 18 0 1 0 46 46" fill="none" stroke="url(#cxArcH)" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M21 32 H30 L33.5 22 L38 42 L41.5 32 H50" fill="none" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="46" cy="18" r="4" fill="#A855F7"/>
+    <circle cx="46" cy="46" r="4" fill="#F59E0B"/>
+    <circle cx="50" cy="32" r="2.5" fill="#38BDF8"/>
+  </g>
+  <text x="84" y="38" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="700" letter-spacing="6">CORTEXIA</text>
+  <text x="85" y="55" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" font-weight="500" letter-spacing="1.4">COMPUTATIONAL NEUROSCIENCE PLATFORM</text>
+</svg>

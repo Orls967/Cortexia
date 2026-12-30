@@ -1,0 +1,42 @@
+{
+  "equationId": "EQ-008",
+  "name": "One-Dimensional Passive Cable PDE",
+  "domain": "Dendritic Cable",
+  "latex": "\\tau_m \\frac{\\partial V}{\\partial t} = \\lambda^2 \\frac{\\partial^2 V}{\\partial x^2} - (V - E_L) + r_m i_{\\mathrm{ext}}(x,t)",
+  "mathmlPath": "exports/mathml/eq-008.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "mV",
+    "rhsUnit": "mV",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "V",
+      "meaning": "Membrane potential",
+      "unit": "mV"
+    },
+    {
+      "symbol": "x",
+      "meaning": "Axial distance",
+      "unit": "um"
+    },
+    {
+      "symbol": "t",
+      "meaning": "Time",
+      "unit": "ms"
+    },
+    {
+      "symbol": "lambda",
+      "meaning": "Space constant",
+      "unit": "um"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-010"
+  ],
+  "references": [
+    "REF-RALL-1962"
+  ],
+  "schemaVersion": "1.0.0"
+}

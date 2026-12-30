@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-002",
+  "workload": "Studio A 360\u00b0 Orbit + Clipping (100k tris)",
+  "desktopBudgetSpec": "Mean \u2265 60 fps, 1% low \u2265 50",
+  "mobileBudgetSpec": "Mean \u2265 30 fps, 1% low \u2265 24",
+  "referenceDistributionMs": {
+    "p50": 20.5,
+    "p95": 29.7,
+    "p99": 37.3,
+    "ciFailThresholdMs": 46.6
+  },
+  "schemaVersion": "1.0.0"
+}

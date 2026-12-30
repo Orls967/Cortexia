@@ -1,0 +1,27 @@
+{
+  "id": "REF-MORRIS-LECAR-1981",
+  "type": "article-journal",
+  "title": "Voltage oscillations in the barnacle giant muscle fiber",
+  "author": [
+    {
+      "family": "Morris",
+      "given": "C."
+    },
+    {
+      "family": "Lecar",
+      "given": "H."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1981
+      ]
+    ]
+  },
+  "container-title": "Biophysical Journal",
+  "DOI": "10.1016/S0006-3495(81)84782-0",
+  "URL": "https://doi.org/10.1016/S0006-3495(81)84782-0",
+  "note": "2D Ca2+/K+ conductance model and Type I vs Type II oscillatory bifurcations",
+  "keyword": "Conductance Models, Bifurcations, Morris-Lecar"
+}

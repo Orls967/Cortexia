@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-067 Oja Multiplicatively Normalized Hebbian PCA Rule: Stabilizes Hebbian learning so weight vector norm converges to 1/sqrt(alpha) along the first principal component.">
+  <semantics>
+    <mrow><mrow><msub><mi>τ</mi><mi>w</mi></msub><mo>/</mo><mi>d</mi><mi>w</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mi>y</mi><mo>,</mo><mi>x</mi><mo>-</mo><mi>α</mi><msup><mi>y</mi><mn>2</mn></msup><mi>w</mi></mrow></mrow>
+    <annotation encoding="application/x-tex">\tau_w \frac{d\mathbf{w}}{dt} = y\,\mathbf{x} - \alpha y^2 \mathbf{w}</annotation>
+  </semantics>
+</math>

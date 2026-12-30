@@ -1,0 +1,17 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
+  "notebooks": [
+    {
+      "id": "nb-04-brunel-ei-phase-diagram",
+      "title": "Brunel (2000) E/I Spiking Network Dynamical Regimes",
+      "primaryModelOrMethod": "MODEL-021",
+      "linkedExperiments": [
+        "EXP-029"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "markdown": "# Brunel (2000) E/I Spiking Network Dynamical Regimes\n\n## Hypothesis\nExplore AI, SR, SIfast, and SIslow presets by varying inhibitory balance g and external drive η; quantify CV_ISI and LFP synchrony.\n\n## Protocol\n1. Open `/lab/MODEL-021` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
+    }
+  ],
+  "runs": []
+}

@@ -1,0 +1,385 @@
+{
+  "hubId": "ANAT-TELENCEPHALON",
+  "hubLabel": "Telencephalon (Cerebrum)",
+  "category": "ANATOMICAL_STRUCTURE",
+  "scale": "L7",
+  "totalDegree": 53,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "label": "Telencephalon (Cerebrum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "label": "Forebrain (Prosencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "label": "Left Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "label": "Right Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "SYS-VISUAL",
+      "label": "Visual System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "SYS-LANGUAGE",
+      "label": "Dual-Stream Speech & Language System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "MODEL-028",
+      "label": "Connectome Graph Diffusion & Structural-to-Functional Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-BRAIN-WHOLE",
+      "label": "Whole Human Brain Pial & White-Matter Reference Assembly",
+      "category": "ASSET_3D",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "REF-TNA-FIPAT",
+      "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "REF-DESIKAN-2006",
+      "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "label": "Corpus Callosum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "label": "Anterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "label": "Frontal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "label": "Parietal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "label": "Temporal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "label": "Occipital Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-INSULAR-LOBE",
+      "label": "Insular Cortex (Insula)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LIMBIC-LOBE",
+      "label": "Limbic Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CENTRAL-SULCUS",
+      "label": "Central Sulcus (of Rolando)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LATERAL-SULCUS",
+      "label": "Lateral Sulcus (Sylvian Fissure)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "label": "Neocortical Supragranular Layers (Layers I–III)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-AMYGDALA",
+      "label": "Amygdaloid Complex (Amygdala)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SEPTAL-NUCLEI",
+      "label": "Septal Nuclei (Medial Septum & Diagonal Band)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-BASAL-GANGLIA",
+      "label": "Basal Ganglia Complex",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-INTERNAL-CAPSULE",
+      "label": "Internal Capsule (Anterior Limb, Genu & Posterior Limb)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ARCUATE-FASCICULUS",
+      "label": "Arcuate Fasciculus & Superior Longitudinal Fasciculus (SLF)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-UNCINATE-FASCICULUS",
+      "label": "Uncinate Fasciculus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NUCLEUS-BASALIS",
+      "label": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-FOREBRAIN",
+      "target": "ANAT-TELENCEPHALON",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-LEFT-HEMISPHERE",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-RIGHT-HEMISPHERE",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "SYS-VISUAL",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "SYS-LANGUAGE",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ASSET-BRAIN-WHOLE",
+      "relationType": "VISUALIZED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-CORPUS-CALLOSUM",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-ANTERIOR-COMMISSURE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-FRONTAL-LOBE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-PARIETAL-LOBE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-TEMPORAL-LOBE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-OCCIPITAL-LOBE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-INSULAR-LOBE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-LIMBIC-LOBE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-CENTRAL-SULCUS",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-LATERAL-SULCUS",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-NEOCORTEX-L23",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-NEOCORTEX-L456",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-AMYGDALA",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-SEPTAL-NUCLEI",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-BASAL-GANGLIA",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-INTERNAL-CAPSULE",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-ARCUATE-FASCICULUS",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-UNCINATE-FASCICULUS",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "ANAT-NUCLEUS-BASALIS",
+      "relationType": "CONTAINS"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

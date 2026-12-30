@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>CORTEXIA Widget — Interactive Nyquist Sampling Rate &amp; EEG Aliasing Visualizer</title>
+<style>
+  body{margin:0;padding:20px;font-family:Inter,system-ui,sans-serif;background:#0a0e17;color:#f1f5f9}
+  .card{max-width:680px;margin:auto;background:#111827;border:1px solid #1e293b;border-radius:14px;padding:20px}
+  h1{margin:0 0 6px;font-size:18px;color:#38bdf8}
+  .sub{font-size:12px;color:#94a3b8;margin-bottom:16px;font-family:ui-monospace,monospace}
+  .row{display:flex;align-items:center;gap:12px;margin:10px 0}
+  label{min-width:190px;font-size:13px;color:#cbd5e1}
+  input[type=range]{flex:1;accent-color:#38bdf8}
+  .val{min-width:70px;text-align:right;font-family:ui-monospace,monospace;color:#fbbf24}
+  .out{margin:14px 0;padding:12px;background:#0f172a;border:1px solid #334155;border-radius:8px;font-family:ui-monospace,monospace;color:#34d399;font-size:14px}
+  canvas{width:100%;height:190px;background:#0a0e17;border:1px solid #1e293b;border-radius:8px;display:block}
+</style>
+</head>
+<body>
+<div class="card">
+  <h1>Interactive Nyquist Sampling Rate &amp; EEG Aliasing Visualizer</h1>
+  <div class="sub">CORTEXIA v1.0.0 · Zero-Dependency Educational Micro-Widget (Non-Clinical)</div>
+  <div class="row"><label for="pa">Signal Freq f_sig (Hz)</label><input id="pa" type="range" min="5" max="120" step="1" value="25" /><span class="val" id="va"></span></div>
+  <div class="row"><label for="pb">Sampling Rate f_s (Hz)</label><input id="pb" type="range" min="20" max="250" step="5" value="100" /><span class="val" id="vb"></span></div>
+  <div class="out" id="out"></div>
+  <canvas id="cv" width="640" height="190"></canvas>
+</div>
+<script>
+const pa=document.getElementById('pa'),pb=document.getElementById('pb'),va=document.getElementById('va'),vb=document.getElementById('vb'),out=document.getElementById('out'),cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+function compute(a,b,u){ return Math.sin(2*Math.PI*a*u*(100/Math.max(20,b))); }
+function render(){
+  const a=parseFloat(pa.value),b=parseFloat(pb.value);
+  va.textContent=a; vb.textContent=b;
+  const res=compute(a,b,0.5);
+  out.textContent="Sampled Signal Amplitude: " + res.toFixed(3);
+  ctx.fillStyle='#0a0e17'; ctx.fillRect(0,0,cv.width,cv.height);
+  ctx.strokeStyle='#1e293b'; ctx.beginPath(); ctx.moveTo(0,95); ctx.lineTo(640,95); ctx.stroke();
+  ctx.strokeStyle='#38bdf8'; ctx.lineWidth=2.5; ctx.beginPath();
+  let vals=[]; for(let i=0;i<=120;i++) vals.push(compute(a,b,i/120));
+  const lo=Math.min(...vals), hi=Math.max(...vals), span=Math.max(1e-6,hi-lo);
+  vals.forEach((v,i)=>{ const x=16+(i/120)*608, y=170-((v-lo)/span)*145; i===0?ctx.moveTo(x,y):ctx.lineTo(x,y); });
+  ctx.stroke();
+}
+pa.addEventListener('input',render); pb.addEventListener('input',render); render();
+</script>
+</body>
+</html>

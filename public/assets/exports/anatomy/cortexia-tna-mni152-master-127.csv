@@ -1,0 +1,128 @@
+id,canonicalName,tnaLatinName,division,parentId,primaryScale,mniX_mm,mniY_mm,mniZ_mm
+ANAT-NERVOUS-SYSTEM,Human Nervous System,Systema nervosum,ROOT,,L7,,,
+ANAT-CNS,Central Nervous System,Systema nervosum centrale,ROOT,ANAT-NERVOUS-SYSTEM,L7,0.0,-15.0,10.0
+ANAT-PNS,Peripheral Nervous System,Systema nervosum periphericum,PERIPHERAL_NERVOUS_SYSTEM,ANAT-NERVOUS-SYSTEM,L7,,,
+ANAT-ENCEPHALON,Brain (Encephalon),Encephalon,ROOT,ANAT-CNS,L7,0.0,-18.0,15.0
+ANAT-FOREBRAIN,Forebrain (Prosencephalon),Prosencephalon,HEMISPHERES_COMMISSURES,ANAT-ENCEPHALON,L7,0.0,-10.0,22.0
+ANAT-TELENCEPHALON,Telencephalon (Cerebrum),Telencephalon,HEMISPHERES_COMMISSURES,ANAT-FOREBRAIN,L7,0.0,-8.0,28.0
+ANAT-DIENCEPHALON,Diencephalon,Diencephalon,THALAMUS_HYPOTHALAMUS,ANAT-FOREBRAIN,L7,0.0,-16.0,6.0
+ANAT-LEFT-HEMISPHERE,Left Cerebral Hemisphere,Hemispherium cerebri sinistrum,HEMISPHERES_COMMISSURES,ANAT-TELENCEPHALON,L7,-32.0,-18.0,28.0
+ANAT-RIGHT-HEMISPHERE,Right Cerebral Hemisphere,Hemispherium cerebri dextrum,HEMISPHERES_COMMISSURES,ANAT-TELENCEPHALON,L7,32.0,-18.0,28.0
+ANAT-CORPUS-CALLOSUM,Corpus Callosum,Corpus callosum,HEMISPHERES_COMMISSURES,ANAT-TELENCEPHALON,L7,0.0,-12.0,22.0
+ANAT-ANTERIOR-COMMISSURE,Anterior Commissure,Commissura anterior,HEMISPHERES_COMMISSURES,ANAT-TELENCEPHALON,L7,0.0,2.0,-4.0
+ANAT-POSTERIOR-COMMISSURE,Posterior Commissure,Commissura posterior,HEMISPHERES_COMMISSURES,ANAT-DIENCEPHALON,L7,0.0,-28.0,-1.0
+ANAT-FRONTAL-LOBE,Frontal Lobe,Lobus frontalis,CEREBRAL_LOBES,ANAT-TELENCEPHALON,L7,28.0,28.0,26.0
+ANAT-PARIETAL-LOBE,Parietal Lobe,Lobus parietalis,CEREBRAL_LOBES,ANAT-TELENCEPHALON,L7,30.0,-45.0,48.0
+ANAT-TEMPORAL-LOBE,Temporal Lobe,Lobus temporalis,CEREBRAL_LOBES,ANAT-TELENCEPHALON,L7,48.0,-18.0,-12.0
+ANAT-OCCIPITAL-LOBE,Occipital Lobe,Lobus occipitalis,CEREBRAL_LOBES,ANAT-TELENCEPHALON,L7,18.0,-82.0,8.0
+ANAT-INSULAR-LOBE,Insular Cortex (Insula),Lobus insularis,CEREBRAL_LOBES,ANAT-TELENCEPHALON,L7,38.0,6.0,2.0
+ANAT-LIMBIC-LOBE,Limbic Lobe,Lobus limbicus,CEREBRAL_LOBES,ANAT-TELENCEPHALON,L7,8.0,-15.0,24.0
+ANAT-PRECENTRAL-GYRUS,"Precentral Gyrus (Primary Motor Cortex, M1)",Gyrus precentralis,GYRI_AND_SULCI,ANAT-FRONTAL-LOBE,L7,-36.0,-18.0,56.0
+ANAT-POSTCENTRAL-GYRUS,"Postcentral Gyrus (Primary Somatosensory Cortex, S1)",Gyrus postcentralis,GYRI_AND_SULCI,ANAT-PARIETAL-LOBE,L7,-42.0,-28.0,54.0
+ANAT-SUPERIOR-FRONTAL-GYRUS,Superior Frontal Gyrus,Gyrus frontalis superior,GYRI_AND_SULCI,ANAT-FRONTAL-LOBE,L7,-18.0,32.0,46.0
+ANAT-DLPFC,Dorsolateral Prefrontal Cortex (dlPFC),Cortex praefrontalis dorsolateralis,CEREBRAL_CORTEX,ANAT-FRONTAL-LOBE,L7,-42.0,34.0,28.0
+ANAT-IFG-BROCA,Inferior Frontal Gyrus (Pars Opercularis & Triangularis),Gyrus frontalis inferior,GYRI_AND_SULCI,ANAT-FRONTAL-LOBE,L7,-48.0,20.0,14.0
+ANAT-OFC-VMPFC,Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC),Cortex orbitofrontalis,CEREBRAL_CORTEX,ANAT-FRONTAL-LOBE,L7,12.0,42.0,-14.0
+ANAT-SUPERIOR-TEMPORAL-GYRUS,Superior Temporal Gyrus & Primary Auditory Cortex (A1),Gyrus temporalis superior,GYRI_AND_SULCI,ANAT-TEMPORAL-LOBE,L7,-54.0,-22.0,6.0
+ANAT-FUSIFORM-GYRUS,Fusiform (Occipitotemporal) Gyrus,Gyrus occipitotemporalis lateralis,GYRI_AND_SULCI,ANAT-TEMPORAL-LOBE,L7,38.0,-52.0,-18.0
+ANAT-ANGULAR-SUPRAMARGINAL,Inferior Parietal Lobule (Angular & Supramarginal Gyri),Lobulus parietalis inferior,GYRI_AND_SULCI,ANAT-PARIETAL-LOBE,L7,-46.0,-54.0,38.0
+ANAT-CINGULATE-GYRUS,Cingulate Gyrus (Anterior & Posterior Cingulate),Gyrus cinguli,GYRI_AND_SULCI,ANAT-LIMBIC-LOBE,L7,0.0,10.0,32.0
+ANAT-ACC,Anterior Cingulate Cortex (ACC),Cortex cingularis anterior,CEREBRAL_CORTEX,ANAT-CINGULATE-GYRUS,L7,0.0,26.0,24.0
+ANAT-PCC,Posterior Cingulate Cortex & Precuneus (PCC),Cortex cingularis posterior,CEREBRAL_CORTEX,ANAT-CINGULATE-GYRUS,L7,0.0,-52.0,28.0
+ANAT-PARAHIPPOCAMPAL-GYRUS,Parahippocampal Gyrus,Gyrus parahippocampalis,GYRI_AND_SULCI,ANAT-LIMBIC-LOBE,L7,24.0,-28.0,-16.0
+ANAT-CENTRAL-SULCUS,Central Sulcus (of Rolando),Sulcus centralis,GYRI_AND_SULCI,ANAT-TELENCEPHALON,L7,-38.0,-22.0,52.0
+ANAT-LATERAL-SULCUS,Lateral Sulcus (Sylvian Fissure),Sulcus lateralis,GYRI_AND_SULCI,ANAT-TELENCEPHALON,L7,-46.0,4.0,4.0
+ANAT-CALCARINE-SULCUS,Calcarine Sulcus & Primary Visual Cortex (V1),Sulcus calcarinus,GYRI_AND_SULCI,ANAT-OCCIPITAL-LOBE,L7,12.0,-84.0,4.0
+ANAT-NEOCORTEX-L23,Neocortical Supragranular Layers (Layers I–III),Laminae I-III isocorticis,CEREBRAL_CORTEX,ANAT-TELENCEPHALON,L6,,,
+ANAT-NEOCORTEX-L456,Neocortical Granular & Infragranular Layers (Layers IV–VI),Laminae IV-VI isocorticis,CEREBRAL_CORTEX,ANAT-TELENCEPHALON,L6,,,
+ANAT-HIPPOCAMPAL-FORMATION,Hippocampal Formation,Formatio hippocampi,HIPPOCAMPAL_FORMATION,ANAT-LIMBIC-LOBE,L7,26.0,-20.0,-14.0
+ANAT-HIPPOCAMPUS,Hippocampus Proper (Cornu Ammonis),Hippocampus proprius,HIPPOCAMPAL_FORMATION,ANAT-HIPPOCAMPAL-FORMATION,L7,26.0,-21.0,-14.0
+ANAT-DENTATE-GYRUS,Dentate Gyrus (DG),Gyrus dentatus,HIPPOCAMPAL_FORMATION,ANAT-HIPPOCAMPAL-FORMATION,L6,25.0,-19.0,-15.0
+ANAT-HIPPOCAMPUS-CA3,Hippocampal Subfield CA3,Regio III cornus ammonis (CA3),HIPPOCAMPAL_FORMATION,ANAT-HIPPOCAMPUS,L6,24.0,-18.0,-13.0
+ANAT-HIPPOCAMPUS-CA2,Hippocampal Subfield CA2,Regio II cornus ammonis (CA2),HIPPOCAMPAL_FORMATION,ANAT-HIPPOCAMPUS,L6,26.0,-19.0,-12.0
+ANAT-HIPPOCAMPUS-CA1,Hippocampal Subfield CA1,Regio I cornus ammonis (CA1),HIPPOCAMPAL_FORMATION,ANAT-HIPPOCAMPUS,L6,27.0,-23.0,-14.0
+ANAT-SUBICULUM,Subiculum,Subiculum,HIPPOCAMPAL_FORMATION,ANAT-HIPPOCAMPAL-FORMATION,L6,23.0,-25.0,-16.0
+ANAT-ENTORHINAL-CORTEX,Entorhinal Cortex (EC),Cortex entorhinalis,HIPPOCAMPAL_FORMATION,ANAT-PARAHIPPOCAMPAL-GYRUS,L6,22.0,-10.0,-26.0
+ANAT-AMYGDALA,Amygdaloid Complex (Amygdala),Corpus amygdaloideum,AMYGDALA_LIMBIC,ANAT-TELENCEPHALON,L7,22.0,-4.0,-18.0
+ANAT-AMYGDALA-BLA,Basolateral Amygdala Complex (BLA),Complexus basolateralis amygdalae,AMYGDALA_LIMBIC,ANAT-AMYGDALA,L6,25.0,-4.0,-20.0
+ANAT-AMYGDALA-CEA,Central Nucleus of the Amygdala (CeA),Nucleus centralis amygdalae,AMYGDALA_LIMBIC,ANAT-AMYGDALA,L6,20.0,-3.0,-15.0
+ANAT-SEPTAL-NUCLEI,Septal Nuclei (Medial Septum & Diagonal Band),Nuclei septales,AMYGDALA_LIMBIC,ANAT-TELENCEPHALON,L6,0.0,4.0,2.0
+ANAT-BASAL-GANGLIA,Basal Ganglia Complex,Nuclei basales,BASAL_GANGLIA,ANAT-TELENCEPHALON,L7,18.0,2.0,4.0
+ANAT-STRIATUM,Striatum (Dorsal & Ventral),Striatum,BASAL_GANGLIA,ANAT-BASAL-GANGLIA,L7,18.0,10.0,6.0
+ANAT-CAUDATE-NUCLEUS,Caudate Nucleus,Nucleus caudatus,BASAL_GANGLIA,ANAT-STRIATUM,L7,14.0,12.0,12.0
+ANAT-PUTAMEN,Putamen,Putamen,BASAL_GANGLIA,ANAT-STRIATUM,L7,26.0,2.0,2.0
+ANAT-NUCLEUS-ACCUMBENS,"Nucleus Accumbens (Ventral Striatum, NAc)",Nucleus accumbens,BASAL_GANGLIA,ANAT-STRIATUM,L6,10.0,12.0,-8.0
+ANAT-GPE,Globus Pallidus Externus (GPe),Globus pallidus lateralis (externus),BASAL_GANGLIA,ANAT-BASAL-GANGLIA,L6,20.0,-2.0,0.0
+ANAT-GPI,Globus Pallidus Internus (GPi),Globus pallidus medialis (internus),BASAL_GANGLIA,ANAT-BASAL-GANGLIA,L6,16.0,-4.0,-2.0
+ANAT-STN,Subthalamic Nucleus (STN),Nucleus subthalamicus,BASAL_GANGLIA,ANAT-DIENCEPHALON,L6,12.0,-13.0,-6.0
+ANAT-SUBSTANTIA-NIGRA,Substantia Nigra (SNc & SNr),Substantia nigra,BASAL_GANGLIA,ANAT-MIDBRAIN,L6,10.0,-18.0,-11.0
+ANAT-THALAMUS,Thalamus,Thalamus,THALAMUS_HYPOTHALAMUS,ANAT-DIENCEPHALON,L7,12.0,-18.0,8.0
+ANAT-THALAMUS-VPL,Ventral Posterolateral Nucleus of Thalamus (VPL),Nucleus ventralis posterolateralis,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,18.0,-20.0,6.0
+ANAT-THALAMUS-VPM,Ventral Posteromedial Nucleus of Thalamus (VPM),Nucleus ventralis posteromedialis,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,14.0,-19.0,5.0
+ANAT-THALAMUS-VL,Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA),Nuclei ventralis lateralis et anterior,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,14.0,-12.0,10.0
+ANAT-LGN,Lateral Geniculate Nucleus (LGN),Corpus geniculatum laterale,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,22.0,-24.0,-2.0
+ANAT-MGN,Medial Geniculate Nucleus (MGN),Corpus geniculatum mediale,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,16.0,-26.0,-4.0
+ANAT-THALAMUS-MD,Mediodorsal Nucleus of Thalamus (MD),Nucleus mediodorsalis thalami,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,6.0,-16.0,10.0
+ANAT-PULVINAR,Pulvinar Nucleus,Pulvinar thalami,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,16.0,-28.0,8.0
+ANAT-TRN,Thalamic Reticular Nucleus (TRN),Nucleus reticularis thalami,THALAMUS_HYPOTHALAMUS,ANAT-THALAMUS,L6,20.0,-16.0,8.0
+ANAT-HYPOTHALAMUS,Hypothalamus,Hypothalamus,THALAMUS_HYPOTHALAMUS,ANAT-DIENCEPHALON,L7,4.0,-4.0,-10.0
+ANAT-SCN,Suprachiasmatic Nucleus (SCN),Nucleus suprachiasmaticus,THALAMUS_HYPOTHALAMUS,ANAT-HYPOTHALAMUS,L6,2.0,2.0,-10.0
+ANAT-PVN-HYPO,Paraventricular Nucleus of Hypothalamus (PVN),Nucleus paraventricularis hypothalami,THALAMUS_HYPOTHALAMUS,ANAT-HYPOTHALAMUS,L6,3.0,-2.0,-6.0
+ANAT-PITUITARY-GLAND,Pituitary Gland (Hypophysis & Infundibulum),Hypophysis (Glandula pituitaria),THALAMUS_HYPOTHALAMUS,ANAT-HYPOTHALAMUS,L7,0.0,2.0,-24.0
+ANAT-CEREBELLUM,Cerebellum,Cerebellum,CEREBELLUM,ANAT-HINDBRAIN,L7,22.0,-60.0,-32.0
+ANAT-CEREBELLAR-CORTEX,"Cerebellar Cortex (Molecular, Purkinje & Granule Layers)",Cortex cerebelli,CEREBELLUM,ANAT-CEREBELLUM,L6,24.0,-62.0,-30.0
+ANAT-CEREBELLAR-VERMIS,Cerebellar Vermis & Fastigial Zone,Vermis cerebelli,CEREBELLUM,ANAT-CEREBELLUM,L7,0.0,-62.0,-28.0
+ANAT-FLOCCULONODULAR-LOBE,Flocculonodular Lobe (Vestibulocerebellum),Lobus flocculonodularis,CEREBELLUM,ANAT-CEREBELLUM,L7,20.0,-48.0,-42.0
+ANAT-DENTATE-NUCLEUS,"Deep Cerebellar Nuclei (Dentate, Interposed & Fastigial)",Nuclei cerebelli (Nucleus dentatus),CEREBELLUM,ANAT-CEREBELLUM,L6,16.0,-56.0,-34.0
+ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE,"Cerebellar Peduncles (Superior, Middle & Inferior)",Pedunculi cerebellares,CEREBELLUM,ANAT-CEREBELLUM,L7,14.0,-44.0,-28.0
+ANAT-HINDBRAIN,Hindbrain (Rhombencephalon),Rhombencephalon,BRAINSTEM,ANAT-ENCEPHALON,L7,0.0,-38.0,-32.0
+ANAT-MIDBRAIN,Midbrain (Mesencephalon),Mesencephalon,BRAINSTEM,ANAT-ENCEPHALON,L7,0.0,-22.0,-10.0
+ANAT-SUPERIOR-COLLICULUS,Superior Colliculus,Colliculus superior,BRAINSTEM,ANAT-MIDBRAIN,L6,6.0,-28.0,-4.0
+ANAT-INFERIOR-COLLICULUS,Inferior Colliculus,Colliculus inferior,BRAINSTEM,ANAT-MIDBRAIN,L6,6.0,-34.0,-10.0
+ANAT-VTA,Ventral Tegmental Area (VTA),Area tegmentalis ventralis,BRAINSTEM,ANAT-MIDBRAIN,L6,4.0,-16.0,-12.0
+ANAT-PAG,Periaqueductal Gray (PAG),Substantia grisea centralis,BRAINSTEM,ANAT-MIDBRAIN,L6,0.0,-28.0,-8.0
+ANAT-PONS,Pons,Pons,BRAINSTEM,ANAT-HINDBRAIN,L7,0.0,-28.0,-28.0
+ANAT-LOCUS-COERULEUS,Locus Coeruleus (LC),Locus caeruleus,BRAINSTEM,ANAT-PONS,L6,4.0,-36.0,-24.0
+ANAT-RAPHE-NUCLEI,Raphe Nuclei (Dorsal & Median Raphe),Nuclei raphes,BRAINSTEM,ANAT-PONS,L6,0.0,-28.0,-18.0
+ANAT-MEDULLA-OBLONGATA,Medulla Oblongata,Medulla oblongata (Myelencephalon),BRAINSTEM,ANAT-HINDBRAIN,L7,0.0,-42.0,-46.0
+ANAT-NTS,Nucleus of the Solitary Tract (NTS),Nucleus tractus solitarii,BRAINSTEM,ANAT-MEDULLA-OBLONGATA,L6,4.0,-42.0,-44.0
+ANAT-VESTIBULAR-NUCLEI,"Vestibular Nuclear Complex (Superior, Lateral, Medial, Inferior)",Nuclei vestibulares,BRAINSTEM,ANAT-PONS,L6,10.0,-40.0,-36.0
+ANAT-VENTRICULAR-SYSTEM,Ventricular System & Choroid Plexus,Systema ventriculare encephali,VENTRICULAR_MENINGEAL,ANAT-ENCEPHALON,L7,0.0,-18.0,12.0
+ANAT-LATERAL-VENTRICLES,Lateral Ventricles (Left & Right),Ventriculi laterales,VENTRICULAR_MENINGEAL,ANAT-VENTRICULAR-SYSTEM,L7,14.0,-16.0,18.0
+ANAT-THIRD-VENTRICLE,Third Ventricle & Cerebral Aqueduct,Ventriculus tertius et Aqueductus mesencephali,VENTRICULAR_MENINGEAL,ANAT-VENTRICULAR-SYSTEM,L7,0.0,-14.0,2.0
+ANAT-FOURTH-VENTRICLE,Fourth Ventricle,Ventriculus quartus,VENTRICULAR_MENINGEAL,ANAT-VENTRICULAR-SYSTEM,L7,0.0,-42.0,-32.0
+ANAT-MENINGES-BBB,"Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",Meninges,VENTRICULAR_MENINGEAL,ANAT-CNS,L7,,,
+ANAT-SPINAL-CORD,"Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",Medulla spinalis,SPINAL_CORD,ANAT-CNS,L7,0.0,-46.0,-75.0
+ANAT-SPINAL-DORSAL-HORN,Spinal Cord Dorsal Horn (Rexed Laminae I–VI),Cornu posterius medullae spinalis,SPINAL_CORD,ANAT-SPINAL-CORD,L6,,,
+ANAT-SPINAL-VENTRAL-HORN,Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX),Cornu anterius et laterale medullae spinalis,SPINAL_CORD,ANAT-SPINAL-CORD,L6,,,
+ANAT-CORTICOSPINAL-TRACT,Lateral & Anterior Corticospinal (Pyramidal) Tracts,Tractus corticospinalis,WHITE_MATTER_TRACTS,ANAT-SPINAL-CORD,L7,,,
+ANAT-SPINOTHALAMIC-TRACT,Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts,Tractus spinothalamicus et Lemniscus medialis,WHITE_MATTER_TRACTS,ANAT-SPINAL-CORD,L7,,,
+ANAT-DRG,Dorsal Root Ganglia (DRG) & Spinal Nerves,Ganglia sensoria nervorum spinalium,PERIPHERAL_NERVOUS_SYSTEM,ANAT-PNS,L6,,,
+ANAT-SYMPATHETIC-CHAIN,Sympathetic Paravertebral & Prevertebral Ganglia,Truncus sympathicus,PERIPHERAL_NERVOUS_SYSTEM,ANAT-PNS,L7,,,
+ANAT-PARASYMPATHETIC-ENTERIC,Parasympathetic Terminal Ganglia & Enteric Nervous System, Pars parasympathica et Systema nervosum entericum,PERIPHERAL_NERVOUS_SYSTEM,ANAT-PNS,L7,,,
+ANAT-CN-I,Cranial Nerve I — Olfactory Nerve & Bulb,Nervus olfactorius (I),CRANIAL_NERVES,ANAT-PNS,L7,8.0,36.0,-22.0
+ANAT-CN-II,"Cranial Nerve II — Optic Nerve, Chiasm & Tract",Nervus opticus (II),CRANIAL_NERVES,ANAT-CNS,L7,8.0,8.0,-16.0
+ANAT-CN-III,Cranial Nerve III — Oculomotor Nerve,Nervus oculomotorius (III),CRANIAL_NERVES,ANAT-MIDBRAIN,L7,4.0,-18.0,-16.0
+ANAT-CN-IV,Cranial Nerve IV — Trochlear Nerve,Nervus trochlearis (IV),CRANIAL_NERVES,ANAT-MIDBRAIN,L7,4.0,-28.0,-14.0
+ANAT-CN-V,Cranial Nerve V — Trigeminal Nerve & Ganglion,Nervus trigeminus (V),CRANIAL_NERVES,ANAT-PONS,L7,20.0,-14.0,-24.0
+ANAT-CN-VI,Cranial Nerve VI — Abducens Nerve,Nervus abducens (VI),CRANIAL_NERVES,ANAT-PONS,L7,4.0,-32.0,-34.0
+ANAT-CN-VII,Cranial Nerve VII — Facial Nerve,Nervus facialis (VII),CRANIAL_NERVES,ANAT-PONS,L7,14.0,-34.0,-36.0
+ANAT-CN-VIII,Cranial Nerve VIII — Vestibulocochlear Nerve,Nervus vestibulocochlearis (VIII),CRANIAL_NERVES,ANAT-PONS,L7,18.0,-36.0,-36.0
+ANAT-CN-IX,Cranial Nerve IX — Glossopharyngeal Nerve,Nervus glossopharyngeus (IX),CRANIAL_NERVES,ANAT-MEDULLA-OBLONGATA,L7,12.0,-40.0,-44.0
+ANAT-CN-X,Cranial Nerve X — Vagus Nerve,Nervus vagus (X),CRANIAL_NERVES,ANAT-MEDULLA-OBLONGATA,L7,10.0,-42.0,-46.0
+ANAT-CN-XI,Cranial Nerve XI — Accessory Nerve,Nervus accessorius (XI),CRANIAL_NERVES,ANAT-SPINAL-CORD,L7,8.0,-44.0,-54.0
+ANAT-CN-XII,Cranial Nerve XII — Hypoglossal Nerve,Nervus hypoglossus (XII),CRANIAL_NERVES,ANAT-MEDULLA-OBLONGATA,L7,4.0,-42.0,-48.0
+ANAT-INTERNAL-CAPSULE,"Internal Capsule (Anterior Limb, Genu & Posterior Limb)",Capsula interna,WHITE_MATTER_TRACTS,ANAT-TELENCEPHALON,L7,20.0,-8.0,8.0
+ANAT-ARCUATE-FASCICULUS,Arcuate Fasciculus & Superior Longitudinal Fasciculus (SLF),Fasciculus arcuatus et longitudinalis superior,WHITE_MATTER_TRACTS,ANAT-TELENCEPHALON,L7,-38.0,-24.0,26.0
+ANAT-UNCINATE-FASCICULUS,Uncinate Fasciculus,Fasciculus uncinatus,WHITE_MATTER_TRACTS,ANAT-TELENCEPHALON,L7,30.0,12.0,-14.0
+ANAT-CINGULUM-BUNDLE,Cingulum Bundle,Cingulum,WHITE_MATTER_TRACTS,ANAT-LIMBIC-LOBE,L7,8.0,-18.0,28.0
+ANAT-FORNIX,"Fornix (Crus, Body & Columns)",Fornix,WHITE_MATTER_TRACTS,ANAT-LIMBIC-LOBE,L7,4.0,-8.0,10.0
+ANAT-MAMMILLARY-BODIES,Mammillary Bodies & Mammillothalamic Tract,Corpora mamillaria,THALAMUS_HYPOTHALAMUS,ANAT-HYPOTHALAMUS,L6,4.0,-10.0,-14.0
+ANAT-EPITHALAMUS-HABENULA,Epithalamus (Pineal Gland & Lateral/Medial Habenula),Epithalamus (Habenula et Glandula pinealis),THALAMUS_HYPOTHALAMUS,ANAT-DIENCEPHALON,L6,4.0,-24.0,2.0
+ANAT-NUCLEUS-BASALIS,Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert),Nucleus basalis (Meynert),AMYGDALA_LIMBIC,ANAT-TELENCEPHALON,L6,16.0,0.0,-8.0
+ANAT-RED-NUCLEUS,Red Nucleus (Nucleus Ruber),Nucleus ruber,BRAINSTEM,ANAT-MIDBRAIN,L6,6.0,-20.0,-8.0
+ANAT-INFERIOR-OLIVE,Inferior Olivary Complex,Complexus olivaris inferior,BRAINSTEM,ANAT-MEDULLA-OBLONGATA,L6,6.0,-38.0,-46.0
+ANAT-RETINA,"Neural Retina (Photoreceptor, Bipolar, Amacrine & Ganglion Layers)",Retina ( Tunica interna bulbi),PERIPHERAL_NERVOUS_SYSTEM,ANAT-CNS,L6,24.0,56.0,-14.0
+ANAT-COCHLEA-ORGAN-CORTI,Cochlea & Organ of Corti,Cochlea et Organum spirale,PERIPHERAL_NERVOUS_SYSTEM,ANAT-PNS,L6,28.0,-32.0,-36.0
+ANAT-VISUAL-MT-V5,Middle Temporal Visual Area (V5 / MT),Area visualis temporalis media (MT/V5),CEREBRAL_CORTEX,ANAT-OCCIPITAL-LOBE,L6,44.0,-68.0,4.0
+ANAT-FEF-IPS,Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS),Campi oculares frontales et Sulcus intraparietalis,CEREBRAL_CORTEX,ANAT-FRONTAL-LOBE,L7,-30.0,-6.0,50.0

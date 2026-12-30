@@ -1,0 +1,13 @@
+/* CORTEXIA Theme: wcag-aaa — Drop-in override for src/styles/tokens.css */
+:root[data-theme="wcag-aaa"] {
+  --bg-canvas-primary: #000000;
+  --bg-panel-elevated: #0a0a0a;
+  --bg-inspector-dock: #141414;
+  --text-primary: #ffffff;
+  --text-secondary: #f8fafc;
+  --accent-ice-blue: #7dd3fc;
+  --accent-activity-violet: #e879f9;
+  --accent-indicator-amber: #fde047;
+  --status-valid-emerald: #4ade80;
+  --status-error-rose: #fb7185;
+}

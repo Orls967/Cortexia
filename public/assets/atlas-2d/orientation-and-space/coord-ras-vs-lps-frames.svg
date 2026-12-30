@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Stereotaxic Coordinate Systems: RAS+ vs LPS+">
+  <rect width="960" height="540" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Stereotaxic Coordinate Systems: RAS+ vs LPS+</text>
+  <text x="36" y="66" fill="#38BDF8" font-size="12" font-family="ui-monospace,monospace">NEUROIMAGING CONVENTION (NIfTI / MNI152 / THREE.JS) VS CLINICAL DICOM (LPS+)</text>
+  <line x1="36" y1="80" x2="924" y2="80" stroke="#1E293B" stroke-width="1"/>
+  
+        <rect x="44" y="102" width="416" height="368" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+        <text x="252" y="132" text-anchor="middle" fill="#38BDF8" font-size="16" font-weight="700" font-family="ui-monospace,monospace">RAS+ (Neuroimaging / CORTEXIA)</text>
+        <circle cx="252" cy="290" r="78" fill="#1E293B" fill-opacity="0.55" stroke="#475569" stroke-dasharray="4 4"/>
+        <!-- Axes -->
+        <line x1="252" y1="290" x2="388" y2="290" stroke="#EF4444" stroke-width="3"/>
+        <polygon points="384,284 398,290 384,296" fill="#EF4444"/>
+        <text x="404" y="294" fill="#FCA5A5" font-size="13" font-weight="700" font-family="ui-monospace,monospace">+X Right</text>
+        <line x1="252" y1="290" x2="252" y2="162" stroke="#38BDF8" stroke-width="3"/>
+        <polygon points="246,166 252,152 258,166" fill="#38BDF8"/>
+        <text x="262" y="168" fill="#7DD3FC" font-size="13" font-weight="700" font-family="ui-monospace,monospace">+Z Superior</text>
+        <line x1="252" y1="290" x2="178" y2="352" stroke="#10B981" stroke-width="3"/>
+        <polygon points="176,344 168,358 184,354" fill="#10B981"/>
+        <text x="86" y="374" fill="#6EE7B7" font-size="13" font-weight="700" font-family="ui-monospace,monospace">+Y Anterior</text>
+        <text x="252" y="446" text-anchor="middle" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">Used in NIfTI, FreeSurfer, MNI152 &amp; Studio A</text>
+
+        <rect x="500" y="102" width="416" height="368" rx="12" fill="#0F172A" stroke="#F59E0B" stroke-width="1.4"/>
+        <text x="708" y="132" text-anchor="middle" fill="#FBBF24" font-size="16" font-weight="700" font-family="ui-monospace,monospace">LPS+ (DICOM / Radiology)</text>
+        <circle cx="708" cy="290" r="78" fill="#1E293B" fill-opacity="0.55" stroke="#475569" stroke-dasharray="4 4"/>
+        <line x1="708" y1="290" x2="572" y2="290" stroke="#EF4444" stroke-width="3"/>
+        <polygon points="576,284 562,290 576,296" fill="#EF4444"/>
+        <text x="512" y="294" fill="#FCA5A5" font-size="13" font-weight="700" font-family="ui-monospace,monospace">+X Left</text>
+        <line x1="708" y1="290" x2="708" y2="162" stroke="#38BDF8" stroke-width="3"/>
+        <polygon points="702,166 708,152 714,166" fill="#38BDF8"/>
+        <text x="718" y="168" fill="#7DD3FC" font-size="13" font-weight="700" font-family="ui-monospace,monospace">+Z Superior</text>
+        <line x1="708" y1="290" x2="782" y2="228" stroke="#10B981" stroke-width="3"/>
+        <polygon points="776,226 792,220 784,235" fill="#10B981"/>
+        <text x="794" y="220" fill="#6EE7B7" font-size="13" font-weight="700" font-family="ui-monospace,monospace">+Y Posterior</text>
+        <text x="708" y="446" text-anchor="middle" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">Transform: LPS = diag(-1, -1, +1) * RAS</text>
+        
+  <line x1="36" y1="496" x2="924" y2="496" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="520" fill="#64748B" font-size="11" font-family="ui-monospace,monospace">CORTEXIA ATLAS SPACE PLATE 01 · RIGHT-HANDED ORTHOGONAL FRAMES · NON-CLINICAL REFERENCE</text>
+</svg>

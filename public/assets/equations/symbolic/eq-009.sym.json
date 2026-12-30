@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-009",
+  "name": "Rall 3/2 Power Law for Equivalent Dendritic Cylinder",
+  "domain": "Dendritic Cable",
+  "latex": "d_{\\mathrm{parent}}^{3/2} = \\sum_{k} d_{\\mathrm{daughter}, k}^{3/2}",
+  "mathmlPath": "exports/mathml/eq-009.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "um^(3/2)",
+    "rhsUnit": "um^(3/2)",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "d_parent",
+      "meaning": "Parent branch diameter",
+      "unit": "um"
+    },
+    {
+      "symbol": "d_daughter",
+      "meaning": "Daughter branch diameter",
+      "unit": "um"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-010"
+  ],
+  "references": [
+    "REF-RALL-1962"
+  ],
+  "schemaVersion": "1.0.0"
+}

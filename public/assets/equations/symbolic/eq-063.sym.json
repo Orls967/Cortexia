@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-063",
+  "name": "Brunel Balanced Recurrent E/I Network Synaptic Drive",
+  "domain": "Spiking Networks",
+  "latex": "R I_{\\mathrm{syn}, i}(t) = \\tau_m J_E \\sum_{j \\in \\mathcal{E}_i}\\sum_f \\delta(t - t_j^{(f)} - D) - \\tau_m g J_E \\sum_{k \\in \\mathcal{I}_i}\\sum_f \\delta(t - t_k^{(f)} - D)",
+  "mathmlPath": "exports/mathml/eq-063.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "mV*ms",
+    "rhsUnit": "mV*ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "J_E",
+      "meaning": "Excitatory EPSP jump",
+      "unit": "mV"
+    },
+    {
+      "symbol": "g",
+      "meaning": "Relative inhibitory strength J_I/J_E",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "D",
+      "meaning": "Synaptic transmission delay",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-021"
+  ],
+  "references": [
+    "REF-BRUNEL-2000"
+  ],
+  "schemaVersion": "1.0.0"
+}

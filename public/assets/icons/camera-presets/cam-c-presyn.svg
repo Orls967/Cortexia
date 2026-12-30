@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Camera preset cam-c-presyn">
+  <rect x="1" y="1" width="22" height="22" rx="5" fill="#0D1422" stroke="#334155"/>
+  <path d="M5 5 C5 11 19 11 19 5 M9 8 A1 1 0 1 0 9.1 8 M15 8 A1 1 0 1 0 15.1 8" fill="none" stroke="#38BDF8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  
+</svg>

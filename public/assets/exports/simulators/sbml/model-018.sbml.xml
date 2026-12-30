@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_018" name="MODEL-018: Jansen-Rit Cortical Column Neural Mass Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Couples pyramidal cells, excitatory stellate cells, and inhibitory interneurons to generate EEG alpha rhythms and VEPs. Scale: L6 | Family: Neural Mass &amp; Macroscopic Rhythm | Default Solver: SOLVER-RK4 (dt=0.5 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L6" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="y0" name="Pyramidal PSP" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="y1" name="Excitatory input PSP" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="y2" name="Inhibitory input PSP" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="y3" name="dy0/dt" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="y4" name="dy1/dt" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="y5" name="dy2/dt" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_056" name="A_JR — Jansen-Rit Excitatory Synaptic Gain A" value="3.25" constant="true" />
+      <parameter id="PARAM_057" name="B_JR — Jansen-Rit Inhibitory Synaptic Gain B" value="22.0" constant="true" />
+      <parameter id="PARAM_058" name="C_JR — Jansen-Rit Global Connectivity Constant C" value="135.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="y0">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>y0</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="y1">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>y1</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="y2">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>y2</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="y3">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>y3</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="y4">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>y4</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="y5">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>y5</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

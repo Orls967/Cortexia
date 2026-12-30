@@ -1,0 +1,18 @@
+{
+  "locale": "de",
+  "language": "Deutsch",
+  "schemaVersion": "1.0.0",
+  "terms": {
+    "appTagline": "Plattform für Computational Neuroscience & Gehirnsysteme",
+    "disclaimer": "Nur für Bildung und Theorie; nicht klinisch und nicht diagnostisch.",
+    "actionPotential": "Aktionspotenzial",
+    "synapticPlasticity": "Synaptische Plastizität (STDP / LTP / LTD)",
+    "connectome": "Strukturelles & Funktionelles Konnektom",
+    "restingStateNetwork": "Ruhezustandsnetzwerk (RSN)",
+    "numericalSolver": "Numerischer ODE/SDE-Löser",
+    "phaseLockingValue": "Phasenkopplungswert (PLV)",
+    "hoverTooltip": "Kurzansicht",
+    "inspectorDrawer": "UCES-Inspektor",
+    "detailPage": "Vollständige Detailseite"
+  }
+}

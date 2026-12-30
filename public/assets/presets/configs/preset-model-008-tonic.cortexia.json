@@ -1,0 +1,63 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-008-tonic",
+  "modelId": "MODEL-008",
+  "modelName": "Adaptive Exponential Integrate-and-Fire (AdEx)",
+  "presetId": "tonic",
+  "label": "Tonic spiking (no adaptation)",
+  "description": "a = b = 0 removes adaptation: perfectly regular firing.",
+  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
+  "experimentId": "EXP-015",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.05,
+    "maxSafeDtMs": 0.1,
+    "durationMs": 500,
+    "seed": 4235
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V": -70.6,
+    "w": 0.0
+  },
+  "parameters": {
+    "PARAM-027": {
+      "symbol": "Delta_T_AdEx",
+      "value": 2.0,
+      "unit": "mV"
+    },
+    "PARAM-028": {
+      "symbol": "V_T_AdEx",
+      "value": -50.4,
+      "unit": "mV"
+    },
+    "PARAM-029": {
+      "symbol": "a_AdEx",
+      "value": 4.0,
+      "unit": "nS"
+    },
+    "PARAM-030": {
+      "symbol": "b_AdEx",
+      "value": 80.5,
+      "unit": "pA"
+    },
+    "PARAM-031": {
+      "symbol": "tau_w_AdEx",
+      "value": 144.0,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 4000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-007",
+  "name": "DSET-007",
+  "description": "3D SWC morphology of a Layer 5 thick-tufted pyramidal neuron used in Studio B and multi-compartment cable simulations.",
+  "license": "CC-BY-4.0",
+  "modality": "Multimodal",
+  "provenance": "EMPIRICAL_CURATED_SUBSET",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

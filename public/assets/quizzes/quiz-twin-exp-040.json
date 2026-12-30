@@ -1,0 +1,138 @@
+{
+  "quizId": "QUIZ-TWIN-EXP-040",
+  "moduleId": "TWIN-EXP-040",
+  "title": "Digital Twin Assessment · Multi-Scale Excitability (EXP-040)",
+  "scaleFocus": "L2-L4",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-TWIN-EXP-040-01",
+      "difficulty": "foundational",
+      "stem": "Which scales are bridged in Digital Twin Capstone EXP-040?",
+      "options": [
+        "L1 quantum to L9 sociology",
+        "L2 ion-channel kinetics → L3 single-neuron excitability → L4 local population rate",
+        "Only L7 macro-anatomy",
+        "Only L8 language semantics"
+      ],
+      "correctIndex": 1,
+      "rationale": "EXP-040 chains channel conductance/gating perturbations up through Hodgkin-Huxley spikes into local microcircuit gain.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-011"
+      ],
+      "references": [
+        "REF-HH-1952"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-040-02",
+      "difficulty": "foundational",
+      "stem": "Reducing maximal Na+ conductance g_Na by 40% primarily produces which change on the f-I curve?",
+      "options": [
+        "Zero change in threshold",
+        "Higher rheobase current and lower peak action potential amplitude/rate",
+        "Immediate spontaneous firing at I_ext = 0",
+        "Inversion of membrane polarity"
+      ],
+      "correctIndex": 1,
+      "rationale": "Fewer available Na+ channels require larger depolarizing drive to reach regenerative upstroke threshold.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-011"
+      ],
+      "references": [
+        "REF-HILLE-2001"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-040-03",
+      "difficulty": "intermediate",
+      "stem": "How does raising temperature T from 6.3°C to 37°C affect Hodgkin-Huxley kinetics via Q10 scaling?",
+      "options": [
+        "Slows gating threefold",
+        "Accelerates alpha/beta gating rates exponentially, narrowing spike width and eventually causing heat block if unchecked",
+        "Only changes E_K",
+        "Eliminates membrane capacitance"
+      ],
+      "correctIndex": 1,
+      "rationale": "Faster Na+ inactivation and K+ activation shorten action potentials; above critical temperature, rapid inactivation prevents full spikes.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [
+        "EQ-013"
+      ],
+      "references": [
+        "REF-HH-1952"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-040-04",
+      "difficulty": "intermediate",
+      "stem": "If a simulation in EXP-040 hits NaN after a user sets dt = 0.5 ms, which CORTEXIA error boundary intercepts it?",
+      "options": [
+        "ERR_WEBGL_CONTEXT_LOST",
+        "ERR_NUMERICAL_DIVERGENCE",
+        "ERR_ASSET_LOAD_FAILED",
+        "ERR_SCHEMA_VALIDATION"
+      ],
+      "correctIndex": 1,
+      "rationale": "The simulation worker detects NaN/±Inf/|V|>10^4 mV, preserves the trace up to t_fail, and suggests smaller dt or Rush-Larsen.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-040-05",
+      "difficulty": "advanced",
+      "stem": "Why does a loss-of-function Nav1.1 mutation predominantly in PV+ inhibitory interneurons paradoxically cause network hyperexcitability?",
+      "options": [
+        "PV+ cells are excitatory",
+        "Disinhibition: impairing fast-spiking inhibitory interneurons removes perisomatic braking on excitatory pyramidal populations",
+        "Nav1.1 only exists in glia",
+        "It doubles myelin thickness"
+      ],
+      "correctIndex": 1,
+      "rationale": "Because Nav1.1 is enriched in fast-spiking GABAergic interneurons, reduced Na+ current weakens inhibitory control and elevates E/I ratio.",
+      "linkedEntities": [
+        "CELL-PV-BASKET",
+        "MODEL-001"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-040-06",
+      "difficulty": "advanced",
+      "stem": "What makes EXP-040 a 'scoped educational digital twin' rather than a clinical seizure predictor?",
+      "options": [
+        "It lacks explicit biological units",
+        "It uses idealized single-compartment/mean-field abstractions without patient-specific genomics, morphology, or clinical validation",
+        "It runs offline",
+        "It uses dark mode"
+      ],
+      "correctIndex": 1,
+      "rationale": "ADR-010 mandates full transparency regarding biophysical abstraction limits and non-clinical educational scope.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    }
+  ]
+}

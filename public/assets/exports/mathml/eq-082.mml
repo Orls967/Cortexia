@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-082 Watts-Strogatz Local and Global Clustering Coefficient: Fraction of a node&#x27;s neighbors that are also directly connected to each other (cliquishness).">
+  <semantics>
+    <mrow><mrow><msub><mi>C</mi><mi>i</mi></msub></mrow><mo>=</mo><mrow><mo>/</mo><mn>2</mn><msub><mi>t</mi><mi>i</mi></msub><msub><mi>k</mi><mi>i</mi></msub><mo>(</mo><msub><mi>k</mi><mi>i</mi></msub><mo>-</mo><mn>1</mn><mo>)</mo><mo>,</mo><mi>qquad</mi><msub><mi>t</mi><mi>i</mi></msub><mo>=</mo><mo>/</mo><mn>1</mn><mn>2</mn><msub><mo>∑</mo><mi>j</mi></msub><mo>,</mo><mi>h</mi><msub><mi>A</mi><mi>ij</mi></msub><msub><mi>A</mi><mi>ih</mi></msub><msub><mi>A</mi><mi>jh</mi></msub><mo>,</mo><mi>qquad</mi><mi>C</mi><mo>=</mo><mo>/</mo><mn>1</mn><mi>N</mi><msub><mo>∑</mo><mi>i</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msub><mi>C</mi><mi>i</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">C_i = \frac{2t_i}{k_i(k_i - 1)}, \qquad t_i = \frac{1}{2}\sum_{j,h} A_{ij}A_{ih}A_{jh}, \qquad C = \frac{1}{N}\sum_{i=1}^N C_i</annotation>
+  </semantics>
+</math>

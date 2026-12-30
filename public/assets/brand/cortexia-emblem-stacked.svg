@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="CORTEXIA Stacked Emblem">
+  <defs>
+    <radialGradient id="cxGlowS" cx="50%" cy="38%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0A0E17" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cxArcS" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="60%" stop-color="#06B6D4"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="240" rx="18" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="320" height="240" rx="18" fill="url(#cxGlowS)"/>
+  <g transform="translate(106, 22) scale(1.68)">
+    <rect width="64" height="64" rx="14" fill="#0D1422" stroke="#334155" stroke-width="1.2"/>
+    <path d="M46 18 A18 18 0 1 0 46 46" fill="none" stroke="url(#cxArcS)" stroke-width="5.2" stroke-linecap="round"/>
+    <path d="M21 32 H30 L33.5 22 L38 42 L41.5 32 H50" fill="none" stroke="#F1F5F9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="46" cy="18" r="4" fill="#A855F7"/>
+    <circle cx="46" cy="46" r="4" fill="#F59E0B"/>
+    <circle cx="50" cy="32" r="2.4" fill="#38BDF8"/>
+  </g>
+  <text x="160" y="168" text-anchor="middle" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="30" font-weight="700" letter-spacing="7">CORTEXIA</text>
+  <text x="160" y="194" text-anchor="middle" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10.5" letter-spacing="0.4">Explore the Brain · Decode Its Dynamics · Model Its Intelligence</text>
+  <text x="160" y="218" text-anchor="middle" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" letter-spacing="1.2">EDUCATIONAL &amp; RESEARCH ENVIRONMENT · NON-CLINICAL</text>
+</svg>

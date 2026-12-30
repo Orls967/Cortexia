@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" width="480" height="150" role="img" aria-label="REF-BCM-1982 (1982)">
+  <rect x="1" y="1" width="478" height="148" rx="9" fill="#111827" stroke="#334155"/>
+  <rect x="1" y="1" width="5" height="148" rx="2.5" fill="#38BDF8"/>
+  <rect x="16" y="12" width="52" height="22" rx="4" fill="#38BDF8" fill-opacity="0.2" stroke="#38BDF8"/>
+  <text x="42" y="27" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">1982</text>
+  <text x="78" y="27" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">REF-BCM-1982</text>
+  <rect x="318" y="12" width="146" height="20" rx="4" fill="#0D1422" stroke="#1E293B"/>
+  <text x="391" y="25" text-anchor="middle" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">PEER_REVIEWED_ARTICLE</text>
+  <text x="16" y="52" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Bienenstock, E. L., Cooper, L. N., &amp; Munro,…</text>
+  <text x="16" y="72" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Theory for the development of neuron selectivity: orientation </text>
+  <text x="16" y="88" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">specificity and binocular interaction in visual cortex</text>
+  <line x1="16" y1="106" x2="464" y2="106" stroke="#1E293B"/>
+  <text x="16" y="124" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10" font-style="italic">The Journal of Neuroscience</text>
+  <text x="16" y="139" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">10.1523/JNEUROSCI.02-01-00032.1982</text>
+  <text x="464" y="139" text-anchor="end" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Supports 69 claims</text>
+</svg>

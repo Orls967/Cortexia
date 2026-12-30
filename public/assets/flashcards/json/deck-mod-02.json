@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-02",
+  "title": "MOD-02 · Cellular & Glial Neurobiology",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-02-01",
+      "front": "What characterizes the cell type Neocortical Layer 2/3 Pyramidal Neuron (CELL-PYRAMIDAL-L23)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-PYRAMIDAL-L23",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-02",
+      "front": "What characterizes the cell type Neocortical Layer 5 Thick-Tufted Pyramidal Neuron (CELL-PYRAMIDAL-L5)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-PYRAMIDAL-L5",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-03",
+      "front": "What characterizes the cell type Neocortical Layer 4 Spiny Stellate Neuron (CELL-STELLATE-L4)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-STELLATE-L4",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-04",
+      "front": "What characterizes the cell type Neocortical Layer 6 Corticothalamic Pyramidal Neuron (CELL-PYRAMIDAL-L6)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-PYRAMIDAL-L6",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-05",
+      "front": "What characterizes the cell type Hippocampal CA1 Pyramidal Neuron (CELL-PYRAMIDAL-CA1)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-PYRAMIDAL-CA1",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-06",
+      "front": "What characterizes the cell type Hippocampal CA3 Pyramidal Neuron (CELL-PYRAMIDAL-CA3)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-PYRAMIDAL-CA3",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-07",
+      "front": "What characterizes the cell type Dentate Gyrus Granule Neuron (CELL-GRANULE-DG)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-GRANULE-DG",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-08",
+      "front": "What characterizes the cell type Parvalbumin (PV+) Fast-Spiking Basket Interneuron (CELL-INTERNEURON-PV-BASKET)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-INTERNEURON-PV-BASKET",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-09",
+      "front": "What characterizes the cell type Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron (CELL-INTERNEURON-PV-CHANDELIER)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-INTERNEURON-PV-CHANDELIER",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-10",
+      "front": "What characterizes the cell type Somatostatin (SST+) Martinotti Interneuron (CELL-INTERNEURON-SST)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-INTERNEURON-SST",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-11",
+      "front": "What characterizes the cell type VIP+ Disinhibitory Interneuron (CELL-INTERNEURON-VIP)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-INTERNEURON-VIP",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-12",
+      "front": "What characterizes the cell type Cerebellar Purkinje Neuron (CELL-PURKINJE)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-PURKINJE",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-13",
+      "front": "What characterizes the cell type Cerebellar Granule Neuron (CELL-GRANULE-CEREB)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-GRANULE-CEREB",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-14",
+      "front": "What characterizes the cell type Cerebellar Golgi Interneuron (CELL-GOLGI-CEREB)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-GOLGI-CEREB",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-15",
+      "front": "What characterizes the cell type Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN) (CELL-MSN-D1)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-MSN-D1",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-16",
+      "front": "What characterizes the cell type Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN) (CELL-MSN-D2)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-MSN-D2",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-17",
+      "front": "What characterizes the cell type Spinal Alpha Motor Neuron (CELL-MOTOR-ALPHA)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-MOTOR-ALPHA",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-18",
+      "front": "What characterizes the cell type Dorsal Root Ganglion Pseudounipolar Sensory Neuron (CELL-SENSORY-DRG)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-SENSORY-DRG",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-19",
+      "front": "What characterizes the cell type Retinal Ganglion Cell (M, P & Melanopsin ipRGC) (CELL-RETINAL-GANGLION)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-RETINAL-GANGLION",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-20",
+      "front": "What characterizes the cell type Thalamocortical Relay Neuron (CELL-THALAMOCORTICAL-RELAY)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-THALAMOCORTICAL-RELAY",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-21",
+      "front": "What characterizes the cell type Thalamic Reticular Nucleus (TRN) GABAergic Neuron (CELL-TRN-GABA)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-TRN-GABA",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-22",
+      "front": "What characterizes the cell type Midbrain Dopaminergic Neuron (VTA & SNc) (CELL-DOPAMINE-VTA-SNC)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-DOPAMINE-VTA-SNC",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-23",
+      "front": "What characterizes the cell type Protoplasmic Astrocyte (Gray Matter) (CELL-ASTROCYTE-PROTOPLASMIC)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-ASTROCYTE-PROTOPLASMIC",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-24",
+      "front": "What characterizes the cell type Fibrous Astrocyte (White Matter) (CELL-ASTROCYTE-FIBROUS)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-ASTROCYTE-FIBROUS",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-02-25",
+      "front": "What characterizes the cell type Myelinating Oligodendrocyte (CELL-OLIGODENDROCYTE)?",
+      "back": "Canonical neural cell type.",
+      "hint": "Primary scale L3",
+      "scale": "L3",
+      "entityId": "CELL-OLIGODENDROCYTE",
+      "tags": [
+        "cortexia",
+        "mod-02",
+        "cellular"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

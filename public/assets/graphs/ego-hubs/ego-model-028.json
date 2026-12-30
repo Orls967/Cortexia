@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-028",
+  "hubLabel": "Connectome Graph Diffusion & Structural-to-Functional Model",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L8",
+  "totalDegree": 66,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-028",
+      "label": "Connectome Graph Diffusion & Structural-to-Functional Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "label": "Human Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CNS",
+      "label": "Central Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "label": "Brain (Encephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "label": "Forebrain (Prosencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "label": "Telencephalon (Cerebrum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "label": "Left Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "label": "Right Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "label": "Corpus Callosum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "label": "Anterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LIMBIC-LOBE",
+      "label": "Limbic Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-IFG-BROCA",
+      "label": "Inferior Frontal Gyrus (Pars Opercularis & Triangularis)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "label": "Inferior Parietal Lobule (Angular & Supramarginal Gyri)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CINGULATE-GYRUS",
+      "label": "Cingulate Gyrus (Anterior & Posterior Cingulate)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PCC",
+      "label": "Posterior Cingulate Cortex & Precuneus (PCC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LATERAL-SULCUS",
+      "label": "Lateral Sulcus (Sylvian Fissure)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "label": "Cerebellar Peduncles (Superior, Middle & Inferior)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-INTERNAL-CAPSULE",
+      "label": "Internal Capsule (Anterior Limb, Genu & Posterior Limb)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ARCUATE-FASCICULUS",
+      "label": "Arcuate Fasciculus & Superior Longitudinal Fasciculus (SLF)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-UNCINATE-FASCICULUS",
+      "label": "Uncinate Fasciculus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CINGULUM-BUNDLE",
+      "label": "Cingulum Bundle",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FORNIX",
+      "label": "Fornix (Crus, Body & Columns)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "MECH-049",
+      "label": "Neurovascular Coupling & Hemodynamic BOLD Response",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-009",
+      "label": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
+      "category": "NEURAL_CIRCUIT",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-028",
+      "label": "Dorsal & Ventral Dual-Stream Language Network (STG <-> Arcuate/Uncinate <-> IFG)",
+      "category": "BRAIN_NETWORK",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-029",
+      "label": "Default Mode Network (DMN: PCC/Precuneus, vmPFC, Angular Gyrus, Hippocampus)",
+      "category": "BRAIN_NETWORK",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-030",
+      "label": "Frontoparietal Executive Control Network (dlPFC, IPS, Mediodorsal Thalamus, Caudate)",
+      "category": "BRAIN_NETWORK",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-032",
+      "label": "Cingulo-Opercular / Salience Network (dACC, Anterior Insula, Amygdala, PAG)",
+      "category": "BRAIN_NETWORK",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-033",
+      "label": "Whole-Brain Parcellated Structural Connectome Graph (68-Region Desikan-Killiany Benchmark)",
+      "category": "BRAIN_NETWORK",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-NERVOUS-SYSTEM",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CNS",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-ENCEPHALON",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-FOREBRAIN",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-LEFT-HEMISPHERE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-RIGHT-HEMISPHERE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CORPUS-CALLOSUM",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-ANTERIOR-COMMISSURE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-LIMBIC-LOBE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-IFG-BROCA",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CINGULATE-GYRUS",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PCC",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-LATERAL-SULCUS",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-INTERNAL-CAPSULE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-ARCUATE-FASCICULUS",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-UNCINATE-FASCICULUS",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CINGULUM-BUNDLE",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-FORNIX",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-049",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-009",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-028",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-029",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-030",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-032",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-033",
+      "target": "MODEL-028",
+      "relationType": "MODELED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

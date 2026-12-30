@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" width="440" height="360" role="img" aria-label="Cerebellar Purkinje Neuron">
+  <rect width="440" height="360" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <g id="CELL-PURKINJE" data-entity-id="CELL-PURKINJE"><circle cx="220" cy="222" r="20" fill="#A855F7" fill-opacity="0.75" stroke="#A855F7" stroke-width="2"/><path d="M220,202 Q182.5,150 145,82 M163.75,120 L133.75,70" stroke="#A855F7" stroke-width="2.2" fill="none"/><path d="M220,202 Q197.5,150 175,82 M186.25,120 L168.25,70" stroke="#A855F7" stroke-width="2.2" fill="none"/><path d="M220,202 Q211.0,150 202,82 M206.5,120 L199.3,70" stroke="#A855F7" stroke-width="2.2" fill="none"/><path d="M220,202 Q229.0,150 238,82 M233.5,120 L240.7,70" stroke="#A855F7" stroke-width="2.2" fill="none"/><path d="M220,202 Q242.5,150 265,82 M253.75,120 L271.75,70" stroke="#A855F7" stroke-width="2.2" fill="none"/><path d="M220,202 Q257.5,150 295,82 M276.25,120 L306.25,70" stroke="#A855F7" stroke-width="2.2" fill="none"/><path d="M220,242 V315" stroke="#94A3B8" stroke-width="2.4"/></g>
+  <line x1="335" y1="322" x2="410" y2="322" stroke="#94A3B8" stroke-width="2"/>
+  <text x="372" y="314" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">50 µm (schematic)</text>
+  <text x="18" y="26" fill="#F1F5F9" font-family="Inter,sans-serif" font-size="13.5" font-weight="600">Cerebellar Purkinje Neuron</text>
+  <text x="18" y="44" fill="#A855F7" font-family="JetBrains Mono,monospace" font-size="10.5">CELL-PURKINJE · INHIBITORY_INTERNEURON · GABA</text>
+</svg>

@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-021",
+  "hubLabel": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L5",
+  "totalDegree": 69,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-021",
+      "label": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "label": "Frontal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "label": "Parietal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-POSTCENTRAL-GYRUS",
+      "label": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CENTRAL-SULCUS",
+      "label": "Central Sulcus (of Rolando)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "label": "Neocortical Supragranular Layers (Layers I–III)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPAL-FORMATION",
+      "label": "Hippocampal Formation",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS",
+      "label": "Hippocampus Proper (Cornu Ammonis)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DENTATE-GYRUS",
+      "label": "Dentate Gyrus (DG)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA3",
+      "label": "Hippocampal Subfield CA3",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA2",
+      "label": "Hippocampal Subfield CA2",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ENTORHINAL-CORTEX",
+      "label": "Entorhinal Cortex (EC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-I",
+      "label": "Cranial Nerve I — Olfactory Nerve & Bulb",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NUCLEUS-BASALIS",
+      "label": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FEF-IPS",
+      "label": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L23",
+      "label": "Neocortical Layer 2/3 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-STELLATE-L4",
+      "label": "Neocortical Layer 4 Spiny Stellate Neuron",
+      "category": "CELL_TYPE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L6",
+      "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA3",
+      "label": "Hippocampal CA3 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "CELL-GRANULE-DG",
+      "label": "Dentate Gyrus Granule Neuron",
+      "category": "CELL_TYPE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "CELL-INTERNEURON-PV-BASKET",
+      "label": "Parvalbumin (PV+) Fast-Spiking Basket Interneuron",
+      "category": "CELL_TYPE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-INTERNEURON-PV-CHANDELIER",
+      "label": "Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron",
+      "category": "CELL_TYPE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "CELL-INTERNEURON-SST",
+      "label": "Somatostatin (SST+) Martinotti Interneuron",
+      "category": "CELL_TYPE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "CELL-INTERNEURON-VIP",
+      "label": "VIP+ Disinhibitory Interneuron",
+      "category": "CELL_TYPE",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "CELL-GOLGI-CEREB",
+      "label": "Cerebellar Golgi Interneuron",
+      "category": "CELL_TYPE",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-GABAA",
+      "label": "GABA_A Ionotropic Chloride Receptor Channel",
+      "category": "RECEPTOR",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-5HT3",
+      "label": "Ionotropic Serotonin 5-HT3 Receptor",
+      "category": "RECEPTOR",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-FRONTAL-LOBE",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PARIETAL-LOBE",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PRECENTRAL-GYRUS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-POSTCENTRAL-GYRUS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CENTRAL-SULCUS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L23",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L456",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPAL-FORMATION",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-DENTATE-GYRUS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS-CA3",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS-CA2",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-ENTORHINAL-CORTEX",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-I",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-NUCLEUS-BASALIS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-FEF-IPS",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-L23",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-STELLATE-L4",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-L6",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-CA3",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-GRANULE-DG",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-INTERNEURON-PV-BASKET",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-INTERNEURON-PV-CHANDELIER",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-INTERNEURON-SST",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-INTERNEURON-VIP",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-GOLGI-CEREB",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-GABAA",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-5HT3",
+      "target": "MODEL-021",
+      "relationType": "MODELED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

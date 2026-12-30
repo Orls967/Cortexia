@@ -1,0 +1,92 @@
+{
+  "circuitId": "CIRC-022",
+  "name": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "Glycine",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-COCHLEA-ORGAN-CORTI",
+      "mniMm": [
+        28.0,
+        -32.0,
+        -36.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-CN-VIII",
+      "mniMm": [
+        18.0,
+        -36.0,
+        -36.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-INFERIOR-COLLICULUS",
+      "mniMm": [
+        6.0,
+        -34.0,
+        -10.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-MGN",
+      "mniMm": [
+        16.0,
+        -26.0,
+        -4.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "mniMm": [
+        -54.0,
+        -22.0,
+        6.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-COCHLEA-ORGAN-CORTI",
+      "target": "ANAT-CN-VIII",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.8
+    },
+    {
+      "source": "ANAT-CN-VIII",
+      "target": "ANAT-INFERIOR-COLLICULUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.78
+    },
+    {
+      "source": "ANAT-INFERIOR-COLLICULUS",
+      "target": "ANAT-MGN",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 2.36
+    },
+    {
+      "source": "ANAT-MGN",
+      "target": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 11.8
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

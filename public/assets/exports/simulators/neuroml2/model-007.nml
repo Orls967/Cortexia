@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_007">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron) (Integrate-and-Fire (LIF), scale L3). Canonical quadratic normal form of Type I excitability with true action potential upswing. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_007" description="1D nonlinear normal-form spiking model">
+    <Parameter name="a0_QIF" dimension="1/mV" description="PARAM-025: QIF Quadratic Curvature Coefficient (default=0.08 1/mV)" />
+    <Parameter name="V_c_QIF" dimension="mV" description="PARAM-026: QIF Critical Unstable Threshold (default=-55.0 mV)" />
+    <Dynamics>
+      <StateVariable name="V" dimension="mV" exposure="V" />
+      <OnStart>
+        <StateAssignment variable="V" value="-65.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-007" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.05">
+      <equation id="EQ-032" name="Quadratic Integrate-and-Fire (QIF) Normal Form ODE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{dV}{dt} = a_0(V - V_{\mathrm{rest}})(V - V_c) + R_m I_{\mathrm{ext}}(t)</equation>
+      <equation id="EQ-033" name="Ermentrout-Kopell Theta-Neuron Phase Transformation" lhsUnit="rad/ms" rhsUnit="rad/ms">\frac{d\theta}{dt} = (1 - \cos\theta) + (1 + \cos\theta)\,\beta I_{\mathrm{ext}}(t)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-GERSTNER-2014" />
+    </references>
+  </annotation>
+</neuroml>

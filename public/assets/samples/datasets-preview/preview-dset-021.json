@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-021",
+  "title": "CORTEXIA Synthetic White-Noise Stimulus & LIF Spike-Triggered Average (STA) Benchmark",
+  "category": "ELECTROPHYSIOLOGY_TRACE",
+  "sourceRepository": "CORTEXIA_SYNTHETIC_BENCHMARK",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "SYNTHETIC_BENCHMARK",
+  "license": "SYNTHETIC_INTERNAL",
+  "attributionText": "CORTEXIA deterministic reverse-correlation benchmark (Seed 42).",
+  "format": "NWB_EXTRACTED_JSON",
+  "samplingRateHz": 1000.0,
+  "channelCount": 2,
+  "units": "pA, ms",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": 0.9271,
+      "ch_2": 0.9529
+    },
+    {
+      "index": 1,
+      "time_s": 0.001,
+      "ch_1": 0.8785,
+      "ch_2": 0.7007
+    },
+    {
+      "index": 2,
+      "time_s": 0.002,
+      "ch_1": 0.9182,
+      "ch_2": 0.8761
+    },
+    {
+      "index": 3,
+      "time_s": 0.003,
+      "ch_1": 0.8048,
+      "ch_2": 0.7264
+    },
+    {
+      "index": 4,
+      "time_s": 0.004,
+      "ch_1": 0.733,
+      "ch_2": 0.6475
+    },
+    {
+      "index": 5,
+      "time_s": 0.005,
+      "ch_1": 0.7382,
+      "ch_2": 0.6048
+    },
+    {
+      "index": 6,
+      "time_s": 0.006,
+      "ch_1": 0.5513,
+      "ch_2": 0.4402
+    },
+    {
+      "index": 7,
+      "time_s": 0.007,
+      "ch_1": 0.5214,
+      "ch_2": 0.5081
+    },
+    {
+      "index": 8,
+      "time_s": 0.008,
+      "ch_1": 0.5529,
+      "ch_2": 0.4459
+    },
+    {
+      "index": 9,
+      "time_s": 0.009,
+      "ch_1": 0.5632,
+      "ch_2": 0.2981
+    },
+    {
+      "index": 10,
+      "time_s": 0.01,
+      "ch_1": 0.6159,
+      "ch_2": 0.2687
+    },
+    {
+      "index": 11,
+      "time_s": 0.011,
+      "ch_1": 0.381,
+      "ch_2": 0.2771
+    },
+    {
+      "index": 12,
+      "time_s": 0.012,
+      "ch_1": 0.1947,
+      "ch_2": 0.082
+    },
+    {
+      "index": 13,
+      "time_s": 0.013,
+      "ch_1": 0.4294,
+      "ch_2": -0.0812
+    },
+    {
+      "index": 14,
+      "time_s": 0.014,
+      "ch_1": 0.3952,
+      "ch_2": 0.1746
+    },
+    {
+      "index": 15,
+      "time_s": 0.015,
+      "ch_1": 0.198,
+      "ch_2": -0.0164
+    },
+    {
+      "index": 16,
+      "time_s": 0.016,
+      "ch_1": 0.2977,
+      "ch_2": -0.1611
+    },
+    {
+      "index": 17,
+      "time_s": 0.017,
+      "ch_1": 0.223,
+      "ch_2": -0.2499
+    },
+    {
+      "index": 18,
+      "time_s": 0.018,
+      "ch_1": 0.0385,
+      "ch_2": -0.3302
+    },
+    {
+      "index": 19,
+      "time_s": 0.019,
+      "ch_1": 0.0704,
+      "ch_2": -0.2007
+    },
+    {
+      "index": 20,
+      "time_s": 0.02,
+      "ch_1": -0.0326,
+      "ch_2": -0.5084
+    },
+    {
+      "index": 21,
+      "time_s": 0.021,
+      "ch_1": -0.1727,
+      "ch_2": -0.4047
+    },
+    {
+      "index": 22,
+      "time_s": 0.022,
+      "ch_1": 0.07,
+      "ch_2": -0.4656
+    },
+    {
+      "index": 23,
+      "time_s": 0.023,
+      "ch_1": -0.2029,
+      "ch_2": -0.4868
+    }
+  ]
+}

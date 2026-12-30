@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-089 Discrete Fourier Transform (DFT): Decomposes a finite discrete-time neural signal into orthogonal complex sinusoids.">
+  <semantics>
+    <mrow><mrow><mi>X</mi><mo>[</mo><mi>k</mi><mo>]</mo></mrow><mo>=</mo><mrow><msub><mo>∑</mo><mi>n</mi></msub><mo>=</mo><msup><mn>0</mn><mi>N</mi></msup><mo>-</mo><mn>1</mn><mi>w</mi><mo>[</mo><mi>n</mi><mo>]</mo><mo>,</mo><mi>x</mi><mo>[</mo><mi>n</mi><mo>]</mo><mo>,</mo><mi>exp</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>-</mo><mi>j</mi><mo>/</mo><mn>2</mn><mi>π</mi><mi>kn</mi><mi>N</mi><mo>)</mo><mo>,</mo><mi>qquad</mi><msub><mi>f</mi><mi>k</mi></msub><mo>=</mo><mo>/</mo><mi>k</mi><msub><mi>f</mi><mi>s</mi></msub><mi>N</mi></mrow></mrow>
+    <annotation encoding="application/x-tex">X[k] = \sum_{n=0}^{N-1} w[n]\,x[n]\,\exp\left(-j\frac{2\pi kn}{N}\right), \qquad f_k = \frac{k f_s}{N}</annotation>
+  </semantics>
+</math>

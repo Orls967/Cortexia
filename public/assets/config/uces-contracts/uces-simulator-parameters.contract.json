@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Simulator parameters",
+  "slug": "simulator-parameters",
+  "targetRegistryPrefix": "PARAM-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap parameter info badge opens parameter Inspector & model page",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-003",
+  "title": "Absolute vs Relative Refractory Period Paired-Pulse Probe",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "A second current pulse delivered within 1.5 ms fails due to h-gate inactivation; pulses at 2–8 ms require elevated amplitude.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 40.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Inter-pulse interval Delta_t (ms)",
+    "Pulse 2 amplitude"
+  ],
+  "dependentMetrics": [
+    "Second spike occurrence",
+    "Peak dV/dt"
+  ],
+  "validationCaseId": "VAL-HH-003",
+  "references": [
+    "REF-HH-1952"
+  ]
+}

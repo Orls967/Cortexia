@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-104 Ordinary Least Squares (OLS) Linear Regression Estimator: Linear model fit and explained variance fraction accompanied by residual diagnostics.">
+  <semantics>
+    <mrow><mrow><mi>hat</mi><mi>boldsymbol</mi><mi>β</mi></mrow><mo>=</mo><mrow><mo>(</mo><msup><mi>X</mi><mi>→</mi></msup><mi>p</mi><mi>X</mi><msup><mo>)</mo><mi>-</mi></msup><mn>1</mn><msup><mi>X</mi><mi>→</mi></msup><mi>p</mi><mi>y</mi><mo>,</mo><mi>qquad</mi><msup><mi>R</mi><mn>2</mn></msup><mo>=</mo><mn>1</mn><mo>-</mo><mo>/</mo><msub><mo>∑</mo><mi>i</mi></msub><mo>(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>-</mo><mi>hat</mi><msub><mi>y</mi><mi>i</mi></msub><msup><mo>)</mo><mn>2</mn></msup><msub><mo>∑</mo><mi>i</mi></msub><mo>(</mo><msub><mi>y</mi><mi>i</mi></msub><mo>-</mo><mi>y</mi><msup><mo>)</mo><mn>2</mn></msup></mrow></mrow>
+    <annotation encoding="application/x-tex">\hat{\boldsymbol{\beta}} = (\mathbf{X}^\top\mathbf{X})^{-1}\mathbf{X}^\top\mathbf{y}, \qquad R^2 = 1 - \frac{\sum_i (y_i - \hat{y}_i)^2}{\sum_i (y_i - \bar{y})^2}</annotation>
+  </semantics>
+</math>

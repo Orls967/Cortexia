@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-024",
+  "title": "Electrical Gap-Junction Sub-Millisecond Pair Synchronization",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-015",
+  "primaryScale": "L4",
+  "hypothesis": "Increasing gap-junction conductance g_gap between two spiking interneurons transitions them from independent drift to zero-lag phase locking.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "durationMs": 500.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "g_gap (0..5 nS)"
+  ],
+  "dependentMetrics": [
+    "Spike time lag |t_1 - t_2| (ms)",
+    "Synchrony index"
+  ],
+  "validationCaseId": "VAL-SYN-001",
+  "references": [
+    "REF-KANDEL-2021"
+  ]
+}

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" width="1000" height="520" role="img" aria-label="DOM-LEARN Biological &amp; Computational Learning and Memory">
+  <defs>
+    <linearGradient id="dp-bg-10" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="65%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <radialGradient id="dp-glow-10" cx="82%" cy="49%" r="34%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1000" height="520" rx="18" fill="url(#dp-bg-10)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect width="1000" height="520" rx="18" fill="url(#dp-glow-10)"/>
+  <rect x="0" y="0" width="10" height="520" rx="5" fill="#6366F1"/>
+  <!-- Top Badges -->
+  <rect x="42" y="34" width="142" height="30" rx="7" fill="#6366F1" fill-opacity="0.18" stroke="#6366F1"/>
+  <text x="113" y="54" text-anchor="middle" fill="#6366F1" font-size="13" font-weight="700" font-family="ui-monospace,monospace">DOM-LEARN</text>
+  <rect x="196" y="34" width="106" height="30" rx="7" fill="#1E293B" stroke="#334155"/>
+  <text x="249" y="54" text-anchor="middle" fill="#E2E8F0" font-size="12" font-family="ui-monospace,monospace">SCALE L9</text>
+  <rect x="314" y="34" width="144" height="30" rx="7" fill="#064E3B" fill-opacity="0.35" stroke="#10B981"/>
+  <text x="386" y="54" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">ESTABLISHED</text>
+  <!-- Title -->
+  <text x="42" y="114" fill="#F8FAFC" font-size="32" font-weight="800" font-family="Inter,system-ui,sans-serif">Biological &amp; Computational Learning and Memory</text>
+  <text x="42" y="142" fill="#6366F1" font-size="13.5" font-family="ui-monospace,monospace">Distributed Systems &amp; Theoretical Framework</text>
+  <!-- Definition -->
+  <text x="42" y="182" fill="#E2E8F0" font-size="16" font-family="Inter,system-ui,sans-serif"><tspan x="42" dy="0">Synaptic and systems consolidation mechanisms linking STDP,</tspan><tspan x="42" dy="24">attractor networks, and reinforcement learning.</tspan></text>
+  <!-- Biological context -->
+  <rect x="42" y="268" width="590" height="106" rx="12" fill="#0A0E17" fill-opacity="0.72" stroke="#1E293B"/>
+  <text x="60" y="292" fill="#94A3B8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">DISTRIBUTED BIOLOGICAL &amp; COMPUTATIONAL MECHANISM</text>
+  <text x="60" y="316" fill="#CBD5E1" font-size="13" font-family="Inter,system-ui,sans-serif"><tspan x="60" dy="0">Synaptic and systems consolidation mechanisms linking STDP, attractor</tspan><tspan x="60" dy="19">networks, and reinforcement learning. Emerges from coordinated</tspan><tspan x="60" dy="19">interactions across ANAT-HIPPOCAMPUS, ANAT-STRIATUM and is explored</tspan></text>
+  <!-- Linked Entity Footer Grid -->
+  <g font-family="ui-monospace,monospace">
+    <rect x="42" y="394" width="140" height="86" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="56" y="418" fill="#64748B" font-size="10">MODELS</text>
+    <text x="56" y="446" fill="#38BDF8" font-size="12" font-weight="700">MODEL-023, MODEL</text>
+    <rect x="194" y="394" width="140" height="86" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="208" y="418" fill="#64748B" font-size="10">EXPERIMENTS</text>
+    <text x="208" y="446" fill="#F59E0B" font-size="12" font-weight="700">EXP-028, EXP-036</text>
+    <rect x="346" y="394" width="140" height="86" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="360" y="418" fill="#64748B" font-size="10">DATASETS</text>
+    <text x="360" y="446" fill="#10B981" font-size="12" font-weight="700">DSET-017, DSET-0</text>
+    <rect x="498" y="394" width="134" height="86" rx="10" fill="#111827" stroke="#334155"/>
+    <text x="512" y="418" fill="#64748B" font-size="10">REFERENCES</text>
+    <text x="512" y="446" fill="#C084FC" font-size="11" font-weight="700">REF-SQUIRE-2004</text>
+  </g>
+  <!-- Right Constellation Graphic -->
+  <circle cx="815" cy="255" r="120" fill="none" stroke="#6366F1" stroke-opacity="0.22" stroke-dasharray="5 5"/>
+  <circle cx="815" cy="255" r="78" fill="none" stroke="#6366F1" stroke-opacity="0.30"/>
+  <line x1="764.0" y1="196.0" x2="847.5" y2="184.1" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="764.0" y1="196.0" x2="852.0" y2="278.8" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="764.0" y1="196.0" x2="763.8" y2="313.9" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="808.8" y1="211.4" x2="893.0" y2="255.1" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="808.8" y1="211.4" x2="808.7" y2="298.5" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="808.8" y1="211.4" x2="740.2" y2="232.9" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="847.5" y1="184.1" x2="852.1" y2="231.3" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="847.5" y1="184.1" x2="847.3" y2="326.0" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="847.5" y1="184.1" x2="772.8" y2="267.3" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="852.1" y1="231.3" x2="852.0" y2="278.8" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="852.1" y1="231.3" x2="763.8" y2="313.9" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="893.0" y1="255.1" x2="808.7" y2="298.5" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="893.0" y1="255.1" x2="740.2" y2="232.9" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="852.0" y1="278.8" x2="847.3" y2="326.0" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="852.0" y1="278.8" x2="772.8" y2="267.3" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="847.3" y1="326.0" x2="763.8" y2="313.9" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="808.7" y1="298.5" x2="740.2" y2="232.9" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/><line x1="763.8" y1="313.9" x2="772.8" y2="267.3" stroke="#6366F1" stroke-opacity="0.32" stroke-width="1.2"/>
+  <circle cx="764.0" cy="196.0" r="6.5" fill="#6366F1" fill-opacity="0.95"/><circle cx="808.8" cy="211.4" r="4.2" fill="#6366F1" fill-opacity="0.65"/><circle cx="847.5" cy="184.1" r="4.2" fill="#6366F1" fill-opacity="0.65"/><circle cx="852.1" cy="231.3" r="6.5" fill="#6366F1" fill-opacity="0.95"/><circle cx="893.0" cy="255.1" r="4.2" fill="#6366F1" fill-opacity="0.65"/><circle cx="852.0" cy="278.8" r="4.2" fill="#6366F1" fill-opacity="0.65"/><circle cx="847.3" cy="326.0" r="6.5" fill="#6366F1" fill-opacity="0.95"/><circle cx="808.7" cy="298.5" r="4.2" fill="#6366F1" fill-opacity="0.65"/><circle cx="763.8" cy="313.9" r="4.2" fill="#6366F1" fill-opacity="0.65"/><circle cx="772.8" cy="267.3" r="6.5" fill="#6366F1" fill-opacity="0.95"/><circle cx="740.2" cy="232.9" r="4.2" fill="#6366F1" fill-opacity="0.65"/>
+  <circle cx="815" cy="255" r="14" fill="#0A0E17" stroke="#6366F1" stroke-width="2.5"/>
+  <text x="815" y="259" text-anchor="middle" fill="#F8FAFC" font-size="10" font-weight="700" font-family="ui-monospace,monospace">L9</text>
+  <text x="815" y="430" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="ui-monospace,monospace">ROUTE: /knowledge/DOM-LEARN</text>
+  <text x="815" y="452" text-anchor="middle" fill="#64748B" font-size="10" font-family="Inter,system-ui,sans-serif">CORTEXIA v1.0 · Distributed Systems Framework</text>
+</svg>

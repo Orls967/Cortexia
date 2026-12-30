@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_003">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-003: Connor-Stevens Transient A-Current Conductance Model (Biophysical Conductance Membrane, scale L3). Extends Hodgkin-Huxley with fast-inactivating A-type K+ conductance enabling Type I continuous firing onset. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_003" description="6-ODE biophysical conductance model with I_A">
+    <Parameter name="g_A_max" dimension="mS/cm^2" description="PARAM-013: Connor-Stevens A-Current Conductance (default=47.7 mS/cm^2)" />
+    <Parameter name="E_A" dimension="mV" description="PARAM-014: A-Current Reversal Potential (default=-75.0 mV)" />
+    <Dynamics>
+      <StateVariable name="V" dimension="mV" exposure="V" />
+      <StateVariable name="m" dimension="dimensionless" exposure="m" />
+      <StateVariable name="h" dimension="dimensionless" exposure="h" />
+      <StateVariable name="n" dimension="dimensionless" exposure="n" />
+      <StateVariable name="a" dimension="dimensionless" exposure="a" />
+      <StateVariable name="b" dimension="dimensionless" exposure="b" />
+      <OnStart>
+        <StateAssignment variable="V" value="-68.0" />
+        <StateAssignment variable="m" value="0.01" />
+        <StateAssignment variable="h" value="0.96" />
+        <StateAssignment variable="n" value="0.15" />
+        <StateAssignment variable="a" value="0.54" />
+        <StateAssignment variable="b" value="0.29" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-003" solver="SOLVER-RK4" defaultDtMs="0.01">
+      <equation id="EQ-011" name="Hodgkin-Huxley Master Membrane Balance Equation" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">C_m \frac{dV}{dt} = I_{\mathrm{ext}}(t) - \bar{g}_{Na} m^3 h (V - E_{Na}) - \bar{g}_K n^4 (V - E_K) - \bar{g}_L (V - E_L)</equation>
+      <equation id="EQ-015" name="First-Order Hodgkin-Huxley Gating Kinetic ODE" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dx}{dt} = \phi_T \left[\alpha_x(V)(1 - x) - \beta_x(V)x\right] = \phi_T \frac{x_\infty(V) - x}{\tau_x(V)}</equation>
+      <equation id="EQ-024" name="Connor-Stevens Transient A-Type Potassium Current (I_A)" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">I_A = \bar{g}_A a^3 b (V - E_A)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-DAYAN-2001" />
+    </references>
+  </annotation>
+</neuroml>

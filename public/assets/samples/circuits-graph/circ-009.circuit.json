@@ -1,0 +1,106 @@
+{
+  "circuitId": "CIRC-009",
+  "name": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-SUBICULUM",
+      "mniMm": [
+        23.0,
+        -25.0,
+        -16.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-FORNIX",
+      "mniMm": [
+        4.0,
+        -8.0,
+        10.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-MAMMILLARY-BODIES",
+      "mniMm": [
+        4.0,
+        -10.0,
+        -14.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-THALAMUS",
+      "mniMm": [
+        12.0,
+        -18.0,
+        8.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-CINGULATE-GYRUS",
+      "mniMm": [
+        0.0,
+        10.0,
+        32.0
+      ]
+    },
+    {
+      "index": 5,
+      "entityId": "ANAT-ENTORHINAL-CORTEX",
+      "mniMm": [
+        22.0,
+        -10.0,
+        -26.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-SUBICULUM",
+      "target": "ANAT-FORNIX",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.07
+    },
+    {
+      "source": "ANAT-FORNIX",
+      "target": "ANAT-MAMMILLARY-BODIES",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.01
+    },
+    {
+      "source": "ANAT-MAMMILLARY-BODIES",
+      "target": "ANAT-THALAMUS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.12
+    },
+    {
+      "source": "ANAT-THALAMUS",
+      "target": "ANAT-CINGULATE-GYRUS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.46
+    },
+    {
+      "source": "ANAT-CINGULATE-GYRUS",
+      "target": "ANAT-ENTORHINAL-CORTEX",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 10.86
+    }
+  ],
+  "references": [
+    "REF-SQUIRE-2004"
+  ],
+  "schemaVersion": "1.0.0"
+}

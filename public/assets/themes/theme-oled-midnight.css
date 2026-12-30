@@ -1,0 +1,13 @@
+/* CORTEXIA Theme: oled-midnight — Drop-in override for src/styles/tokens.css */
+:root[data-theme="oled-midnight"] {
+  --bg-canvas-primary: #000000;
+  --bg-panel-elevated: #060911;
+  --bg-inspector-dock: #0c1220;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --accent-ice-blue: #38bdf8;
+  --accent-activity-violet: #a855f7;
+  --accent-indicator-amber: #f59e0b;
+  --status-valid-emerald: #10b981;
+  --status-error-rose: #f43f5e;
+}

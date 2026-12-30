@@ -1,0 +1,497 @@
+{
+  "count": 82,
+  "references": [
+    {
+      "id": "REF-HH-1952",
+      "authors": "Hodgkin, A. L., & Huxley, A. F.",
+      "year": 1952,
+      "doi": "10.1113/jphysiol.1952.sp004764"
+    },
+    {
+      "id": "REF-FITZHUGH-1961",
+      "authors": "FitzHugh, R.",
+      "year": 1961,
+      "doi": "10.1016/S0006-3495(61)86902-6"
+    },
+    {
+      "id": "REF-NAGUMO-1962",
+      "authors": "Nagumo, J., Arimoto, S., & Yoshizawa, S.",
+      "year": 1962,
+      "doi": "10.1109/JRPROC.1962.288235"
+    },
+    {
+      "id": "REF-MORRIS-LECAR-1981",
+      "authors": "Morris, C., & Lecar, H.",
+      "year": 1981,
+      "doi": "10.1016/S0006-3495(81)84782-0"
+    },
+    {
+      "id": "REF-ABBOTT-1999",
+      "authors": "Abbott, L. F.",
+      "year": 1999,
+      "doi": "10.1016/S0361-9230(99)00161-6"
+    },
+    {
+      "id": "REF-BRETTE-GERSTNER-2005",
+      "authors": "Brette, R., & Gerstner, W.",
+      "year": 2005,
+      "doi": "10.1152/jn.00686.2005"
+    },
+    {
+      "id": "REF-IZHIKEVICH-2003",
+      "authors": "Izhikevich, E. M.",
+      "year": 2003,
+      "doi": "10.1109/TNN.2003.820440"
+    },
+    {
+      "id": "REF-RALL-1962",
+      "authors": "Rall, W.",
+      "year": 1962,
+      "doi": "10.1111/j.1749-6632.1962.tb54120.x"
+    },
+    {
+      "id": "REF-DESTEXHE-1994",
+      "authors": "Destexhe, A., Mainen, Z. F., & Sejnowski, T. J.",
+      "year": 1994,
+      "doi": "10.1007/BF00961734"
+    },
+    {
+      "id": "REF-TSODYKS-1997",
+      "authors": "Tsodyks, M. V., & Markram, H.",
+      "year": 1997,
+      "doi": "10.1073/pnas.94.2.719"
+    },
+    {
+      "id": "REF-WILSON-COWAN-1972",
+      "authors": "Wilson, H. R., & Cowan, J. D.",
+      "year": 1972,
+      "doi": "10.1016/S0006-3495(72)86068-5"
+    },
+    {
+      "id": "REF-JANSEN-RIT-1995",
+      "authors": "Jansen, B. H., & Rit, V. G.",
+      "year": 1995,
+      "doi": "10.1007/BF00199471"
+    },
+    {
+      "id": "REF-BRUNEL-2000",
+      "authors": "Brunel, N.",
+      "year": 2000,
+      "doi": "10.1023/A:1008925309027"
+    },
+    {
+      "id": "REF-VANVREESWIJK-1996",
+      "authors": "van Vreeswijk, C., & Sompolinsky, H.",
+      "year": 1996,
+      "doi": "10.1126/science.274.5293.1724"
+    },
+    {
+      "id": "REF-VOGELS-2011",
+      "authors": "Vogels, T. P., Sprekeler, H., Zenke, F., Clopath, C., & Gerstner, W.",
+      "year": 2011,
+      "doi": "10.1126/science.1211095"
+    },
+    {
+      "id": "REF-BI-POO-1998",
+      "authors": "Bi, G. Q., & Poo, M. M.",
+      "year": 1998,
+      "doi": "10.1523/JNEUROSCI.18-24-10464.1998"
+    },
+    {
+      "id": "REF-BLISS-LOMO-1973",
+      "authors": "Bliss, T. V. P., & Lømo, T.",
+      "year": 1973,
+      "doi": "10.1113/jphysiol.1973.sp010273"
+    },
+    {
+      "id": "REF-OJA-1982",
+      "authors": "Oja, E.",
+      "year": 1982,
+      "doi": "10.1007/BF00275687"
+    },
+    {
+      "id": "REF-BCM-1982",
+      "authors": "Bienenstock, E. L., Cooper, L. N., & Munro, P. W.",
+      "year": 1982,
+      "doi": "10.1523/JNEUROSCI.02-01-00032.1982"
+    },
+    {
+      "id": "REF-TURRIGIANO-2008",
+      "authors": "Turrigiano, G. G.",
+      "year": 2008,
+      "doi": "10.1016/j.cell.2008.10.008"
+    },
+    {
+      "id": "REF-SCHULTZ-1997",
+      "authors": "Schultz, W., Dayan, P., & Montague, P. R.",
+      "year": 1997,
+      "doi": "10.1126/science.275.5306.1593"
+    },
+    {
+      "id": "REF-KURAMOTO-1984",
+      "authors": "Kuramoto, Y., & Acebrón, J. A. et al.",
+      "year": 2005,
+      "doi": "10.1103/RevModPhys.77.137"
+    },
+    {
+      "id": "REF-WATTS-STROGATZ-1998",
+      "authors": "Watts, D. J., & Strogatz, S. H.",
+      "year": 1998,
+      "doi": "10.1038/30918"
+    },
+    {
+      "id": "REF-NEWMAN-2006",
+      "authors": "Newman, M. E. J.",
+      "year": 2006,
+      "doi": "10.1073/pnas.0601602103"
+    },
+    {
+      "id": "REF-BULLMORE-2009",
+      "authors": "Bullmore, E., & Sporns, O.",
+      "year": 2009,
+      "doi": "10.1038/nrn2575"
+    },
+    {
+      "id": "REF-RUBINOV-2010",
+      "authors": "Rubinov, M., & Sporns, O.",
+      "year": 2010,
+      "doi": "10.1016/j.neuroimage.2009.10.003"
+    },
+    {
+      "id": "REF-SPORNS-2005",
+      "authors": "Sporns, O., Tononi, G., & Kötter, R.",
+      "year": 2005,
+      "doi": "10.1371/journal.pcbi.0010042"
+    },
+    {
+      "id": "REF-SANZ-LEON-2013",
+      "authors": "Sanz-Leon, P., Knock, S. A., Woodman, M. M., et al.",
+      "year": 2013,
+      "doi": "10.3389/fninf.2013.00010"
+    },
+    {
+      "id": "REF-BREAKSPEAR-2017",
+      "authors": "Breakspear, M.",
+      "year": 2017,
+      "doi": "10.1038/nn.4497"
+    },
+    {
+      "id": "REF-GOLDMAN-1943",
+      "authors": "Goldman, D. E.",
+      "year": 1943,
+      "doi": "10.1085/jgp.27.1.37"
+    },
+    {
+      "id": "REF-HODGKIN-KATZ-1949",
+      "authors": "Hodgkin, A. L., & Katz, B.",
+      "year": 1949,
+      "doi": "10.1113/jphysiol.1949.sp004310"
+    },
+    {
+      "id": "REF-CATTERALL-2012",
+      "authors": "Catterall, W. A.",
+      "year": 2012,
+      "doi": "10.1113/jphysiol.2011.224204"
+    },
+    {
+      "id": "REF-SUDHOF-2013",
+      "authors": "Südhof, T. C.",
+      "year": 2013,
+      "doi": "10.1016/j.neuron.2013.10.022"
+    },
+    {
+      "id": "REF-TRAYNELIS-2010",
+      "authors": "Traynelis, S. F., Wollmuth, L. P., McBain, C. J., et al.",
+      "year": 2010,
+      "doi": "10.1124/pr.109.002451"
+    },
+    {
+      "id": "REF-SIGEL-2012",
+      "authors": "Sigel, E., & Steinmann, M. E.",
+      "year": 2012,
+      "doi": "10.1074/jbc.R112.386664"
+    },
+    {
+      "id": "REF-ARAQUE-1999",
+      "authors": "Araque, A., Parpura, V., Sanzgiri, R. P., & Haydon, P. G.",
+      "year": 1999,
+      "doi": "10.1016/S0166-2236(98)01349-6"
+    },
+    {
+      "id": "REF-RANSOHOFF-2016",
+      "authors": "Ransohoff, R. M.",
+      "year": 2016,
+      "doi": "10.1126/science.aag2590"
+    },
+    {
+      "id": "REF-IADECOLA-2017",
+      "authors": "Iadecola, C.",
+      "year": 2017,
+      "doi": "10.1016/j.neuron.2017.07.030"
+    },
+    {
+      "id": "REF-KIPNIS-2016",
+      "authors": "Kipnis, J.",
+      "year": 2016,
+      "doi": "10.1126/science.aag2638"
+    },
+    {
+      "id": "REF-SILBEREIS-2016",
+      "authors": "Silbereis, J. C., Pochareddy, S., Zhu, Y., Li, M., & Sestan, N.",
+      "year": 2016,
+      "doi": "10.1016/j.neuron.2015.12.008"
+    },
+    {
+      "id": "REF-GAGE-2019",
+      "authors": "Gage, F. H.",
+      "year": 2019,
+      "doi": "10.1126/science.aav6885"
+    },
+    {
+      "id": "REF-TAKAHASHI-2017",
+      "authors": "Takahashi, J. S.",
+      "year": 2017,
+      "doi": "10.1038/nrg.2016.150"
+    },
+    {
+      "id": "REF-SCAMMELL-2017",
+      "authors": "Scammell, T. E., Arrigoni, E., & Lipton, J. O.",
+      "year": 2017,
+      "doi": "10.1016/j.neuron.2017.01.014"
+    },
+    {
+      "id": "REF-BASBAUM-2009",
+      "authors": "Basbaum, A. I., Bautista, D. M., Scherrer, G., & Julius, D.",
+      "year": 2009,
+      "doi": "10.1016/j.cell.2009.09.028"
+    },
+    {
+      "id": "REF-DOUGLAS-MARTIN-2004",
+      "authors": "Douglas, R. J., & Martin, K. A. C.",
+      "year": 2004,
+      "doi": "10.1146/annurev.neuro.27.070203.144152"
+    },
+    {
+      "id": "REF-ALEXANDER-1986",
+      "authors": "Alexander, G. E., DeLong, M. R., & Strick, P. L.",
+      "year": 1986,
+      "doi": "10.1146/annurev.ne.09.030186.002041"
+    },
+    {
+      "id": "REF-FELLEMAN-VANESSEN-1991",
+      "authors": "Felleman, D. J., & Van Essen, D. C.",
+      "year": 1991,
+      "doi": "10.1093/cercor/1.1.1"
+    },
+    {
+      "id": "REF-SQUIRE-2004",
+      "authors": "Squire, L. R.",
+      "year": 2004,
+      "doi": "10.1016/j.nlm.2004.06.005"
+    },
+    {
+      "id": "REF-BADDELEY-2003",
+      "authors": "Baddeley, A.",
+      "year": 2003,
+      "doi": "10.1038/nrn1201"
+    },
+    {
+      "id": "REF-MILLER-COHEN-2001",
+      "authors": "Miller, E. K., & Cohen, J. D.",
+      "year": 2001,
+      "doi": "10.1146/annurev.neuro.24.1.167"
+    },
+    {
+      "id": "REF-CORBETTA-SHULMAN-2002",
+      "authors": "Corbetta, M., & Shulman, G. L.",
+      "year": 2002,
+      "doi": "10.1038/nrn755"
+    },
+    {
+      "id": "REF-PETERSEN-POSNER-2012",
+      "authors": "Petersen, S. E., & Posner, M. I.",
+      "year": 2012,
+      "doi": "10.1146/annurev-neuro-062111-150525"
+    },
+    {
+      "id": "REF-HICKOK-POEPPEL-2007",
+      "authors": "Hickok, G., & Poeppel, D.",
+      "year": 2007,
+      "doi": "10.1038/nrn2113"
+    },
+    {
+      "id": "REF-RAICHLE-2015",
+      "authors": "Raichle, M. E.",
+      "year": 2015,
+      "doi": "10.1146/annurev-neuro-071013-014030"
+    },
+    {
+      "id": "REF-DEHAENE-CHANGEUX-2011",
+      "authors": "Dehaene, S., & Changeux, J. P.",
+      "year": 2011,
+      "doi": "10.1016/j.neuron.2011.03.018"
+    },
+    {
+      "id": "REF-TONONI-2016",
+      "authors": "Tononi, G., Boly, M., Massimini, M., & Koch, C.",
+      "year": 2016,
+      "doi": "10.1038/nrn.2016.44"
+    },
+    {
+      "id": "REF-FRISTON-2010",
+      "authors": "Friston, K.",
+      "year": 2010,
+      "doi": "10.1038/nrn2787"
+    },
+    {
+      "id": "REF-HUYS-2016",
+      "authors": "Huys, Q. J. M., Maia, T. V., & Frank, M. J.",
+      "year": 2016,
+      "doi": "10.1038/nn.4238"
+    },
+    {
+      "id": "REF-BUZSAKI-2012",
+      "authors": "Buzsáki, G., Anastassiou, C. A., & Koch, C.",
+      "year": 2012,
+      "doi": "10.1038/nrn3241"
+    },
+    {
+      "id": "REF-WELCH-1967",
+      "authors": "Welch, P. D.",
+      "year": 1967,
+      "doi": "10.1109/TAU.1967.1161901"
+    },
+    {
+      "id": "REF-TALLON-BAUDRY-1996",
+      "authors": "Tallon-Baudry, C., Bertrand, O., Delpuech, C., & Pernier, J.",
+      "year": 1996,
+      "doi": "10.1523/JNEUROSCI.16-13-04240.1996"
+    },
+    {
+      "id": "REF-LACHAUX-1999",
+      "authors": "Lachaux, J. P., Rodriguez, E., Martinerie, J., & Varela, F. J.",
+      "year": 1999,
+      "doi": "10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C"
+    },
+    {
+      "id": "REF-WOLPAW-2002",
+      "authors": "Wolpaw, J. R., Birbaumer, N., McFarland, D. J., Pfurtscheller, G., & Vaughan, T. M.",
+      "year": 2002,
+      "doi": "10.1016/S1388-2457(02)00057-3"
+    },
+    {
+      "id": "REF-EFRON-1979",
+      "authors": "Efron, B.",
+      "year": 1979,
+      "doi": "10.1214/aos/1176344552"
+    },
+    {
+      "id": "REF-BENJAMINI-HOCHBERG-1995",
+      "authors": "Benjamini, Y., & Hochberg, Y.",
+      "year": 1995,
+      "doi": "10.1111/j.2517-6161.1995.tb02031.x"
+    },
+    {
+      "id": "REF-DESIKAN-2006",
+      "authors": "Desikan, R. S., Ségonne, F., Fischl, B., et al.",
+      "year": 2006,
+      "doi": "10.1016/j.neuroimage.2006.01.021"
+    },
+    {
+      "id": "REF-DESTRIEUX-2010",
+      "authors": "Destrieux, C., Fischl, B., Dale, A., & Halgren, E.",
+      "year": 2010,
+      "doi": "10.1016/j.neuroimage.2010.06.010"
+    },
+    {
+      "id": "REF-GLASSER-2016",
+      "authors": "Glasser, M. F., Coalson, T. S., Robinson, E. C., et al.",
+      "year": 2016,
+      "doi": "10.1038/nature18933"
+    },
+    {
+      "id": "REF-AMUNTS-2020",
+      "authors": "Amunts, K., Mohlberg, H., Bludau, S., & Zilles, K.",
+      "year": 2020,
+      "doi": "10.1126/science.abb4588"
+    },
+    {
+      "id": "REF-HAWRYLYCZ-2012",
+      "authors": "Hawrylycz, M. J., Lein, E. S., Guillozet-Bongaarts, A. L., et al.",
+      "year": 2012,
+      "doi": "10.1038/nature11405"
+    },
+    {
+      "id": "REF-NEUROMORPHO-2007",
+      "authors": "Ascoli, G. A., Donohue, D. E., & Halavi, M.",
+      "year": 2007,
+      "doi": "10.1523/JNEUROSCI.2055-07.2007"
+    },
+    {
+      "id": "REF-MARKIEWICZ-2021",
+      "authors": "Markiewicz, C. J., Gorgolewski, K. J., Feingold, F., et al.",
+      "year": 2021,
+      "doi": "10.7554/eLife.71774"
+    },
+    {
+      "id": "REF-GORGOLEWSKI-2016",
+      "authors": "Gorgolewski, K. J., Auer, T., Calhoun, V. D., et al.",
+      "year": 2016,
+      "doi": "10.1038/sdata.2016.44"
+    },
+    {
+      "id": "REF-TEETERS-2015",
+      "authors": "Teeters, J. L., Godfrey, K., Young, R., et al.",
+      "year": 2015,
+      "doi": "10.1016/j.neuron.2015.10.025"
+    },
+    {
+      "id": "REF-RUBEL-2022",
+      "authors": "Rübel, O., Tritt, A., Ly, R., et al.",
+      "year": 2022,
+      "doi": "10.7554/eLife.78362"
+    },
+    {
+      "id": "REF-MCDOUGAL-2017",
+      "authors": "McDougal, R. A., Morse, T. M., Carnevale, T., et al.",
+      "year": 2017,
+      "doi": "10.1007/s10827-016-0623-7"
+    },
+    {
+      "id": "REF-KANDEL-2021",
+      "authors": "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A.",
+      "year": 2021,
+      "doi": null
+    },
+    {
+      "id": "REF-DAYAN-2001",
+      "authors": "Dayan, P., & Abbott, L. F.",
+      "year": 2001,
+      "doi": null
+    },
+    {
+      "id": "REF-GERSTNER-2014",
+      "authors": "Gerstner, W., Kistler, W. M., Naud, R., & Paninski, L.",
+      "year": 2014,
+      "doi": "10.1017/CBO9781107447615"
+    },
+    {
+      "id": "REF-HILLE-2001",
+      "authors": "Hille, B.",
+      "year": 2001,
+      "doi": null
+    },
+    {
+      "id": "REF-SUTTON-BARTO-2018",
+      "authors": "Sutton, R. S., & Barto, A. G.",
+      "year": 2018,
+      "doi": null
+    },
+    {
+      "id": "REF-TNA-FIPAT",
+      "authors": "Federative International Programme for Anatomical Terminology (FIPAT)",
+      "year": 2017,
+      "doi": null
+    }
+  ]
+}

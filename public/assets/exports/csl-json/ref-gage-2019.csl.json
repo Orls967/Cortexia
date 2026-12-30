@@ -1,0 +1,23 @@
+{
+  "id": "REF-GAGE-2019",
+  "type": "article-journal",
+  "title": "Adult neurogenesis in mammals",
+  "author": [
+    {
+      "family": "Gage",
+      "given": "F. H."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2019
+      ]
+    ]
+  },
+  "container-title": "Science",
+  "DOI": "10.1126/science.aav6885",
+  "URL": "https://doi.org/10.1126/science.aav6885",
+  "note": "Mechanisms and species comparisons of mammalian adult hippocampal neurogenesis",
+  "keyword": "Adult Neurogenesis, Dentate Gyrus"
+}

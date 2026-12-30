@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-083",
+  "name": "Characteristic Path Length and Global Efficiency",
+  "domain": "Network Science",
+  "latex": "L = \\frac{1}{N(N-1)}\\sum_{i \\neq j} d_{ij}, \\qquad E_{\\mathrm{glob}} = \\frac{1}{N(N-1)}\\sum_{i \\neq j} \\frac{1}{d_{ij}}",
+  "mathmlPath": "exports/mathml/eq-083.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "steps",
+    "rhsUnit": "steps",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "d_ij",
+      "meaning": "Shortest path distance between i and j",
+      "unit": "steps"
+    },
+    {
+      "symbol": "E_glob",
+      "meaning": "Global efficiency",
+      "unit": "1/steps"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-028"
+  ],
+  "references": [
+    "REF-RUBINOV-2010"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,644 @@
+{
+  "manifestId": "a11y-anatomy-127",
+  "title": "TNA & Spatial Landmark Descriptions for All 127 ANAT-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 127,
+  "entries": [
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "altText": "Human Nervous System (Systema nervosum)",
+      "longDescription": "Root anatomical hierarchy encompassing central and peripheral divisions of the human nervous system."
+    },
+    {
+      "id": "ANAT-CNS",
+      "altText": "Central Nervous System (Systema nervosum centrale)",
+      "longDescription": "Encephalon (brain) and spinal cord enclosed within the cranial vault, vertebral canal, and meninges."
+    },
+    {
+      "id": "ANAT-PNS",
+      "altText": "Peripheral Nervous System (Systema nervosum periphericum)",
+      "longDescription": "Cranial nerves, spinal nerves, dorsal root ganglia, and autonomic ganglia outside the pial-glial limitans."
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "altText": "Brain (Encephalon) (Encephalon)",
+      "longDescription": "Intracranial division of the CNS comprising forebrain, midbrain, and hindbrain."
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "altText": "Forebrain (Prosencephalon) (Prosencephalon)",
+      "longDescription": "Rostral brain vesicle comprising telencephalon (cerebral hemispheres, basal ganglia, limbic structures) and diencephalon."
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "altText": "Telencephalon (Cerebrum) (Telencephalon)",
+      "longDescription": "Cerebral cortex, subcortical white matter, basal ganglia, hippocampal formation, and amygdala."
+    },
+    {
+      "id": "ANAT-DIENCEPHALON",
+      "altText": "Diencephalon (Diencephalon)",
+      "longDescription": "Midline forebrain complex surrounding the third ventricle, including thalamus, hypothalamus, epithalamus, and subthalamus."
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "altText": "Left Cerebral Hemisphere (Hemispherium cerebri sinistrum)",
+      "longDescription": "Left half of the cerebrum separated from the right hemisphere by the longitudinal cerebral fissure."
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "altText": "Right Cerebral Hemisphere (Hemispherium cerebri dextrum)",
+      "longDescription": "Right half of the cerebrum linked to the left hemisphere via commissural tracts."
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "altText": "Corpus Callosum (Corpus callosum)",
+      "longDescription": "Largest commissural white-matter bundle (~200 million axons) comprising rostrum, genu, body, and splenium."
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "altText": "Anterior Commissure (Commissura anterior)",
+      "longDescription": "Compact commissural fiber bundle crossing rostral to the columns of the fornix."
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "altText": "Posterior Commissure (Commissura posterior)",
+      "longDescription": "Dorsal epithalamic/pretectal commissure at the junction of third ventricle and cerebral aqueduct."
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "altText": "Frontal Lobe (Lobus frontalis)",
+      "longDescription": "Anterior cerebral lobe rostral to the central sulcus and superior to the lateral sulcus."
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "altText": "Parietal Lobe (Lobus parietalis)",
+      "longDescription": "Dorsoposterior cerebral lobe bounded by the central sulcus rostrally and parieto-occipital sulcus caudally."
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "altText": "Temporal Lobe (Lobus temporalis)",
+      "longDescription": "Ventrolateral cerebral lobe inferior to the lateral (Sylvian) fissure."
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "altText": "Occipital Lobe (Lobus occipitalis)",
+      "longDescription": "Posterior cerebral lobe surrounding the calcarine sulcus."
+    },
+    {
+      "id": "ANAT-INSULAR-LOBE",
+      "altText": "Insular Cortex (Insula) (Lobus insularis)",
+      "longDescription": "Deep cerebral cortex buried within the floor of the lateral sulcus and covered by frontal/parietal/temporal opercula."
+    },
+    {
+      "id": "ANAT-LIMBIC-LOBE",
+      "altText": "Limbic Lobe (Lobus limbicus)",
+      "longDescription": "Medial cortical ring comprising cingulate, parahippocampal, and subcallosal gyri encircling the corpus callosum and diencephalon."
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "altText": "Precentral Gyrus (Primary Motor Cortex, M1) (Gyrus precentralis)",
+      "longDescription": "Frontal gyrus immediately anterior to the central sulcus corresponding to Brodmann Area 4."
+    },
+    {
+      "id": "ANAT-POSTCENTRAL-GYRUS",
+      "altText": "Postcentral Gyrus (Primary Somatosensory Cortex, S1) (Gyrus postcentralis)",
+      "longDescription": "Parietal gyrus immediately posterior to the central sulcus encompassing Brodmann Areas 3a, 3b, 1, and 2."
+    },
+    {
+      "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "altText": "Superior Frontal Gyrus (Gyrus frontalis superior)",
+      "longDescription": "Dorsal frontal gyrus extending onto the medial surface including the supplementary motor area (SMA)."
+    },
+    {
+      "id": "ANAT-DLPFC",
+      "altText": "Dorsolateral Prefrontal Cortex (dlPFC) (Cortex praefrontalis dorsolateralis)",
+      "longDescription": "Middle frontal gyral association cortex (BA 9/46) with dense recurrent Layer 3 pyramidal networks."
+    },
+    {
+      "id": "ANAT-IFG-BROCA",
+      "altText": "Inferior Frontal Gyrus (Pars Opercularis & Triangularis) (Gyrus frontalis inferior)",
+      "longDescription": "Ventrolateral frontal gyrus comprising pars opercularis (BA 44), pars triangularis (BA 45), and pars orbitalis (BA 47)."
+    },
+    {
+      "id": "ANAT-OFC-VMPFC",
+      "altText": "Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC) (Cortex orbitofrontalis)",
+      "longDescription": "Ventral prefrontal cortex overlying the orbital plates and medial frontal wall (BA 10/11/14/25/32)."
+    },
+    {
+      "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "altText": "Superior Temporal Gyrus & Primary Auditory Cortex (A1) (Gyrus temporalis superior)",
+      "longDescription": "Dorsal temporal gyrus housing Heschl's transverse gyri (A1, BA 41/42) and Wernicke-related posterior STG (BA 22)."
+    },
+    {
+      "id": "ANAT-FUSIFORM-GYRUS",
+      "altText": "Fusiform (Occipitotemporal) Gyrus (Gyrus occipitotemporalis lateralis)",
+      "longDescription": "Ventral occipitotemporal gyrus bounded medially by the collateral sulcus."
+    },
+    {
+      "id": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "altText": "Inferior Parietal Lobule (Angular & Supramarginal Gyri) (Lobulus parietalis inferior)",
+      "longDescription": "Multimodal temporoparietal association cortex (BA 39 and BA 40)."
+    },
+    {
+      "id": "ANAT-CINGULATE-GYRUS",
+      "altText": "Cingulate Gyrus (Anterior & Posterior Cingulate) (Gyrus cinguli)",
+      "longDescription": "Medial arch of cortex superior to the corpus callosum, divided into anterior (ACC) and posterior (PCC) zones."
+    },
+    {
+      "id": "ANAT-ACC",
+      "altText": "Anterior Cingulate Cortex (ACC) (Cortex cingularis anterior)",
+      "longDescription": "Rostral and dorsal cingulate zone (BA 24/32/25) connected to insula, amygdala, and prefrontal cortex."
+    },
+    {
+      "id": "ANAT-PCC",
+      "altText": "Posterior Cingulate Cortex & Precuneus (PCC) (Cortex cingularis posterior)",
+      "longDescription": "Caudal medial parietal/cingulate hub (BA 23/31) exhibiting high baseline metabolic rate."
+    },
+    {
+      "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "altText": "Parahippocampal Gyrus (Gyrus parahippocampalis)",
+      "longDescription": "Medial temporal gyrus encompassing entorhinal, perirhinal, and parahippocampal cortices."
+    },
+    {
+      "id": "ANAT-CENTRAL-SULCUS",
+      "altText": "Central Sulcus (of Rolando) (Sulcus centralis)",
+      "longDescription": "Deep landmark sulcus separating the frontal lobe (M1) from the parietal lobe (S1)."
+    },
+    {
+      "id": "ANAT-LATERAL-SULCUS",
+      "altText": "Lateral Sulcus (Sylvian Fissure) (Sulcus lateralis)",
+      "longDescription": "Deep cleft separating frontal and parietal lobes superiorly from the temporal lobe inferiorly, housing the insula."
+    },
+    {
+      "id": "ANAT-CALCARINE-SULCUS",
+      "altText": "Calcarine Sulcus & Primary Visual Cortex (V1) (Sulcus calcarinus)",
+      "longDescription": "Medial occipital sulcus flanked by striate cortex (Brodmann Area 17 / V1, Gennari's stripe in Layer 4B)."
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "altText": "Neocortical Supragranular Layers (Layers I–III) (Laminae I-III isocorticis)",
+      "longDescription": "Superficial cortical laminae containing apical tufts (L1) and dense cortico-cortical pyramidal neurons (L2/3)."
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "altText": "Neocortical Granular & Infragranular Layers (Layers IV–VI) (Laminae IV-VI isocorticis)",
+      "longDescription": "Thalamorecipient granular Layer IV, subcortically projecting Layer V pyramidal cells, and corticothalamic Layer VI."
+    },
+    {
+      "id": "ANAT-HIPPOCAMPAL-FORMATION",
+      "altText": "Hippocampal Formation (Formatio hippocampi)",
+      "longDescription": "Medial temporal allocortical complex comprising dentate gyrus, hippocampus proper (CA3/CA2/CA1), subiculum, and entorhinal interface."
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS",
+      "altText": "Hippocampus Proper (Cornu Ammonis) (Hippocampus proprius)",
+      "longDescription": "Three-layered archicortical structure subdivided into CA3, CA2, and CA1 fields along the hippocampal transverse axis."
+    },
+    {
+      "id": "ANAT-DENTATE-GYRUS",
+      "altText": "Dentate Gyrus (DG) (Gyrus dentatus)",
+      "longDescription": "Dense granule-cell layer receiving perforant path axons from entorhinal cortex and projecting unmyelinated mossy fibers to CA3."
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA3",
+      "altText": "Hippocampal Subfield CA3 (Regio III cornus ammonis (CA3))",
+      "longDescription": "Proximal Cornu Ammonis subfield receiving dentate mossy fibers and elaborating extensive recurrent collateral axons."
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA2",
+      "altText": "Hippocampal Subfield CA2 (Regio II cornus ammonis (CA2))",
+      "longDescription": "Compact Cornu Ammonis zone intercalated between CA3 and CA1 with distinct vasopressin/oxytocin receptor expression."
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA1",
+      "altText": "Hippocampal Subfield CA1 (Regio I cornus ammonis (CA1))",
+      "longDescription": "Distal Cornu Ammonis subfield receiving CA3 Schaffer collaterals in stratum radiatum and direct EC L3 inputs in stratum lacunosum-moleculare."
+    },
+    {
+      "id": "ANAT-SUBICULUM",
+      "altText": "Subiculum (Subiculum)",
+      "longDescription": "Transition zone between three-layered CA1 and six-layered presubiculum/entorhinal cortex."
+    },
+    {
+      "id": "ANAT-ENTORHINAL-CORTEX",
+      "altText": "Entorhinal Cortex (EC) (Cortex entorhinalis)",
+      "longDescription": "Anterior parahippocampal allocortex (BA 28) containing grid cells in medial EC and object-context cells in lateral EC."
+    },
+    {
+      "id": "ANAT-AMYGDALA",
+      "altText": "Amygdaloid Complex (Amygdala) (Corpus amygdaloideum)",
+      "longDescription": "Almond-shaped nuclear complex in the anteromedial temporal lobe comprising basolateral, central, and corticomedial groups."
+    },
+    {
+      "id": "ANAT-AMYGDALA-BLA",
+      "altText": "Basolateral Amygdala Complex (BLA) (Complexus basolateralis amygdalae)",
+      "longDescription": "Cortex-like glutamatergic + GABAergic interneuron complex (lateral, basal, and accessory basal nuclei)."
+    },
+    {
+      "id": "ANAT-AMYGDALA-CEA",
+      "altText": "Central Nucleus of the Amygdala (CeA) (Nucleus centralis amygdalae)",
+      "longDescription": "Striatum-like GABAergic output nucleus of the amygdala projecting to hypothalamus, PAG, and brainstem autonomic centers."
+    },
+    {
+      "id": "ANAT-SEPTAL-NUCLEI",
+      "altText": "Septal Nuclei (Medial Septum & Diagonal Band) (Nuclei septales)",
+      "longDescription": "Subcallosal basal forebrain cholinergic and GABAergic pacemaker nuclei connected to hippocampus via the fornix."
+    },
+    {
+      "id": "ANAT-BASAL-GANGLIA",
+      "altText": "Basal Ganglia Complex (Nuclei basales)",
+      "longDescription": "Interconnected subcortical nuclei comprising striatum, pallidum, subthalamic nucleus, and substantia nigra."
+    },
+    {
+      "id": "ANAT-STRIATUM",
+      "altText": "Striatum (Dorsal & Ventral) (Striatum)",
+      "longDescription": "Primary input stage of the basal ganglia encompassing caudate nucleus, putamen, and ventral striatum (nucleus accumbens)."
+    },
+    {
+      "id": "ANAT-CAUDATE-NUCLEUS",
+      "altText": "Caudate Nucleus (Nucleus caudatus)",
+      "longDescription": "C-shaped dorsal striatal nucleus (head, body, tail) bordering the lateral ventricle."
+    },
+    {
+      "id": "ANAT-PUTAMEN",
+      "altText": "Putamen (Putamen)",
+      "longDescription": "Lateral dorsal striatal nucleus lateral to the globus pallidus and medial to the external capsule."
+    },
+    {
+      "id": "ANAT-NUCLEUS-ACCUMBENS",
+      "altText": "Nucleus Accumbens (Ventral Striatum, NAc) (Nucleus accumbens)",
+      "longDescription": "Ventromedial striatal core and shell receiving dense VTA dopamine, amygdala, hippocampal subiculum, and vmPFC inputs."
+    },
+    {
+      "id": "ANAT-GPE",
+      "altText": "Globus Pallidus Externus (GPe) (Globus pallidus lateralis (externus))",
+      "longDescription": "Tonically active GABAergic pallidal nucleus inhibited by D2 indirect-pathway striatal medium spiny neurons."
+    },
+    {
+      "id": "ANAT-GPI",
+      "altText": "Globus Pallidus Internus (GPi) (Globus pallidus medialis (internus))",
+      "longDescription": "Principal GABAergic output nucleus of the basal ganglia (functionally homologous with SNr)."
+    },
+    {
+      "id": "ANAT-STN",
+      "altText": "Subthalamic Nucleus (STN) (Nucleus subthalamicus)",
+      "longDescription": "Lens-shaped glutamatergic diencephalic nucleus receiving hyperdirect frontal cortical input and GPe inhibition."
+    },
+    {
+      "id": "ANAT-SUBSTANTIA-NIGRA",
+      "altText": "Substantia Nigra (SNc & SNr) (Substantia nigra)",
+      "longDescription": "Midbrain nuclear complex divided into dopaminergic pars compacta (SNc, nigrostriatal pathway) and GABAergic pars reticulata (SNr)."
+    },
+    {
+      "id": "ANAT-THALAMUS",
+      "altText": "Thalamus (Thalamus)",
+      "longDescription": "Paired egg-shaped diencephalic nuclear complex subdivided by the internal medullary lamina into anterior, medial, and lateral nuclear groups."
+    },
+    {
+      "id": "ANAT-THALAMUS-VPL",
+      "altText": "Ventral Posterolateral Nucleus of Thalamus (VPL) (Nucleus ventralis posterolateralis)",
+      "longDescription": "Somatosensory relay nucleus receiving the medial lemniscus (DCML) and spinothalamic tracts from the body and limbs."
+    },
+    {
+      "id": "ANAT-THALAMUS-VPM",
+      "altText": "Ventral Posteromedial Nucleus of Thalamus (VPM) (Nucleus ventralis posteromedialis)",
+      "longDescription": "Somatosensory and gustatory relay nucleus receiving trigeminothalamic (CN V) and solitary tract (rNTS) inputs."
+    },
+    {
+      "id": "ANAT-THALAMUS-VL",
+      "altText": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA) (Nuclei ventralis lateralis et anterior)",
+      "longDescription": "Motor thalamic relay nuclei receiving pallidal (GPi/SNr) inhibition and deep cerebellar (dentate) excitation."
+    },
+    {
+      "id": "ANAT-LGN",
+      "altText": "Lateral Geniculate Nucleus (LGN) (Corpus geniculatum laterale)",
+      "longDescription": "Six-layered visual thalamic nucleus (magnocellular layers 1-2, parvocellular layers 3-6, koniocellular interlaminar)."
+    },
+    {
+      "id": "ANAT-MGN",
+      "altText": "Medial Geniculate Nucleus (MGN) (Corpus geniculatum mediale)",
+      "longDescription": "Auditory thalamic nucleus (ventral tonotopic, dorsal, and medial divisions) receiving inferior colliculus inputs."
+    },
+    {
+      "id": "ANAT-THALAMUS-MD",
+      "altText": "Mediodorsal Nucleus of Thalamus (MD) (Nucleus mediodorsalis thalami)",
+      "longDescription": "Large association nucleus medial to the internal medullary lamina reciprocally connected with prefrontal cortex and amygdala."
+    },
+    {
+      "id": "ANAT-PULVINAR",
+      "altText": "Pulvinar Nucleus (Pulvinar thalami)",
+      "longDescription": "Largest posterior association nucleus of the human thalamus interconnected with occipital, parietal, and temporal cortices."
+    },
+    {
+      "id": "ANAT-TRN",
+      "altText": "Thalamic Reticular Nucleus (TRN) (Nucleus reticularis thalami)",
+      "longDescription": "Thin shell of parvalbumin-rich GABAergic neurons enveloping the lateral thalamus, innervated by thalamocortical and corticothalamic collaterals."
+    },
+    {
+      "id": "ANAT-HYPOTHALAMUS",
+      "altText": "Hypothalamus (Hypothalamus)",
+      "longDescription": "Ventral diencephalic nuclear complex forming the floor and lower walls of the third ventricle above the pituitary gland."
+    },
+    {
+      "id": "ANAT-SCN",
+      "altText": "Suprachiasmatic Nucleus (SCN) (Nucleus suprachiasmaticus)",
+      "longDescription": "Paired anterior hypothalamic nucleus immediately dorsal to the optic chiasm receiving retinohypothalamic ipRGC inputs."
+    },
+    {
+      "id": "ANAT-PVN-HYPO",
+      "altText": "Paraventricular Nucleus of Hypothalamus (PVN) (Nucleus paraventricularis hypothalami)",
+      "longDescription": "Medial hypothalamic nucleus containing magnocellular (oxytocin/vasopressin) and parvocellular (CRH/TRH + pre-autonomic) neurons."
+    },
+    {
+      "id": "ANAT-PITUITARY-GLAND",
+      "altText": "Pituitary Gland (Hypophysis & Infundibulum) (Hypophysis (Glandula pituitaria))",
+      "longDescription": "Neuroendocrine gland suspended in the sella turcica comprising adenohypophysis (anterior) and neurohypophysis (posterior)."
+    },
+    {
+      "id": "ANAT-CEREBELLUM",
+      "altText": "Cerebellum (Cerebellum)",
+      "longDescription": "Posterior fossa hindbrain structure containing >50% of all human brain neurons, divided into vermis, paravermis, hemispheres, and flocculonodular lobe."
+    },
+    {
+      "id": "ANAT-CEREBELLAR-CORTEX",
+      "altText": "Cerebellar Cortex (Molecular, Purkinje & Granule Layers) (Cortex cerebelli)",
+      "longDescription": "Highly regular three-layered foliar cortex where granule parallel fibers and inferior olivary climbing fibers converge on Purkinje cells."
+    },
+    {
+      "id": "ANAT-CEREBELLAR-VERMIS",
+      "altText": "Cerebellar Vermis & Fastigial Zone (Vermis cerebelli)",
+      "longDescription": "Midline spinocerebellar zone receiving proprioceptive, vestibular, and visual posture inputs."
+    },
+    {
+      "id": "ANAT-FLOCCULONODULAR-LOBE",
+      "altText": "Flocculonodular Lobe (Vestibulocerebellum) (Lobus flocculonodularis)",
+      "longDescription": "Phylogenetically oldest cerebellar lobe reciprocally connected with the brainstem vestibular nuclei."
+    },
+    {
+      "id": "ANAT-DENTATE-NUCLEUS",
+      "altText": "Deep Cerebellar Nuclei (Dentate, Interposed & Fastigial) (Nuclei cerebelli (Nucleus dentatus))",
+      "longDescription": "Deep output nuclei embedded in cerebellar white matter receiving inhibitory Purkinje axons and excitatory mossy/climbing collaterals."
+    },
+    {
+      "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "altText": "Cerebellar Peduncles (Superior, Middle & Inferior) (Pedunculi cerebellares)",
+      "longDescription": "Three paired white-matter stalks linking cerebellum to midbrain (SCP efferent), pons (MCP corticopontocerebellar afferent), and medulla (ICP)."
+    },
+    {
+      "id": "ANAT-HINDBRAIN",
+      "altText": "Hindbrain (Rhombencephalon) (Rhombencephalon)",
+      "longDescription": "Posterior brain division comprising pons, medulla oblongata, and cerebellum surrounding the fourth ventricle."
+    },
+    {
+      "id": "ANAT-MIDBRAIN",
+      "altText": "Midbrain (Mesencephalon) (Mesencephalon)",
+      "longDescription": "Rostral brainstem segment comprising tectum (colliculi), tegmentum (VTA, red nucleus, PAG), and cerebral peduncles."
+    },
+    {
+      "id": "ANAT-SUPERIOR-COLLICULUS",
+      "altText": "Superior Colliculus (Colliculus superior)",
+      "longDescription": "Layered dorsal midbrain tectal nucleus receiving direct retinal, visual cortical, auditory, and SNr inputs."
+    },
+    {
+      "id": "ANAT-INFERIOR-COLLICULUS",
+      "altText": "Inferior Colliculus (Colliculus inferior)",
+      "longDescription": "Caudal midbrain tectal nucleus receiving ascending lateral lemniscus binaural auditory pathways."
+    },
+    {
+      "id": "ANAT-VTA",
+      "altText": "Ventral Tegmental Area (VTA) (Area tegmentalis ventralis)",
+      "longDescription": "Medial midbrain tegmental cluster of dopaminergic (A10), GABAergic, and glutamatergic neurons."
+    },
+    {
+      "id": "ANAT-PAG",
+      "altText": "Periaqueductal Gray (PAG) (Substantia grisea centralis)",
+      "longDescription": "Columnar gray matter surrounding the cerebral aqueduct innervated by hypothalamus, CeA, ACC, and spinomesencephalic tracts."
+    },
+    {
+      "id": "ANAT-PONS",
+      "altText": "Pons (Pons)",
+      "longDescription": "Middle brainstem division between midbrain and medulla containing basis pontis nuclei and pontine tegmentum."
+    },
+    {
+      "id": "ANAT-LOCUS-COERULEUS",
+      "altText": "Locus Coeruleus (LC) (Locus caeruleus)",
+      "longDescription": "Dorsolateral pontine tegmental nucleus (A6) providing the primary noradrenergic innervation to forebrain, cerebellum, and spinal cord."
+    },
+    {
+      "id": "ANAT-RAPHE-NUCLEI",
+      "altText": "Raphe Nuclei (Dorsal & Median Raphe) (Nuclei raphes)",
+      "longDescription": "Midline brainstem serotonergic cell groups (B1–B9) spanning midbrain, pons, and medulla."
+    },
+    {
+      "id": "ANAT-MEDULLA-OBLONGATA",
+      "altText": "Medulla Oblongata (Medulla oblongata (Myelencephalon))",
+      "longDescription": "Caudal brainstem segment continuous with the spinal cord at the foramen magnum, housing pyramids, olives, and CN IX–XII."
+    },
+    {
+      "id": "ANAT-NTS",
+      "altText": "Nucleus of the Solitary Tract (NTS) (Nucleus tractus solitarii)",
+      "longDescription": "Dorsomedial medullary sensory nucleus receiving visceral and gustatory afferents from CN VII, IX, and X."
+    },
+    {
+      "id": "ANAT-VESTIBULAR-NUCLEI",
+      "altText": "Vestibular Nuclear Complex (Superior, Lateral, Medial, Inferior) (Nuclei vestibulares)",
+      "longDescription": "Floor of fourth ventricle nuclear complex at the pontomedullary junction receiving CN VIII vestibular afferents."
+    },
+    {
+      "id": "ANAT-VENTRICULAR-SYSTEM",
+      "altText": "Ventricular System & Choroid Plexus (Systema ventriculare encephali)",
+      "longDescription": "Interconnected ependymal-lined cavities producing, circulating, and cushioning the CNS with cerebrospinal fluid (CSF)."
+    },
+    {
+      "id": "ANAT-LATERAL-VENTRICLES",
+      "altText": "Lateral Ventricles (Left & Right) (Ventriculi laterales)",
+      "longDescription": "Paired C-shaped cerebral cavities (anterior horn, body, atrium, inferior/temporal horn, posterior/occipital horn) draining via foramina of Monro."
+    },
+    {
+      "id": "ANAT-THIRD-VENTRICLE",
+      "altText": "Third Ventricle & Cerebral Aqueduct (Ventriculus tertius et Aqueductus mesencephali)",
+      "longDescription": "Narrow midline diencephalic cleft between the thalami and hypothalami draining caudally through the aqueduct of Sylvius."
+    },
+    {
+      "id": "ANAT-FOURTH-VENTRICLE",
+      "altText": "Fourth Ventricle (Ventriculus quartus)",
+      "longDescription": "Diamond-shaped hindbrain cavity between pons/medulla anteriorly and cerebellum posteriorly, exiting via foramina of Luschka and Magendie."
+    },
+    {
+      "id": "ANAT-MENINGES-BBB",
+      "altText": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier (Meninges)",
+      "longDescription": "Three protective connective-tissue membranes, dural venous sinuses, subarachnoid space, and neurovascular endothelial tight junctions."
+    },
+    {
+      "id": "ANAT-SPINAL-CORD",
+      "altText": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral) (Medulla spinalis)",
+      "longDescription": "Segmental cylindrical CNS structure extending from the foramen magnum to the conus medullaris (L1/L2 vertebral level)."
+    },
+    {
+      "id": "ANAT-SPINAL-DORSAL-HORN",
+      "altText": "Spinal Cord Dorsal Horn (Rexed Laminae I–VI) (Cornu posterius medullae spinalis)",
+      "longDescription": "Posterior spinal gray matter column including marginal zone (Lamina I), substantia gelatinosa (Lamina II), and nucleus proprius."
+    },
+    {
+      "id": "ANAT-SPINAL-VENTRAL-HORN",
+      "altText": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX) (Cornu anterius et laterale medullae spinalis)",
+      "longDescription": "Anterior spinal gray matter housing alpha/gamma motor neuron pools and Renshaw/Ia interneurons, plus T1–L2/S2–S4 autonomic columns."
+    },
+    {
+      "id": "ANAT-CORTICOSPINAL-TRACT",
+      "altText": "Lateral & Anterior Corticospinal (Pyramidal) Tracts (Tractus corticospinalis)",
+      "longDescription": "Descending motor axon tract originating in M1/premotor Layer 5, descending through internal capsule and medullary pyramids (85-90% decussating)."
+    },
+    {
+      "id": "ANAT-SPINOTHALAMIC-TRACT",
+      "altText": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts (Tractus spinothalamicus et Lemniscus medialis)",
+      "longDescription": "Major ascending spinal white-matter pathways for pain/temperature (anterolateral) and fine touch/proprioception (gracile/cuneate DCML)."
+    },
+    {
+      "id": "ANAT-DRG",
+      "altText": "Dorsal Root Ganglia (DRG) & Spinal Nerves (Ganglia sensoria nervorum spinalium)",
+      "longDescription": "31 pairs of segmental paravertebral ganglia housing pseudounipolar primary somatosensory and nociceptive neuron somata."
+    },
+    {
+      "id": "ANAT-SYMPATHETIC-CHAIN",
+      "altText": "Sympathetic Paravertebral & Prevertebral Ganglia (Truncus sympathicus)",
+      "longDescription": "Bilateral paravertebral sympathetic chain and celiac/mesenteric ganglia innervated by thoracolumbar (T1–L2) preganglionic neurons."
+    },
+    {
+      "id": "ANAT-PARASYMPATHETIC-ENTERIC",
+      "altText": "Parasympathetic Terminal Ganglia & Enteric Nervous System ( Pars parasympathica et Systema nervosum entericum)",
+      "longDescription": "Craniosacral parasympathetic ganglia (ciliary, pterygopalatine, submandibular, otic, intramural) and myenteric/submucosal enteric plexuses."
+    },
+    {
+      "id": "ANAT-CN-I",
+      "altText": "Cranial Nerve I — Olfactory Nerve & Bulb (Nervus olfactorius (I))",
+      "longDescription": "Special sensory nerve (SVA) formed by olfactory receptor axons traversing the cribriform plate to the olfactory bulb glomeruli."
+    },
+    {
+      "id": "ANAT-CN-II",
+      "altText": "Cranial Nerve II — Optic Nerve, Chiasm & Tract (Nervus opticus (II))",
+      "longDescription": "CNS myelinated fiber tract formed by retinal ganglion cell axons hemidecussating at the optic chiasm en route to LGN, pretectum, and SCN."
+    },
+    {
+      "id": "ANAT-CN-III",
+      "altText": "Cranial Nerve III — Oculomotor Nerve (Nervus oculomotorius (III))",
+      "longDescription": "Midbrain motor and parasympathetic nerve (GSE + GVE Edinger-Westphal) exiting the interpeduncular fossa through the superior orbital fissure."
+    },
+    {
+      "id": "ANAT-CN-IV",
+      "altText": "Cranial Nerve IV — Trochlear Nerve (Nervus trochlearis (IV))",
+      "longDescription": "Slender dorsal-exiting, fully decussating midbrain somatic motor nerve (GSE) at the level of the inferior colliculus."
+    },
+    {
+      "id": "ANAT-CN-V",
+      "altText": "Cranial Nerve V — Trigeminal Nerve & Ganglion (Nervus trigeminus (V))",
+      "longDescription": "Largest mixed cranial nerve (GSA ophthalmic V1, maxillary V2, mandibular V3 + SVE branchial motor) anchored in the pons."
+    },
+    {
+      "id": "ANAT-CN-VI",
+      "altText": "Cranial Nerve VI — Abducens Nerve (Nervus abducens (VI))",
+      "longDescription": "Pontomedullary somatic motor nerve (GSE) whose nucleus coordinates conjugate horizontal gaze with contralateral CN III via the MLF."
+    },
+    {
+      "id": "ANAT-CN-VII",
+      "altText": "Cranial Nerve VII — Facial Nerve (Nervus facialis (VII))",
+      "longDescription": "Mixed pontine nerve (SVE facial expression, SVA chorda tympani anterior 2/3 tongue taste, GVE lacrimal/submandibular parasympathetic)."
+    },
+    {
+      "id": "ANAT-CN-VIII",
+      "altText": "Cranial Nerve VIII — Vestibulocochlear Nerve (Nervus vestibulocochlearis (VIII))",
+      "longDescription": "Special sensory nerve (SSA) entering the cerebellopontine angle from the spiral (cochlear) and Scarpa's (vestibular) ganglia."
+    },
+    {
+      "id": "ANAT-CN-IX",
+      "altText": "Cranial Nerve IX — Glossopharyngeal Nerve (Nervus glossopharyngeus (IX))",
+      "longDescription": "Mixed medullary nerve (SVA posterior 1/3 tongue taste, GVA carotid body/sinus baroreception, GVE parotid, SVE stylopharyngeus)."
+    },
+    {
+      "id": "ANAT-CN-X",
+      "altText": "Cranial Nerve X — Vagus Nerve (Nervus vagus (X))",
+      "longDescription": "Extensive mixed medullary nerve (GVE dorsal motor nucleus + nucleus ambiguus, GVA thoracoabdominal viscera, SVE pharyngeal/laryngeal)."
+    },
+    {
+      "id": "ANAT-CN-XI",
+      "altText": "Cranial Nerve XI — Accessory Nerve (Nervus accessorius (XI))",
+      "longDescription": "Somatic/branchial motor nerve originating from upper cervical spinal segments (C1–C5) ascending through the foramen magnum."
+    },
+    {
+      "id": "ANAT-CN-XII",
+      "altText": "Cranial Nerve XII — Hypoglossal Nerve (Nervus hypoglossus (XII))",
+      "longDescription": "Medullary somatic motor nerve (GSE) exiting between the pyramid and olive via the hypoglossal canal."
+    },
+    {
+      "id": "ANAT-INTERNAL-CAPSULE",
+      "altText": "Internal Capsule (Anterior Limb, Genu & Posterior Limb) (Capsula interna)",
+      "longDescription": "V-shaped subcortical projection fiber bottleneck flanked by caudate/thalamus medially and lentiform nucleus laterally."
+    },
+    {
+      "id": "ANAT-ARCUATE-FASCICULUS",
+      "altText": "Arcuate Fasciculus & Superior Longitudinal Fasciculus (SLF) (Fasciculus arcuatus et longitudinalis superior)",
+      "longDescription": "Perisylvian association white-matter tract arching around the insula to link posterior temporal (Wernicke) and inferior frontal (Broca) cortices."
+    },
+    {
+      "id": "ANAT-UNCINATE-FASCICULUS",
+      "altText": "Uncinate Fasciculus (Fasciculus uncinatus)",
+      "longDescription": "Hook-shaped ventral association tract linking anterior temporal pole and amygdala with orbitofrontal/vmPFC cortex."
+    },
+    {
+      "id": "ANAT-CINGULUM-BUNDLE",
+      "altText": "Cingulum Bundle (Cingulum)",
+      "longDescription": "Medial limbic association tract running within the cingulate and parahippocampal gyri from subgenual ACC to entorhinal cortex."
+    },
+    {
+      "id": "ANAT-FORNIX",
+      "altText": "Fornix (Crus, Body & Columns) (Fornix)",
+      "longDescription": "C-shaped efferent/afferent fiber bundle arching from the hippocampal subiculum/CA1 to the mammillary bodies, septal nuclei, and anterior thalamus."
+    },
+    {
+      "id": "ANAT-MAMMILLARY-BODIES",
+      "altText": "Mammillary Bodies & Mammillothalamic Tract (Corpora mamillaria)",
+      "longDescription": "Paired posterior hypothalamic nuclei receiving the postcommissural fornix and projecting via the mammillothalamic tract to anterior thalamus."
+    },
+    {
+      "id": "ANAT-EPITHALAMUS-HABENULA",
+      "altText": "Epithalamus (Pineal Gland & Lateral/Medial Habenula) (Epithalamus (Habenula et Glandula pinealis))",
+      "longDescription": "Dorsomedial diencephalic complex comprising the melatonin-secreting pineal gland and the habenular nuclei."
+    },
+    {
+      "id": "ANAT-NUCLEUS-BASALIS",
+      "altText": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert) (Nucleus basalis (Meynert))",
+      "longDescription": "Substantia innominata cholinergic cell group providing widespread acetylcholine innervation across the entire neocortex and amygdala."
+    },
+    {
+      "id": "ANAT-RED-NUCLEUS",
+      "altText": "Red Nucleus (Nucleus Ruber) (Nucleus ruber)",
+      "longDescription": "Oval rostral midbrain tegmental nucleus (magnocellular and parvocellular divisions) receiving dentate cerebellar and motor cortical inputs."
+    },
+    {
+      "id": "ANAT-INFERIOR-OLIVE",
+      "altText": "Inferior Olivary Complex (Complexus olivaris inferior)",
+      "longDescription": "Crumpled ventrolateral medullary nuclear lamina with Cx36 gap-junction-coupled oscillatory neurons giving rise to cerebellar climbing fibers."
+    },
+    {
+      "id": "ANAT-RETINA",
+      "altText": "Neural Retina (Photoreceptor, Bipolar, Amacrine & Ganglion Layers) (Retina ( Tunica interna bulbi))",
+      "longDescription": "Outpouching of embryonic diencephalon containing rods, cones, horizontal, ON/OFF bipolar, amacrine, and retinal ganglion cells."
+    },
+    {
+      "id": "ANAT-COCHLEA-ORGAN-CORTI",
+      "altText": "Cochlea & Organ of Corti (Cochlea et Organum spirale)",
+      "longDescription": "Fluid-filled snail-shaped inner ear sensory organ with basilar membrane tonotopy, electromotile outer hair cells, and inner hair cells."
+    },
+    {
+      "id": "ANAT-VISUAL-MT-V5",
+      "altText": "Middle Temporal Visual Area (V5 / MT) (Area visualis temporalis media (MT/V5))",
+      "longDescription": "Heavily myelinated extrastriate occipitotemporal area receiving direct magnocellular V1 Layer 4B and pulvinar inputs."
+    },
+    {
+      "id": "ANAT-FEF-IPS",
+      "altText": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS) (Campi oculares frontales et Sulcus intraparietalis)",
+      "longDescription": "Reciprocally coupled frontoparietal cortical nodes (BA 8 and IPS/LIP) projecting to superior colliculus and extrastriate visual cortex."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

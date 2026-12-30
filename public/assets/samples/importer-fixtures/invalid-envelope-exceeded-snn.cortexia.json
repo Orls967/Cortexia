@@ -1,0 +1,11 @@
+{
+  "_qaExpectedError": "ERR_ENVELOPE_EXCEEDED",
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "modelId": "MODEL-021",
+  "units": 500000,
+  "numerical": {
+    "dtMs": 0.001,
+    "durationMs": 600000
+  }
+}

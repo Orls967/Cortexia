@@ -1,0 +1,59 @@
+{
+  "circuitId": "CIRC-006",
+  "name": "Lateral Surround Inhibition Motif",
+  "category": "LOCAL_MICROCIRCUIT_MOTIF",
+  "primaryScale": "L5",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "CELL-PYRAMIDAL-L23",
+      "mniMm": [
+        -19.1,
+        -34.8,
+        18.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "CELL-INTERNEURON-PV-BASKET",
+      "mniMm": [
+        18.5,
+        -35.2,
+        11.6
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "mniMm": [
+        -42.0,
+        -28.0,
+        54.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "CELL-PYRAMIDAL-L23",
+      "target": "CELL-INTERNEURON-PV-BASKET",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.36
+    },
+    {
+      "source": "CELL-INTERNEURON-PV-BASKET",
+      "target": "ANAT-POSTCENTRAL-GYRUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 12.37
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

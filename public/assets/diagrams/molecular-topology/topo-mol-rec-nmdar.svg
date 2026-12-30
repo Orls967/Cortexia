@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" role="img" aria-label="MOL-REC-NMDAR topology NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B)">
+  <rect width="680" height="360" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="20" width="142" height="24" rx="6" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7"/>
+  <text x="95" y="36" text-anchor="middle" fill="#C084FC" font-size="11" font-weight="700" font-family="ui-monospace,monospace">MOL-REC-NMDAR</text>
+  <text x="178" y="37" fill="#F8FAFC" font-size="15.5" font-weight="700" font-family="Inter,system-ui,sans-serif">NMDA Coincidence-Detector Glutamate Receptor</text>
+  <text x="24" y="64" fill="#94A3B8" font-size="11" font-family="ui-monospace,monospace">Scale L1 · Genes/Subunits: GRIN1, GRIN2A, GRIN2B · Specificity: Glutamate + Glycine/D-Serine -</text>
+  <line x1="24" y1="82" x2="656" y2="82" stroke="#1E293B"/>
+  
+            <rect x="44" y="108" width="404" height="184" rx="10" fill="#0F172A" stroke="#1E293B"/>
+            <circle cx="244.0" cy="144.0" r="24" fill="#A855F7" fill-opacity="0.32" stroke="#C084FC" stroke-width="1.8"/><text x="244.0" y="148.0" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">Sub1</text><circle cx="298.0" cy="198.0" r="24" fill="#A855F7" fill-opacity="0.32" stroke="#C084FC" stroke-width="1.8"/><text x="298.0" y="202.0" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">Sub2</text><circle cx="244.0" cy="252.0" r="24" fill="#A855F7" fill-opacity="0.32" stroke="#C084FC" stroke-width="1.8"/><text x="244.0" y="256.0" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">Sub3</text><circle cx="190.0" cy="198.0" r="24" fill="#A855F7" fill-opacity="0.32" stroke="#C084FC" stroke-width="1.8"/><text x="190.0" y="202.0" text-anchor="middle" fill="#F8FAFC" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">Sub4</text>
+            <circle cx="244" cy="198" r="18" fill="#0A0E17" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+            <text x="244" y="202" text-anchor="middle" fill="#38BDF8" font-size="9.5" font-weight="700" font-family="ui-monospace,monospace">PORE</text>
+            <text x="244" y="280" text-anchor="middle" fill="#CBD5E1" font-size="11" font-family="ui-monospace,monospace">4-Subunit Ionotropic Pore · Glutamate + Glycine/D-Serine -&gt; Ca2+/Na+/K+</text>
+            
+  <!-- Right summary sidebar -->
+  <rect x="466" y="108" width="190" height="184" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="480" y="130" fill="#38BDF8" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">BIOPHYSICAL ROLE</text>
+  <text x="480" y="150" fill="#CBD5E1" font-size="11" font-family="Inter,system-ui,sans-serif"><tspan x="480" dy="0">Heterotetrameric</tspan><tspan x="480" dy="15">receptor requiring both</tspan><tspan x="480" dy="15">glutamate binding and</tspan><tspan x="480" dy="15">postsynaptic</tspan><tspan x="480" dy="15">depolarization to expel</tspan><tspan x="480" dy="15">extracellular Mg2+</tspan></text>
+  <text x="480" y="276" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">Models: MODEL-014, MODEL-024</text>
+  <text x="24" y="334" fill="#64748B" font-size="10" font-family="ui-monospace,monospace">CORTEXIA MOLECULAR TOPOLOGY · EDUCATIONAL SCHEMATIC · NON-CLINICAL</text>
+</svg>

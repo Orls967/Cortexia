@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-040",
+  "title": "Digital Twin Exp A: Neuronal Excitability -> Synaptic Response -> Microcircuit Synchrony",
+  "experimentType": "EXP_DIGITAL_TWIN",
+  "modelId": "MODEL-021",
+  "primaryScale": "L5",
+  "hypothesis": "Coupled pipeline: lowering pyramidal adaptation/leak conductance increases single-cell f-I gain, elevating recurrent AMPA/GABA drive and shifting E/I microcircuit gamma power.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 2000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "MULTI_STAGE_MECHANISTIC_AND_CONCEPTUAL"
+  },
+  "independentVariables": [
+    "Pyramidal leak g_L / adaptation a",
+    "Inhibitory synaptic decay tau_d_GABAA"
+  ],
+  "dependentMetrics": [
+    "Single-cell rheobase (pA)",
+    "Microcircuit firing rate (Hz)",
+    "Gamma PSD power (30-80 Hz)"
+  ],
+  "validationCaseId": "VAL-BRUNEL-001",
+  "references": [
+    "REF-BRUNEL-2000",
+    "REF-BRETTE-GERSTNER-2005"
+  ]
+}

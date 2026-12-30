@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_020">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-020: Feedforward Spiking Cascade / Synfire Network (Spiking Neural Networks (SNN), scale L5). Investigates synchronous pulse-packet propagation vs asynchronous rate transmission across layered cortical stages. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_020" description="Multi-layer feedforward spiking population network">
+    <Parameter name="p_ff_SNN" dimension="dimensionless" description="PARAM-061: Feedforward SNN Inter-Layer Connection Probability (default=0.25 dimensionless)" />
+    <Parameter name="J_ff_SNN" dimension="mV" description="PARAM-062: Feedforward Synaptic Weight J_ff (default=0.4 mV)" />
+    <Dynamics>
+      <StateVariable name="V_i" dimension="mV" exposure="V_i" />
+      <OnStart>
+        <StateAssignment variable="V_mean" value="-70.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-020" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-027" name="Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{dV}{dt} = -(V - E_L) + R_m I_{\mathrm{ext}}(t)</equation>
+      <equation id="EQ-039" name="Single-Exponential Current-Based Synaptic Filter" lhsUnit="1/ms" rhsUnit="1/ms">\frac{ds}{dt} = -\frac{s}{\tau_{\mathrm{syn}}} + \sum_f \delta(t - t^{(f)} - \tau_d), \qquad I_{\mathrm{syn}}(t) = w s(t)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-DAYAN-2001" />
+      <reference id="REF-GERSTNER-2014" />
+    </references>
+  </annotation>
+</neuroml>

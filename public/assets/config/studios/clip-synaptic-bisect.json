@@ -1,0 +1,14 @@
+{
+  "configType": "studio-clipping-plane",
+  "presetId": "clip-synaptic-bisect",
+  "description": "Synaptic Cleft Bisection",
+  "planeNormal": [
+    1,
+    0,
+    0
+  ],
+  "planeConstant": 0.0,
+  "capColor": "#1e293b",
+  "showHelperGrid": true,
+  "schemaVersion": "1.0.0"
+}

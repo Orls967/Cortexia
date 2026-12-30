@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_005">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-005: Current-Based Leaky Integrate-and-Fire (CUBA-LIF) (Integrate-and-Fire (LIF), scale L3). Passive RC membrane integrating current inputs up to a fixed threshold followed by reset and refractory period. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_005" description="1D linear leaky integrator with threshold reset">
+    <Parameter name="tau_m_LIF" dimension="ms" description="PARAM-018: LIF Membrane Time Constant (default=20.0 ms)" />
+    <Parameter name="R_m_LIF" dimension="MOhm" description="PARAM-019: LIF Membrane Input Resistance (default=100.0 MOhm)" />
+    <Parameter name="V_th_LIF" dimension="mV" description="PARAM-020: LIF Spike Threshold Potential (default=-50.0 mV)" />
+    <Parameter name="V_reset_LIF" dimension="mV" description="PARAM-021: LIF Post-Spike Reset Potential (default=-65.0 mV)" />
+    <Parameter name="tau_ref_LIF" dimension="ms" description="PARAM-022: LIF Absolute Refractory Period (default=2.0 ms)" />
+    <Dynamics>
+      <StateVariable name="V" dimension="mV" exposure="V" />
+      <OnStart>
+        <StateAssignment variable="V" value="-70.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-005" solver="SOLVER-EXACT-LIF" defaultDtMs="0.1">
+      <equation id="EQ-027" name="Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{dV}{dt} = -(V - E_L) + R_m I_{\mathrm{ext}}(t)</equation>
+      <equation id="EQ-028" name="Integrate-and-Fire Threshold Reset and Refractory Rule" lhsUnit="mV" rhsUnit="mV">V(t^-) \ge V_{\mathrm{th}} \implies t_{\mathrm{sp}} = t, \quad V(t^+) \leftarrow V_{\mathrm{reset}}, \quad V(t) = V_{\mathrm{reset}} \ \forall t \in (t_{\mathrm{sp}}, t_{\mathrm{sp}}+\tau_{\mathrm{ref}}]</equation>
+      <equation id="EQ-029" name="Analytical CUBA-LIF Steady-State f-I Curve" lhsUnit="Hz" rhsUnit="Hz">f(I_0) = \left[\tau_{\mathrm{ref}} + \tau_m \ln\left(\frac{R_m I_0 + E_L - V_{\mathrm{reset}}}{R_m I_0 + E_L - V_{\mathrm{th}}}\right)\right]^{-1} \Theta(I_0 - I_{\mathrm{rh}})</equation>
+      <equation id="EQ-038" name="Sub-Step Linear Threshold Crossing Time Interpolation" lhsUnit="ms" rhsUnit="ms">t_{\mathrm{sp}} = t_n + h \frac{V_{\mathrm{th}} - V_n}{V_{n+1} - V_n}</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-ABBOTT-1999" />
+      <reference id="REF-DAYAN-2001" />
+    </references>
+  </annotation>
+</neuroml>

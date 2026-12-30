@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-009",
+  "title": "Morris-Lecar Type I (SNIC) vs Type II (Hopf) Excitability Bifurcation",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-002",
+  "primaryScale": "L3",
+  "hypothesis": "Shifting V_3 and V_4 switches membrane onset between continuous low-frequency SNIC integration and discontinuous Hopf resonance.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "durationMs": 300.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "V_3",
+    "V_4",
+    "I_ext"
+  ],
+  "dependentMetrics": [
+    "Onset frequency (Hz)",
+    "Nullcline intersection Jacobian eigenvalues"
+  ],
+  "validationCaseId": "VAL-ML-001",
+  "references": [
+    "REF-MORRIS-LECAR-1981"
+  ]
+}

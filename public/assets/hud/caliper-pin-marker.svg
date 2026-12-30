@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 48" width="40" height="48" role="img" aria-label="Spatial Caliper Pin Marker">
+  <path d="M20 44 L11 26 A12 12 0 1 1 29 26 Z" fill="#06B6D4" fill-opacity="0.25" stroke="#06B6D4" stroke-width="2"/>
+  <circle cx="20" cy="18" r="5" fill="#F1F5F9"/>
+</svg>

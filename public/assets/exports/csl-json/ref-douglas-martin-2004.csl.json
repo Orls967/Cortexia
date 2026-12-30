@@ -1,0 +1,27 @@
+{
+  "id": "REF-DOUGLAS-MARTIN-2004",
+  "type": "article-journal",
+  "title": "Neuronal circuits of the neocortex",
+  "author": [
+    {
+      "family": "Douglas",
+      "given": "R. J."
+    },
+    {
+      "family": "Martin",
+      "given": "K. A. C."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2004
+      ]
+    ]
+  },
+  "container-title": "Annual Review of Neuroscience",
+  "DOI": "10.1146/annurev.neuro.27.070203.144152",
+  "URL": "https://doi.org/10.1146/annurev.neuro.27.070203.144152",
+  "note": "Canonical laminar L4-L2/3-L5-L6 excitation-inhibition microcircuit of neocortex",
+  "keyword": "Cortical Microcircuit, Neocortex"
+}

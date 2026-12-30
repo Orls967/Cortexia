@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_024">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-024: Pair-Based &amp; Triplet Spike-Timing-Dependent Plasticity (STDP) (Spike-Timing Plasticity, scale L4). Modifies synaptic weights based on millisecond pre- and postsynaptic spike timing differences with additive, multiplicative, or triplet rules. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_024" description="Event-driven eligibility-trace synaptic plasticity">
+    <Parameter name="tau_plus_STDP" dimension="ms" description="PARAM-070: STDP Potentiation Time Constant tau_+ (default=16.8 ms)" />
+    <Parameter name="tau_minus_STDP" dimension="ms" description="PARAM-071: STDP Depression Time Constant tau_- (default=33.7 ms)" />
+    <Parameter name="A_plus_STDP" dimension="dimensionless" description="PARAM-072: STDP Maximum LTP Amplitude A_+ (default=0.01 dimensionless)" />
+    <Parameter name="A_minus_STDP" dimension="dimensionless" description="PARAM-073: STDP Maximum LTD Amplitude A_- (default=0.0105 dimensionless)" />
+    <Dynamics>
+      <StateVariable name="w" dimension="dimensionless" exposure="w" />
+      <StateVariable name="x_pre" dimension="dimensionless" exposure="x_pre" />
+      <StateVariable name="y_post" dimension="dimensionless" exposure="y_post" />
+      <OnStart>
+        <StateAssignment variable="w" value="0.5" />
+        <StateAssignment variable="x_pre" value="0.0" />
+        <StateAssignment variable="y_post" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-024" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-069" name="Bi &amp; Poo Pair-Based STDP Exponential Timing Window" lhsUnit="dimensionless" rhsUnit="dimensionless">\Delta w(\Delta t) = \begin{cases} +A_+(w)\exp(-\Delta t/\tau_+), &amp; \Delta t = t_{\mathrm{post}} - t_{\mathrm{pre}} &gt; 0 \\ -A_-(w)\exp(+\Delta t/\tau_-), &amp; \Delta t &lt; 0 \end{cases}</equation>
+      <equation id="EQ-070" name="Online Local Eligibility Trace ODEs for Pair STDP" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dx_{\mathrm{pre}}}{dt} = -\frac{x_{\mathrm{pre}}}{\tau_+} + \sum_f \delta(t - t_{\mathrm{pre}}^{(f)}), \qquad \frac{dy_{\mathrm{post}}}{dt} = -\frac{y_{\mathrm{post}}}{\tau_-} + \sum_f \delta(t - t_{\mathrm{post}}^{(f)})</equation>
+      <equation id="EQ-071" name="Multiplicative Soft-Bound STDP Weight Dependence" lhsUnit="dimensionless" rhsUnit="dimensionless">A_+(w) = \eta_+(w_{\max} - w), \qquad A_-(w) = \eta_-(w - w_{\min})</equation>
+      <equation id="EQ-072" name="Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule" lhsUnit="dimensionless" rhsUnit="dimensionless">\Delta w_+^{\mathrm{triplet}} = x_{\mathrm{pre}}(t)\left(A_2^+ + A_3^+ y_{\mathrm{slow}}(t^-)\right)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-BI-POO-1998" />
+      <reference id="REF-GERSTNER-2014" />
+    </references>
+  </annotation>
+</neuroml>

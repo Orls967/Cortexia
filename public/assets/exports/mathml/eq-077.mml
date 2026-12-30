@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-077 Rush-Larsen Exponential Euler Gating Update: Analytically integrates stiff linear gating equations over step h while holding voltage constant.">
+  <semantics>
+    <mrow><mrow><msub><mi>x</mi><mi>n</mi></msub><mo>+</mo><mn>1</mn></mrow><mo>=</mo><mrow><msub><mi>x</mi><mi>(</mi></msub><msub><mi>V</mi><mi>n</mi></msub><mo>)</mo><mo>+</mo><mo>(</mo><msub><mi>x</mi><mi>n</mi></msub><mo>-</mo><msub><mi>x</mi><mi>(</mi></msub><msub><mi>V</mi><mi>n</mi></msub><mo>)</mo><mo>)</mo><mi>exp</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>-</mo><mo>/</mo><mi>h</mi><msub><mi>τ</mi><mi>x</mi></msub><mo>(</mo><msub><mi>V</mi><mi>n</mi></msub><mo>)</mo><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">x_{n+1} = x_\infty(V_n) + (x_n - x_\infty(V_n))\exp\left(-\frac{h}{\tau_x(V_n)}\right)</annotation>
+  </semantics>
+</math>

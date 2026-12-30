@@ -1,0 +1,29 @@
+#separator:tab
+#html:false
+#tags column:4
+#deck:CORTEXIA::MOD-02
+What characterizes the cell type Neocortical Layer 2/3 Pyramidal Neuron (CELL-PYRAMIDAL-L23)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Neocortical Layer 5 Thick-Tufted Pyramidal Neuron (CELL-PYRAMIDAL-L5)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Neocortical Layer 4 Spiny Stellate Neuron (CELL-STELLATE-L4)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Neocortical Layer 6 Corticothalamic Pyramidal Neuron (CELL-PYRAMIDAL-L6)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Hippocampal CA1 Pyramidal Neuron (CELL-PYRAMIDAL-CA1)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Hippocampal CA3 Pyramidal Neuron (CELL-PYRAMIDAL-CA3)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Dentate Gyrus Granule Neuron (CELL-GRANULE-DG)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Parvalbumin (PV+) Fast-Spiking Basket Interneuron (CELL-INTERNEURON-PV-BASKET)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron (CELL-INTERNEURON-PV-CHANDELIER)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Somatostatin (SST+) Martinotti Interneuron (CELL-INTERNEURON-SST)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type VIP+ Disinhibitory Interneuron (CELL-INTERNEURON-VIP)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Cerebellar Purkinje Neuron (CELL-PURKINJE)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Cerebellar Granule Neuron (CELL-GRANULE-CEREB)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Cerebellar Golgi Interneuron (CELL-GOLGI-CEREB)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN) (CELL-MSN-D1)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN) (CELL-MSN-D2)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Spinal Alpha Motor Neuron (CELL-MOTOR-ALPHA)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Dorsal Root Ganglion Pseudounipolar Sensory Neuron (CELL-SENSORY-DRG)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Retinal Ganglion Cell (M, P & Melanopsin ipRGC) (CELL-RETINAL-GANGLION)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Thalamocortical Relay Neuron (CELL-THALAMOCORTICAL-RELAY)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Thalamic Reticular Nucleus (TRN) GABAergic Neuron (CELL-TRN-GABA)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Midbrain Dopaminergic Neuron (VTA & SNc) (CELL-DOPAMINE-VTA-SNC)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Protoplasmic Astrocyte (Gray Matter) (CELL-ASTROCYTE-PROTOPLASMIC)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Fibrous Astrocyte (White Matter) (CELL-ASTROCYTE-FIBROUS)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What characterizes the cell type Myelinating Oligodendrocyte (CELL-OLIGODENDROCYTE)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular

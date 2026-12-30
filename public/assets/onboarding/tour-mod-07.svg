@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 260" width="520" height="260" role="img" aria-label="Onboarding guide for MOD-07 Neurophysiology">
+  <rect x="1" y="1" width="518" height="258" rx="12" fill="#111827" stroke="#38BDF8" stroke-width="1.8"/>
+  <text x="22" y="34" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800">FIRST-TIME MODULE SPOTLIGHT · 07/12</text>
+  <text x="22" y="62" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="800">MOD-07 Neurophysiology</text>
+  <rect x="22" y="82" width="476" height="126" rx="8" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="38" y="112" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">1. EXPLORE</text><text x="140" y="112" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Inspect interactive visuals, registries &amp; live controls.</text>
+  <text x="38" y="146" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">2. INSPECT</text><text x="140" y="146" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Hover or click any entity for UCES equations &amp; references.</text>
+  <text x="38" y="180" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">3. SIMULATE</text><text x="140" y="180" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Jump directly to linked Lab models or save a notebook run.</text>
+  <text x="22" y="236" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">Press Cmd/Ctrl + K anytime for Global Scientific Search</text>
+</svg>

@@ -1,0 +1,385 @@
+{
+  "hubId": "REF-GERSTNER-2014",
+  "hubLabel": "Gerstner, W., Kistler, W. M., Naud, R., & Paninski, L. (2014)",
+  "category": "SCIENTIFIC_REFERENCE",
+  "scale": "L9",
+  "totalDegree": 37,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "REF-GERSTNER-2014",
+      "label": "Gerstner, W., Kistler, W. M., Naud, R., & Paninski, L. (2014)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "MECH-016",
+      "label": "Type I (SNIC) vs Type II (Hopf) Neuronal Excitability",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-035",
+      "label": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "MECH-037",
+      "label": "Dopamine-Modulated Three-Factor Corticostriatal Plasticity",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-052",
+      "label": "Persistent NMDA Reverberation & Attractor Decision Competition",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "COG-DECISION",
+      "label": "Perceptual & Value-Based Decision-Making",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "DOM-THEORY",
+      "label": "Theoretical & Mathematical Neuroscience",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "EQ-028",
+      "label": "Integrate-and-Fire Threshold Reset and Refractory Rule",
+      "category": "EQUATION",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "EQ-030",
+      "label": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE",
+      "category": "EQUATION",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-032",
+      "label": "Quadratic Integrate-and-Fire (QIF) Normal Form ODE",
+      "category": "EQUATION",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "EQ-033",
+      "label": "Ermentrout-Kopell Theta-Neuron Phase Transformation",
+      "category": "EQUATION",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "EQ-038",
+      "label": "Sub-Step Linear Threshold Crossing Time Interpolation",
+      "category": "EQUATION",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "EQ-050",
+      "label": "Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE",
+      "category": "EQUATION",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "EQ-054",
+      "label": "2D Dynamical System Jacobian Trace-Determinant Stability",
+      "category": "EQUATION",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-058",
+      "label": "Wong-Wang Competing NMDA Decision Attractor SDE",
+      "category": "EQUATION",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-059",
+      "label": "Abbott-Chance Gain-Modulated Population Input-Output Function",
+      "category": "EQUATION",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-070",
+      "label": "Online Local Eligibility Trace ODEs for Pair STDP",
+      "category": "EQUATION",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-071",
+      "label": "Multiplicative Soft-Bound STDP Weight Dependence",
+      "category": "EQUATION",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-072",
+      "label": "Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule",
+      "category": "EQUATION",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "EQ-075",
+      "label": "Three-Factor Dopamine-Modulated Eligibility Trace Plasticity",
+      "category": "EQUATION",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "EQ-078",
+      "label": "Euler-Maruyama Stochastic Differential Equation Update",
+      "category": "EQUATION",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-023",
+      "label": "C_m_COBA (COBA-LIF Total Membrane Capacitance)",
+      "category": "PARAMETER",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-024",
+      "label": "g_L_COBA (COBA-LIF Leak Conductance)",
+      "category": "PARAMETER",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-025",
+      "label": "a0_QIF (QIF Quadratic Curvature Coefficient)",
+      "category": "PARAMETER",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-026",
+      "label": "V_c_QIF (QIF Critical Unstable Threshold)",
+      "category": "PARAMETER",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-059",
+      "label": "J_self_WW (Wong-Wang Recurrent NMDA Self-Excitation J_11)",
+      "category": "PARAMETER",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-060",
+      "label": "J_cross_WW (Wong-Wang Mutual Cross-Inhibition J_12)",
+      "category": "PARAMETER",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "MODEL-002",
+      "label": "Morris-Lecar Ca2+/K+ Conductance Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "MODEL-006",
+      "label": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "MECH-016",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "MECH-035",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "MECH-037",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "MECH-052",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "COG-DECISION",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "DOM-THEORY",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-028",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-030",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-032",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-033",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-038",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-050",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-054",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-058",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-059",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-070",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-071",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-072",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-075",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-078",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-023",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-024",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-025",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-026",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-059",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-060",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "MODEL-002",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "MODEL-006",
+      "target": "REF-GERSTNER-2014",
+      "relationType": "DOCUMENTED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

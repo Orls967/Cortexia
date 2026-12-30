@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-017",
+  "title": "Ornstein-Uhlenbeck Colored Synaptic Noise Spike-Timing Reliability",
+  "experimentType": "EXP_STOCHASTIC_REPEAT",
+  "modelId": "MODEL-005",
+  "primaryScale": "L3",
+  "hypothesis": "Fluctuating colored noise (sigma_I > 0) elicits millisecond-precise reproducible spike rasters across 25 trials compared to flat DC steps.",
+  "executionConfig": {
+    "solverId": "SOLVER-EULER-MARUYAMA",
+    "dtMs": 0.1,
+    "durationMs": 1000.0,
+    "randomSeed": 101,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Noise sigma_I (pA)",
+    "Mean mu_I (pA)"
+  ],
+  "dependentMetrics": [
+    "Fano factor F",
+    "Cross-trial spike reliability"
+  ],
+  "validationCaseId": "VAL-LIF-001",
+  "references": [
+    "REF-DAYAN-2001"
+  ]
+}

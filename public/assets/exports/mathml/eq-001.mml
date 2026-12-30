@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-001 Nernst Equilibrium Potential: Reversal potential where net electrochemical flux of ion X is zero.">
+  <semantics>
+    <mrow><mrow><msub><mi>E</mi><mi>X</mi></msub></mrow><mo>=</mo><mrow><mo>/</mo><mi>RT</mi><mi>zF</mi><mi>ln</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>/</mo><mo>[</mo><mi>X</mi><msub><mo>]</mo><mi>out</mi></msub><mo>[</mo><mi>X</mi><msub><mo>]</mo><mi>in</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">E_X = \frac{RT}{zF} \ln\left(\frac{[X]_{\mathrm{out}}}{[X]_{\mathrm{in}}}\right)</annotation>
+  </semantics>
+</math>

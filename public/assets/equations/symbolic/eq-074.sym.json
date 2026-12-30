@@ -1,0 +1,43 @@
+{
+  "equationId": "EQ-074",
+  "name": "Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE)",
+  "domain": "Reinforcement Learning",
+  "latex": "\\delta_t = r_t + \\gamma V(s_{t+1}) - V(s_t)",
+  "mathmlPath": "exports/mathml/eq-074.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "reward_unit",
+    "rhsUnit": "reward_unit",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "delta_t",
+      "meaning": "Phasic dopamine prediction error",
+      "unit": "reward_unit"
+    },
+    {
+      "symbol": "r_t",
+      "meaning": "Immediate reward",
+      "unit": "reward_unit"
+    },
+    {
+      "symbol": "gamma",
+      "meaning": "Temporal discount factor",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "V(s)",
+      "meaning": "State value estimate",
+      "unit": "reward_unit"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-026"
+  ],
+  "references": [
+    "REF-SCHULTZ-1997",
+    "REF-SUTTON-BARTO-2018"
+  ],
+  "schemaVersion": "1.0.0"
+}

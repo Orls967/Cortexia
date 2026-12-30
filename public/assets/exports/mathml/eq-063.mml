@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-063 Brunel Balanced Recurrent E/I Network Synaptic Drive: Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states.">
+  <semantics>
+    <mrow><mrow><mi>R</mi><msub><mi>I</mi><mi>syn</mi></msub><mo>,</mo><mi>i</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><msub><mi>τ</mi><mi>m</mi></msub><msub><mi>J</mi><mi>E</mi></msub><msub><mo>∑</mo><mi>j</mi></msub><mi>in</mi><mi>mathcal</mi><msub><mi>E</mi><mi>i</mi></msub><msub><mo>∑</mo><mi>f</mi></msub><mi>δ</mi><mo>(</mo><mi>t</mi><mo>-</mo><msup><msub><mi>t</mi><mi>j</mi></msub><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>-</mo><mi>D</mi><mo>)</mo><mo>-</mo><msub><mi>τ</mi><mi>m</mi></msub><mi>g</mi><msub><mi>J</mi><mi>E</mi></msub><msub><mo>∑</mo><mi>k</mi></msub><mi>in</mi><mi>mathcal</mi><msub><mi>I</mi><mi>i</mi></msub><msub><mo>∑</mo><mi>f</mi></msub><mi>δ</mi><mo>(</mo><mi>t</mi><mo>-</mo><msup><msub><mi>t</mi><mi>k</mi></msub><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>-</mo><mi>D</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)</annotation>
+  </semantics>
+</math>

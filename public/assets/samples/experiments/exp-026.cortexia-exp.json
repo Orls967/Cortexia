@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-026",
+  "title": "Wilson-Cowan E/I Phase-Plane Limit Cycle & Working-Memory Bistability",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-017",
+  "primaryScale": "L6",
+  "hypothesis": "Varying external drive P_ext and recurrent weight w_EE transitions the cortical column between a single rest state, bistable persistent attractor, and gamma/alpha limit cycle.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 1000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "P_ext_WC",
+    "w_EE_WC",
+    "w_EI_WC"
+  ],
+  "dependentMetrics": [
+    "Oscillation frequency (Hz)",
+    "Bistable hysteresis width"
+  ],
+  "validationCaseId": "VAL-WC-001",
+  "references": [
+    "REF-WILSON-COWAN-1972"
+  ]
+}

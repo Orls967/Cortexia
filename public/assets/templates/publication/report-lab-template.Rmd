@@ -1,0 +1,7 @@
+---
+title: "CORTEXIA Lab Report (RMarkdown)"
+output: html_document
+---
+
+## Methods & Reproducibility
+Load exported CSV from `samples/recordings/` and preset `.cortexia.json` for auditability.

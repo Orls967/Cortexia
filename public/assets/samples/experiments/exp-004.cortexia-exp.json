@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-004",
+  "title": "Anodal Break (Post-Hyperpolarization Rebound) Excitation",
+  "experimentType": "EXP_BASELINE_INTERVENTION",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Brief hyperpolarizing current removes resting Na+ inactivation (raises h) and lowers n, eliciting a rebound action potential upon release.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 60.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Hyperpolarizing step amplitude",
+    "Step duration (ms)"
+  ],
+  "dependentMetrics": [
+    "Rebound spike peak (mV)",
+    "h-gate recovery"
+  ],
+  "validationCaseId": "VAL-HH-001",
+  "references": [
+    "REF-HH-1952"
+  ]
+}

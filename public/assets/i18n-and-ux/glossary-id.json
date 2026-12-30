@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "language": "Bahasa Indonesia",
+  "schemaVersion": "1.0.0",
+  "terms": {
+    "appTagline": "Platform Neurosains Komputasional & Sistem Otak",
+    "disclaimer": "Khusus edukasi & teoretis; non-klinis dan non-diagnostik.",
+    "actionPotential": "Potensial Aksi",
+    "synapticPlasticity": "Plastisitas Sinaptik (STDP / LTP / LTD)",
+    "connectome": "Konektom Struktural & Fungsional Otak",
+    "restingStateNetwork": "Jaringan Fungsional Kondisi Istirahat (RSN)",
+    "numericalSolver": "Solver Numerik ODE/SDE",
+    "phaseLockingValue": "Nilai Penguncian Fase (PLV)",
+    "hoverTooltip": "Pratinjau Sorot",
+    "inspectorDrawer": "Inspektor UCES",
+    "detailPage": "Halaman Detail Entitas Lengkap"
+  }
+}

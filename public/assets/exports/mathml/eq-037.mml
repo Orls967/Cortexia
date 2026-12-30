@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-037 Izhikevich Recovery Variable ODE and After-Spike Reset: Four-parameter (a,b,c,d) reset law generating RS, IB, CH, FS, and LTS cortical firing classes.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>du</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mi>a</mi><mo>(</mo><mi>bv</mi><mo>-</mo><mi>u</mi><mo>)</mo><mo>,</mo><mi>qquad</mi><mi>v</mi><mo>≥</mo><mn>30</mn><mo>,</mo><mi>mV</mi><mi>implies</mi><mi>v</mi><mo>≤</mo><mi>ftarrow</mi><mi>c</mi><mo>,</mo><mi>u</mi><mo>≤</mo><mi>ftarrow</mi><mi>u</mi><mo>+</mo><mi>d</mi></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{du}{dt} = a(bv - u), \qquad v \ge 30\,\mathrm{mV} \implies v \leftarrow c, \ u \leftarrow u + d</annotation>
+  </semantics>
+</math>

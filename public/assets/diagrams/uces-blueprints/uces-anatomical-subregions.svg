@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" width="760" height="280" role="img" aria-label="UCES Blueprint Anatomical subregions">
+  <rect width="760" height="280" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="26" y="36" fill="#F8FAFC" font-size="17" font-weight="700" font-family="Inter,system-ui,sans-serif">UCES 3-Tier Blueprint · Anatomical subregions (ANAT-*)</text>
+  <text x="26" y="58" fill="#38BDF8" font-size="11" font-family="ui-monospace,monospace">ADR-002 MANDATORY EXPLANATION COVERAGE · ZERO OPAQUE VISUALS</text>
+  <!-- 3 Tiers -->
+  <rect x="26" y="80" width="218" height="132" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="135" y="106" text-anchor="middle" fill="#38BDF8" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">TIER A · HOVER TOOLTIP</text>
+  <text x="135" y="138" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-family="Inter,system-ui,sans-serif">Canonical Name + Scale Pill</text>
+  <text x="135" y="160" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Inter,system-ui,sans-serif">1-line shortDefinition</text>
+  <text x="135" y="188" text-anchor="middle" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">Status: YES</text>
+
+  <rect x="271" y="80" width="218" height="132" rx="10" fill="#0F172A" stroke="#A855F7" stroke-width="1.5"/>
+  <text x="380" y="106" text-anchor="middle" fill="#C084FC" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">TIER B · INSPECTOR DOCK</text>
+  <text x="380" y="138" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-family="Inter,system-ui,sans-serif">Mechanism + Linked Equations</text>
+  <text x="380" y="160" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Inter,system-ui,sans-serif">390px Drawer / Mobile Sheet</text>
+  <text x="380" y="188" text-anchor="middle" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">Status: YES</text>
+
+  <rect x="516" y="80" width="218" height="132" rx="10" fill="#0F172A" stroke="#10B981" stroke-width="1.5"/>
+  <text x="625" y="106" text-anchor="middle" fill="#34D399" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">TIER C · DETAIL PAGE</text>
+  <text x="625" y="138" text-anchor="middle" fill="#E2E8F0" font-size="11.5" font-family="Inter,system-ui,sans-serif">Full Provenance &amp; KG Links</text>
+  <text x="625" y="160" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="Inter,system-ui,sans-serif">/knowledge/ANAT-*</text>
+  <text x="625" y="188" text-anchor="middle" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">Status: YES</text>
+
+  <rect x="26" y="226" width="708" height="36" rx="8" fill="#111827" stroke="#1E293B"/>
+  <text x="42" y="248" fill="#FBBF24" font-size="11" font-family="ui-monospace,monospace">TOUCH ADAPTATION: Single tap highlights subregion and opens Inspector</text>
+</svg>

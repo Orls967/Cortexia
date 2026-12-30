@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-036",
+  "title": "Dopamine TD-RL Conditioning: US-to-CS Shift & Omission Dip",
+  "experimentType": "EXP_TIME_SERIES",
+  "modelId": "MODEL-026",
+  "primaryScale": "L9",
+  "hypothesis": "Across Pavlovian conditioning trials, phasic RPE delta_t transfers from reward delivery (US) to the predictive cue (CS) and dips negative when expected reward is omitted.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "durationMs": 5000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "alpha_TDRL",
+    "gamma_TDRL",
+    "Reward omission trial"
+  ],
+  "dependentMetrics": [
+    "Phasic RPE delta_t at CS and US",
+    "Value function V(t)"
+  ],
+  "validationCaseId": "VAL-TDRL-001",
+  "references": [
+    "REF-SCHULTZ-1997",
+    "REF-SUTTON-BARTO-2018"
+  ]
+}

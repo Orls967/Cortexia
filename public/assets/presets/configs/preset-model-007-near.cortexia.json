@@ -1,0 +1,47 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-007-near",
+  "modelId": "MODEL-007",
+  "modelName": "Quadratic Integrate-and-Fire (QIF / Theta-Neuron)",
+  "presetId": "near",
+  "label": "Just above rheobase",
+  "description": "Long latency and slow firing: the hallmark of a SNIC bifurcation.",
+  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
+  "experimentId": "EXP-014",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.05,
+    "maxSafeDtMs": 0.2,
+    "durationMs": 500,
+    "seed": 4232
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V": -65.0
+  },
+  "parameters": {
+    "PARAM-025": {
+      "symbol": "a0_QIF",
+      "value": 0.08,
+      "unit": "1/mV"
+    },
+    "PARAM-026": {
+      "symbol": "V_c_QIF",
+      "value": -55.0,
+      "unit": "mV"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 5000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

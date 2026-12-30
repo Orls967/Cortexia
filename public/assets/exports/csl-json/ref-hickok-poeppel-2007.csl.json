@@ -1,0 +1,27 @@
+{
+  "id": "REF-HICKOK-POEPPEL-2007",
+  "type": "article-journal",
+  "title": "The cortical organization of speech processing",
+  "author": [
+    {
+      "family": "Hickok",
+      "given": "G."
+    },
+    {
+      "family": "Poeppel",
+      "given": "D."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2007
+      ]
+    ]
+  },
+  "container-title": "Nature Reviews Neuroscience",
+  "DOI": "10.1038/nrn2113",
+  "URL": "https://doi.org/10.1038/nrn2113",
+  "note": "Ventral lexical-semantic and dorsal auditory-motor streams in human speech processing",
+  "keyword": "Language, Dual-Stream Model"
+}

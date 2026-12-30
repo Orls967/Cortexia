@@ -1,0 +1,27 @@
+{
+  "id": "REF-ALEXANDER-1986",
+  "type": "article-journal",
+  "title": "Parallel organization of functionally segregated circuits linking basal ganglia and cortex",
+  "author": [
+    {
+      "family": "Alexander",
+      "given": "G. E., DeLong, M. R."
+    },
+    {
+      "family": "Strick",
+      "given": "P. L."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1986
+      ]
+    ]
+  },
+  "container-title": "Annual Review of Neuroscience",
+  "DOI": "10.1146/annurev.ne.09.030186.002041",
+  "URL": "https://doi.org/10.1146/annurev.ne.09.030186.002041",
+  "note": "Parallel motor, oculomotor, prefrontal, and limbic cortico-basal ganglia-thalamocortical loops",
+  "keyword": "Basal Ganglia, Motor/Prefrontal Loops"
+}

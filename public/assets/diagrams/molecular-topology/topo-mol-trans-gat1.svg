@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" role="img" aria-label="MOL-TRANS-GAT1 topology GABA Plasma-Membrane Transporters GAT-1 &amp; GAT-3">
+  <rect width="680" height="360" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="20" width="142" height="24" rx="6" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7"/>
+  <text x="95" y="36" text-anchor="middle" fill="#C084FC" font-size="11" font-weight="700" font-family="ui-monospace,monospace">MOL-TRANS-GAT1</text>
+  <text x="178" y="37" fill="#F8FAFC" font-size="15.5" font-weight="700" font-family="Inter,system-ui,sans-serif">GABA Plasma-Membrane Transporters GAT-1 &amp; GA</text>
+  <text x="24" y="64" fill="#94A3B8" font-size="11" font-family="ui-monospace,monospace">Scale L1 · Genes/Subunits: SLC6A1, SLC6A11 · Specificity: 2 Na+ : 1 Cl- : 1 GABA Reuptak</text>
+  <line x1="24" y1="82" x2="656" y2="82" stroke="#1E293B"/>
+  
+            <rect x="44" y="108" width="404" height="184" rx="10" fill="#0F172A" stroke="#1E293B"/>
+            <line x1="60" y1="198" x2="432" y2="198" stroke="#475569" stroke-width="3"/>
+            <rect x="68" y="166" width="101" height="64" rx="10" fill="#38BDF8" fill-opacity="0.28" stroke="#38BDF8" stroke-width="1.8"/><text x="118.5" y="202" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700" font-family="Inter,system-ui,sans-serif">Binding Pocket</text><rect x="183" y="166" width="101" height="64" rx="10" fill="#10B981" fill-opacity="0.28" stroke="#10B981" stroke-width="1.8"/><text x="233.5" y="202" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700" font-family="Inter,system-ui,sans-serif">TMD Core</text><rect x="298" y="166" width="101" height="64" rx="10" fill="#F59E0B" fill-opacity="0.28" stroke="#F59E0B" stroke-width="1.8"/><text x="348.5" y="202" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700" font-family="Inter,system-ui,sans-serif">ATP/Ion Gate</text>
+            <text x="246" y="274" text-anchor="middle" fill="#94A3B8" font-size="11" font-family="ui-monospace,monospace">Modular Domain Architecture · TRANSPORTER_OR_PUMP</text>
+            
+  <!-- Right summary sidebar -->
+  <rect x="466" y="108" width="190" height="184" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="480" y="130" fill="#38BDF8" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">BIOPHYSICAL ROLE</text>
+  <text x="480" y="150" fill="#CBD5E1" font-size="11" font-family="Inter,system-ui,sans-serif"><tspan x="480" dy="0">Neuronal (GAT-1) and</tspan><tspan x="480" dy="15">astrocytic (GAT-3)</tspan><tspan x="480" dy="15">transporters terminating</tspan><tspan x="480" dy="15">synaptic GABA signaling</tspan><tspan x="480" dy="15">and regulating tonic</tspan><tspan x="480" dy="15">extrasynaptic</tspan></text>
+  <text x="480" y="276" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">Models: MODEL-013</text>
+  <text x="24" y="334" fill="#64748B" font-size="10" font-family="ui-monospace,monospace">CORTEXIA MOLECULAR TOPOLOGY · EDUCATIONAL SCHEMATIC · NON-CLINICAL</text>
+</svg>

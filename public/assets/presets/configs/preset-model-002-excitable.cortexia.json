@@ -1,0 +1,58 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-002-excitable",
+  "modelId": "MODEL-002",
+  "modelName": "Morris-Lecar Ca2+/K+ Conductance Model",
+  "presetId": "excitable",
+  "label": "Excitable rest (Type II)",
+  "description": "Subthreshold step relaxes to a stable fixed point.",
+  "sourceKernelFile": "src/kernels/models/conductance.ts",
+  "experimentId": null,
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "maxSafeDtMs": 0.2,
+    "durationMs": 500,
+    "seed": 4213
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V": -60.0,
+    "W": 0.0149
+  },
+  "parameters": {
+    "PARAM-009": {
+      "symbol": "C_m_ML",
+      "value": 20.0,
+      "unit": "uF/cm^2"
+    },
+    "PARAM-010": {
+      "symbol": "g_Ca_ML",
+      "value": 4.4,
+      "unit": "mS/cm^2"
+    },
+    "PARAM-011": {
+      "symbol": "g_K_ML",
+      "value": 8.0,
+      "unit": "mS/cm^2"
+    },
+    "PARAM-012": {
+      "symbol": "phi_ML",
+      "value": 0.04,
+      "unit": "1/ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 500,
+    "maxDurationMs": 5000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

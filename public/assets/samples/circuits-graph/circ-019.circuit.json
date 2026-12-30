@@ -1,0 +1,74 @@
+{
+  "circuitId": "CIRC-019",
+  "name": "Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1)",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-RETINA",
+      "mniMm": [
+        24.0,
+        56.0,
+        -14.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-CN-II",
+      "mniMm": [
+        8.0,
+        8.0,
+        -16.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-LGN",
+      "mniMm": [
+        22.0,
+        -24.0,
+        -2.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-CALCARINE-SULCUS",
+      "mniMm": [
+        12.0,
+        -84.0,
+        4.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-RETINA",
+      "target": "ANAT-CN-II",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 8.44
+    },
+    {
+      "source": "ANAT-CN-II",
+      "target": "ANAT-LGN",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.27
+    },
+    {
+      "source": "ANAT-LGN",
+      "target": "ANAT-CALCARINE-SULCUS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 10.19
+    }
+  ],
+  "references": [
+    "REF-FELLEMAN-VANESSEN-1991"
+  ],
+  "schemaVersion": "1.0.0"
+}

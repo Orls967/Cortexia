@@ -1,0 +1,49 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-023-bcm",
+  "modelId": "MODEL-023",
+  "modelName": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+  "presetId": "bcm",
+  "label": "BCM: emergent input selectivity",
+  "description": "Two inputs are active on alternate presentations; the sliding threshold makes the neuron respond to only one of them.",
+  "sourceKernelFile": "src/kernels/models/plasticity.ts",
+  "experimentId": "EXP-033",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "maxSafeDtMs": 5.0,
+    "durationMs": 500,
+    "seed": 4256
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "w_1": 0.5,
+    "w_2": 0.2,
+    "theta_M": 1.0
+  },
+  "parameters": {
+    "PARAM-068": {
+      "symbol": "alpha_Oja",
+      "value": 1.0,
+      "unit": "dimensionless"
+    },
+    "PARAM-069": {
+      "symbol": "tau_theta_BCM",
+      "value": 1000.0,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 1000,
+    "maxDurationMs": 50000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

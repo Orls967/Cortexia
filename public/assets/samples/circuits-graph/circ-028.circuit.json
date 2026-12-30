@@ -1,0 +1,91 @@
+{
+  "circuitId": "CIRC-028",
+  "name": "Dorsal & Ventral Dual-Stream Language Network (STG <-> Arcuate/Uncinate <-> IFG)",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "mniMm": [
+        -54.0,
+        -22.0,
+        6.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-ARCUATE-FASCICULUS",
+      "mniMm": [
+        -38.0,
+        -24.0,
+        26.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "mniMm": [
+        -46.0,
+        -54.0,
+        38.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-IFG-BROCA",
+      "mniMm": [
+        -48.0,
+        20.0,
+        14.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-UNCINATE-FASCICULUS",
+      "mniMm": [
+        30.0,
+        12.0,
+        -14.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "target": "ANAT-ARCUATE-FASCICULUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.28
+    },
+    {
+      "source": "ANAT-ARCUATE-FASCICULUS",
+      "target": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.55
+    },
+    {
+      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "target": "ANAT-IFG-BROCA",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 12.97
+    },
+    {
+      "source": "ANAT-IFG-BROCA",
+      "target": "ANAT-UNCINATE-FASCICULUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 13.88
+    }
+  ],
+  "references": [
+    "REF-HICKOK-POEPPEL-2007"
+  ],
+  "schemaVersion": "1.0.0"
+}

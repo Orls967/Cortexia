@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_004" name="MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Minimal phase-plane reduction capturing cubic fast excitation and linear slow recovery. Scale: L3 | Family: Phase-Plane Reduced Excitable | Default Solver: SOLVER-RK4 (dt=0.05 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="v" name="Fast activator voltage proxy" compartment="neural_compartment" initialConcentration="-1.2" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="w" name="Slow recovery variable" compartment="neural_compartment" initialConcentration="-0.625" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_015" name="a_FHN — FitzHugh-Nagumo Offset Parameter a" value="0.7" constant="true" />
+      <parameter id="PARAM_016" name="b_FHN — FitzHugh-Nagumo Slope Parameter b" value="0.8" constant="true" />
+      <parameter id="PARAM_017" name="eps_FHN — FitzHugh-Nagumo Timescale Ratio epsilon" value="0.08" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="v">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>v</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="w">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>w</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

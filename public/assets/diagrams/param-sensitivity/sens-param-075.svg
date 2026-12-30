@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-075 sensitivity Homeostatic Scaling Time Constant (Accelerated)">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-075 · MODEL-025 · tau_H_Homeo (ms)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Homeostatic Scaling Time Constant (Accelerat</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="89.6" y1="68" x2="89.6" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,83.1 L61.1,79.7 L68.2,77.0 L75.4,75.1 L82.5,74.1 L89.6,74.1 L96.7,75.0 L103.8,76.7 L111.0,79.4 L118.1,82.8 L125.2,86.9 L132.3,91.6 L139.4,96.8 L146.6,102.3 L153.7,108.1 L160.8,114.0 L167.9,120.0 L175.0,125.8 L182.2,131.5 L189.3,136.9 L196.4,142.0 L203.5,146.8 L210.6,151.1 L217.8,155.1 L224.9,158.7 L232.0,161.8 L239.1,164.6 L246.2,166.9 L253.4,169.0 L260.5,170.7 L267.6,172.2 L274.7,173.4 L281.8,174.4 L289.0,175.2 L296.1,175.8 L303.2,176.3 L310.3,176.7 L317.4,177.0 L324.6,177.3 L331.7,177.5 L338.8,177.6 L345.9,177.7 L353.0,177.8 L360.2,177.9 L367.3,177.9 L374.4,177.9 L381.5,177.9 L388.6,178.0 L395.8,178.0 L402.9,178.0 L410.0,178.0" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="89.6" cy="74.1" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=500</text>
+  <text x="89.6" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=5e+03</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=5e+04</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">∂y/∂p = 0 at Optimum (Resonant) · 1D Local Sensitivity</text>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-004",
+  "workload": "Hodgkin\u2013Huxley Single Run (500 ms, dt=0.01)",
+  "desktopBudgetSpec": "Worker \u2264 35 ms",
+  "mobileBudgetSpec": "Worker \u2264 90 ms",
+  "referenceDistributionMs": {
+    "p50": 37.5,
+    "p95": 54.4,
+    "p99": 68.2,
+    "ciFailThresholdMs": 85.2
+  },
+  "schemaVersion": "1.0.0"
+}

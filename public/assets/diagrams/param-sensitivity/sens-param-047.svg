@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-047 sensitivity Extracellular Magnesium Concentration [Mg2+]_o">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-047 · MODEL-014 · Mg_out_NMDA (mM)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Extracellular Magnesium Concentration [Mg2+]</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="139.4" y1="68" x2="139.4" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,126.1 L61.1,120.2 L68.2,114.3 L75.4,108.4 L82.5,102.6 L89.6,97.0 L96.7,91.8 L103.8,87.1 L111.0,83.0 L118.1,79.5 L125.2,76.8 L132.3,75.0 L139.4,74.1 L146.6,74.1 L153.7,75.0 L160.8,76.8 L167.9,79.5 L175.0,83.0 L182.2,87.1 L189.3,91.8 L196.4,97.0 L203.5,102.6 L210.6,108.4 L217.8,114.3 L224.9,120.2 L232.0,126.1 L239.1,131.7 L246.2,137.1 L253.4,142.2 L260.5,147.0 L267.6,151.3 L274.7,155.3 L281.8,158.8 L289.0,161.9 L296.1,164.7 L303.2,167.0 L310.3,169.1 L317.4,170.8 L324.6,172.2 L331.7,173.4 L338.8,174.4 L345.9,175.2 L353.0,175.8 L360.2,176.3 L367.3,176.7 L374.4,177.0 L381.5,177.3 L388.6,177.5 L395.8,177.6 L402.9,177.7 L410.0,177.8" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="139.4" cy="74.1" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=0</text>
+  <text x="139.4" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=1</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=4</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">∂y/∂p = 0 at Optimum (Resonant) · 1D Local Sensitivity</text>
+</svg>

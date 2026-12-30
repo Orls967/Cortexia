@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-053 Wilson-Cowan Zero-Baseline Logistic Transfer Function: Population response function shifted so zero net input produces zero baseline rate.">
+  <semantics>
+    <mrow><mrow><mi>mathcal</mi><msub><mi>S</mi><mi>k</mi></msub><mo>(</mo><mi>x</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mn>1</mn><mo>+</mo><mi>exp</mi><mo>[</mo><mo>-</mo><msub><mi>a</mi><mi>k</mi></msub><mo>(</mo><mi>x</mi><mo>-</mo><msub><mi>θ</mi><mi>k</mi></msub><mo>)</mo><mo>]</mo><mo>-</mo><mo>/</mo><mn>1</mn><mn>1</mn><mo>+</mo><mi>exp</mi><mo>(</mo><msub><mi>a</mi><mi>k</mi></msub><msub><mi>θ</mi><mi>k</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\mathcal{S}_k(x) = \frac{1}{1 + \exp[-a_k(x - \theta_k)]} - \frac{1}{1 + \exp(a_k \theta_k)}</annotation>
+  </semantics>
+</math>

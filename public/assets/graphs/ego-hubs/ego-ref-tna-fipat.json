@@ -1,0 +1,385 @@
+{
+  "hubId": "REF-TNA-FIPAT",
+  "hubLabel": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
+  "category": "SCIENTIFIC_REFERENCE",
+  "scale": "L9",
+  "totalDegree": 139,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "REF-TNA-FIPAT",
+      "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ASSET-BRAIN-WHOLE",
+      "label": "Whole Human Brain Pial & White-Matter Reference Assembly",
+      "category": "ASSET_3D",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-LOBES-CORTEX-3D",
+      "label": "Six Cerebral Lobes (Frontal, Parietal, Temporal, Occipital, Insular, Limbic)",
+      "category": "ASSET_3D",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-AMYGDALA-3D",
+      "label": "Amygdaloid Nuclear Complex (BLA, CeA & Corticomedial Divisions)",
+      "category": "ASSET_3D",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-LIMBIC-SYSTEM-3D",
+      "label": "Extended Limbic Ring (Cingulate, Parahippocampal, Fornix, Septum, Basal Forebrain)",
+      "category": "ASSET_3D",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-BASAL-GANGLIA-3D",
+      "label": "Basal Ganglia Nuclei (Caudate, Putamen, NAc, GPe, GPi, STN, Substantia Nigra)",
+      "category": "ASSET_3D",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-THALAMUS-HYPO-3D",
+      "label": "Diencephalon: Thalamic Nuclei (VPL, VPM, VL, LGN, MGN, MD, Pulvinar, TRN) & Hypothalamus",
+      "category": "ASSET_3D",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-CEREBELLUM-3D",
+      "label": "Cerebellum (Cortex, Vermis, Flocculonodular Lobe, Deep Nuclei & Peduncles)",
+      "category": "ASSET_3D",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-BRAINSTEM-3D",
+      "label": "Brainstem (Midbrain, Pons, Medulla) & Deep Neuromodulatory/Relay Nuclei",
+      "category": "ASSET_3D",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-VENTRICLES-3D",
+      "label": "Ventricular System (Lateral, Third, Fourth Ventricles, Choroid Plexus & Meninges)",
+      "category": "ASSET_3D",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-SPINAL-CORD-3D",
+      "label": "Spinal Cord Cross-Section & Longitudinal Tract Assembly",
+      "category": "ASSET_3D",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-CRANIAL-NERVES-3D",
+      "label": "Twelve Cranial Nerves (CN I–XII), Retina & Cochlea Sensory Organs",
+      "category": "ASSET_3D",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-PNS-OVERVIEW",
+      "label": "Peripheral Nervous System (DRG, Sympathetic Chain & Parasympathetic/Enteric Plexuses)",
+      "category": "ASSET_3D",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "label": "Human Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CNS",
+      "label": "Central Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PNS",
+      "label": "Peripheral Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "label": "Brain (Encephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "label": "Forebrain (Prosencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "label": "Telencephalon (Cerebrum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DIENCEPHALON",
+      "label": "Diencephalon",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "label": "Left Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "label": "Right Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "label": "Corpus Callosum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "label": "Anterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "label": "Posterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "label": "Frontal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "label": "Parietal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "label": "Temporal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "label": "Occipital Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ASSET-BRAIN-WHOLE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-LOBES-CORTEX-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-AMYGDALA-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-LIMBIC-SYSTEM-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-BASAL-GANGLIA-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-THALAMUS-HYPO-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-CEREBELLUM-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-BRAINSTEM-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-VENTRICLES-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-SPINAL-CORD-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-CRANIAL-NERVES-3D",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ASSET-PNS-OVERVIEW",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-NERVOUS-SYSTEM",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-CNS",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PNS",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-ENCEPHALON",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-FOREBRAIN",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-TELENCEPHALON",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-DIENCEPHALON",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-LEFT-HEMISPHERE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-RIGHT-HEMISPHERE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-CORPUS-CALLOSUM",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-ANTERIOR-COMMISSURE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-POSTERIOR-COMMISSURE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-FRONTAL-LOBE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PARIETAL-LOBE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-TEMPORAL-LOBE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-OCCIPITAL-LOBE",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

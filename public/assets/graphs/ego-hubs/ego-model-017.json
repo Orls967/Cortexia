@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-017",
+  "hubLabel": "Wilson-Cowan Excitatory-Inhibitory Population Model",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L6",
+  "totalDegree": 72,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-017",
+      "label": "Wilson-Cowan Excitatory-Inhibitory Population Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "label": "Posterior Commissure",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-INSULAR-LOBE",
+      "label": "Insular Cortex (Insula)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DLPFC",
+      "label": "Dorsolateral Prefrontal Cortex (dlPFC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-AMYGDALA",
+      "label": "Amygdaloid Complex (Amygdala)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-AMYGDALA-CEA",
+      "label": "Central Nucleus of the Amygdala (CeA)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-GPE",
+      "label": "Globus Pallidus Externus (GPe)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-GPI",
+      "label": "Globus Pallidus Internus (GPi)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-THALAMUS-MD",
+      "label": "Mediodorsal Nucleus of Thalamus (MD)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HYPOTHALAMUS",
+      "label": "Hypothalamus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PVN-HYPO",
+      "label": "Paraventricular Nucleus of Hypothalamus (PVN)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PITUITARY-GLAND",
+      "label": "Pituitary Gland (Hypophysis & Infundibulum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DENTATE-NUCLEUS",
+      "label": "Deep Cerebellar Nuclei (Dentate, Interposed & Fastigial)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HINDBRAIN",
+      "label": "Hindbrain (Rhombencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-COLLICULUS",
+      "label": "Superior Colliculus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PAG",
+      "label": "Periaqueductal Gray (PAG)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PONS",
+      "label": "Pons",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LOCUS-COERULEUS",
+      "label": "Locus Coeruleus (LC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RAPHE-NUCLEI",
+      "label": "Raphe Nuclei (Dorsal & Median Raphe)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NTS",
+      "label": "Nucleus of the Solitary Tract (NTS)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RED-NUCLEUS",
+      "label": "Red Nucleus (Nucleus Ruber)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-ADRENERGIC-B1",
+      "label": "Noradrenergic Beta-1 & Alpha-2 Receptors",
+      "category": "RECEPTOR",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-5HT1A-2A",
+      "label": "Serotonergic 5-HT1A (Gi) & 5-HT2A (Gq) Receptors",
+      "category": "RECEPTOR",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-MOR-OREXIN",
+      "label": "Mu-Opioid (MOR Gi) & Orexin (OX1/OX2 Gq) Peptide GPCRs",
+      "category": "RECEPTOR",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "MOL-NT-SEROTONIN",
+      "label": "Serotonin (5-Hydroxytryptamine, 5-HT)",
+      "category": "NEUROTRANSMITTER",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "MOL-NT-NOREPINEPHRINE",
+      "label": "Norepinephrine (Noradrenaline, NE)",
+      "category": "NEUROTRANSMITTER",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "MOL-NT-HISTAMINE",
+      "label": "Histamine (Wake-Promoting Monoamine)",
+      "category": "NEUROTRANSMITTER",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "MOL-PEP-OREXIN",
+      "label": "Orexin-A & Orexin-B (Hypocretin-1 / 2)",
+      "category": "NEUROTRANSMITTER",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-PEP-ENDORPHIN-ENK",
+      "label": "Endogenous Opioids (Beta-Endorphin, Enkephalin, Dynorphin)",
+      "category": "NEUROTRANSMITTER",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-POSTERIOR-COMMISSURE",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-INSULAR-LOBE",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-DLPFC",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-AMYGDALA",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-AMYGDALA-CEA",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-GPE",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-GPI",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-THALAMUS-MD",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HYPOTHALAMUS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PVN-HYPO",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PITUITARY-GLAND",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-DENTATE-NUCLEUS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HINDBRAIN",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-SUPERIOR-COLLICULUS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PAG",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-LOCUS-COERULEUS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-RAPHE-NUCLEI",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-NTS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-RED-NUCLEUS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-ADRENERGIC-B1",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-5HT1A-2A",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-MOR-OREXIN",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-NT-SEROTONIN",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-NT-NOREPINEPHRINE",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-NT-HISTAMINE",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-PEP-OREXIN",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-PEP-ENDORPHIN-ENK",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

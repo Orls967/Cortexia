@@ -1,0 +1,23 @@
+{
+  "platform": "CORTEXIA v1.0.0",
+  "totalWaves": 7,
+  "waveFileCounts": {
+    "wave1": 838,
+    "wave2": 1103,
+    "wave3": 764,
+    "wave4": 610,
+    "wave5": 770,
+    "wave6": 833,
+    "wave7": 624
+  },
+  "grandTotalAssets": 5542,
+  "guides": [
+    "ASSET_CATALOG_AND_PLACEMENT_GUIDE.md",
+    "ASSET_CATALOG_WAVE2_EXPANSION.md",
+    "ASSET_CATALOG_WAVE3_DEEP_EXPANSION.md",
+    "ASSET_CATALOG_WAVE4_ULTRA_EXPANSION.md",
+    "ASSET_CATALOG_WAVE5_HYPER_EXPANSION.md",
+    "ASSET_CATALOG_WAVE6_OMEGA_EXPANSION.md",
+    "ASSET_CATALOG_WAVE7_APEX_EXPANSION.md"
+  ]
+}

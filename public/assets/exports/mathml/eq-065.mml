@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-065 Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update: Potentiates inhibition for near-coincident E/I spikes and depresses inhibition when E firing drops below rho_0.">
+  <semantics>
+    <mrow><mrow><mi>Δ</mi><msup><msub><mi>w</mi><mi>ij</mi></msub><mi>IE</mi></msup><mo>(</mo><mi>Δ</mi><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><msub><mi>eta</mi><mi>iSTDP</mi></msub><mo>≤</mo><mi>ft</mi><mo>(</mo><mi>exp</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>-</mo><mo>/</mo><mi>Δ</mi><mi>t</mi><msub><mi>τ</mi><mi>STDP</mi></msub><mo>)</mo><mo>-</mo><mi>α</mi><mo>)</mo><mo>,</mo><mi>qquad</mi><mi>α</mi><mo>=</mo><mn>2</mn><msub><mi>ρ</mi><mn>0</mn></msub><msub><mi>τ</mi><mi>STDP</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">\Delta w_{ij}^{IE}(\Delta t) = \eta_{\mathrm{iSTDP}}\left(\exp\left(-\frac{|\Delta t|}{\tau_{\mathrm{STDP}}}\right) - \alpha\right), \qquad \alpha = 2\rho_0 \tau_{\mathrm{STDP}}</annotation>
+  </semantics>
+</math>

@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Neuron components",
+  "slug": "neuron-components",
+  "targetRegistryPrefix": "CELL-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects soma/dendrite/spine/AIS compartment in Studio B",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

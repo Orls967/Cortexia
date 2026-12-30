@@ -1,0 +1,14 @@
+{
+  "stimulusId": "STIM-PULSE-TRAIN-20HZ",
+  "title": "20 Hz Periodic Square Pulse Train (Synaptic Entrainment)",
+  "kind": "pulse-train",
+  "baseline": 0.0,
+  "amplitude": 10.0,
+  "startMs": 20.0,
+  "durationMs": 200.0,
+  "frequencyHz": 20.0,
+  "tauMs": null,
+  "sigma": null,
+  "seed": 1002,
+  "schemaVersion": "1.0.0"
+}

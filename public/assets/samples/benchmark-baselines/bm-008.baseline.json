@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-008",
+  "workload": "Multichannel EEG Filter + Welch (16ch\u00d730s)",
+  "desktopBudgetSpec": "Worker \u2264 80 ms",
+  "mobileBudgetSpec": "Worker \u2264 220 ms",
+  "referenceDistributionMs": {
+    "p50": 71.5,
+    "p95": 103.7,
+    "p99": 130.1,
+    "ciFailThresholdMs": 162.6
+  },
+  "schemaVersion": "1.0.0"
+}

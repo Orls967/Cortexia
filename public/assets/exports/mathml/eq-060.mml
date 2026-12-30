@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-060 Kuramoto Coupled Phase Oscillator Network Equation: Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>d</mi><msub><mi>θ</mi><mi>i</mi></msub><mi>dt</mi></mrow><mo>=</mo><mrow><msub><mi>ω</mi><mi>i</mi></msub><mo>+</mo><mo>/</mo><mi>K</mi><mi>N</mi><msub><mo>∑</mo><mi>j</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msub><mi>A</mi><mi>ij</mi></msub><mi>sin</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><msub><mi>θ</mi><mi>j</mi></msub><mo>(</mo><mi>t</mi><mo>-</mo><msub><mi>τ</mi><mi>ij</mi></msub><mo>)</mo><mo>-</mo><msub><mi>θ</mi><mi>i</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>)</mo><mo>+</mo><mi>σ</mi><msub><mi>xi</mi><mi>i</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{d\theta_i}{dt} = \omega_i + \frac{K}{N}\sum_{j=1}^{N} A_{ij} \sin\left(\theta_j(t - \tau_{ij}) - \theta_i(t)\right) + \sigma\xi_i(t)</annotation>
+  </semantics>
+</math>

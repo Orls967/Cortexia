@@ -1,0 +1,92 @@
+{
+  "circuitId": "CIRC-033",
+  "name": "Whole-Brain Parcellated Structural Connectome Graph (68-Region Desikan-Killiany Benchmark)",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-LEFT-HEMISPHERE",
+      "mniMm": [
+        -32.0,
+        -18.0,
+        28.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-RIGHT-HEMISPHERE",
+      "mniMm": [
+        32.0,
+        -18.0,
+        28.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-CORPUS-CALLOSUM",
+      "mniMm": [
+        0.0,
+        -12.0,
+        22.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-PCC",
+      "mniMm": [
+        0.0,
+        -52.0,
+        28.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-DLPFC",
+      "mniMm": [
+        -42.0,
+        34.0,
+        28.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-LEFT-HEMISPHERE",
+      "target": "ANAT-RIGHT-HEMISPHERE",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 10.67
+    },
+    {
+      "source": "ANAT-RIGHT-HEMISPHERE",
+      "target": "ANAT-CORPUS-CALLOSUM",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.52
+    },
+    {
+      "source": "ANAT-CORPUS-CALLOSUM",
+      "target": "ANAT-PCC",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.74
+    },
+    {
+      "source": "ANAT-PCC",
+      "target": "ANAT-DLPFC",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 15.95
+    }
+  ],
+  "references": [
+    "REF-SPORNS-2005",
+    "REF-BULLMORE-2009",
+    "REF-DESIKAN-2006"
+  ],
+  "schemaVersion": "1.0.0"
+}

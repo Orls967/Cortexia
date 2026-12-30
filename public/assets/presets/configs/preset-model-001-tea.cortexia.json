@@ -1,0 +1,80 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-001-tea",
+  "modelId": "MODEL-001",
+  "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
+  "presetId": "tea",
+  "label": "Simulated K⁺ channel block",
+  "description": "ḡ_K reduced to 20% prolongs the action potential.",
+  "sourceKernelFile": "src/kernels/models/conductance.ts",
+  "experimentId": "EXP-005",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "maxSafeDtMs": 0.025,
+    "durationMs": 500,
+    "seed": 4209
+  },
+  "stimulus": {
+    "kind": "pulse-train",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V": -65.0,
+    "m": 0.05293,
+    "h": 0.59612,
+    "n": 0.31768
+  },
+  "parameters": {
+    "PARAM-001": {
+      "symbol": "C_m",
+      "value": 1.0,
+      "unit": "uF/cm^2"
+    },
+    "PARAM-002": {
+      "symbol": "g_Na_max",
+      "value": 120.0,
+      "unit": "mS/cm^2"
+    },
+    "PARAM-003": {
+      "symbol": "g_K_max",
+      "value": 36.0,
+      "unit": "mS/cm^2"
+    },
+    "PARAM-004": {
+      "symbol": "g_L",
+      "value": 0.3,
+      "unit": "mS/cm^2"
+    },
+    "PARAM-005": {
+      "symbol": "E_Na",
+      "value": 50.0,
+      "unit": "mV"
+    },
+    "PARAM-006": {
+      "symbol": "E_K",
+      "value": -77.0,
+      "unit": "mV"
+    },
+    "PARAM-007": {
+      "symbol": "E_L",
+      "value": -54.387,
+      "unit": "mV"
+    },
+    "PARAM-008": {
+      "symbol": "T_celsius",
+      "value": 6.3,
+      "unit": "degC"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 200,
+    "maxDurationMs": 2000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

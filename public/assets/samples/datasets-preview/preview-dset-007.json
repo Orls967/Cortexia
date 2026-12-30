@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-007",
+  "title": "NeuroMorpho Reconstructed Neocortical Layer 5 Thick-Tufted Pyramidal Cell (SWC)",
+  "category": "MICROSCOPIC_MORPHOLOGY",
+  "sourceRepository": "NEUROMORPHO_ORG",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "CC-BY-4.0",
+  "attributionText": "NeuroMorpho.Org (Ascoli et al., 2007); neocortical Layer 5B pyramidal reconstruction.",
+  "format": "SWC_ASCII",
+  "samplingRateHz": 256,
+  "channelCount": 1,
+  "units": "um",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": 0.6907
+    },
+    {
+      "index": 1,
+      "time_s": 0.00391,
+      "ch_1": 0.7072
+    },
+    {
+      "index": 2,
+      "time_s": 0.00781,
+      "ch_1": 0.7604
+    },
+    {
+      "index": 3,
+      "time_s": 0.01172,
+      "ch_1": 1.0524
+    },
+    {
+      "index": 4,
+      "time_s": 0.01562,
+      "ch_1": 1.0162
+    },
+    {
+      "index": 5,
+      "time_s": 0.01953,
+      "ch_1": 1.1068
+    },
+    {
+      "index": 6,
+      "time_s": 0.02344,
+      "ch_1": 0.9434
+    },
+    {
+      "index": 7,
+      "time_s": 0.02734,
+      "ch_1": 0.7272
+    },
+    {
+      "index": 8,
+      "time_s": 0.03125,
+      "ch_1": 0.8505
+    },
+    {
+      "index": 9,
+      "time_s": 0.03516,
+      "ch_1": 0.5741
+    },
+    {
+      "index": 10,
+      "time_s": 0.03906,
+      "ch_1": 0.4794
+    },
+    {
+      "index": 11,
+      "time_s": 0.04297,
+      "ch_1": 0.197
+    },
+    {
+      "index": 12,
+      "time_s": 0.04688,
+      "ch_1": 0.2327
+    },
+    {
+      "index": 13,
+      "time_s": 0.05078,
+      "ch_1": -0.215
+    },
+    {
+      "index": 14,
+      "time_s": 0.05469,
+      "ch_1": -0.3523
+    },
+    {
+      "index": 15,
+      "time_s": 0.05859,
+      "ch_1": -0.4864
+    },
+    {
+      "index": 16,
+      "time_s": 0.0625,
+      "ch_1": -0.7662
+    },
+    {
+      "index": 17,
+      "time_s": 0.06641,
+      "ch_1": -0.7585
+    },
+    {
+      "index": 18,
+      "time_s": 0.07031,
+      "ch_1": -0.7342
+    },
+    {
+      "index": 19,
+      "time_s": 0.07422,
+      "ch_1": -1.0142
+    },
+    {
+      "index": 20,
+      "time_s": 0.07812,
+      "ch_1": -0.9581
+    },
+    {
+      "index": 21,
+      "time_s": 0.08203,
+      "ch_1": -1.2668
+    },
+    {
+      "index": 22,
+      "time_s": 0.08594,
+      "ch_1": -0.9518
+    },
+    {
+      "index": 23,
+      "time_s": 0.08984,
+      "ch_1": -0.899
+    }
+  ]
+}

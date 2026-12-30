@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_018">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-018: Jansen-Rit Cortical Column Neural Mass Model (Neural Mass &amp; Macroscopic Rhythm, scale L6). Couples pyramidal cells, excitatory stellate cells, and inhibitory interneurons to generate EEG alpha rhythms and VEPs. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_018" description="6-ODE three-population cortical column model">
+    <Parameter name="A_JR" dimension="mV" description="PARAM-056: Jansen-Rit Excitatory Synaptic Gain A (default=3.25 mV)" />
+    <Parameter name="B_JR" dimension="mV" description="PARAM-057: Jansen-Rit Inhibitory Synaptic Gain B (default=22.0 mV)" />
+    <Parameter name="C_JR" dimension="dimensionless" description="PARAM-058: Jansen-Rit Global Connectivity Constant C (default=135.0 dimensionless)" />
+    <Dynamics>
+      <StateVariable name="y0" dimension="mV" exposure="y0" />
+      <StateVariable name="y1" dimension="mV" exposure="y1" />
+      <StateVariable name="y2" dimension="mV" exposure="y2" />
+      <StateVariable name="y3" dimension="mV/s" exposure="y3" />
+      <StateVariable name="y4" dimension="mV/s" exposure="y4" />
+      <StateVariable name="y5" dimension="mV/s" exposure="y5" />
+      <OnStart>
+        <StateAssignment variable="y0" value="0.0" />
+        <StateAssignment variable="y1" value="0.0" />
+        <StateAssignment variable="y2" value="0.0" />
+        <StateAssignment variable="y3" value="0.0" />
+        <StateAssignment variable="y4" value="0.0" />
+        <StateAssignment variable="y5" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-018" solver="SOLVER-RK4" defaultDtMs="0.5">
+      <equation id="EQ-055" name="Jansen-Rit Postsynaptic Potential Second-Order ODE Operator" lhsUnit="mV/s^2" rhsUnit="mV/s^2">\ddot{y}_k(t) + 2a\dot{y}_k(t) + a^2 y_k(t) = A a\,\mathrm{Sigm}(v_k(t))</equation>
+      <equation id="EQ-056" name="Jansen-Rit Population Firing-Rate Sigmoid" lhsUnit="Hz" rhsUnit="Hz">\mathrm{Sigm}(v) = \frac{2e_0}{1 + \exp[r(v_0 - v)]}</equation>
+      <equation id="EQ-057" name="Jansen-Rit Pyramidal EEG Dipole Proxy Signal" lhsUnit="mV" rhsUnit="mV">V_{\mathrm{EEG}}(t) = y_1(t) - y_2(t)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-JANSEN-RIT-1995" />
+      <reference id="REF-BUZSAKI-2012" />
+    </references>
+  </annotation>
+</neuroml>

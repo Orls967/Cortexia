@@ -1,0 +1,45 @@
+{
+  "syllabusId": "SYLLABUS-MOD-08",
+  "moduleId": "MOD-08",
+  "weekNumber": 8,
+  "title": "Cognitive Systems, Decision-Making & Neuromodulation",
+  "scaleFocus": "L8",
+  "primaryRoute": "/explore/cognitive",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L8.",
+    "Execute and perturb MODEL-019, MODEL-026 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-019",
+      "MODEL-026"
+    ],
+    "experiments": [
+      "EXP-033"
+    ],
+    "quiz": "quizzes/quiz-mod-08.json",
+    "flashcardsJson": "flashcards/json/deck-mod-08.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-08.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-019.ipynb",
+      "notebooks-ipynb/nb-model-026.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

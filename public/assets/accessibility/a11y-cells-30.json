@@ -1,0 +1,159 @@
+{
+  "manifestId": "a11y-cells-30",
+  "title": "Morphology & Firing-Pattern Audio-Text Descriptions for 30 CELL-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 30,
+  "entries": [
+    {
+      "id": "CELL-PYRAMIDAL-L23",
+      "altText": "Neocortical Layer 2/3 Pyramidal Neuron",
+      "longDescription": "Triangular soma with apical tuft in Layer 1, basal dendritic skirt, and dense horizontal/associative cortico-cortical axon collaterals."
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L5",
+      "altText": "Neocortical Layer 5 Thick-Tufted Pyramidal Neuron",
+      "longDescription": "Large pyramidal soma in Layer 5B with thick apical trunk reaching Layer 1 (Ca2+ spike initiation zone) and long subcortical axon."
+    },
+    {
+      "id": "CELL-STELLATE-L4",
+      "altText": "Neocortical Layer 4 Spiny Stellate Neuron",
+      "longDescription": "Compact multipolar star-shaped spiny dendrite arbor lacking a tall apical trunk, confined largely within Layer 4 barrels/columns."
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L6",
+      "altText": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+      "longDescription": "Deep cortical pyramidal neuron with apical dendrite terminating in Layer 4 and axon projecting back to thalamic relay and TRN nuclei."
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA1",
+      "altText": "Hippocampal CA1 Pyramidal Neuron",
+      "longDescription": "Bipolar-like pyramidal cell with basal dendrites in stratum oriens and stratified apical oblique/tuft dendrites in stratum radiatum and lacunosum-moleculare."
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA3",
+      "altText": "Hippocampal CA3 Pyramidal Neuron",
+      "longDescription": "Large pyramidal neuron bearing proximal thorny excrescences (mossy fiber targets) and extensive longitudinal recurrent collateral axons."
+    },
+    {
+      "id": "CELL-GRANULE-DG",
+      "altText": "Dentate Gyrus Granule Neuron",
+      "longDescription": "Compact elliptical soma with cone-shaped spiny dendritic tree in the molecular layer and unmyelinated mossy fiber axon with giant boutons."
+    },
+    {
+      "id": "CELL-INTERNEURON-PV-BASKET",
+      "altText": "Parvalbumin (PV+) Fast-Spiking Basket Interneuron",
+      "longDescription": "Multipolar aspiny dendrites and dense perisomatic axonal basket terminals enveloping pyramidal cell bodies and proximal dendrites."
+    },
+    {
+      "id": "CELL-INTERNEURON-PV-CHANDELIER",
+      "altText": "Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron",
+      "longDescription": "Distinctive vertical axonal cartridges ('candles') synapsing exclusively onto the Axon Initial Segment (AIS) of pyramidal neurons."
+    },
+    {
+      "id": "CELL-INTERNEURON-SST",
+      "altText": "Somatostatin (SST+) Martinotti Interneuron",
+      "longDescription": "Ascending axon arborizing densely in Layer 1 to contact distal apical dendritic tufts of pyramidal neurons."
+    },
+    {
+      "id": "CELL-INTERNEURON-VIP",
+      "altText": "VIP+ Disinhibitory Interneuron",
+      "longDescription": "Bipolar vertically oriented interneuron in superficial layers receiving long-range cortical feedback and cholinergic/serotonergic inputs."
+    },
+    {
+      "id": "CELL-PURKINJE",
+      "altText": "Cerebellar Purkinje Neuron",
+      "longDescription": "Pear-shaped soma with a massive planar fan-shaped dendritic arbor (~150,000 parallel fiber spines) and GABAergic axon to deep cerebellar nuclei."
+    },
+    {
+      "id": "CELL-GRANULE-CEREB",
+      "altText": "Cerebellar Granule Neuron",
+      "longDescription": "Tiny soma (5–8 µm) with 3–5 claw-like dendrites receiving mossy fiber rosettes and an ascending axon bifurcating into parallel fibers."
+    },
+    {
+      "id": "CELL-GOLGI-CEREB",
+      "altText": "Cerebellar Golgi Interneuron",
+      "longDescription": "Large interneuron in the granular layer with apical dendrites in the molecular layer and dense axonal plexus in cerebellar glomeruli."
+    },
+    {
+      "id": "CELL-MSN-D1",
+      "altText": "Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN)",
+      "longDescription": "Medium-sized multipolar soma with densely spiny dendrites expressing Gs-coupled Dopamine D1 receptors, projecting to GPi and SNr."
+    },
+    {
+      "id": "CELL-MSN-D2",
+      "altText": "Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN)",
+      "longDescription": "Medium-sized spiny projection neuron expressing Gi-coupled Dopamine D2 receptors and enkephalin, projecting selectively to GPe."
+    },
+    {
+      "id": "CELL-MOTOR-ALPHA",
+      "altText": "Spinal Alpha Motor Neuron",
+      "longDescription": "Large multipolar ventral horn soma (Lamina IX) with broad dendritic tree and thick myelinated A-alpha axon terminating at neuromuscular junctions."
+    },
+    {
+      "id": "CELL-SENSORY-DRG",
+      "altText": "Dorsal Root Ganglion Pseudounipolar Sensory Neuron",
+      "longDescription": "Spherical soma in the DRG with a single stem axon bifurcating into a peripheral receptor branch and a central dorsal-root branch."
+    },
+    {
+      "id": "CELL-RETINAL-GANGLION",
+      "altText": "Retinal Ganglion Cell (M, P & Melanopsin ipRGC)",
+      "longDescription": "Inner retinal output neuron with stratified inner-plexiform dendrites and long optic-nerve axon projecting to LGN, SC, and SCN."
+    },
+    {
+      "id": "CELL-THALAMOCORTICAL-RELAY",
+      "altText": "Thalamocortical Relay Neuron",
+      "longDescription": "Bushy radiate dendritic arbor in thalamic relay nuclei expressing prominent low-threshold T-type Ca2+ (CaV3.1) and HCN (Ih) channels."
+    },
+    {
+      "id": "CELL-TRN-GABA",
+      "altText": "Thalamic Reticular Nucleus (TRN) GABAergic Neuron",
+      "longDescription": "Fusiform GABAergic neuron in the reticular shell with dense intranuclear collateral inhibition and projections into dorsal thalamic nuclei."
+    },
+    {
+      "id": "CELL-DOPAMINE-VTA-SNC",
+      "altText": "Midbrain Dopaminergic Neuron (VTA & SNc)",
+      "longDescription": "Autonomous pacemaker neuron (1–5 Hz tonic firing) with massive unmyelinated axonal arbor forming hundreds of thousands of striatal/cortical varicosities."
+    },
+    {
+      "id": "CELL-ASTROCYTE-PROTOPLASMIC",
+      "altText": "Protoplasmic Astrocyte (Gray Matter)",
+      "longDescription": "Spongiform bush-like glial cell with thousands of fine perisynaptic leaflets (tripartite synapse) and aquaporin-4 vascular endfeet."
+    },
+    {
+      "id": "CELL-ASTROCYTE-FIBROUS",
+      "altText": "Fibrous Astrocyte (White Matter)",
+      "longDescription": "Elongated glial cell aligned along myelinated white-matter tracts with long unbranched GFAP-rich processes contacting nodes of Ranvier."
+    },
+    {
+      "id": "CELL-OLIGODENDROCYTE",
+      "altText": "Myelinating Oligodendrocyte",
+      "longDescription": "CNS glial cell extending multiple processes to wrap 20–50 axonal internodal segments in compact lipid-rich myelin membranes."
+    },
+    {
+      "id": "CELL-SCHWANN",
+      "altText": "Peripheral Myelinating Schwann Cell",
+      "longDescription": "Neural-crest-derived PNS glial cell wrapping a single axonal internode in compact myelin enclosed by a continuous basal lamina."
+    },
+    {
+      "id": "CELL-MICROGLIA",
+      "altText": "CNS Parenchymal Microglia",
+      "longDescription": "Yolk-sac-derived resident myeloid cell with highly motile ramified processes continuously scanning the local synaptic microenvironment."
+    },
+    {
+      "id": "CELL-EPENDYMAL",
+      "altText": "Ventricular Ciliated Ependymal Cell",
+      "longDescription": "Cuboidal/columnar neuroepithelial cell with motile apical kinocilia and microvilli lining the cerebral ventricles and central canal."
+    },
+    {
+      "id": "CELL-COMP-DENDRITIC-SPINE",
+      "altText": "Dendritic Spine & Postsynaptic Density (PSD) Compartment",
+      "longDescription": "Micrometer-scale actin-rich protrusion (head 0.5–1 µm + narrow neck) housing the PSD-95 scaffold, AMPA/NMDA receptors, and spine apparatus."
+    },
+    {
+      "id": "CELL-COMP-AIS",
+      "altText": "Axon Initial Segment (AIS) & Node of Ranvier Compartment",
+      "longDescription": "Proximal 20–60 µm unmyelinated axonal segment organized by ankyrin-G/beta-IV spectrin clustering high-density NaV1.2/1.6 and Kv7 channels."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

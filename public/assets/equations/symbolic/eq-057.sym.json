@@ -1,0 +1,33 @@
+{
+  "equationId": "EQ-057",
+  "name": "Jansen-Rit Pyramidal EEG Dipole Proxy Signal",
+  "domain": "Neural Mass",
+  "latex": "V_{\\mathrm{EEG}}(t) = y_1(t) - y_2(t)",
+  "mathmlPath": "exports/mathml/eq-057.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "mV",
+    "rhsUnit": "mV",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "y_1",
+      "meaning": "Excitatory interneuron PSP on pyramidal cells",
+      "unit": "mV"
+    },
+    {
+      "symbol": "y_2",
+      "meaning": "Inhibitory interneuron PSP on pyramidal cells",
+      "unit": "mV"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-018"
+  ],
+  "references": [
+    "REF-JANSEN-RIT-1995",
+    "REF-BUZSAKI-2012"
+  ],
+  "schemaVersion": "1.0.0"
+}

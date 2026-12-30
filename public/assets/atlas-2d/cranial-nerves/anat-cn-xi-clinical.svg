@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="460" height="220" role="img" aria-label="ANAT-CN-XI clinical pathway card">
+  <rect x="1" y="1" width="458" height="218" rx="9" fill="#111827" stroke="#334155"/>
+  <rect x="1" y="1" width="6" height="218" rx="3" fill="#10B981"/>
+  <text x="18" y="26" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">Cranial Nerve XI — Accessory Nerve</text>
+  <text x="18" y="44" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">ANAT-CN-XI · Motor · MNI [+8, -44, -54] mm</text>
+  <rect x="18" y="60" width="424" height="106" rx="7" fill="#0A0E17" stroke="#1E293B"/>
+  <rect x="34" y="92" width="112" height="42" rx="6" fill="#0D1422" stroke="#F43F5E"/><text x="90" y="117" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">NUCLEUS ORIGIN</text>
+  <line x1="146" y1="113" x2="180" y2="113" stroke="#10B981" stroke-width="2.2"/>
+  <rect x="180" y="92" width="112" height="42" rx="6" fill="#0D1422" stroke="#10B981"/><text x="236" y="110" text-anchor="middle" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.2">FORAMEN</text><text x="236" y="124" text-anchor="middle" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="8.5">Jugular Foramen</text>
+  <line x1="292" y1="113" x2="326" y2="113" stroke="#10B981" stroke-width="2.2"/>
+  <rect x="326" y="92" width="102" height="42" rx="6" fill="#0D1422" stroke="#10B981"/><text x="377" y="117" text-anchor="middle" fill="#10B981" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">TARGET ORGAN</text>
+  <text x="18" y="190" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Pathway: <tspan fill="#F1F5F9">Sternocleidomastoid &amp; trapezius</tspan></text>
+  <text x="18" y="206" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">TNA: Nervus accessorius (XI)</text>
+</svg>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_009">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-009: Izhikevich 2D Phenomenological Spiking Model (Adaptive Spiking Neuron, scale L3). Computationally efficient two-variable model reproducing cortical regular, bursting, chattering, and fast-spiking regimes. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_009" description="2D quadratic-linear hybrid spiking system">
+    <Parameter name="a_Izh" dimension="1/ms" description="PARAM-032: Izhikevich Recovery Rate Parameter a (default=0.02 1/ms)" />
+    <Parameter name="b_Izh" dimension="dimensionless" description="PARAM-033: Izhikevich Subthreshold Sensitivity b (default=0.2 dimensionless)" />
+    <Parameter name="c_Izh" dimension="mV" description="PARAM-034: Izhikevich Post-Spike Voltage Reset c (default=-65.0 mV)" />
+    <Parameter name="d_Izh" dimension="dimensionless" description="PARAM-035: Izhikevich Post-Spike Recovery Jump d (default=8.0 dimensionless)" />
+    <Dynamics>
+      <StateVariable name="v" dimension="mV" exposure="v" />
+      <StateVariable name="u" dimension="dimensionless" exposure="u" />
+      <OnStart>
+        <StateAssignment variable="v" value="-65.0" />
+        <StateAssignment variable="u" value="-13.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-009" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-036" name="Izhikevich 2D Phenomenological Spiking Voltage ODE" lhsUnit="mV/ms" rhsUnit="mV/ms">\frac{dv}{dt} = 0.04v^2 + 5v + 140 - u + I_{\mathrm{ext}}(t)</equation>
+      <equation id="EQ-037" name="Izhikevich Recovery Variable ODE and After-Spike Reset" lhsUnit="1/ms" rhsUnit="1/ms">\frac{du}{dt} = a(bv - u), \qquad v \ge 30\,\mathrm{mV} \implies v \leftarrow c, \ u \leftarrow u + d</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-IZHIKEVICH-2003" />
+    </references>
+  </annotation>
+</neuroml>

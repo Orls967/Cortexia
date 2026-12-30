@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-13-Q10-TEMP-37C",
+  "targetModelId": "MODEL-001",
+  "description": "Q10 Temperature Elevation (6.3\u00b0C \u2192 37\u00b0C Narrowing AP)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

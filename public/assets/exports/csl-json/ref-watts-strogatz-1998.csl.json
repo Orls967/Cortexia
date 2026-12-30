@@ -1,0 +1,27 @@
+{
+  "id": "REF-WATTS-STROGATZ-1998",
+  "type": "article-journal",
+  "title": "Collective dynamics of 'small-world' networks",
+  "author": [
+    {
+      "family": "Watts",
+      "given": "D. J."
+    },
+    {
+      "family": "Strogatz",
+      "given": "S. H."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1998
+      ]
+    ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/30918",
+  "URL": "https://doi.org/10.1038/30918",
+  "note": "Small-world network rewiring model combining high clustering and short path length",
+  "keyword": "Small-World Networks, Graph Theory"
+}

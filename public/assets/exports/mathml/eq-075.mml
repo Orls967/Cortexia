@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-075 Three-Factor Dopamine-Modulated Eligibility Trace Plasticity: Bridges millisecond Hebbian spike coincidence with delayed behavioral reward via decaying eligibility traces.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><msub><mi>de</mi><mi>ij</mi></msub><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mo>/</mo><msub><mi>e</mi><mi>ij</mi></msub><msub><mi>τ</mi><mi>e</mi></msub><mo>+</mo><mi>Hebb</mi><mo>(</mo><msub><mi>r</mi><mi>j</mi></msub><mo>,</mo><msub><mi>r</mi><mi>i</mi></msub><mo>)</mo><mo>,</mo><mi>qquad</mi><mo>/</mo><msub><mi>dw</mi><mi>ij</mi></msub><mi>dt</mi><mo>=</mo><msub><mi>eta</mi><mi>DA</mi></msub><mo>,</mo><msub><mi>δ</mi><mi>DA</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>,</mo><msub><mi>e</mi><mi>ij</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{de_{ij}}{dt} = -\frac{e_{ij}}{\tau_e} + \mathrm{Hebb}(r_j, r_i), \qquad \frac{dw_{ij}}{dt} = \eta_{\mathrm{DA}}\,\delta_{\mathrm{DA}}(t)\,e_{ij}(t)</annotation>
+  </semantics>
+</math>

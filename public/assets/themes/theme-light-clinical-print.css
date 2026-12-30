@@ -1,0 +1,13 @@
+/* CORTEXIA Theme: light-print — Drop-in override for src/styles/tokens.css */
+:root[data-theme="light-print"] {
+  --bg-canvas-primary: #f8fafc;
+  --bg-panel-elevated: #ffffff;
+  --bg-inspector-dock: #f1f5f9;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --accent-ice-blue: #0284c7;
+  --accent-activity-violet: #7c3aed;
+  --accent-indicator-amber: #d97706;
+  --status-valid-emerald: #059669;
+  --status-error-rose: #e11d48;
+}

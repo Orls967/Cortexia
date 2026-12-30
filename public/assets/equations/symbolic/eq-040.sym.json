@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-040",
+  "name": "Alpha-Function Postsynaptic Conductance Kernel",
+  "domain": "Synaptic Models",
+  "latex": "g_{\\mathrm{syn}}(t) = \\bar{g}_{\\mathrm{syn}} \\frac{t - t_0}{\\tau_\\alpha} \\exp\\left(1 - \\frac{t - t_0}{\\tau_\\alpha}\\right) \\Theta(t - t_0)",
+  "mathmlPath": "exports/mathml/eq-040.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "nS",
+    "rhsUnit": "nS",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "g_syn",
+      "meaning": "Synaptic conductance",
+      "unit": "nS"
+    },
+    {
+      "symbol": "tau_alpha",
+      "meaning": "Time to peak",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-012"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

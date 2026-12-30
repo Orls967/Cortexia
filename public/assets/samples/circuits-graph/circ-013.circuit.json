@@ -1,0 +1,75 @@
+{
+  "circuitId": "CIRC-013",
+  "name": "Basal Ganglia Hyperdirect ('Global Stop') Cortico-Subthalamic Pathway",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-IFG-BROCA",
+      "mniMm": [
+        -48.0,
+        20.0,
+        14.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-STN",
+      "mniMm": [
+        12.0,
+        -13.0,
+        -6.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-GPI",
+      "mniMm": [
+        16.0,
+        -4.0,
+        -2.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-THALAMUS-VL",
+      "mniMm": [
+        14.0,
+        -12.0,
+        10.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-IFG-BROCA",
+      "target": "ANAT-STN",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 11.89
+    },
+    {
+      "source": "ANAT-STN",
+      "target": "ANAT-GPI",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.77
+    },
+    {
+      "source": "ANAT-GPI",
+      "target": "ANAT-THALAMUS-VL",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 2.43
+    }
+  ],
+  "references": [
+    "REF-ALEXANDER-1986"
+  ],
+  "schemaVersion": "1.0.0"
+}

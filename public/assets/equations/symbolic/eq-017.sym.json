@@ -1,0 +1,38 @@
+{
+  "equationId": "EQ-017",
+  "name": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
+  "domain": "Hodgkin-Huxley",
+  "latex": "\\alpha_m(V) = \\frac{0.1(V+40)}{1 - \\exp(-(V+40)/10)}, \\qquad \\beta_m(V) = 4.0\\exp(-(V+65)/18)",
+  "mathmlPath": "exports/mathml/eq-017.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "V",
+      "meaning": "Membrane potential",
+      "unit": "mV"
+    },
+    {
+      "symbol": "alpha_m",
+      "meaning": "Na activation opening rate",
+      "unit": "1/ms"
+    },
+    {
+      "symbol": "beta_m",
+      "meaning": "Na activation closing rate",
+      "unit": "1/ms"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-001"
+  ],
+  "references": [
+    "REF-HH-1952",
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

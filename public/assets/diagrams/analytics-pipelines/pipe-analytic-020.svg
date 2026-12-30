@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img" aria-label="ANALYTIC-020 pipeline Descriptive Statistics, Quantiles &amp; Parametric Distribution Fitting">
+  <rect width="720" height="270" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="18" width="122" height="24" rx="6" fill="#06B6D4" fill-opacity="0.18" stroke="#06B6D4"/>
+  <text x="85" y="34" text-anchor="middle" fill="#22D3EE" font-size="11" font-weight="700" font-family="ui-monospace,monospace">ANALYTIC-020</text>
+  <text x="158" y="35" fill="#F8FAFC" font-size="14.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Descriptive Statistics, Quantiles &amp; Parametric Dis</text>
+  <text x="24" y="60" fill="#94A3B8" font-size="10.5" font-family="ui-monospace,monospace">Category: STATISTICAL_INFERENCE · Governing Equation: EQ-103</text>
+  <!-- 3-stage pipeline boxes -->
+  <rect x="24" y="84" width="132" height="124" rx="10" fill="#0F172A" stroke="#38BDF8"/>
+  <text x="90" y="106" text-anchor="middle" fill="#38BDF8" font-size="10" font-weight="700" font-family="ui-monospace,monospace">1. INPUT</text>
+  <text x="90" y="138" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-family="Inter,system-ui,sans-serif">1D sample vector x (</text>
+  <text x="90" y="156" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="Inter,system-ui,sans-serif">n &gt;= 5)</text>
+  <line x1="156" y1="146" x2="174" y2="146" stroke="#64748B" stroke-width="2"/>
+  <rect x="176" y="84" width="132" height="124" rx="10" fill="#0F172A" stroke="#A855F7"/>
+  <text x="242" y="106" text-anchor="middle" fill="#C084FC" font-size="10" font-weight="700" font-family="ui-monospace,monospace">2. KERNEL</text>
+  <text x="242" y="142" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700" font-family="ui-monospace,monospace">EQ-103</text>
+  <text x="242" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="Inter,system-ui,sans-serif">Worker + SciPy Ref</text>
+  <line x1="308" y1="146" x2="326" y2="146" stroke="#64748B" stroke-width="2"/>
+  <rect x="328" y="84" width="132" height="124" rx="10" fill="#0F172A" stroke="#10B981"/>
+  <text x="394" y="106" text-anchor="middle" fill="#34D399" font-size="10" font-weight="700" font-family="ui-monospace,monospace">3. OUTPUT</text>
+  <text x="394" y="138" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-family="Inter,system-ui,sans-serif">Mean, SD, SEM, media</text>
+  <text x="394" y="156" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="Inter,system-ui,sans-serif">n, IQR, skewness, ku</text>
+  <!-- Right response plot -->
+  <rect x="478" y="84" width="218" height="124" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="587" y="102" text-anchor="middle" fill="#F59E0B" font-size="9.5" font-weight="700" font-family="ui-monospace,monospace">CANONICAL RESPONSE</text>
+  <path d="M492.0,197.7 L496.2,197.5 L500.4,197.2 L504.5,196.8 L508.7,196.1 L512.9,195.2 L517.1,193.9 L521.3,192.2 L525.5,189.8 L529.6,186.9 L533.8,183.2 L538.0,178.7 L542.2,173.4 L546.4,167.5 L550.5,160.9 L554.7,153.9 L558.9,146.8 L563.1,139.9 L567.3,133.6 L571.5,128.2 L575.6,124.1 L579.8,121.5 L584.0,120.6 L588.2,121.5 L592.4,124.1 L596.5,128.2 L600.7,133.6 L604.9,139.9 L609.1,146.8 L613.3,153.9 L617.5,160.9 L621.6,167.5 L625.8,173.4 L630.0,178.7 L634.2,183.2 L638.4,186.9 L642.5,189.8 L646.7,192.2 L650.9,193.9 L655.1,195.2 L659.3,196.1 L663.5,196.8 L667.6,197.2 L671.8,197.5 L676.0,197.7" fill="none" stroke="#F59E0B" stroke-width="2.4"/>
+  <text x="24" y="242" fill="#64748B" font-size="10" font-family="ui-monospace,monospace">CORTEXIA ANALYTICS PIPELINE · CROSS-VALIDATED AGAINST SCIPY (analytic_020.py)</text>
+</svg>

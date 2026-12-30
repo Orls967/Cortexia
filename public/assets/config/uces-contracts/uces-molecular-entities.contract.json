@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Molecular entities",
+  "slug": "molecular-entities",
+  "targetRegistryPrefix": "MOL-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects channel, receptor, pump, or signaling protein",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

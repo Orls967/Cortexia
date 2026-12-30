@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-006",
+  "title": "NeuroMorpho Reconstructed Hippocampal CA1 Pyramidal Neuron (SWC)",
+  "category": "MICROSCOPIC_MORPHOLOGY",
+  "sourceRepository": "NEUROMORPHO_ORG",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "CC-BY-4.0",
+  "attributionText": "NeuroMorpho.Org (Ascoli et al., 2007); canonical CA1 pyramidal reconstruction.",
+  "format": "SWC_ASCII",
+  "samplingRateHz": 256,
+  "channelCount": 1,
+  "units": "um",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": -0.2709
+    },
+    {
+      "index": 1,
+      "time_s": 0.00391,
+      "ch_1": -0.2527
+    },
+    {
+      "index": 2,
+      "time_s": 0.00781,
+      "ch_1": -0.0752
+    },
+    {
+      "index": 3,
+      "time_s": 0.01172,
+      "ch_1": 0.3267
+    },
+    {
+      "index": 4,
+      "time_s": 0.01562,
+      "ch_1": 0.4219
+    },
+    {
+      "index": 5,
+      "time_s": 0.01953,
+      "ch_1": 0.5516
+    },
+    {
+      "index": 6,
+      "time_s": 0.02344,
+      "ch_1": 0.774
+    },
+    {
+      "index": 7,
+      "time_s": 0.02734,
+      "ch_1": 0.9487
+    },
+    {
+      "index": 8,
+      "time_s": 0.03125,
+      "ch_1": 0.8149
+    },
+    {
+      "index": 9,
+      "time_s": 0.03516,
+      "ch_1": 0.9514
+    },
+    {
+      "index": 10,
+      "time_s": 0.03906,
+      "ch_1": 1.145
+    },
+    {
+      "index": 11,
+      "time_s": 0.04297,
+      "ch_1": 0.846
+    },
+    {
+      "index": 12,
+      "time_s": 0.04688,
+      "ch_1": 0.9634
+    },
+    {
+      "index": 13,
+      "time_s": 0.05078,
+      "ch_1": 0.7173
+    },
+    {
+      "index": 14,
+      "time_s": 0.05469,
+      "ch_1": 0.6801
+    },
+    {
+      "index": 15,
+      "time_s": 0.05859,
+      "ch_1": 0.5713
+    },
+    {
+      "index": 16,
+      "time_s": 0.0625,
+      "ch_1": 0.3535
+    },
+    {
+      "index": 17,
+      "time_s": 0.06641,
+      "ch_1": 0.1775
+    },
+    {
+      "index": 18,
+      "time_s": 0.07031,
+      "ch_1": -0.2243
+    },
+    {
+      "index": 19,
+      "time_s": 0.07422,
+      "ch_1": -0.1898
+    },
+    {
+      "index": 20,
+      "time_s": 0.07812,
+      "ch_1": -0.5664
+    },
+    {
+      "index": 21,
+      "time_s": 0.08203,
+      "ch_1": -0.6171
+    },
+    {
+      "index": 22,
+      "time_s": 0.08594,
+      "ch_1": -0.7544
+    },
+    {
+      "index": 23,
+      "time_s": 0.08984,
+      "ch_1": -0.8386
+    }
+  ]
+}

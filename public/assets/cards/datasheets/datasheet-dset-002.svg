@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="DSET-002 datasheet DSET-002">
+  <rect width="720" height="300" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="8" height="300" rx="4" fill="#10B981"/>
+  <rect x="26" y="20" width="96" height="24" rx="6" fill="#10B981" fill-opacity="0.18" stroke="#10B981"/>
+  <text x="74" y="36" text-anchor="middle" fill="#34D399" font-size="11" font-weight="700" font-family="ui-monospace,monospace">DSET-002</text>
+  <rect x="134" y="20" width="152" height="24" rx="6" fill="#1E293B" stroke="#38BDF8"/>
+  <text x="210" y="36" text-anchor="middle" fill="#7DD3FC" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">CC0-1.0</text>
+  <text x="26" y="76" fill="#F8FAFC" font-size="18" font-weight="700" font-family="Inter,system-ui,sans-serif">DSET-002</text>
+  <text x="26" y="102" fill="#94A3B8" font-size="11.5" font-family="ui-monospace,monospace">Modality: Multimodal · Provenance: EMPIRICAL_CURATED_SUBSET · Source: Open Neuroscience Consortium</text>
+  <rect x="26" y="120" width="668" height="92" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="42" y="144" fill="#38BDF8" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">DATASHEET SUMMARY (GEBRU ET AL. / ADR-012)</text>
+  <text x="42" y="168" fill="#CBD5E1" font-size="12.5" font-family="Inter,system-ui,sans-serif">74 sulcal and gyral cortical subdivisions per hemisphere following standard anatom</text>
+  <text x="42" y="190" fill="#94A3B8" font-size="12" font-family="Inter,system-ui,sans-serif">ical nomenclature.</text>
+  <rect x="26" y="228" width="668" height="48" rx="8" fill="#111827" stroke="#1E293B"/>
+  <text x="42" y="248" fill="#FBBF24" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">ETHICAL &amp; EPISTEMIC BOUNDARY</text>
+  <text x="42" y="266" fill="#CBD5E1" font-size="11.5" font-family="Inter,system-ui,sans-serif">Curated browser-safe micro-subset (≤ 500 KB) · Non-clinical, de-identified educational use only.</text>
+</svg>

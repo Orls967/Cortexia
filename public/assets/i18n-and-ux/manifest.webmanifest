@@ -1,0 +1,36 @@
+{
+  "name": "CORTEXIA \u2014 Computational Neuroscience & Brain Systems Platform",
+  "short_name": "CORTEXIA",
+  "start_url": "/Cortexia/",
+  "scope": "/Cortexia/",
+  "display": "standalone",
+  "background_color": "#0a0e17",
+  "theme_color": "#38bdf8",
+  "description": "Interactive 4-studio 3D brain atlas, 28 biophysical & network simulators, neural analytics, and 774-node scientific knowledge graph.",
+  "icons": [
+    {
+      "src": "/Cortexia/assets/icons/pwa/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/Cortexia/assets/icons/pwa/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Hodgkin-Huxley Lab",
+      "url": "/Cortexia/lab/MODEL-001"
+    },
+    {
+      "name": "Whole-Brain 3D Atlas",
+      "url": "/Cortexia/explore/anatomy"
+    },
+    {
+      "name": "Knowledge Explorer",
+      "url": "/Cortexia/knowledge"
+    }
+  ]
+}

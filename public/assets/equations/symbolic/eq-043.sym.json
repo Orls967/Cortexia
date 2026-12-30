@@ -1,0 +1,28 @@
+{
+  "equationId": "EQ-043",
+  "name": "Bi-Exponential Peak Normalization Factor",
+  "domain": "Synaptic Models",
+  "latex": "\\mathcal{N} = \\left[\\left(\\frac{\\tau_r}{\\tau_d}\\right)^{\\frac{\\tau_r}{\\tau_d - \\tau_r}} - \\left(\\frac{\\tau_r}{\\tau_d}\\right)^{\\frac{\\tau_d}{\\tau_d - \\tau_r}}\\right]^{-1}, \\qquad t_{\\mathrm{peak}} = \\frac{\\tau_r \\tau_d}{\\tau_d - \\tau_r}\\ln\\left(\\frac{\\tau_d}{\\tau_r}\\right)",
+  "mathmlPath": "exports/mathml/eq-043.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "t_peak",
+      "meaning": "Time of peak conductance",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 1,
+  "relatedModelIds": [
+    "MODEL-013",
+    "MODEL-014"
+  ],
+  "references": [
+    "REF-DESTEXHE-1994"
+  ],
+  "schemaVersion": "1.0.0"
+}

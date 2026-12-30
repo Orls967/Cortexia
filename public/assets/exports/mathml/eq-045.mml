@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-045 NMDA Voltage- and Ligand-Gated Synaptic Current: Full NMDA postsynaptic current exhibiting negative slope conductance below -30 mV.">
+  <semantics>
+    <mrow><mrow><msub><mi>I</mi><mi>NMDA</mi></msub><mo>(</mo><mi>V</mi><mo>,</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>NMDA</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>,</mo><mi>B</mi><mo>(</mo><mi>V</mi><mo>)</mo><mo>,</mo><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>NMDA</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">I_{\mathrm{NMDA}}(V, t) = g_{\mathrm{NMDA}}(t)\,B(V)\,(V - E_{\mathrm{NMDA}})</annotation>
+  </semantics>
+</math>

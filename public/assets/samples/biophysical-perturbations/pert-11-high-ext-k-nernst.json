@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-11-HIGH-EXT-K-NERNST",
+  "targetModelId": "MODEL-001",
+  "description": "Elevated Extracellular [K+]_o Depolarizing E_K (+18 mV)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

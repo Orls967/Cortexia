@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_015" name="MODEL-015: Electrical Gap-Junction Ohmic Coupling Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Direct bidirectional current flow across connexin-36 gap junctions synchronizing interneuron and olivary networks. Scale: L4 | Family: Conductance-Based Synapses | Default Solver: SOLVER-RK4 (dt=0.05 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="I_gap" name="Intercellular coupling current" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_048" name="g_gap — Electrical Gap-Junction Conductance" value="1.5" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="I_gap">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>I_gap</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794 56" width="794" height="56" role="img" aria-label="A4 Report Footer Citation">
+  <rect width="794" height="56" fill="#FFFFFF"/>
+  <line x1="32" y1="8" x2="762" y2="8" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="32" y="28" fill="#334155" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">Generated with CORTEXIA v1.0.0 (https://orls967.github.io/Cortexia/) · Educational &amp; Research Non-Clinical Simulation</text>
+  <text x="32" y="44" fill="#475569" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">Provenance &amp; Licensing: Verify dataset license (CC0-1.0 / CC-BY-4.0 / ALLEN_NONCOMMERCIAL / SYNTHETIC_INTERNAL) before redistribution.</text>
+</svg>

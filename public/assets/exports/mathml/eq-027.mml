@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-027 Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE: Subthreshold linear RC membrane integration prior to threshold crossing.">
+  <semantics>
+    <mrow><mrow><msub><mi>τ</mi><mi>m</mi></msub><mo>/</mo><mi>dV</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>L</mi></msub><mo>)</mo><mo>+</mo><msub><mi>R</mi><mi>m</mi></msub><msub><mi>I</mi><mi>ext</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\tau_m \frac{dV}{dt} = -(V - E_L) + R_m I_{\mathrm{ext}}(t)</annotation>
+  </semantics>
+</math>

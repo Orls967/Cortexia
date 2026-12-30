@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" width="640" height="240" role="img" aria-label="RISK-007 GitHub Pages Deep-Link 404">
+  <rect width="640" height="240" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="7" height="240" rx="3" fill="#F59E0B"/>
+  <rect x="24" y="22" width="84" height="26" rx="6" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B"/>
+  <text x="66" y="39" text-anchor="middle" fill="#F59E0B" font-size="12" font-weight="700" font-family="ui-monospace,monospace">RISK-007</text>
+  <text x="122" y="40" fill="#F8FAFC" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">GitHub Pages Deep-Link 404</text>
+  <!-- Badges -->
+  <rect x="24" y="62" width="150" height="24" rx="5" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="99" y="78" text-anchor="middle" fill="#F59E0B" font-size="11" font-family="ui-monospace,monospace">Likelihood: High</text>
+  <rect x="186" y="62" width="142" height="24" rx="5" fill="#1E293B" stroke="#F59E0B"/>
+  <text x="257" y="78" text-anchor="middle" fill="#F59E0B" font-size="11" font-family="ui-monospace,monospace">Impact: High</text>
+  <!-- Mitigation box -->
+  <rect x="24" y="102" width="592" height="114" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="40" y="124" fill="#34D399" font-size="10.5" font-weight="700" font-family="ui-monospace,monospace">ARCHITECTURAL MITIGATION &amp; VERIFICATION CONTROL</text>
+  <text x="40" y="148" fill="#E2E8F0" font-size="13" font-family="Inter,system-ui,sans-serif"><tspan x="40" dy="0">Vite base &#x27;/Cortexia/&#x27;, .nojekyll &amp; static 404.html restoration shim</tspan></text>
+</svg>

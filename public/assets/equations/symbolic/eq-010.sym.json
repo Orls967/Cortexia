@@ -1,0 +1,38 @@
+{
+  "equationId": "EQ-010",
+  "name": "Multi-Compartment Coupled Membrane ODE",
+  "domain": "Dendritic Cable",
+  "latex": "C_k \\frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \\sum_{j \\in \\mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\\mathrm{syn},k}(t)",
+  "mathmlPath": "exports/mathml/eq-010.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "pA",
+    "rhsUnit": "pA",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "C_k",
+      "meaning": "Compartment capacitance",
+      "unit": "pF"
+    },
+    {
+      "symbol": "V_k",
+      "meaning": "Compartment voltage",
+      "unit": "mV"
+    },
+    {
+      "symbol": "g_kj",
+      "meaning": "Axial coupling conductance",
+      "unit": "nS"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-010"
+  ],
+  "references": [
+    "REF-RALL-1962",
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

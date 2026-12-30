@@ -1,0 +1,43 @@
+{
+  "syllabusId": "SYLLABUS-MOD-11",
+  "moduleId": "MOD-11",
+  "weekNumber": 11,
+  "title": "Specialized Research Domains & Open Datasets",
+  "scaleFocus": "L7",
+  "primaryRoute": "/research",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L7.",
+    "Execute and perturb MODEL-025 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-025"
+    ],
+    "experiments": [
+      "EXP-035"
+    ],
+    "quiz": "quizzes/quiz-mod-11.json",
+    "flashcardsJson": "flashcards/json/deck-mod-11.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-11.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-025.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

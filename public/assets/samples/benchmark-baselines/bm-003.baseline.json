@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-003",
+  "workload": "BVH Raycast Hover Pick (110 structures)",
+  "desktopBudgetSpec": "P95 < 1.5 ms / move",
+  "mobileBudgetSpec": "P95 < 3.5 ms / tap",
+  "referenceDistributionMs": {
+    "p50": 29.0,
+    "p95": 42.0,
+    "p99": 52.8,
+    "ciFailThresholdMs": 66.0
+  },
+  "schemaVersion": "1.0.0"
+}

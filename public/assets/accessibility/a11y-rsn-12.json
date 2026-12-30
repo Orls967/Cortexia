@@ -1,0 +1,57 @@
+{
+  "manifestId": "a11y-rsn-12",
+  "title": "Resting-State Network Topography & Role Descriptions for 12 RSNs",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 12,
+  "entries": [
+    {
+      "id": "rsn-dmn-default-mode",
+      "longDescription": "Resting-state network ['rsn-dmn-default-mode', 'Default Mode Network (DMN)', 'mPFC · PCC/Precuneus · Angular Gyrus · Hippocampus'] distributed functional topography."
+    },
+    {
+      "id": "rsn-sn-salience",
+      "longDescription": "Resting-state network ['rsn-sn-salience', 'Salience Network (SN)', 'Anterior Insula · dACC · Amygdala · Ventral Striatum'] distributed functional topography."
+    },
+    {
+      "id": "rsn-fpn-central-executive",
+      "longDescription": "Resting-state network ['rsn-fpn-central-executive', 'Frontoparietal Control Network (FPN)', 'dlPFC · Posterior Parietal Cortex · Intraparietal Sulcus'] distributed functional topography."
+    },
+    {
+      "id": "rsn-dan-dorsal-attention",
+      "longDescription": "Resting-state network ['rsn-dan-dorsal-attention', 'Dorsal Attention Network (DAN)', 'Frontal Eye Fields (FEF) · Superior Parietal Lobule'] distributed functional topography."
+    },
+    {
+      "id": "rsn-van-ventral-attention",
+      "longDescription": "Resting-state network ['rsn-van-ventral-attention', 'Ventral Attention Network (VAN)', 'Right TPJ · Ventral Frontal Cortex (VFC)'] distributed functional topography."
+    },
+    {
+      "id": "rsn-smn-sensorimotor",
+      "longDescription": "Resting-state network ['rsn-smn-sensorimotor', 'Sensorimotor Network (SMN)', 'Precentral M1 · Postcentral S1 · SMA · Cerebellum'] distributed functional topography."
+    },
+    {
+      "id": "rsn-vis-visual",
+      "longDescription": "Resting-state network ['rsn-vis-visual', 'Visual Cortical Network (VIS)', 'Calcarine V1 · Extrastriate V2–V5/MT · Fusiform'] distributed functional topography."
+    },
+    {
+      "id": "rsn-aud-auditory",
+      "longDescription": "Resting-state network ['rsn-aud-auditory', 'Auditory Perisylvian Network (AUD)', 'Heschl Gyrus A1 · Planum Temporale · Superior Temporal'] distributed functional topography."
+    },
+    {
+      "id": "rsn-lim-limbic-affective",
+      "longDescription": "Resting-state network ['rsn-lim-limbic-affective', 'Limbic Affective Network (LIM)', 'Orbitofrontal · Temporal Pole · Amygdala · Subgenual ACC'] distributed functional topography."
+    },
+    {
+      "id": "rsn-lang-perisylvian",
+      "longDescription": "Resting-state network ['rsn-lang-perisylvian', 'Language Perisylvian Network (LANG)', 'Broca IFG (BA44/45) · Wernicke STG (BA22) · Arcuate'] distributed functional topography."
+    },
+    {
+      "id": "rsn-ctc-cerebello-thalamo",
+      "longDescription": "Resting-state network ['rsn-ctc-cerebello-thalamo', 'Cerebello-Thalamo-Cortical Loop (CTC)', 'Cerebellar Cortex · Dentate · VL Thalamus · M1/PFC'] distributed functional topography."
+    },
+    {
+      "id": "rsn-rew-mesolimbic-reward",
+      "longDescription": "Resting-state network ['rsn-rew-mesolimbic-reward', 'Mesolimbic Reward Network (REW)', 'VTA · Nucleus Accumbens · Ventral Pallidum · vmPFC'] distributed functional topography."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

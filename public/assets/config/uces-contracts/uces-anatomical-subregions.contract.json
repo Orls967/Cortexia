@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Anatomical subregions",
+  "slug": "anatomical-subregions",
+  "targetRegistryPrefix": "ANAT-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Single tap highlights subregion and opens Inspector",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

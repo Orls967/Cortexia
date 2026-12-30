@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-090 Welch Averaged Modified Periodogram Power Spectral Density (PSD): Variance-reduced spectral power estimator averaging windowed periodograms across overlapped segments.">
+  <semantics>
+    <mrow><mrow><mi>hat</mi><msub><mi>P</mi><mi>xx</mi></msub><mo>(</mo><msub><mi>f</mi><mi>k</mi></msub><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mi>K</mi><msub><mi>f</mi><mi>s</mi></msub><mi>L</mi><mi>U</mi><msub><mo>∑</mo><mi>m</mi></msub><mo>=</mo><msup><mn>1</mn><mi>K</mi></msup><mo>≤</mo><mi>ft</mi><msub><mo>∑</mo><mi>n</mi></msub><mo>=</mo><msup><mn>0</mn><mi>L</mi></msup><mo>-</mo><mn>1</mn><mi>w</mi><mo>[</mo><mi>n</mi><mo>]</mo><mo>,</mo><msub><mi>x</mi><mi>m</mi></msub><mo>[</mo><mi>n</mi><mo>]</mo><mo>,</mo><msup><mi>e</mi><mi>-</mi></msup><mi>j</mi><mn>2</mn><mi>π</mi><mi>kn</mi><mo>/</mo><msup><mi>L</mi><mn>2</mn></msup></mrow></mrow>
+    <annotation encoding="application/x-tex">\hat{P}_{xx}(f_k) = \frac{1}{K f_s L U}\sum_{m=1}^{K}\left|\sum_{n=0}^{L-1} w[n]\,x_m[n]\,e^{-j2\pi kn/L}\right|^2</annotation>
+  </semantics>
+</math>

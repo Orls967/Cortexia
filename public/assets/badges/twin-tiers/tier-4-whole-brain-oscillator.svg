@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 36" width="180" height="36" role="img" aria-label="T4 Whole-Brain Mass">
+  <rect x="1" y="1" width="178" height="34" rx="6" fill="#0D1422" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="5" y="5" width="30" height="26" rx="4" fill="#F59E0B" fill-opacity="0.25"/>
+  <text x="20" y="22" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800">T4</text>
+  <text x="44" y="22" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Whole-Brain Mass</text>
+</svg>

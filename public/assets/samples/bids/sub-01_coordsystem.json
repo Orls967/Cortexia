@@ -1,0 +1,5 @@
+{
+  "EEGCoordinateSystem": "CapTrak",
+  "EEGCoordinateUnits": "m",
+  "EEGCoordinateSystemDescription": "Standard 10-20 synthetic scalp montage (RAS meters)"
+}

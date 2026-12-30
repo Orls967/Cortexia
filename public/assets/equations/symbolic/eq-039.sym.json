@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-039",
+  "name": "Single-Exponential Current-Based Synaptic Filter",
+  "domain": "Synaptic Models",
+  "latex": "\\frac{ds}{dt} = -\\frac{s}{\\tau_{\\mathrm{syn}}} + \\sum_f \\delta(t - t^{(f)} - \\tau_d), \\qquad I_{\\mathrm{syn}}(t) = w s(t)",
+  "mathmlPath": "exports/mathml/eq-039.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "s",
+      "meaning": "Synaptic gating trace",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "tau_syn",
+      "meaning": "Decay time constant",
+      "unit": "ms"
+    },
+    {
+      "symbol": "tau_d",
+      "meaning": "Axonal delay",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-011"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

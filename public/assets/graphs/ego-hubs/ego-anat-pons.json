@@ -1,0 +1,281 @@
+{
+  "hubId": "ANAT-PONS",
+  "hubLabel": "Pons",
+  "category": "ANATOMICAL_STRUCTURE",
+  "scale": "L7",
+  "totalDegree": 37,
+  "displayedNeighborCount": 20,
+  "nodes": [
+    {
+      "id": "ANAT-PONS",
+      "label": "Pons",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-CEREBELLUM",
+      "label": "Cerebellum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "label": "Cerebellar Peduncles (Superior, Middle & Inferior)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 399.6,
+      "y": 128.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HINDBRAIN",
+      "label": "Hindbrain (Rhombencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 461.1,
+      "y": 110.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-MIDBRAIN",
+      "label": "Midbrain (Mesencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 463.6,
+      "y": 174.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-MEDULLA-OBLONGATA",
+      "label": "Medulla Oblongata",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 523.6,
+      "y": 196.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LOCUS-COERULEUS",
+      "label": "Locus Coeruleus (LC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "SYS-MOTOR",
+      "label": "Somatic Voluntary & Subcortical Motor Control System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 523.6,
+      "y": 303.2,
+      "isHub": false
+    },
+    {
+      "id": "SYS-SLEEP",
+      "label": "Sleep, Wakefulness & Circadian Arousal System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 463.6,
+      "y": 325.2,
+      "isHub": false
+    },
+    {
+      "id": "MODEL-017",
+      "label": "Wilson-Cowan Excitatory-Inhibitory Population Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 461.1,
+      "y": 389.2,
+      "isHub": false
+    },
+    {
+      "id": "ASSET-BRAINSTEM-3D",
+      "label": "Brainstem (Midbrain, Pons, Medulla) & Deep Neuromodulatory/Relay Nuclei",
+      "category": "ASSET_3D",
+      "x": 399.6,
+      "y": 371.7,
+      "isHub": false
+    },
+    {
+      "id": "REF-TNA-FIPAT",
+      "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "REF-DESIKAN-2006",
+      "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 320.4,
+      "y": 371.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RAPHE-NUCLEI",
+      "label": "Raphe Nuclei (Dorsal & Median Raphe)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 258.9,
+      "y": 389.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-VESTIBULAR-NUCLEI",
+      "label": "Vestibular Nuclear Complex (Superior, Lateral, Medial, Inferior)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 256.4,
+      "y": 325.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FOURTH-VENTRICLE",
+      "label": "Fourth Ventricle",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 196.4,
+      "y": 303.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-V",
+      "label": "Cranial Nerve V — Trigeminal Nerve & Ganglion",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-VI",
+      "label": "Cranial Nerve VI — Abducens Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 196.4,
+      "y": 196.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-VII",
+      "label": "Cranial Nerve VII — Facial Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 256.4,
+      "y": 174.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-VIII",
+      "label": "Cranial Nerve VIII — Vestibulocochlear Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 258.9,
+      "y": 110.8,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-014",
+      "label": "Cerebellar Cortico-Nuclear-Olivary Microzone Loop",
+      "category": "NEURAL_CIRCUIT",
+      "x": 320.4,
+      "y": 128.3,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-CEREBELLUM",
+      "target": "ANAT-PONS",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "target": "ANAT-PONS",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-HINDBRAIN",
+      "target": "ANAT-PONS",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-MIDBRAIN",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-MEDULLA-OBLONGATA",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-LOCUS-COERULEUS",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "SYS-SLEEP",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "MODEL-017",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ASSET-BRAINSTEM-3D",
+      "relationType": "VISUALIZED_BY"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "REF-TNA-FIPAT",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "REF-DESIKAN-2006",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-RAPHE-NUCLEI",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-VESTIBULAR-NUCLEI",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-FOURTH-VENTRICLE",
+      "target": "ANAT-PONS",
+      "relationType": "ANATOMICAL_CONNECTION"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-CN-V",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-CN-VI",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-CN-VII",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-CN-VIII",
+      "relationType": "CONTAINS"
+    },
+    {
+      "source": "CIRC-014",
+      "target": "ANAT-PONS",
+      "relationType": "CONTAINS"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

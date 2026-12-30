@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-042",
+  "title": "Digital Twin Exp C: Connectome Coupling & Delays -> Oscillatory Phase Locking -> Signal Analytics",
+  "experimentType": "EXP_DIGITAL_TWIN",
+  "modelId": "MODEL-027",
+  "primaryScale": "L8",
+  "hypothesis": "Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 10000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "MULTI_STAGE_MECHANISTIC_AND_CONCEPTUAL"
+  },
+  "independentVariables": [
+    "Global coupling G",
+    "Conduction velocity v (m/s)"
+  ],
+  "dependentMetrics": [
+    "Kuramoto order parameter R(t)",
+    "Pairwise PLV matrix",
+    "SC-to-PLV correlation r"
+  ],
+  "validationCaseId": "VAL-KURAMOTO-001",
+  "references": [
+    "REF-SANZ-LEON-2013",
+    "REF-BREAKSPEAR-2017",
+    "REF-LACHAUX-1999"
+  ]
+}

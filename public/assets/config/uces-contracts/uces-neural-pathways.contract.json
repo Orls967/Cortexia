@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Neural pathways",
+  "slug": "neural-pathways",
+  "targetRegistryPrefix": "CIRC-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects white-matter tract or canonical circuit motif",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="pat-diag-hatch-light">
+  <defs>
+    <pattern id="pat-diag-hatch-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#F8FAFC"/>
+      <path d="M-4,12 L12,-4 M0,16 L16,0 M4,20 L20,4" stroke="#0F172A" stroke-width="2" stroke-opacity="0.82"/>
+    </pattern>
+  </defs>
+  <rect width="64" height="64" fill="url(#pat-diag-hatch-light)"/>
+</svg>

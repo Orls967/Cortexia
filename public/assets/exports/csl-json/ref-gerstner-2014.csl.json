@@ -1,0 +1,27 @@
+{
+  "id": "REF-GERSTNER-2014",
+  "type": "book",
+  "title": "Neuronal Dynamics: From Single Neurons to Networks and Models of Cognition",
+  "author": [
+    {
+      "family": "Gerstner",
+      "given": "W., Kistler, W. M., Naud, R."
+    },
+    {
+      "family": "Paninski",
+      "given": "L."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2014
+      ]
+    ]
+  },
+  "container-title": "Cambridge University Press",
+  "DOI": "10.1017/CBO9781107447615",
+  "URL": "https://doi.org/10.1017/CBO9781107447615",
+  "note": "Mathematical derivations of LIF, AdEx, phase planes, population dynamics, and decision attractors",
+  "keyword": "Computational Neuroscience, Spiking Networks, AdEx"
+}

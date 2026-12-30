@@ -1,0 +1,42 @@
+{
+  "equationId": "EQ-024",
+  "name": "Connor-Stevens Transient A-Type Potassium Current (I_A)",
+  "domain": "Conductance Models",
+  "latex": "I_A = \\bar{g}_A a^3 b (V - E_A)",
+  "mathmlPath": "exports/mathml/eq-024.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "uA/cm^2",
+    "rhsUnit": "uA/cm^2",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "I_A",
+      "meaning": "A-type potassium current",
+      "unit": "uA/cm^2"
+    },
+    {
+      "symbol": "g_A",
+      "meaning": "Max A conductance",
+      "unit": "mS/cm^2"
+    },
+    {
+      "symbol": "a",
+      "meaning": "Fast activation gate",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "b",
+      "meaning": "Inactivation gate",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-003"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

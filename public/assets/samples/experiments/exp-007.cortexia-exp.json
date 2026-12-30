@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-007",
+  "title": "Hodgkin-Huxley Local Parameter Sensitivity Matrix",
+  "experimentType": "EXP_SENSITIVITY",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Normalized elasticity analysis identifies E_Na, g_Na_max, and g_K_max as dominant determinants of spike amplitude and frequency.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 100.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "All 8 HH parameters (+/- 5%)"
+  ],
+  "dependentMetrics": [
+    "Normalized sensitivity index S_pk^M"
+  ],
+  "validationCaseId": "VAL-HH-002",
+  "references": [
+    "REF-DAYAN-2001"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-012-epsp",
+  "modelId": "MODEL-012",
+  "modelName": "Alpha-Function Postsynaptic Conductance Model",
+  "presetId": "epsp",
+  "label": "EPSP in current clamp",
+  "description": "Free membrane integrates the conductance.",
+  "sourceKernelFile": "src/kernels/models/synapses.ts",
+  "experimentId": null,
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.25,
+    "durationMs": 500,
+    "seed": 4290
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "z": 0.0,
+    "g_syn": 0.0
+  },
+  "parameters": {
+    "PARAM-040": {
+      "symbol": "g_max_alpha",
+      "value": 2.0,
+      "unit": "nS"
+    },
+    "PARAM-041": {
+      "symbol": "tau_alpha",
+      "value": 2.0,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 4000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

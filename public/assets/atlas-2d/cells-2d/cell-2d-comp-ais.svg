@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 360" width="440" height="360" role="img" aria-label="Axon Initial Segment (AIS) &amp; Node of Ranvier Compartment">
+  <rect width="440" height="360" rx="12" fill="#090D16" stroke="#1E293B" stroke-width="1.5"/>
+  <g id="CELL-COMP-AIS" data-entity-id="CELL-COMP-AIS"><rect x="55" y="176" width="330" height="32" rx="10" fill="#1E293B" stroke="#94A3B8" stroke-width="2"/><rect x="95" y="170" width="70" height="44" rx="8" fill="#F59E0B" fill-opacity="0.55" stroke="#F59E0B" stroke-width="2"/><rect x="195" y="158" width="90" height="68" rx="14" fill="#A855F7" fill-opacity="0.45" stroke="#C084FC" stroke-width="2"/><rect x="310" y="158" width="70" height="68" rx="14" fill="#A855F7" fill-opacity="0.45" stroke="#C084FC" stroke-width="2"/><text x="130" y="155" text-anchor="middle" fill="#FDE68A" font-family="JetBrains Mono,monospace" font-size="11">AIS (NaV1.6)</text><text x="297" y="148" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="11">Node of Ranvier</text></g>
+  <line x1="335" y1="322" x2="410" y2="322" stroke="#94A3B8" stroke-width="2"/>
+  <text x="372" y="314" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">50 µm (schematic)</text>
+  <text x="18" y="26" fill="#F1F5F9" font-family="Inter,sans-serif" font-size="13.5" font-weight="600">Axon Initial Segment (AIS) &amp; Node of Ranvier Compartment</text>
+  <text x="18" y="44" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="10.5">CELL-COMP-AIS · SUBCELLULAR_COMPARTMENT · Action Potential Initiation</text>
+</svg>

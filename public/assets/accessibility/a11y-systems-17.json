@@ -1,0 +1,94 @@
+{
+  "manifestId": "a11y-systems-17",
+  "title": "Functional System Input-Output Narratives for 17 SYS-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 17,
+  "entries": [
+    {
+      "id": "SYS-NEUROENDOCRINE",
+      "altText": "Hypothalamic-Pituitary Neuroendocrine & Stress Axis System",
+      "longDescription": "Integrates hypothalamic paraventricular and arcuate neurosecretory circuits with anterior/posterior pituitary endocrine axes."
+    },
+    {
+      "id": "SYS-VISUAL",
+      "altText": "Visual System",
+      "longDescription": "Hierarchical retinotopic, dorsal motion/spatial, and ventral object/face processing system."
+    },
+    {
+      "id": "SYS-AUDITORY",
+      "altText": "Auditory System",
+      "longDescription": "Tonotopic mechanoelectrical transduction, brainstem binaural localization, and spectrotemporal cortical decoding."
+    },
+    {
+      "id": "SYS-SOMATOSENSORY",
+      "altText": "Somatosensory System",
+      "longDescription": "Discriminative touch, vibration, conscious proprioception, and somatotopic cortical representation."
+    },
+    {
+      "id": "SYS-VESTIBULAR",
+      "altText": "Vestibular Balance & Gaze Stabilization System",
+      "longDescription": "Semicircular canal and otolith angular/linear acceleration sensing coupled to vestibulo-ocular and postural reflexes."
+    },
+    {
+      "id": "SYS-OLFACTORY",
+      "altText": "Olfactory Chemosensory System",
+      "longDescription": "Direct glomerular odorant coding projecting to piriform, amygdala, and entorhinal cortices without an obligatory thalamic relay."
+    },
+    {
+      "id": "SYS-GUSTATORY",
+      "altText": "Gustatory & Viscerosensory Taste System",
+      "longDescription": "Cranial nerve VII/IX/X taste transduction relayed via rostral NTS and VPMpc thalamus to primary insular gustatory cortex."
+    },
+    {
+      "id": "SYS-MOTOR",
+      "altText": "Somatic Voluntary & Subcortical Motor Control System",
+      "longDescription": "Integrates cortical motor planning, basal ganglia action selection, cerebellar forward internal models, and spinal motor pools."
+    },
+    {
+      "id": "SYS-AUTONOMIC",
+      "altText": "Autonomic Nervous System (Sympathetic, Parasympathetic & Enteric)",
+      "longDescription": "Coordinates cardiovascular, respiratory, thermoregulatory, and visceral homeostasis via balanced sympathetic and vagal outflow."
+    },
+    {
+      "id": "SYS-PAIN",
+      "altText": "Nociceptive & Descending Pain Modulation System",
+      "longDescription": "Combines ascending spinothalamic sensory-discriminative and affective-motivational pain pathways with descending PAG-RVM analgesia."
+    },
+    {
+      "id": "SYS-SLEEP",
+      "altText": "Sleep, Wakefulness & Circadian Arousal System",
+      "longDescription": "Couples the 24-hour SCN circadian clock with hypothalamic-brainstem flip-flop sleep-wake switching and thalamocortical rhythms."
+    },
+    {
+      "id": "SYS-EMOTION",
+      "altText": "Emotion, Threat Valuation & Affective Regulation System",
+      "longDescription": "Distributed amygdala-insular-prefrontal-periaqueductal network mediating associative threat/valence learning and top-down cognitive reappraisal."
+    },
+    {
+      "id": "SYS-REWARD",
+      "altText": "Mesocorticolimbic Reward, Valuation & Reinforcement System",
+      "longDescription": "Computes dopaminergic reward prediction errors and subjective action values across VTA, ventral striatum, and orbitofrontal cortex."
+    },
+    {
+      "id": "SYS-MEMORY-CONSOLIDATION",
+      "altText": "Declarative & Spatial Memory Consolidation System",
+      "longDescription": "Complementary medial temporal and neocortical network encoding rapid episodic traces and replaying them into distributed long-term storage."
+    },
+    {
+      "id": "SYS-LANGUAGE",
+      "altText": "Dual-Stream Speech & Language System",
+      "longDescription": "Bilateral ventral lexical-semantic stream and left-dominant dorsal phonological-articulatory stream."
+    },
+    {
+      "id": "SYS-EXECUTIVE-CONTROL",
+      "altText": "Frontoparietal Executive Control & Attention System",
+      "longDescription": "Maintains working-memory representations, biases attentional competition, monitors conflict, and inhibits inappropriate actions."
+    },
+    {
+      "id": "SYS-DEFAULT-MODE",
+      "altText": "Default Mode & Internal Mentation Network System",
+      "longDescription": "Distributed medial-parietal, prefrontal, and medial-temporal network supporting autobiographical recollection, future simulation, and conceptual integration."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

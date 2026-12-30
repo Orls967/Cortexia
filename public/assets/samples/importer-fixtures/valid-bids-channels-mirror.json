@@ -1,0 +1,48 @@
+{
+  "task": "rest",
+  "samplingFrequencyHz": 250,
+  "channels": [
+    {
+      "name": "Fp1",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    },
+    {
+      "name": "Fp2",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    },
+    {
+      "name": "C3",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    },
+    {
+      "name": "Cz",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    },
+    {
+      "name": "C4",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    },
+    {
+      "name": "O1",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    },
+    {
+      "name": "O2",
+      "type": "EEG",
+      "units": "uV",
+      "status": "good"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "quizId": "QUIZ-MOD-08",
+  "moduleId": "MOD-08",
+  "title": "Cognitive Systems, Decision-Making & Neuromodulation",
+  "scaleFocus": "L8",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-08-01",
+      "difficulty": "foundational",
+      "stem": "In reinforcement learning models of midbrain dopamine (MODEL-026), phasic VTA/SNc bursts best encode:",
+      "options": [
+        "Absolute reward magnitude only",
+        "Temporal-difference reward prediction error (TD-RPE, δ_t)",
+        "Primary visual edge orientation",
+        "Muscle spindle length"
+      ],
+      "correctIndex": 1,
+      "rationale": "Dopaminergic neurons fire positively for better-than-expected outcomes, remain at baseline for fully predicted rewards, and pause for omitted rewards.",
+      "linkedEntities": [
+        "MODEL-026"
+      ],
+      "linkedEquations": [
+        "EQ-071"
+      ],
+      "references": [
+        "REF-SCHULTZ-1997"
+      ]
+    },
+    {
+      "id": "Q-MOD-08-02",
+      "difficulty": "foundational",
+      "stem": "Which resting-state network is classically anti-correlated with the Dorsal Attention Network (DAN) during externally focused tasks?",
+      "options": [
+        "Visual Network",
+        "Default Mode Network (DMN)",
+        "Somatomotor Network",
+        "Cerebellar Network"
+      ],
+      "correctIndex": 1,
+      "rationale": "DMN (mPFC, PCC/precuneus) activates during self-referential thought and deactivates when DAN engages external visuospatial attention.",
+      "linkedEntities": [
+        "DOM-COMP"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-RAICHLE-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-08-03",
+      "difficulty": "intermediate",
+      "stem": "In the Wong-Wang two-pool recurrent attractor model (MODEL-019), how does evidence accumulation produce perceptual decisions?",
+      "options": [
+        "Via linear averaging without feedback",
+        "Strong recurrent excitation (w_+) amplifies noisy evidence while shared inhibition drives winner-take-all competition toward a decision bound",
+        "By randomly selecting one cortical lobe",
+        "Through synaptic pruning during the trial"
+      ],
+      "correctIndex": 1,
+      "rationale": "Recurrent excitation slows integration timescale while mutual inhibition enforces categorical commitment and accounts for speed-accuracy tradeoffs.",
+      "linkedEntities": [
+        "MODEL-019"
+      ],
+      "linkedEquations": [
+        "EQ-048"
+      ],
+      "references": [
+        "REF-WONG-WANG-2006"
+      ]
+    },
+    {
+      "id": "Q-MOD-08-04",
+      "difficulty": "intermediate",
+      "stem": "Which neuromodulator originating in the locus coeruleus regulates cortical gain, arousal, and exploration-exploitation balance?",
+      "options": [
+        "Norepinephrine (noradrenaline)",
+        "GABA",
+        "Glycine",
+        "Histamine"
+      ],
+      "correctIndex": 0,
+      "rationale": "Phasic vs tonic LC-norepinephrine firing modulates neural responsivity (gain) according to the adaptive gain theory.",
+      "linkedEntities": [
+        "DOM-MOD"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-08-05",
+      "difficulty": "advanced",
+      "stem": "In hierarchical predictive coding frameworks, what signals flow along feedback (top-down) vs feedforward (bottom-up) cortical projections?",
+      "options": [
+        "Feedback conveys sensory noise; feedforward conveys motor commands",
+        "Feedback conveys generative predictions; feedforward conveys precision-weighted prediction errors",
+        "Both convey identical raw pixel intensities",
+        "Feedback uses electrical synapses only"
+      ],
+      "correctIndex": 1,
+      "rationale": "Deep-layer feedback predictions suppress predictable lower-level activity, allowing superficial layers to forward unexplained prediction errors.",
+      "linkedEntities": [
+        "DOM-THEORY"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-RAO-BALLARD-1999"
+      ]
+    },
+    {
+      "id": "Q-MOD-08-06",
+      "difficulty": "advanced",
+      "stem": "Why does working memory persistence in dorsolateral prefrontal cortex require carefully balanced E/I reverberation or synaptic facilitation?",
+      "options": [
+        "Because single-neuron membrane time constants (~10–20 ms) are far shorter than multi-second delay intervals",
+        "Because PFC lacks pyramidal neurons",
+        "Because blood flow stops during working memory",
+        "Because PFC axons are unmyelinated"
+      ],
+      "correctIndex": 0,
+      "rationale": "Sustained recurrent excitation or activity-silent calcium-mediated short-term facilitation bridges millisecond biophysics to multi-second retention.",
+      "linkedEntities": [
+        "MODEL-019"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-WANG-2001"
+      ]
+    }
+  ]
+}

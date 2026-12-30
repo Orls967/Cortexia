@@ -1,0 +1,35 @@
+{
+  "tourId": "TOUR-MOD-12",
+  "targetModule": "MOD-12",
+  "languages": [
+    "en",
+    "id"
+  ],
+  "steps": [
+    {
+      "step": 1,
+      "selector": "[data-tour='topbar']",
+      "titleEn": "Welcome to Module 12",
+      "titleId": "Selamat Datang di Modul 12",
+      "bodyEn": "Navigate seamlessly across all 5 work environments or press Ctrl+K / Cmd+K.",
+      "bodyId": "Navigasi lintas 5 ruang kerja atau tekan Ctrl+K / Cmd+K untuk pencarian instan."
+    },
+    {
+      "step": 2,
+      "selector": "[data-tour='viewport']",
+      "titleEn": "Interactive Scientific Workspace",
+      "titleId": "Kanvas Ilmiah Interaktif",
+      "bodyEn": "Hover any structure or curve for Tier A preview; click to inspect equations & provenance.",
+      "bodyId": "Sorot struktur atau kurva untuk pratinjau Tier A; klik untuk membuka Inspektor UCES."
+    },
+    {
+      "step": 3,
+      "selector": "[data-tour='inspector']",
+      "titleEn": "UCES Inspector & Exports",
+      "titleId": "Inspektor UCES & Ekspor",
+      "bodyEn": "Inspect citations, download CSV/JSON/Jupyter notebooks, and verify non-clinical scope.",
+      "bodyId": "Tinjau sitasi, unduh CSV/JSON/notebook, dan periksa batasan non-klinis."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

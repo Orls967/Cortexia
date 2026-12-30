@@ -1,0 +1,17 @@
+{
+  "TaskName": "oddball",
+  "TaskDescription": "Synthetic auditory oddball P300 ERP paradigm (80% standard / 20% target)",
+  "SamplingFrequency": 256,
+  "PowerLineFrequency": 50,
+  "EEGReference": "average",
+  "SoftwareFilters": {
+    "Bandpass": {
+      "LowCutoffHz": 0.5,
+      "HighCutoffHz": 80.0
+    }
+  },
+  "EEGChannelCount": 19,
+  "EOGChannelCount": 1,
+  "RecordingType": "continuous",
+  "Provenance": "SYNTHETIC_BENCHMARK"
+}

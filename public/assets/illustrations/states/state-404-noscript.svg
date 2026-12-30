@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" width="220" height="160" role="img" aria-label="Restoring Route...">
+  <rect width="220" height="160" rx="12" fill="#0D1422" stroke="#1E293B" stroke-width="1.5"/>
+  <circle cx="110" cy="62" r="28" fill="none" stroke="#38BDF8" stroke-width="2" stroke-dasharray="6 4"/><path d="M92,62 H104 L109,46 L114,78 L119,62 H128" fill="none" stroke="#F1F5F9" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="110" y="132" text-anchor="middle" fill="#F1F5F9" font-family="Inter,sans-serif" font-size="11.5" font-weight="600">Restoring Route...</text>
+  <text x="110" y="147" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="9">JavaScript &amp; WebGL2 Required</text>
+</svg>

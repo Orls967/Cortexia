@@ -1,0 +1,27 @@
+{
+  "id": "REF-SPORNS-2005",
+  "type": "article-journal",
+  "title": "The Human Connectome: a structural description of the human brain",
+  "author": [
+    {
+      "family": "Sporns",
+      "given": "O., Tononi, G."
+    },
+    {
+      "family": "Kötter",
+      "given": "R."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2005
+      ]
+    ]
+  },
+  "container-title": "PLoS Computational Biology",
+  "DOI": "10.1371/journal.pcbi.0010042",
+  "URL": "https://doi.org/10.1371/journal.pcbi.0010042",
+  "note": "Foundational definition of the multi-scale structural human connectome",
+  "keyword": "Human Connectome, Structural Connectivity"
+}

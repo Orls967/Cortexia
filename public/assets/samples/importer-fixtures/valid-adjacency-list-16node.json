@@ -1,0 +1,102 @@
+{
+  "nodes": [
+    "N00",
+    "N01",
+    "N02",
+    "N03",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08",
+    "N09",
+    "N10",
+    "N11",
+    "N12",
+    "N13",
+    "N14",
+    "N15"
+  ],
+  "edges": [
+    {
+      "source": "N00",
+      "target": "N01",
+      "weight": 0.75
+    },
+    {
+      "source": "N01",
+      "target": "N02",
+      "weight": 0.75
+    },
+    {
+      "source": "N02",
+      "target": "N03",
+      "weight": 0.75
+    },
+    {
+      "source": "N03",
+      "target": "N04",
+      "weight": 0.75
+    },
+    {
+      "source": "N04",
+      "target": "N05",
+      "weight": 0.75
+    },
+    {
+      "source": "N05",
+      "target": "N06",
+      "weight": 0.75
+    },
+    {
+      "source": "N06",
+      "target": "N07",
+      "weight": 0.75
+    },
+    {
+      "source": "N07",
+      "target": "N08",
+      "weight": 0.75
+    },
+    {
+      "source": "N08",
+      "target": "N09",
+      "weight": 0.75
+    },
+    {
+      "source": "N09",
+      "target": "N10",
+      "weight": 0.75
+    },
+    {
+      "source": "N10",
+      "target": "N11",
+      "weight": 0.75
+    },
+    {
+      "source": "N11",
+      "target": "N12",
+      "weight": 0.75
+    },
+    {
+      "source": "N12",
+      "target": "N13",
+      "weight": 0.75
+    },
+    {
+      "source": "N13",
+      "target": "N14",
+      "weight": 0.75
+    },
+    {
+      "source": "N14",
+      "target": "N15",
+      "weight": 0.75
+    },
+    {
+      "source": "N15",
+      "target": "N00",
+      "weight": 0.75
+    }
+  ]
+}

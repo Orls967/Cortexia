@@ -1,0 +1,59 @@
+{
+  "circuitId": "CIRC-005",
+  "name": "Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite)",
+  "category": "LOCAL_MICROCIRCUIT_MOTIF",
+  "primaryScale": "L5",
+  "dominantNeurotransmitters": [
+    "GABA",
+    "Acetylcholine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "CELL-INTERNEURON-VIP",
+      "mniMm": [
+        -5.5,
+        -41.5,
+        -11.2
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "CELL-INTERNEURON-SST",
+      "mniMm": [
+        28.8,
+        -22.4,
+        -17.9
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "CELL-PYRAMIDAL-L23",
+      "mniMm": [
+        27.9,
+        24.0,
+        -13.3
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "CELL-INTERNEURON-VIP",
+      "target": "CELL-INTERNEURON-SST",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "estimatedDelayMs": 6.64
+    },
+    {
+      "source": "CELL-INTERNEURON-SST",
+      "target": "CELL-PYRAMIDAL-L23",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "estimatedDelayMs": 7.77
+    }
+  ],
+  "references": [
+    "REF-DOUGLAS-MARTIN-2004"
+  ],
+  "schemaVersion": "1.0.0"
+}

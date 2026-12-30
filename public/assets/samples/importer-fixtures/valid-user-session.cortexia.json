@@ -1,0 +1,11 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "modelId": "MODEL-001",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 200,
+    "seed": 42
+  }
+}

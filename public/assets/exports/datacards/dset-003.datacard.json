@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-003",
+  "name": "DSET-003",
+  "description": "180 multimodal cortical areas per hemisphere defined by architecture, function, connectivity, and topography.",
+  "license": "CC-BY-4.0",
+  "modality": "Multimodal",
+  "provenance": "EMPIRICAL_CURATED_SUBSET",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

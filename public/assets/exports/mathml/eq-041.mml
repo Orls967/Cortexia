@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-041 Second-Order ODE Cascade for Alpha-Function Synapse: Markov state-variable representation of alpha-function synapses for arbitrary spike trains.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>dz</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mo>/</mo><mi>z</mi><msub><mi>τ</mi><mi>α</mi></msub><mo>+</mo><mi>e</mi><msub><mo>∑</mo><mi>f</mi></msub><mi>δ</mi><mo>(</mo><mi>t</mi><mo>-</mo><msup><mi>t</mi><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>)</mo><mo>,</mo><mi>qquad</mi><mo>/</mo><msub><mi>dg</mi><mi>syn</mi></msub><mi>dt</mi><mo>=</mo><mo>/</mo><msub><mi>g</mi><mi>syn</mi></msub><mi>z</mi><mo>-</mo><msub><mi>g</mi><mi>syn</mi></msub><msub><mi>τ</mi><mi>α</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{dz}{dt} = -\frac{z}{\tau_\alpha} + e \sum_f \delta(t - t^{(f)}), \qquad \frac{dg_{\mathrm{syn}}}{dt} = \frac{\bar{g}_{\mathrm{syn}}z - g_{\mathrm{syn}}}{\tau_\alpha}</annotation>
+  </semantics>
+</math>

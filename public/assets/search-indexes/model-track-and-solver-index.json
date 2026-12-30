@@ -1,0 +1,200 @@
+{
+  "models": [
+    {
+      "id": "MODEL-001",
+      "name": "Hodgkin-Huxley Conductance-Based Membrane Model",
+      "scale": "L3",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-01"
+    },
+    {
+      "id": "MODEL-002",
+      "name": "Morris-Lecar Ca2+/K+ Conductance Model",
+      "scale": "L3",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-02"
+    },
+    {
+      "id": "MODEL-003",
+      "name": "Connor-Stevens Transient A-Current Conductance Model",
+      "scale": "L3",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-01"
+    },
+    {
+      "id": "MODEL-004",
+      "name": "FitzHugh-Nagumo Phase-Plane Excitable Model",
+      "scale": "L3",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-03"
+    },
+    {
+      "id": "MODEL-005",
+      "name": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
+      "scale": "L3",
+      "solver": "SOLVER-EXACT-LIF",
+      "family": "FAM-04"
+    },
+    {
+      "id": "MODEL-006",
+      "name": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)",
+      "scale": "L3",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-04"
+    },
+    {
+      "id": "MODEL-007",
+      "name": "Quadratic Integrate-and-Fire (QIF / Theta-Neuron)",
+      "scale": "L3",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-04"
+    },
+    {
+      "id": "MODEL-008",
+      "name": "Adaptive Exponential Integrate-and-Fire (AdEx)",
+      "scale": "L3",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-05"
+    },
+    {
+      "id": "MODEL-009",
+      "name": "Izhikevich 2D Phenomenological Spiking Model",
+      "scale": "L3",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-05"
+    },
+    {
+      "id": "MODEL-010",
+      "name": "Passive Cable & Multi-Compartment Rall Dendritic Model",
+      "scale": "L2",
+      "solver": "SOLVER-CRANK-NICOLSON",
+      "family": "FAM-06"
+    },
+    {
+      "id": "MODEL-011",
+      "name": "Single-Exponential Current-Based Synapse",
+      "scale": "L4",
+      "solver": "SOLVER-EXACT-LIF",
+      "family": "FAM-07"
+    },
+    {
+      "id": "MODEL-012",
+      "name": "Alpha-Function Postsynaptic Conductance Model",
+      "scale": "L4",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-08"
+    },
+    {
+      "id": "MODEL-013",
+      "name": "Bi-Exponential AMPA & GABA_A Conductance Synapse",
+      "scale": "L4",
+      "solver": "SOLVER-EXACT-LIF",
+      "family": "FAM-08"
+    },
+    {
+      "id": "MODEL-014",
+      "name": "Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse",
+      "scale": "L4",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-08"
+    },
+    {
+      "id": "MODEL-015",
+      "name": "Electrical Gap-Junction Ohmic Coupling Model",
+      "scale": "L4",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-08"
+    },
+    {
+      "id": "MODEL-016",
+      "name": "Tsodyks-Markram Short-Term Synaptic Plasticity (STP)",
+      "scale": "L4",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-09"
+    },
+    {
+      "id": "MODEL-017",
+      "name": "Wilson-Cowan Excitatory-Inhibitory Population Model",
+      "scale": "L6",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-10"
+    },
+    {
+      "id": "MODEL-018",
+      "name": "Jansen-Rit Cortical Column Neural Mass Model",
+      "scale": "L6",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-11"
+    },
+    {
+      "id": "MODEL-019",
+      "name": "Wong-Wang Two-Population Decision Attractor Model",
+      "scale": "L6",
+      "solver": "SOLVER-EULER-MARUYAMA",
+      "family": "FAM-10"
+    },
+    {
+      "id": "MODEL-020",
+      "name": "Feedforward Spiking Cascade / Synfire Network",
+      "scale": "L5",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-12"
+    },
+    {
+      "id": "MODEL-021",
+      "name": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+      "scale": "L5",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-12"
+    },
+    {
+      "id": "MODEL-022",
+      "name": "Vogels Inhibitory-Plasticity Balanced E/I Network",
+      "scale": "L5",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-12"
+    },
+    {
+      "id": "MODEL-023",
+      "name": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+      "scale": "L4",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-13"
+    },
+    {
+      "id": "MODEL-024",
+      "name": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+      "scale": "L4",
+      "solver": "SOLVER-HYBRID-SPIKE",
+      "family": "FAM-14"
+    },
+    {
+      "id": "MODEL-025",
+      "name": "Multiplicative Homeostatic Synaptic Scaling Model",
+      "scale": "L4",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-13"
+    },
+    {
+      "id": "MODEL-026",
+      "name": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
+      "scale": "L9",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-15"
+    },
+    {
+      "id": "MODEL-027",
+      "name": "Kuramoto Coupled Phase Oscillator Network",
+      "scale": "L8",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-16"
+    },
+    {
+      "id": "MODEL-028",
+      "name": "Connectome Graph Diffusion & Structural-to-Functional Model",
+      "scale": "L8",
+      "solver": "SOLVER-RK4",
+      "family": "FAM-16"
+    }
+  ]
+}

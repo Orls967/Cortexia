@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-023",
+  "title": "NMDA Receptor Mg2+ Unblock & Coincidence Detection Curve",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-014",
+  "primaryScale": "L4",
+  "hypothesis": "Sweeping holding potential from -80 to +40 mV at [Mg2+]=1 mM demonstrates negative slope conductance below -30 mV that vanishes in 0 mM Mg2+.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Postsynaptic V_hold (-80..+40 mV)",
+    "[Mg2+]_out (0..2 mM)"
+  ],
+  "dependentMetrics": [
+    "Peak I_NMDA (pA)",
+    "Unblock fraction B(V)"
+  ],
+  "validationCaseId": "VAL-SYN-001",
+  "references": [
+    "REF-TRAYNELIS-2010"
+  ]
+}

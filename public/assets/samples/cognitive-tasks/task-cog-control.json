@@ -1,0 +1,249 @@
+{
+  "cognitiveEntityId": "COG-CONTROL",
+  "paradigm": "Color-Word Stroop, Eriksen Flanker & Stop-Signal Reaction Task",
+  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
+  "trialCount": 40,
+  "trials": [
+    {
+      "trial": 1,
+      "condition": "incongruent_low",
+      "rtMs": 420.2,
+      "correct": 1
+    },
+    {
+      "trial": 2,
+      "condition": "congruent_high",
+      "rtMs": 558.9,
+      "correct": 1
+    },
+    {
+      "trial": 3,
+      "condition": "incongruent_low",
+      "rtMs": 587.5,
+      "correct": 1
+    },
+    {
+      "trial": 4,
+      "condition": "congruent_high",
+      "rtMs": 516.1,
+      "correct": 0
+    },
+    {
+      "trial": 5,
+      "condition": "incongruent_low",
+      "rtMs": 596.6,
+      "correct": 0
+    },
+    {
+      "trial": 6,
+      "condition": "congruent_high",
+      "rtMs": 514.6,
+      "correct": 1
+    },
+    {
+      "trial": 7,
+      "condition": "incongruent_low",
+      "rtMs": 506.3,
+      "correct": 1
+    },
+    {
+      "trial": 8,
+      "condition": "congruent_high",
+      "rtMs": 605.4,
+      "correct": 1
+    },
+    {
+      "trial": 9,
+      "condition": "incongruent_low",
+      "rtMs": 581.8,
+      "correct": 1
+    },
+    {
+      "trial": 10,
+      "condition": "congruent_high",
+      "rtMs": 453.6,
+      "correct": 1
+    },
+    {
+      "trial": 11,
+      "condition": "incongruent_low",
+      "rtMs": 596.9,
+      "correct": 1
+    },
+    {
+      "trial": 12,
+      "condition": "congruent_high",
+      "rtMs": 294.4,
+      "correct": 1
+    },
+    {
+      "trial": 13,
+      "condition": "incongruent_low",
+      "rtMs": 559.1,
+      "correct": 1
+    },
+    {
+      "trial": 14,
+      "condition": "congruent_high",
+      "rtMs": 415.4,
+      "correct": 1
+    },
+    {
+      "trial": 15,
+      "condition": "incongruent_low",
+      "rtMs": 594.6,
+      "correct": 0
+    },
+    {
+      "trial": 16,
+      "condition": "congruent_high",
+      "rtMs": 388.0,
+      "correct": 1
+    },
+    {
+      "trial": 17,
+      "condition": "incongruent_low",
+      "rtMs": 575.0,
+      "correct": 1
+    },
+    {
+      "trial": 18,
+      "condition": "congruent_high",
+      "rtMs": 432.2,
+      "correct": 1
+    },
+    {
+      "trial": 19,
+      "condition": "incongruent_low",
+      "rtMs": 571.2,
+      "correct": 1
+    },
+    {
+      "trial": 20,
+      "condition": "congruent_high",
+      "rtMs": 402.1,
+      "correct": 1
+    },
+    {
+      "trial": 21,
+      "condition": "incongruent_low",
+      "rtMs": 602.4,
+      "correct": 1
+    },
+    {
+      "trial": 22,
+      "condition": "congruent_high",
+      "rtMs": 491.8,
+      "correct": 1
+    },
+    {
+      "trial": 23,
+      "condition": "incongruent_low",
+      "rtMs": 626.9,
+      "correct": 1
+    },
+    {
+      "trial": 24,
+      "condition": "congruent_high",
+      "rtMs": 413.8,
+      "correct": 1
+    },
+    {
+      "trial": 25,
+      "condition": "incongruent_low",
+      "rtMs": 585.1,
+      "correct": 1
+    },
+    {
+      "trial": 26,
+      "condition": "congruent_high",
+      "rtMs": 446.1,
+      "correct": 1
+    },
+    {
+      "trial": 27,
+      "condition": "incongruent_low",
+      "rtMs": 614.3,
+      "correct": 0
+    },
+    {
+      "trial": 28,
+      "condition": "congruent_high",
+      "rtMs": 498.5,
+      "correct": 1
+    },
+    {
+      "trial": 29,
+      "condition": "incongruent_low",
+      "rtMs": 589.9,
+      "correct": 0
+    },
+    {
+      "trial": 30,
+      "condition": "congruent_high",
+      "rtMs": 462.2,
+      "correct": 1
+    },
+    {
+      "trial": 31,
+      "condition": "incongruent_low",
+      "rtMs": 533.8,
+      "correct": 1
+    },
+    {
+      "trial": 32,
+      "condition": "congruent_high",
+      "rtMs": 416.0,
+      "correct": 0
+    },
+    {
+      "trial": 33,
+      "condition": "incongruent_low",
+      "rtMs": 493.0,
+      "correct": 1
+    },
+    {
+      "trial": 34,
+      "condition": "congruent_high",
+      "rtMs": 574.2,
+      "correct": 1
+    },
+    {
+      "trial": 35,
+      "condition": "incongruent_low",
+      "rtMs": 608.0,
+      "correct": 1
+    },
+    {
+      "trial": 36,
+      "condition": "congruent_high",
+      "rtMs": 509.0,
+      "correct": 1
+    },
+    {
+      "trial": 37,
+      "condition": "incongruent_low",
+      "rtMs": 507.3,
+      "correct": 1
+    },
+    {
+      "trial": 38,
+      "condition": "congruent_high",
+      "rtMs": 425.1,
+      "correct": 1
+    },
+    {
+      "trial": 39,
+      "condition": "incongruent_low",
+      "rtMs": 554.4,
+      "correct": 1
+    },
+    {
+      "trial": 40,
+      "condition": "congruent_high",
+      "rtMs": 428.5,
+      "correct": 1
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

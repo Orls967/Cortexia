@@ -1,0 +1,141 @@
+{
+  "quizId": "QUIZ-TWIN-EXP-042",
+  "moduleId": "TWIN-EXP-042",
+  "title": "Digital Twin Assessment · STDP Associative Memory & Recall (EXP-042)",
+  "scaleFocus": "L5-L8",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-TWIN-EXP-042-01",
+      "difficulty": "foundational",
+      "stem": "What phenomenon allows a recurrent CA3/cortical attractor network to reconstruct an entire stored memory from a noisy 70% cue?",
+      "options": [
+        "Saltatory conduction",
+        "Pattern completion via recurrent excitatory auto-associative weights",
+        "Lateral inhibition in retina",
+        "Blood-brain barrier transport"
+      ],
+      "correctIndex": 1,
+      "rationale": "Strengthened recurrent weights among co-active engram neurons pull partial or noisy states into the stored attractor basin.",
+      "linkedEntities": [
+        "MODEL-024"
+      ],
+      "linkedEquations": [
+        "EQ-065"
+      ],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-042-02",
+      "difficulty": "foundational",
+      "stem": "What happens in a classical Hopfield/auto-associative network when storage load α = P/N exceeds critical capacity (~0.138)?",
+      "options": [
+        "Recall improves indefinitely",
+        "Catastrophic crosstalk causes a phase transition to spurious spin-glass states and recall collapse",
+        "Neurons stop firing permanently",
+        "Weights become imaginary"
+      ],
+      "correctIndex": 1,
+      "rationale": "Interference across overlapping patterns overwhelms the signal-to-noise ratio above α_c ≈ 0.138, causing blackout.",
+      "linkedEntities": [
+        "MODEL-024"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-042-03",
+      "difficulty": "intermediate",
+      "stem": "How does sparsifying neural representations (coding level f ≪ 0.5, as in dentate gyrus / CA3) impact memory capacity?",
+      "options": [
+        "Reduces capacity tenfold",
+        "Greatly increases pattern storage capacity and reduces cross-pattern interference (pattern separation)",
+        "Prevents STDP from occurring",
+        "Requires infinite synapses"
+      ],
+      "correctIndex": 1,
+      "rationale": "Sparse orthogonalized patterns overlap minimally, allowing orders-of-magnitude more memories per synapse.",
+      "linkedEntities": [
+        "CIRC-HIPP-TRISYNAPTIC"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-042-04",
+      "difficulty": "intermediate",
+      "stem": "Why is balanced A_- · τ_- slightly greater than A_+ · τ_+ often used in cortical STDP rules?",
+      "options": [
+        "To ensure all weights diverge to +infinity",
+        "To create mild net depression for uncorrelated Poisson spikes, preventing runaway potentiation while preserving causal sequence learning",
+        "To eliminate LTD",
+        "To invert spike polarity"
+      ],
+      "correctIndex": 1,
+      "rationale": "Slight integral dominance of LTD keeps spontaneous uncorrelated activity self-limiting while strongly correlated causal inputs still potentiate.",
+      "linkedEntities": [
+        "MODEL-024"
+      ],
+      "linkedEquations": [
+        "EQ-065"
+      ],
+      "references": [
+        "REF-BI-POO-1998"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-042-05",
+      "difficulty": "advanced",
+      "stem": "During offline NREM sleep consolidation, how does hippocampal-neocortical replay interact with STDP?",
+      "options": [
+        "It erases all cortical synapses",
+        "Compressed sequential CA3/CA1 bursts repeatedly co-activate linked cortical ensembles within the ~20 ms STDP LTP window",
+        "It replaces glutamate with myelin",
+        "It disables NMDA receptors"
+      ],
+      "correctIndex": 1,
+      "rationale": "Time-compressed (~10×) replay aligns sequential spike pairs inside the millisecond window needed for NMDA-dependent STDP consolidation.",
+      "linkedEntities": [
+        "MODEL-024",
+        "CIRC-HIPP-TRISYNAPTIC"
+      ],
+      "linkedEquations": [
+        "EQ-065"
+      ],
+      "references": [
+        "REF-BUZSAKI-2006"
+      ]
+    },
+    {
+      "id": "Q-TWIN-EXP-042-06",
+      "difficulty": "advanced",
+      "stem": "Which homeostatic mechanism works alongside STDP in EXP-042 to keep attractor recall basins well-formed over long learning runs?",
+      "options": [
+        "Synaptic scaling / heterosynaptic weight normalization",
+        "Increasing solver dt to 10 ms",
+        "Removing all inhibitory interneurons",
+        "Shutting off external cues"
+      ],
+      "correctIndex": 0,
+      "rationale": "Weight normalization and multiplicative scaling prevent winner-take-all dominance by a single over-trained engram.",
+      "linkedEntities": [
+        "MODEL-025",
+        "MODEL-024"
+      ],
+      "linkedEquations": [
+        "EQ-068"
+      ],
+      "references": [
+        "REF-TURRIGIANO-2008"
+      ]
+    }
+  ]
+}

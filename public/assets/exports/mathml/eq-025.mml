@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-025 FitzHugh-Nagumo Fast Activator-Slow Recovery System: Canonical 2D cubic phase-plane reduction of neuronal excitability and relaxation oscillations.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>dv</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mi>v</mi><mo>-</mo><mo>/</mo><msup><mi>v</mi><mn>3</mn></msup><mn>3</mn><mo>-</mo><mi>w</mi><mo>+</mo><msub><mi>I</mi><mi>ext</mi></msub><mo>,</mo><mi>qquad</mi><mo>/</mo><mi>dw</mi><mi>dt</mi><mo>=</mo><mi>epsilon</mi><mo>(</mo><mi>v</mi><mo>+</mo><mi>a</mi><mo>-</mo><mi>bw</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{dv}{dt} = v - \frac{v^3}{3} - w + I_{\mathrm{ext}}, \qquad \frac{dw}{dt} = \epsilon(v + a - bw)</annotation>
+  </semantics>
+</math>

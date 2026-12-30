@@ -1,0 +1,27 @@
+{
+  "id": "REF-HUYS-2016",
+  "type": "article-journal",
+  "title": "Computational psychiatry as a bridge from neuroscience to clinical applications",
+  "author": [
+    {
+      "family": "Huys",
+      "given": "Q. J. M., Maia, T. V."
+    },
+    {
+      "family": "Frank",
+      "given": "M. J."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2016
+      ]
+    ]
+  },
+  "container-title": "Nature Neuroscience",
+  "DOI": "10.1038/nn.4238",
+  "URL": "https://doi.org/10.1038/nn.4238",
+  "note": "Biophysical and reinforcement-learning theoretical models in computational psychiatry",
+  "keyword": "Computational Psychiatry, Theory-Driven Modeling"
+}

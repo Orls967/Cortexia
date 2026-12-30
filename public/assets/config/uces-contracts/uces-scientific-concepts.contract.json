@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Scientific concepts",
+  "slug": "scientific-concepts",
+  "targetRegistryPrefix": "COG-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap concept chip opens Inspector and /knowledge/:id encyclopedia page",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

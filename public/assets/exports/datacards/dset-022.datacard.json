@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-022",
+  "name": "DSET-022",
+  "description": "Four reference adjacency matrices with exact analytical clustering C, path length L, modularity Q, and hub centrality for verifying MOD-06/MOD-11 graph algorithms.",
+  "license": "SYNTHETIC_INTERNAL",
+  "modality": "Multimodal",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

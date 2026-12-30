@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-015 sensitivity FitzHugh-Nagumo Offset Parameter a">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-015 · MODEL-004 · a_FHN (dimensionless)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">FitzHugh-Nagumo Offset Parameter a</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="203.5" y1="68" x2="203.5" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,164.5 L61.1,161.7 L68.2,158.6 L75.4,155.0 L82.5,151.0 L89.6,146.7 L96.7,141.9 L103.8,136.8 L111.0,131.3 L118.1,125.7 L125.2,119.8 L132.3,113.9 L139.4,107.9 L146.6,102.2 L153.7,96.6 L160.8,91.5 L167.9,86.8 L175.0,82.7 L182.2,79.3 L189.3,76.7 L196.4,74.9 L203.5,74.1 L210.6,74.2 L217.8,75.1 L224.9,77.0 L232.0,79.7 L239.1,83.2 L246.2,87.4 L253.4,92.2 L260.5,97.4 L267.6,103.0 L274.7,108.8 L281.8,114.7 L289.0,120.6 L296.1,126.5 L303.2,132.1 L310.3,137.5 L317.4,142.6 L324.6,147.3 L331.7,151.6 L338.8,155.5 L345.9,159.0 L353.0,162.1 L360.2,164.9 L367.3,167.2 L374.4,169.2 L381.5,170.9 L388.6,172.3 L395.8,173.5 L402.9,174.5 L410.0,175.2" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="203.5" cy="74.1" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=0.1</text>
+  <text x="203.5" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=0.7</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=1.5</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">∂y/∂p = 0 at Optimum (Resonant) · 1D Local Sensitivity</text>
+</svg>

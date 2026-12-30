@@ -1,0 +1,11 @@
+{
+  "Name": "CORTEXIA Synthetic BIDS-EEG Reference Benchmark",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC0-1.0",
+  "Authors": [
+    "CORTEXIA Synthetic Benchmark Suite"
+  ],
+  "Provenance": "SYNTHETIC_BENCHMARK",
+  "Notes": "100% synthetic educational BIDS sidecar fixture; contains zero human-subject recordings."
+}

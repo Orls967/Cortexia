@@ -1,0 +1,249 @@
+{
+  "cognitiveEntityId": "COG-MEMORY-ENC-RET",
+  "paradigm": "Subsequent-Memory Study\u2013Test Recognition Paradigm",
+  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
+  "trialCount": 40,
+  "trials": [
+    {
+      "trial": 1,
+      "condition": "incongruent_low",
+      "rtMs": 482.3,
+      "correct": 1
+    },
+    {
+      "trial": 2,
+      "condition": "congruent_high",
+      "rtMs": 422.7,
+      "correct": 1
+    },
+    {
+      "trial": 3,
+      "condition": "incongruent_low",
+      "rtMs": 566.4,
+      "correct": 1
+    },
+    {
+      "trial": 4,
+      "condition": "congruent_high",
+      "rtMs": 356.6,
+      "correct": 1
+    },
+    {
+      "trial": 5,
+      "condition": "incongruent_low",
+      "rtMs": 679.0,
+      "correct": 1
+    },
+    {
+      "trial": 6,
+      "condition": "congruent_high",
+      "rtMs": 498.5,
+      "correct": 0
+    },
+    {
+      "trial": 7,
+      "condition": "incongruent_low",
+      "rtMs": 612.6,
+      "correct": 0
+    },
+    {
+      "trial": 8,
+      "condition": "congruent_high",
+      "rtMs": 352.4,
+      "correct": 0
+    },
+    {
+      "trial": 9,
+      "condition": "incongruent_low",
+      "rtMs": 640.1,
+      "correct": 1
+    },
+    {
+      "trial": 10,
+      "condition": "congruent_high",
+      "rtMs": 514.9,
+      "correct": 1
+    },
+    {
+      "trial": 11,
+      "condition": "incongruent_low",
+      "rtMs": 557.9,
+      "correct": 1
+    },
+    {
+      "trial": 12,
+      "condition": "congruent_high",
+      "rtMs": 451.9,
+      "correct": 1
+    },
+    {
+      "trial": 13,
+      "condition": "incongruent_low",
+      "rtMs": 584.3,
+      "correct": 1
+    },
+    {
+      "trial": 14,
+      "condition": "congruent_high",
+      "rtMs": 443.1,
+      "correct": 1
+    },
+    {
+      "trial": 15,
+      "condition": "incongruent_low",
+      "rtMs": 552.7,
+      "correct": 1
+    },
+    {
+      "trial": 16,
+      "condition": "congruent_high",
+      "rtMs": 412.3,
+      "correct": 1
+    },
+    {
+      "trial": 17,
+      "condition": "incongruent_low",
+      "rtMs": 564.9,
+      "correct": 1
+    },
+    {
+      "trial": 18,
+      "condition": "congruent_high",
+      "rtMs": 350.3,
+      "correct": 1
+    },
+    {
+      "trial": 19,
+      "condition": "incongruent_low",
+      "rtMs": 565.5,
+      "correct": 1
+    },
+    {
+      "trial": 20,
+      "condition": "congruent_high",
+      "rtMs": 478.9,
+      "correct": 1
+    },
+    {
+      "trial": 21,
+      "condition": "incongruent_low",
+      "rtMs": 522.6,
+      "correct": 1
+    },
+    {
+      "trial": 22,
+      "condition": "congruent_high",
+      "rtMs": 327.5,
+      "correct": 1
+    },
+    {
+      "trial": 23,
+      "condition": "incongruent_low",
+      "rtMs": 549.8,
+      "correct": 1
+    },
+    {
+      "trial": 24,
+      "condition": "congruent_high",
+      "rtMs": 566.2,
+      "correct": 0
+    },
+    {
+      "trial": 25,
+      "condition": "incongruent_low",
+      "rtMs": 650.9,
+      "correct": 1
+    },
+    {
+      "trial": 26,
+      "condition": "congruent_high",
+      "rtMs": 467.0,
+      "correct": 1
+    },
+    {
+      "trial": 27,
+      "condition": "incongruent_low",
+      "rtMs": 534.1,
+      "correct": 1
+    },
+    {
+      "trial": 28,
+      "condition": "congruent_high",
+      "rtMs": 490.8,
+      "correct": 1
+    },
+    {
+      "trial": 29,
+      "condition": "incongruent_low",
+      "rtMs": 584.5,
+      "correct": 1
+    },
+    {
+      "trial": 30,
+      "condition": "congruent_high",
+      "rtMs": 491.0,
+      "correct": 1
+    },
+    {
+      "trial": 31,
+      "condition": "incongruent_low",
+      "rtMs": 590.1,
+      "correct": 1
+    },
+    {
+      "trial": 32,
+      "condition": "congruent_high",
+      "rtMs": 552.1,
+      "correct": 1
+    },
+    {
+      "trial": 33,
+      "condition": "incongruent_low",
+      "rtMs": 537.2,
+      "correct": 0
+    },
+    {
+      "trial": 34,
+      "condition": "congruent_high",
+      "rtMs": 508.6,
+      "correct": 1
+    },
+    {
+      "trial": 35,
+      "condition": "incongruent_low",
+      "rtMs": 651.6,
+      "correct": 1
+    },
+    {
+      "trial": 36,
+      "condition": "congruent_high",
+      "rtMs": 469.9,
+      "correct": 1
+    },
+    {
+      "trial": 37,
+      "condition": "incongruent_low",
+      "rtMs": 593.4,
+      "correct": 0
+    },
+    {
+      "trial": 38,
+      "condition": "congruent_high",
+      "rtMs": 564.3,
+      "correct": 1
+    },
+    {
+      "trial": 39,
+      "condition": "incongruent_low",
+      "rtMs": 498.6,
+      "correct": 1
+    },
+    {
+      "trial": 40,
+      "condition": "congruent_high",
+      "rtMs": 471.6,
+      "correct": 1
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

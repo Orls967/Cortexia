@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-031",
+  "name": "Effective Time Constant of Conductance-Driven Membrane",
+  "domain": "Spiking Neurons",
+  "latex": "\\tau_{\\mathrm{eff}}(t) = \\frac{C_m}{g_L + g_E(t) + g_I(t)}",
+  "mathmlPath": "exports/mathml/eq-031.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "ms",
+    "rhsUnit": "ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "tau_eff",
+      "meaning": "Effective membrane time constant",
+      "unit": "ms"
+    },
+    {
+      "symbol": "C_m",
+      "meaning": "Capacitance",
+      "unit": "pF"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-006"
+  ],
+  "references": [
+    "REF-DESTEXHE-1994"
+  ],
+  "schemaVersion": "1.0.0"
+}

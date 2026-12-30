@@ -1,0 +1,77 @@
+{
+  "circuitId": "CIRC-030",
+  "name": "Frontoparietal Executive Control Network (dlPFC, IPS, Mediodorsal Thalamus, Caudate)",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA",
+    "Dopamine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-DLPFC",
+      "mniMm": [
+        -42.0,
+        34.0,
+        28.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-FEF-IPS",
+      "mniMm": [
+        -30.0,
+        -6.0,
+        50.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-THALAMUS-MD",
+      "mniMm": [
+        6.0,
+        -16.0,
+        10.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-CAUDATE-NUCLEUS",
+      "mniMm": [
+        14.0,
+        12.0,
+        12.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-DLPFC",
+      "target": "ANAT-FEF-IPS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.87
+    },
+    {
+      "source": "ANAT-FEF-IPS",
+      "target": "ANAT-THALAMUS-MD",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 9.12
+    },
+    {
+      "source": "ANAT-THALAMUS-MD",
+      "target": "ANAT-CAUDATE-NUCLEUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.86
+    }
+  ],
+  "references": [
+    "REF-MILLER-COHEN-2001",
+    "REF-PETERSEN-POSNER-2012"
+  ],
+  "schemaVersion": "1.0.0"
+}

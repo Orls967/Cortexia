@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 340" width="700" height="340" role="img" aria-label="MODEL-008 1D bifurcation Adaptive Exponential Integrate-and-Fire (AdEx)">
+  <rect width="700" height="340" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="18" width="96" height="24" rx="6" fill="#A855F7" fill-opacity="0.18" stroke="#A855F7"/>
+  <text x="72" y="34" text-anchor="middle" fill="#C084FC" font-size="11" font-weight="700" font-family="ui-monospace,monospace">MODEL-008</text>
+  <text x="134" y="35" fill="#F8FAFC" font-size="15.5" font-weight="700" font-family="Inter,system-ui,sans-serif">1D Bifurcation Continuation · Adaptive Exponential Integrate-and-Fir</text>
+  <text x="24" y="60" fill="#94A3B8" font-size="11" font-family="ui-monospace,monospace">Regime Transition: Pitchfork / Bistable · Scale L3</text>
+  <rect x="64" y="78" width="434" height="202" rx="8" fill="#0F172A" stroke="#334155"/>
+  <!-- Limit-cycle envelope (green) -->
+  <path d="M215.4,219.1 L220.1,200.7 L224.8,192.9 L229.5,186.8 L234.3,181.6 L239.0,177.1 L243.7,173.1 L248.4,169.5 L253.1,166.2 L257.8,163.2 L262.6,160.5 L267.3,158.0 L272.0,155.7 L276.7,153.7 L281.4,151.9 L286.1,150.3 L290.8,148.9 L295.6,147.7 L300.3,146.7 L305.0,145.9 L309.7,145.3 L314.4,144.9 L319.1,144.7 L323.8,144.7 L328.6,144.9 L333.3,145.3 L338.0,145.9 L342.7,146.7 L347.4,147.7 L352.1,149.0 L356.9,150.5 L361.6,152.2 L366.3,154.2 L371.0,156.5 L375.7,159.1 L380.4,162.1 L385.1,165.6 L389.9,169.8 L394.6,174.9 L399.3,181.7 L404.0,199.1" fill="none" stroke="#10B981" stroke-width="2.6"/>
+  <path d="M215.4,219.1 L220.1,230.8 L224.8,235.3 L229.5,238.6 L234.3,241.2 L239.0,243.4 L243.7,245.3 L248.4,247.0 L253.1,248.4 L257.8,249.6 L262.6,250.6 L267.3,251.4 L272.0,252.1 L276.7,252.7 L281.4,253.1 L286.1,253.3 L290.8,253.4 L295.6,253.4 L300.3,253.2 L305.0,252.9 L309.7,252.5 L314.4,251.9 L319.1,251.2 L323.8,250.4 L328.6,249.4 L333.3,248.3 L338.0,247.1 L342.7,245.7 L347.4,244.1 L352.1,242.4 L356.9,240.6 L361.6,238.6 L366.3,236.4 L371.0,234.0 L375.7,231.3 L380.4,228.4 L385.1,225.2 L389.9,221.6 L394.6,217.3 L399.3,211.8 L404.0,199.1" fill="none" stroke="#10B981" stroke-width="2.6"/>
+  <!-- Equilibrium branches -->
+  <path d="M76.0,233.9 L80.6,233.4 L85.3,232.9 L89.9,232.4 L94.6,231.9 L99.2,231.4 L103.9,230.9 L108.5,230.4 L113.2,230.0 L117.8,229.5 L122.5,229.0 L127.1,228.5 L131.8,228.0 L136.4,227.5 L141.1,227.0 L145.7,226.5 L150.3,226.0 L155.0,225.5 L159.6,225.0 L164.3,224.5 L168.9,224.0 L173.6,223.5 L178.2,223.1 L182.9,222.6 L187.5,222.1 L192.2,221.6 L196.8,221.1 L201.5,220.6 L206.1,220.1 L210.8,219.6 L215.4,219.1" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+  <path d="M215.4,219.1 L221.7,218.4 L228.0,217.8 L234.3,217.1 L240.5,216.4 L246.8,215.8 L253.1,215.1 L259.4,214.4 L265.7,213.8 L272.0,213.1 L278.3,212.4 L284.6,211.8 L290.8,211.1 L297.1,210.4 L303.4,209.8 L309.7,209.1 L316.0,208.4 L322.3,207.8 L328.6,207.1 L334.8,206.4 L341.1,205.8 L347.4,205.1 L353.7,204.4 L360.0,203.8 L366.3,203.1 L372.6,202.4 L378.9,201.8 L385.1,201.1 L391.4,200.4 L397.7,199.8 L404.0,199.1" fill="none" stroke="#EF4444" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M404.0,199.1 L408.1,198.7 L412.2,198.2 L416.3,197.8 L420.4,197.4 L424.5,196.9 L428.6,196.5 L432.7,196.1 L436.8,195.6 L440.9,195.2 L445.0,194.8 L449.1,194.3 L453.2,193.9 L457.3,193.4 L461.4,193.0 L465.5,192.6 L469.6,192.1 L473.7,191.7 L477.8,191.3 L481.9,190.8 L486.0,190.4" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+  <!-- Bifurcation points -->
+  <circle cx="215.4" cy="219.1" r="6" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="215.4" y="239.1" text-anchor="middle" fill="#FDE68A" font-size="10" font-weight="700" font-family="ui-monospace,monospace">HB1 / SN</text>
+  <circle cx="404.0" cy="199.1" r="6" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="404.0" y="219.1" text-anchor="middle" fill="#FDE68A" font-size="10" font-weight="700" font-family="ui-monospace,monospace">HB2</text>
+  <text x="281" y="306" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-family="ui-monospace,monospace">Bifurcation Parameter μ (e.g. I_ext, K, g) →</text>
+  <text x="26" y="180" transform="rotate(-90 26 180)" text-anchor="middle" fill="#CBD5E1" font-size="11.5" font-family="ui-monospace,monospace">State Amplitude V / R</text>
+  <!-- Legend -->
+  <rect x="514" y="78" width="164" height="202" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="528" y="102" fill="#F8FAFC" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">CONTINUATION</text>
+  <line x1="528" y1="128" x2="554" y2="128" stroke="#38BDF8" stroke-width="2.5"/><text x="562" y="132" fill="#CBD5E1" font-size="10.5" font-family="Inter,system-ui,sans-serif">Stable Equil.</text>
+  <line x1="528" y1="154" x2="554" y2="154" stroke="#EF4444" stroke-width="2" stroke-dasharray="4 3"/><text x="562" y="158" fill="#FCA5A5" font-size="10.5" font-family="Inter,system-ui,sans-serif">Unstable Branch</text>
+  <line x1="528" y1="180" x2="554" y2="180" stroke="#10B981" stroke-width="2.6"/><text x="562" y="184" fill="#6EE7B7" font-size="10.5" font-family="Inter,system-ui,sans-serif">Limit Cycle Env.</text>
+  <circle cx="541" cy="206" r="5" fill="#F59E0B"/><text x="562" y="210" fill="#FDE68A" font-size="10.5" font-family="Inter,system-ui,sans-serif">Bifurcation Pt</text>
+</svg>

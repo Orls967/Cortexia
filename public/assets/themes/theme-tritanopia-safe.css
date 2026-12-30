@@ -1,0 +1,13 @@
+/* CORTEXIA Theme: tritanopia-safe — Drop-in override for src/styles/tokens.css */
+:root[data-theme="tritanopia-safe"] {
+  --bg-canvas-primary: #0a0e17;
+  --bg-panel-elevated: #111827;
+  --bg-inspector-dock: #151e30;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --accent-ice-blue: #38bdf8;
+  --accent-activity-violet: #e11d48;
+  --accent-indicator-amber: #f472b6;
+  --status-valid-emerald: #14b8a6;
+  --status-error-rose: #fb7185;
+}

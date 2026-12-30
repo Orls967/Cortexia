@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-017",
+  "name": "DSET-017",
+  "description": "68x68 symmetric structural connectivity weight matrix W_ij and fiber distance matrix d_ij (mm) for whole-brain modeling.",
+  "license": "CC0-1.0",
+  "modality": "Multimodal",
+  "provenance": "EMPIRICAL_CURATED_SUBSET",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" role="img" aria-label="Drosophila melanogaster comparative neuroscience">
+  <rect width="640" height="230" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="8" height="230" rx="4" fill="#06B6D4"/>
+  <text x="26" y="38" fill="#06B6D4" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">COMPARATIVE MODEL ORGANISM #02 · ~140,000 NEURONS</text>
+  <text x="26" y="72" fill="#F8FAFC" font-size="22" font-weight="800" font-style="italic" font-family="Georgia,serif">Drosophila melanogaster</text>
+  <text x="26" y="106" fill="#CBD5E1" font-size="13" font-family="Inter,system-ui,sans-serif">Whole-brain connectome, ring attractor navigation &amp; olfaction</text>
+  <text x="26" y="146" fill="#94A3B8" font-size="10.5" font-family="ui-monospace,monospace">LOG10 NEURONAL SCALE BAR (10² → 10¹¹)</text>
+  <rect x="26" y="158" width="588" height="16" rx="8" fill="#1E293B"/>
+  <rect x="26" y="158" width="97" height="16" rx="8" fill="#06B6D4"/>
+  <text x="26" y="206" fill="#64748B" font-size="10" font-family="ui-monospace,monospace">3D SPECIMEN: models/comparative-species/species-drosophila-melanogaster.glb</text>
+</svg>

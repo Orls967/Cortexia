@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200" role="img" aria-label="ANAT-INSULAR-LOBE Insular Cortex (Insula) mini-atlas card">
+  <rect x="1" y="1" width="358" height="198" rx="9" fill="#111827" stroke="#334155"/>
+  <rect x="1" y="1" width="358" height="4" rx="2" fill="#38BDF8"/>
+  <text x="16" y="23" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Insular Cortex (Insula)</text>
+  <text x="16" y="38" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5" font-style="italic">Lobus insularis</text>
+  <rect x="304" y="12" width="40" height="18" rx="4" fill="#0D1422" stroke="#38BDF8"/>
+  <text x="324" y="24" text-anchor="middle" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">L7</text>
+  
+  <!-- Sagittal -->
+  <rect x="16" y="54" width="102" height="96" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="22" y="66" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">SAGITTAL (Y,Z)</text>
+  <path d="M32 122 C24 98 38 72 68 70 C96 70 110 88 106 112 C102 126 86 130 74 126 C64 134 46 136 32 122 Z" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <path d="M34 122 C40 132 54 136 62 128" fill="none" stroke="#334155" stroke-width="1"/>
+  <line x1="16" y1="106.9" x2="118" y2="106.9" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+  <line x1="78.5" y1="54" x2="78.5" y2="150" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+  <circle cx="78.5" cy="106.9" r="6.5" fill="#38BDF8" fill-opacity="0.28"/>
+  <circle cx="78.5" cy="106.9" r="3.2" fill="#38BDF8" stroke="#F1F5F9" stroke-width="0.8"/>
+
+  <!-- Coronal -->
+  <rect x="129" y="54" width="102" height="96" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="135" y="66" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">CORONAL (X,Z)</text>
+  <ellipse cx="180" cy="106" rx="36" ry="30" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <line x1="180" y1="76" x2="180" y2="136" stroke="#1E293B" stroke-dasharray="2 2"/>
+  <line x1="129" y1="106.9" x2="231" y2="106.9" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+  <line x1="204.8" y1="54" x2="204.8" y2="150" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+  <circle cx="204.8" cy="106.9" r="6.5" fill="#38BDF8" fill-opacity="0.28"/>
+  <circle cx="204.8" cy="106.9" r="3.2" fill="#38BDF8" stroke="#F1F5F9" stroke-width="0.8"/>
+
+  <!-- Axial -->
+  <rect x="242" y="54" width="102" height="96" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="248" y="66" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">AXIAL (X,Y)</text>
+  <ellipse cx="293" cy="106" rx="30" ry="36" fill="#111827" stroke="#334155" stroke-width="1.2"/>
+  <line x1="293" y1="70" x2="293" y2="142" stroke="#1E293B" stroke-dasharray="2 2"/>
+  <line x1="242" y1="91.2" x2="344" y2="91.2" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+  <line x1="317.8" y1="54" x2="317.8" y2="150" stroke="#38BDF8" stroke-opacity="0.45" stroke-dasharray="2 2"/>
+  <circle cx="317.8" cy="91.2" r="6.5" fill="#38BDF8" fill-opacity="0.28"/>
+  <circle cx="317.8" cy="91.2" r="3.2" fill="#38BDF8" stroke="#F1F5F9" stroke-width="0.8"/>
+  <circle cx="155.2" cy="106.9" r="3.5" fill="#38BDF8" fill-opacity="0.35" stroke="#38BDF8" stroke-opacity="0.6" stroke-dasharray="2 1"/><circle cx="268.2" cy="91.2" r="3.5" fill="#38BDF8" fill-opacity="0.35" stroke="#38BDF8" stroke-opacity="0.6" stroke-dasharray="2 1"/>
+  <line x1="16" y1="160" x2="344" y2="160" stroke="#1E293B"/>
+  <text x="16" y="176" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">MNI152: [+38, +6, +2] mm</text>
+  <text x="344" y="176" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">BILATERAL</text>
+  <text x="16" y="191" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">ANAT-INSULAR-LOBE · CEREBRAL_LOBES</text>
+</svg>

@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-10",
+  "title": "MOD-10 · Signal Processing, Spectral & Graph Analytics",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-10-01",
+      "front": "When and how is analytics method Zero-Phase Butterworth IIR Bandpass/Lowpass/Highpass/Notch Filter (ANALYTIC-001) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-001",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-02",
+      "front": "When and how is analytics method Linear-Phase Windowed-Sinc FIR Digital Filter (ANALYTIC-002) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-002",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-03",
+      "front": "When and how is analytics method Discrete Fourier Transform (DFT / Radix-2 FFT) (ANALYTIC-003) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-003",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-04",
+      "front": "When and how is analytics method Welch Averaged Modified Periodogram Power Spectral Density (PSD) (ANALYTIC-004) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-004",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-05",
+      "front": "When and how is analytics method Short-Time Fourier Transform (STFT) Time-Frequency Spectrogram (ANALYTIC-005) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-005",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-06",
+      "front": "When and how is analytics method Complex Morlet Wavelet Time-Frequency Decomposition (ANALYTIC-006) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-006",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-07",
+      "front": "When and how is analytics method Event-Related Potential (ERP) Time-Locked Trial Averaging (ANALYTIC-007) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-007",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-08",
+      "front": "When and how is analytics method Signal Preprocessing, Common Average Reference & Artifact Rejection Pipeline (ANALYTIC-008) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SIGNAL_PROCESSING",
+      "scale": "L9",
+      "entityId": "ANALYTIC-008",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-09",
+      "front": "When and how is analytics method Spike Train Raster & Gaussian-Kernel Population Firing Rate (ANALYTIC-009) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-009",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-10",
+      "front": "When and how is analytics method Inter-Spike Interval (ISI) Histogram, CV_ISI & Local CV2 (ANALYTIC-010) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-010",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-11",
+      "front": "When and how is analytics method Fano Factor Spike-Count Variability Analysis (ANALYTIC-011) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-011",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-12",
+      "front": "When and how is analytics method Peri-Stimulus Time Histogram (PSTH) (ANALYTIC-012) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-012",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-13",
+      "front": "When and how is analytics method Spike-Triggered Average (STA) Linear Filter Estimation (ANALYTIC-013) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-013",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-14",
+      "front": "When and how is analytics method Spike-Train Cross-Correlogram (CCG) & Auto-Correlogram (ACG) (ANALYTIC-014) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-014",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-15",
+      "front": "When and how is analytics method Population Synchrony (chi), Phase-Locking Value (PLV) & Coherence (ANALYTIC-015) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: SPIKE_TRAIN_ANALYTICS",
+      "scale": "L9",
+      "entityId": "ANALYTIC-015",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-16",
+      "front": "When and how is analytics method Node Degree, In/Out Strength & Density Distribution (ANALYTIC-016) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: NETWORK_SCIENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-016",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-17",
+      "front": "When and how is analytics method Clustering Coefficient, Triangles & Node Betweenness Centrality (ANALYTIC-017) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: NETWORK_SCIENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-017",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-18",
+      "front": "When and how is analytics method Characteristic Path Length, Global Efficiency & Small-Worldness (sigma_SW) (ANALYTIC-018) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: NETWORK_SCIENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-018",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-19",
+      "front": "When and how is analytics method Newman-Girvan Modularity Q, Community Detection & Lesion Robustness (ANALYTIC-019) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: NETWORK_SCIENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-019",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-20",
+      "front": "When and how is analytics method Descriptive Statistics, Quantiles & Parametric Distribution Fitting (ANALYTIC-020) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: STATISTICAL_INFERENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-020",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-21",
+      "front": "When and how is analytics method Pearson Linear & Spearman Rank Correlation Matrix (ANALYTIC-021) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: STATISTICAL_INFERENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-021",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-22",
+      "front": "When and how is analytics method Ordinary Least Squares (OLS) Regression & Residual Diagnostics (ANALYTIC-022) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: STATISTICAL_INFERENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-022",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-23",
+      "front": "When and how is analytics method Nonparametric Bootstrap Confidence Interval Estimation (ANALYTIC-023) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: STATISTICAL_INFERENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-023",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-24",
+      "front": "When and how is analytics method Two-Sample Permutation Test & Benjamini-Hochberg FDR Correction (ANALYTIC-024) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: STATISTICAL_INFERENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-024",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-10-25",
+      "front": "When and how is analytics method Nonlinear Least-Squares Parameter Estimation & Local Sensitivity Index (ANALYTIC-025) applied?",
+      "back": "Neural analytics method.",
+      "hint": "Domain: STATISTICAL_INFERENCE",
+      "scale": "L9",
+      "entityId": "ANALYTIC-025",
+      "tags": [
+        "cortexia",
+        "mod-10",
+        "analytics"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

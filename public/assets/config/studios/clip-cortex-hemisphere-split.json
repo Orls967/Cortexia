@@ -1,0 +1,14 @@
+{
+  "configType": "studio-clipping-plane",
+  "presetId": "clip-cortex-hemisphere-split",
+  "description": "Left Hemisphere Split View",
+  "planeNormal": [
+    -1,
+    0,
+    0
+  ],
+  "planeConstant": 0.02,
+  "capColor": "#1e293b",
+  "showHelperGrid": true,
+  "schemaVersion": "1.0.0"
+}

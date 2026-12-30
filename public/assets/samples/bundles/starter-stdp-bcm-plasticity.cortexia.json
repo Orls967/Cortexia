@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "format": "cortexia-research-bundle",
+  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
+  "exportedAt": "2026-12-29T00:00:00.000Z",
+  "runs": [
+    {
+      "runId": "RUN-STARTER-STDP-LTP",
+      "modelId": "MODEL-024",
+      "modelName": "Pair-Based & Triplet STDP",
+      "timestamp": "2026-12-29T00:00:00.000Z",
+      "status": "COMPLETED",
+      "config": {
+        "solver": "rk4",
+        "dtMs": 0.05,
+        "durationMs": 100,
+        "seed": 42,
+        "params": {
+          "A_plus": 0.01,
+          "A_minus": 0.0105,
+          "tau_plus": 20,
+          "tau_minus": 20
+        },
+        "initial": {},
+        "stimulus": {
+          "kind": "step",
+          "amplitude": 10,
+          "startMs": 10,
+          "durationMs": 60
+        }
+      },
+      "metrics": {
+        "peak_ltp": 0.01,
+        "peak_ltd": -0.0105
+      }
+    }
+  ],
+  "notebooks": [
+    {
+      "id": "nb-starter-stdp-bcm-plasticity",
+      "title": "STDP Asymmetric Timing Window & BCM Metaplasticity",
+      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "linkedEntityIds": [
+        "MOL-REC-NMDAR",
+        "MECH-035",
+        "MODEL-024",
+        "EXP-034"
+      ],
+      "content": "# STDP Asymmetric Timing Window & BCM Metaplasticity\n\n## Objective\nReproducible educational starter notebook for **MODEL-024** (Pair-Based & Triplet STDP).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
+    }
+  ]
+}

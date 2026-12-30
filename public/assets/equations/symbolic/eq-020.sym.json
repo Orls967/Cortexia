@@ -1,0 +1,43 @@
+{
+  "equationId": "EQ-020",
+  "name": "Q10 Temperature Scaling Factor for Channel Kinetics",
+  "domain": "Hodgkin-Huxley",
+  "latex": "\\phi_T = Q_{10}^{(T - T_0)/10}",
+  "mathmlPath": "exports/mathml/eq-020.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "phi_T",
+      "meaning": "Rate multiplier",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "Q_10",
+      "meaning": "Temperature coefficient (~3.0)",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "T",
+      "meaning": "Operating temperature",
+      "unit": "degC"
+    },
+    {
+      "symbol": "T_0",
+      "meaning": "Reference temperature (6.3 degC)",
+      "unit": "degC"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-001"
+  ],
+  "references": [
+    "REF-HH-1952",
+    "REF-HILLE-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

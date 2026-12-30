@@ -1,0 +1,53 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-004-rest",
+  "modelId": "MODEL-004",
+  "modelName": "FitzHugh-Nagumo Phase-Plane Excitable Model",
+  "presetId": "rest",
+  "label": "Excitable rest (I = 0)",
+  "description": "Stable fixed point (VAL-FHN-001).",
+  "sourceKernelFile": "src/kernels/models/conductance.ts",
+  "experimentId": "EXP-011",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "maxSafeDtMs": 0.25,
+    "durationMs": 500,
+    "seed": 4216
+  },
+  "stimulus": {
+    "kind": "none",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "v": -1.2,
+    "w": -0.625
+  },
+  "parameters": {
+    "PARAM-015": {
+      "symbol": "a_FHN",
+      "value": 0.7,
+      "unit": "dimensionless"
+    },
+    "PARAM-016": {
+      "symbol": "b_FHN",
+      "value": 0.8,
+      "unit": "dimensionless"
+    },
+    "PARAM-017": {
+      "symbol": "eps_FHN",
+      "value": 0.08,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 1000,
+    "maxDurationMs": 5000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

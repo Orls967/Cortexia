@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Dataset fields",
+  "slug": "dataset-fields",
+  "targetRegistryPrefix": "DSET-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": false
+  },
+  "touchAdaptationRule": "Tap channel/field badge inspects units, sampling rate & dataset page",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

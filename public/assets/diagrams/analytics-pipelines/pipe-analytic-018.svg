@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 270" width="720" height="270" role="img" aria-label="ANALYTIC-018 pipeline Characteristic Path Length, Global Efficiency &amp; Small-Worldness (sigma_SW)">
+  <rect width="720" height="270" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="18" width="122" height="24" rx="6" fill="#06B6D4" fill-opacity="0.18" stroke="#06B6D4"/>
+  <text x="85" y="34" text-anchor="middle" fill="#22D3EE" font-size="11" font-weight="700" font-family="ui-monospace,monospace">ANALYTIC-018</text>
+  <text x="158" y="35" fill="#F8FAFC" font-size="14.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Characteristic Path Length, Global Efficiency &amp; Sm</text>
+  <text x="24" y="60" fill="#94A3B8" font-size="10.5" font-family="ui-monospace,monospace">Category: NETWORK_SCIENCE · Governing Equation: EQ-083</text>
+  <!-- 3-stage pipeline boxes -->
+  <rect x="24" y="84" width="132" height="124" rx="10" fill="#0F172A" stroke="#38BDF8"/>
+  <text x="90" y="106" text-anchor="middle" fill="#38BDF8" font-size="10" font-weight="700" font-family="ui-monospace,monospace">1. INPUT</text>
+  <text x="90" y="138" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-family="Inter,system-ui,sans-serif">Adjacency matrix A_i</text>
+  <text x="90" y="156" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="Inter,system-ui,sans-serif">j / W_ij and M=20 de</text>
+  <line x1="156" y1="146" x2="174" y2="146" stroke="#64748B" stroke-width="2"/>
+  <rect x="176" y="84" width="132" height="124" rx="10" fill="#0F172A" stroke="#A855F7"/>
+  <text x="242" y="106" text-anchor="middle" fill="#C084FC" font-size="10" font-weight="700" font-family="ui-monospace,monospace">2. KERNEL</text>
+  <text x="242" y="142" text-anchor="middle" fill="#F8FAFC" font-size="11" font-weight="700" font-family="ui-monospace,monospace">EQ-083</text>
+  <text x="242" y="164" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="Inter,system-ui,sans-serif">Worker + SciPy Ref</text>
+  <line x1="308" y1="146" x2="326" y2="146" stroke="#64748B" stroke-width="2"/>
+  <rect x="328" y="84" width="132" height="124" rx="10" fill="#0F172A" stroke="#10B981"/>
+  <text x="394" y="106" text-anchor="middle" fill="#34D399" font-size="10" font-weight="700" font-family="ui-monospace,monospace">3. OUTPUT</text>
+  <text x="394" y="138" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-family="Inter,system-ui,sans-serif">Characteristic path </text>
+  <text x="394" y="156" text-anchor="middle" fill="#94A3B8" font-size="10" font-family="Inter,system-ui,sans-serif">length L, global eff</text>
+  <!-- Right response plot -->
+  <rect x="478" y="84" width="218" height="124" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="587" y="102" text-anchor="middle" fill="#F59E0B" font-size="9.5" font-weight="700" font-family="ui-monospace,monospace">CANONICAL RESPONSE</text>
+  <path d="M492.0,113.7 L496.2,118.5 L500.4,123.0 L504.5,127.2 L508.7,131.1 L512.9,134.8 L517.1,138.3 L521.3,141.5 L525.5,144.6 L529.6,147.5 L533.8,150.2 L538.0,152.7 L542.2,155.1 L546.4,157.3 L550.5,159.4 L554.7,161.3 L558.9,163.2 L563.1,164.9 L567.3,166.5 L571.5,168.0 L575.6,169.4 L579.8,170.8 L584.0,172.0 L588.2,173.2 L592.4,174.3 L596.5,175.4 L600.7,176.3 L604.9,177.2 L609.1,178.1 L613.3,178.9 L617.5,179.6 L621.6,180.4 L625.8,181.0 L630.0,181.6 L634.2,182.2 L638.4,182.8 L642.5,183.3 L646.7,183.8 L650.9,184.2 L655.1,184.7 L659.3,185.0 L663.5,185.4 L667.6,185.8 L671.8,186.1 L676.0,186.4" fill="none" stroke="#F59E0B" stroke-width="2.4"/>
+  <text x="24" y="242" fill="#64748B" font-size="10" font-family="ui-monospace,monospace">CORTEXIA ANALYTICS PIPELINE · CROSS-VALIDATED AGAINST SCIPY (analytic_018.py)</text>
+</svg>

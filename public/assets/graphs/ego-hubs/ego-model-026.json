@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-026",
+  "hubLabel": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L9",
+  "totalDegree": 41,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-026",
+      "label": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-OFC-VMPFC",
+      "label": "Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-BASAL-GANGLIA",
+      "label": "Basal Ganglia Complex",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-STRIATUM",
+      "label": "Striatum (Dorsal & Ventral)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CAUDATE-NUCLEUS",
+      "label": "Caudate Nucleus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PUTAMEN",
+      "label": "Putamen",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NUCLEUS-ACCUMBENS",
+      "label": "Nucleus Accumbens (Ventral Striatum, NAc)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUBSTANTIA-NIGRA",
+      "label": "Substantia Nigra (SNc & SNr)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-MIDBRAIN",
+      "label": "Midbrain (Mesencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-VTA",
+      "label": "Ventral Tegmental Area (VTA)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-EPITHALAMUS-HABENULA",
+      "label": "Epithalamus (Pineal Gland & Lateral/Medial Habenula)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "CELL-MSN-D1",
+      "label": "Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN)",
+      "category": "CELL_TYPE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "CELL-MSN-D2",
+      "label": "Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN)",
+      "category": "CELL_TYPE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "CELL-DOPAMINE-VTA-SNC",
+      "label": "Midbrain Dopaminergic Neuron (VTA & SNc)",
+      "category": "CELL_TYPE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-DRD1",
+      "label": "Dopamine D1-Class Receptor (D1 / D5)",
+      "category": "RECEPTOR",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-DRD2",
+      "label": "Dopamine D2-Class Receptor (D2 / D3 / D4)",
+      "category": "RECEPTOR",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-NT-DOPAMINE",
+      "label": "Dopamine (Catecholamine Neuromodulator)",
+      "category": "NEUROTRANSMITTER",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "MOL-TRANS-MONOAMINE",
+      "label": "Monoamine Plasma-Membrane Transporters (DAT, SERT, NET)",
+      "category": "MOLECULE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CAMP-PKA",
+      "label": "Adenylyl Cyclase – cAMP – Protein Kinase A (PKA) Cascade",
+      "category": "MOLECULE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "MECH-037",
+      "label": "Dopamine-Modulated Three-Factor Corticostriatal Plasticity",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-011",
+      "label": "Basal Ganglia Direct ('Go') Motor Loop",
+      "category": "NEURAL_CIRCUIT",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-012",
+      "label": "Basal Ganglia Indirect ('No-Go') Suppressor Loop",
+      "category": "NEURAL_CIRCUIT",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-016",
+      "label": "Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC)",
+      "category": "NEURAL_CIRCUIT",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-017",
+      "label": "Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum)",
+      "category": "NEURAL_CIRCUIT",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "SYS-MOTOR",
+      "label": "Somatic Voluntary & Subcortical Motor Control System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "SYS-REWARD",
+      "label": "Mesocorticolimbic Reward, Valuation & Reinforcement System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "COG-MEMORY-LT",
+      "label": "Long-Term Memory Systems (Declarative vs Non-Declarative)",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "COG-DECISION",
+      "label": "Perceptual & Value-Based Decision-Making",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "COG-LEARNING",
+      "label": "Multi-Mechanism Neural Learning (Hebbian, Error-Driven & Reinforcement)",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-OFC-VMPFC",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-BASAL-GANGLIA",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-STRIATUM",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CAUDATE-NUCLEUS",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PUTAMEN",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-NUCLEUS-ACCUMBENS",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-SUBSTANTIA-NIGRA",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-MIDBRAIN",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-VTA",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-EPITHALAMUS-HABENULA",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-MSN-D1",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-MSN-D2",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-DOPAMINE-VTA-SNC",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-DRD1",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-DRD2",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-NT-DOPAMINE",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-TRANS-MONOAMINE",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CAMP-PKA",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-037",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-011",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-012",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-016",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-017",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-MOTOR",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-REWARD",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "COG-MEMORY-LT",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "COG-DECISION",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "COG-LEARNING",
+      "target": "MODEL-026",
+      "relationType": "MODELED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

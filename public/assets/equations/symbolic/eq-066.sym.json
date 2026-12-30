@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-066",
+  "name": "Basic Rate-Based Correlation Hebbian Learning Rule",
+  "domain": "Plasticity",
+  "latex": "\\tau_w \\frac{dw_{ij}}{dt} = x_j y_i",
+  "mathmlPath": "exports/mathml/eq-066.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "w_ij",
+      "meaning": "Synaptic weight",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "x_j",
+      "meaning": "Presynaptic rate",
+      "unit": "Hz"
+    },
+    {
+      "symbol": "y_i",
+      "meaning": "Postsynaptic rate",
+      "unit": "Hz"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-023"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

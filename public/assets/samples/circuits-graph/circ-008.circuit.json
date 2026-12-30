@@ -1,0 +1,42 @@
+{
+  "circuitId": "CIRC-008",
+  "name": "Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-ENTORHINAL-CORTEX",
+      "mniMm": [
+        22.0,
+        -10.0,
+        -26.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-HIPPOCAMPUS-CA1",
+      "mniMm": [
+        27.0,
+        -23.0,
+        -14.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-ENTORHINAL-CORTEX",
+      "target": "ANAT-HIPPOCAMPUS-CA1",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 3.06
+    }
+  ],
+  "references": [
+    "REF-SQUIRE-2004"
+  ],
+  "schemaVersion": "1.0.0"
+}

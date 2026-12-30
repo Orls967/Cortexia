@@ -1,0 +1,33 @@
+{
+  "equationId": "EQ-064",
+  "name": "Balanced Network Mean and Variance of Synaptic Input",
+  "domain": "Spiking Networks",
+  "latex": "\\mu_V = \\tau_m J_E (C_E \\nu_E - g C_I \\nu_I + C_{\\mathrm{ext}}\\nu_{\\mathrm{ext}}), \\qquad \\sigma_V^2 = \\tau_m J_E^2 (C_E \\nu_E + g^2 C_I \\nu_I + C_{\\mathrm{ext}}\\nu_{\\mathrm{ext}})",
+  "mathmlPath": "exports/mathml/eq-064.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "mV",
+    "rhsUnit": "mV",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "mu_V",
+      "meaning": "Mean free membrane potential",
+      "unit": "mV"
+    },
+    {
+      "symbol": "sigma_V^2",
+      "meaning": "Voltage variance",
+      "unit": "mV^2"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-021"
+  ],
+  "references": [
+    "REF-BRUNEL-2000",
+    "REF-VANVREESWIJK-1996"
+  ],
+  "schemaVersion": "1.0.0"
+}

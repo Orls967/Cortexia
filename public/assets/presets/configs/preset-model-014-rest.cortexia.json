@@ -1,0 +1,48 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-014-rest",
+  "modelId": "MODEL-014",
+  "modelName": "Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse",
+  "presetId": "rest",
+  "label": "Presynaptic release at rest (−70 mV)",
+  "description": "Glutamate alone: channel mostly blocked.",
+  "sourceKernelFile": "src/kernels/models/synapses.ts",
+  "experimentId": "EXP-023",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.25,
+    "durationMs": 500,
+    "seed": 4296
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "A_NMDA": 0.0,
+    "B_NMDA": 0.0
+  },
+  "parameters": {
+    "PARAM-046": {
+      "symbol": "tau_d_NMDA",
+      "value": 100.0,
+      "unit": "ms"
+    },
+    "PARAM-047": {
+      "symbol": "Mg_out_NMDA",
+      "value": 1.0,
+      "unit": "mM"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 2000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

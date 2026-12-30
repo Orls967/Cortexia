@@ -1,0 +1,131 @@
+{
+  "quizId": "QUIZ-MOD-09",
+  "moduleId": "MOD-09",
+  "title": "Computational Modeling & Numerical Solver Engineering",
+  "scaleFocus": "L9",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-09-01",
+      "difficulty": "foundational",
+      "stem": "What is the global order of accuracy of classical fourth-order Runge-Kutta (RK4) integration?",
+      "options": [
+        "O(dt)",
+        "O(dt^2)",
+        "O(dt^4)",
+        "O(1/dt)"
+      ],
+      "correctIndex": 2,
+      "rationale": "RK4 evaluates four slope stages per step, achieving O(dt^4) global truncation error for smooth ODE systems.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-09-02",
+      "difficulty": "foundational",
+      "stem": "Why does CORTEXIA execute all ODE, SNN, and FFT workloads inside Web Workers (ADR-006)?",
+      "options": [
+        "Because WebGL cannot draw lines",
+        "To keep the main browser UI thread responsive at 60 fps and avoid tab freezes",
+        "Because JavaScript lacks floating-point math on the main thread",
+        "To disable JSON validation"
+      ],
+      "correctIndex": 1,
+      "rationale": "Offloading compute loops to dedicated Worker threads prevents blocking user interaction and enables clean timeout recovery.",
+      "linkedEntities": [
+        "MODEL-021"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-09-03",
+      "difficulty": "intermediate",
+      "stem": "What happens when Forward Euler is applied to Hodgkin-Huxley with an excessively large step size (e.g., dt = 0.25 ms)?",
+      "options": [
+        "Accuracy improves linearly",
+        "Stiff Na+ m-gate dynamics exceed the stability boundary, causing oscillations and NaN/Inf divergence (ERR_NUMERICAL_DIVERGENCE)",
+        "The solver automatically switches to quantum mechanics",
+        "Firing rate halves smoothly"
+      ],
+      "correctIndex": 1,
+      "rationale": "Fast gating time constants (~0.1 ms) violate Forward Euler's absolute stability condition |1 + λ dt| ≤ 1, leading to blow-up.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-09-04",
+      "difficulty": "intermediate",
+      "stem": "Which numerical scheme is appropriate when integrating stochastic Langevin / Ornstein-Uhlenbeck membrane noise?",
+      "options": [
+        "Exact linear interpolation",
+        "Euler-Maruyama (scaling Wiener increments by sqrt(dt))",
+        "Zero-order hold without sqrt(dt)",
+        "Trapezoidal rule ignoring noise"
+      ],
+      "correctIndex": 1,
+      "rationale": "Brownian motion increments satisfy dW ~ N(0, dt), requiring sqrt(dt) scaling in Euler-Maruyama to preserve variance independently of dt.",
+      "linkedEntities": [
+        "MODEL-005"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    },
+    {
+      "id": "Q-MOD-09-05",
+      "difficulty": "advanced",
+      "stem": "Why does ADR-013 enforce explicit browser compute envelopes (maxUnits, maxDurationMs, minDtMs)?",
+      "options": [
+        "To artificially hide features",
+        "To guarantee predictable memory bounds, prevent OOM tab crashes, and transparently clamp sweeps before execution",
+        "Because biological brains only have 200 neurons",
+        "To prevent SVG export"
+      ],
+      "correctIndex": 1,
+      "rationale": "Browser tabs operate under strict JS heap and main-thread watchdog constraints; explicit envelopes protect stability while documenting abstraction limits.",
+      "linkedEntities": [
+        "MODEL-021"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-BRUNEL-2000"
+      ]
+    },
+    {
+      "id": "Q-MOD-09-06",
+      "difficulty": "advanced",
+      "stem": "When validating a biophysical simulator against reference traces, which metric captures spike-timing alignment better than raw voltage MSE?",
+      "options": [
+        "File size in bytes",
+        "Victor-Purpura / van Rossum distance or coincidence factor Γ alongside peak V_m and f-I error",
+        "Number of CSS classes",
+        "Alphabetical order of parameters"
+      ],
+      "correctIndex": 1,
+      "rationale": "Tiny phase shifts cause huge voltage MSE even when spike waveforms match; coincidence metrics + firing-rate/peak benchmarks provide robust verification.",
+      "linkedEntities": [
+        "MODEL-001"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DAYAN-2001"
+      ]
+    }
+  ]
+}

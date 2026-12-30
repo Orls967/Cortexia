@@ -1,0 +1,34 @@
+{
+  "equationId": "EQ-054",
+  "name": "2D Dynamical System Jacobian Trace-Determinant Stability",
+  "domain": "Population Models",
+  "latex": "\\lambda_{1,2} = \\frac{\\mathrm{Tr}(\\mathbf{J}) \\pm \\sqrt{\\mathrm{Tr}(\\mathbf{J})^2 - 4\\det(\\mathbf{J})}}{2}",
+  "mathmlPath": "exports/mathml/eq-054.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "lambda",
+      "meaning": "Eigenvalues at fixed point",
+      "unit": "1/ms"
+    },
+    {
+      "symbol": "J",
+      "meaning": "2x2 Jacobian matrix",
+      "unit": "1/ms"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-002",
+    "MODEL-004",
+    "MODEL-017"
+  ],
+  "references": [
+    "REF-GERSTNER-2014"
+  ],
+  "schemaVersion": "1.0.0"
+}

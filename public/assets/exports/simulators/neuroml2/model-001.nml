@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_001">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-001: Hodgkin-Huxley Conductance-Based Membrane Model (Biophysical Conductance Membrane, scale L3). Space-clamped squid giant axon membrane patch with voltage-gated Na+, K+, and leak channels. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_001" description="Single-compartment 4-ODE biophysical conductance model">
+    <Parameter name="C_m" dimension="uF/cm^2" description="PARAM-001: Specific Membrane Capacitance (default=1.0 uF/cm^2)" />
+    <Parameter name="g_Na_max" dimension="mS/cm^2" description="PARAM-002: Maximum Sodium Conductance (default=120.0 mS/cm^2)" />
+    <Parameter name="g_K_max" dimension="mS/cm^2" description="PARAM-003: Maximum Delayed-Rectifier Potassium Conductance (default=36.0 mS/cm^2)" />
+    <Parameter name="g_L" dimension="mS/cm^2" description="PARAM-004: Membrane Leak Conductance (default=0.3 mS/cm^2)" />
+    <Parameter name="E_Na" dimension="mV" description="PARAM-005: Sodium Reversal Potential (default=50.0 mV)" />
+    <Parameter name="E_K" dimension="mV" description="PARAM-006: Potassium Reversal Potential (default=-77.0 mV)" />
+    <Parameter name="E_L" dimension="mV" description="PARAM-007: Leak Reversal Potential (default=-54.387 mV)" />
+    <Parameter name="T_celsius" dimension="degC" description="PARAM-008: Operating Temperature (default=6.3 degC)" />
+    <Dynamics>
+      <StateVariable name="V" dimension="mV" exposure="V" />
+      <StateVariable name="m" dimension="dimensionless" exposure="m" />
+      <StateVariable name="h" dimension="dimensionless" exposure="h" />
+      <StateVariable name="n" dimension="dimensionless" exposure="n" />
+      <OnStart>
+        <StateAssignment variable="V" value="-65.0" />
+        <StateAssignment variable="m" value="0.05293" />
+        <StateAssignment variable="h" value="0.59612" />
+        <StateAssignment variable="n" value="0.31768" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-001" solver="SOLVER-RK4" defaultDtMs="0.01">
+      <equation id="EQ-011" name="Hodgkin-Huxley Master Membrane Balance Equation" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">C_m \frac{dV}{dt} = I_{\mathrm{ext}}(t) - \bar{g}_{Na} m^3 h (V - E_{Na}) - \bar{g}_K n^4 (V - E_K) - \bar{g}_L (V - E_L)</equation>
+      <equation id="EQ-012" name="Hodgkin-Huxley Sodium Current" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">I_{Na} = \bar{g}_{Na} m^3 h (V - E_{Na})</equation>
+      <equation id="EQ-013" name="Hodgkin-Huxley Delayed-Rectifier Potassium Current" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">I_K = \bar{g}_K n^4 (V - E_K)</equation>
+      <equation id="EQ-015" name="First-Order Hodgkin-Huxley Gating Kinetic ODE" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dx}{dt} = \phi_T \left[\alpha_x(V)(1 - x) - \beta_x(V)x\right] = \phi_T \frac{x_\infty(V) - x}{\tau_x(V)}</equation>
+      <equation id="EQ-017" name="Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)" lhsUnit="1/ms" rhsUnit="1/ms">\alpha_m(V) = \frac{0.1(V+40)}{1 - \exp(-(V+40)/10)}, \qquad \beta_m(V) = 4.0\exp(-(V+65)/18)</equation>
+      <equation id="EQ-018" name="Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)" lhsUnit="1/ms" rhsUnit="1/ms">\alpha_h(V) = 0.07\exp(-(V+65)/20), \qquad \beta_h(V) = \frac{1}{1 + \exp(-(V+35)/10)}</equation>
+      <equation id="EQ-019" name="Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)" lhsUnit="1/ms" rhsUnit="1/ms">\alpha_n(V) = \frac{0.01(V+55)}{1 - \exp(-(V+55)/10)}, \qquad \beta_n(V) = 0.125\exp(-(V+65)/80)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-HH-1952" />
+      <reference id="REF-DAYAN-2001" />
+    </references>
+  </annotation>
+</neuroml>

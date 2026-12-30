@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Chart series",
+  "slug": "chart-series",
+  "targetRegistryPrefix": "MODEL-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": false
+  },
+  "touchAdaptationRule": "Touch crosshair scrubs value; tap series legend inspects variable/metric",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

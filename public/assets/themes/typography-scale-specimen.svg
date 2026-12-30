@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 380" width="780" height="380" role="img" aria-label="CORTEXIA Typography Scale &amp; Scientific Notation Specimen">
+  <rect width="780" height="380" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="40" y="46" fill="#F8FAFC" font-size="20" font-weight="700" font-family="Inter,system-ui,sans-serif">CORTEXIA Typography Scale &amp; Scientific Notation Specimen</text>
+  <text x="40" y="68" fill="#38BDF8" font-size="11.5" font-family="ui-monospace,monospace">CORTEXIA DESIGN SYSTEM · docs/13-ui-ux/DESIGN_SYSTEM.md</text>
+  <line x1="40" y1="84" x2="740" y2="84" stroke="#1E293B"/>
+  <text x="40" y="130" fill="#F8FAFC" font-size="32" font-weight="800" font-family="Inter,system-ui,sans-serif">Display H1 · 32px / 800 — CORTEXIA Observatory</text><text x="40" y="182" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Heading H2 · 22px / 700 — Biophysical Conductance Models</text><text x="40" y="226" fill="#CBD5E1" font-size="15" font-family="Inter,system-ui,sans-serif">Body Text · 15px / 400 — Regular scientific prose optimized for 65-character readability.</text><text x="40" y="276" fill="#38BDF8" font-size="15" font-family="ui-monospace,monospace">Mono Code · 15px — C_m dV/dt = I_ext - g_Na m^3 h (V - E_Na)  [dt = 0.01 ms]</text><text x="40" y="324" fill="#94A3B8" font-size="12" font-family="ui-monospace,monospace">MICRO LABEL · 12px UPPERCASE — EPISTEMIC STATUS · PROVENANCE · SCALE L1–L9</text>
+</svg>

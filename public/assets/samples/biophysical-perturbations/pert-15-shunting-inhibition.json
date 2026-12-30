@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-15-SHUNTING-INHIBITION",
+  "targetModelId": "MODEL-006",
+  "description": "High-Conductance Divisive Shunting Inhibition (g_I \u00d7 4)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

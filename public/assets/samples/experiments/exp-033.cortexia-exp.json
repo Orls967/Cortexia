@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-033",
+  "title": "BCM Sliding-Threshold Orientation Selectivity & Bidirectional Plasticity",
+  "experimentType": "EXP_SINGLE_PARAM",
+  "modelId": "MODEL-023",
+  "primaryScale": "L4",
+  "hypothesis": "Sliding modification threshold theta_M (~ <y^2>) stabilizes synaptic competition so the neuron becomes selective to a single preferred input pattern.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "durationMs": 10000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "tau_theta_BCM",
+    "Stimulus presentation rate"
+  ],
+  "dependentMetrics": [
+    "Selectivity index",
+    "Threshold trajectory theta_M(t)"
+  ],
+  "validationCaseId": "VAL-OJA-001",
+  "references": [
+    "REF-BCM-1982"
+  ]
+}

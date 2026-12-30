@@ -1,0 +1,45 @@
+{
+  "syllabusId": "SYLLABUS-MOD-06",
+  "moduleId": "MOD-06",
+  "weekNumber": 6,
+  "title": "Sensory, Motor & Autonomic Functional Systems",
+  "scaleFocus": "L6",
+  "primaryRoute": "/explore/systems",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L6.",
+    "Execute and perturb MODEL-017, MODEL-018 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-017",
+      "MODEL-018"
+    ],
+    "experiments": [
+      "EXP-029"
+    ],
+    "quiz": "quizzes/quiz-mod-06.json",
+    "flashcardsJson": "flashcards/json/deck-mod-06.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-06.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-017.ipynb",
+      "notebooks-ipynb/nb-model-018.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

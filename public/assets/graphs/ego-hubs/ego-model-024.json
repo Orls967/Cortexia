@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-024",
+  "hubLabel": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L4",
+  "totalDegree": 50,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-024",
+      "label": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "label": "Temporal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "label": "Parahippocampal Gyrus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPAL-FORMATION",
+      "label": "Hippocampal Formation",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS",
+      "label": "Hippocampus Proper (Cornu Ammonis)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA3",
+      "label": "Hippocampal Subfield CA3",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA1",
+      "label": "Hippocampal Subfield CA1",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-AMYGDALA",
+      "label": "Amygdaloid Complex (Amygdala)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-AMYGDALA-BLA",
+      "label": "Basolateral Amygdala Complex (BLA)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA1",
+      "label": "Hippocampal CA1 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA3",
+      "label": "Hippocampal CA3 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "CELL-COMP-DENDRITIC-SPINE",
+      "label": "Dendritic Spine & Postsynaptic Density (PSD) Compartment",
+      "category": "CELLULAR_COMPONENT",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-NMDAR",
+      "label": "NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B)",
+      "category": "RECEPTOR",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "MOL-PEP-BDNF",
+      "label": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
+      "category": "NEUROTRANSMITTER",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CALMODULIN",
+      "label": "Calmodulin (CaM) Intracellular Ca2+ Sensor",
+      "category": "MOLECULE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CAMKII",
+      "label": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
+      "category": "MOLECULE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CALCINEURIN",
+      "label": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
+      "category": "MOLECULE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CREB",
+      "label": "cAMP Response Element-Binding Protein (CREB1) & IEGs (c-Fos, Arc)",
+      "category": "MOLECULE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-015",
+      "label": "Action Potential Backpropagation into Dendrites (bAP)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "MECH-032",
+      "label": "Early Long-Term Potentiation (E-LTP via CaMKII & AMPAR Insertion)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "MECH-033",
+      "label": "Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "MECH-034",
+      "label": "NMDA- and mGluR-Dependent Long-Term Depression (LTD)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "MECH-035",
+      "label": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-040",
+      "label": "Structural Dendritic Spine Morphogenesis & Turnover",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-007",
+      "label": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
+      "category": "NEURAL_CIRCUIT",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-008",
+      "label": "Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft)",
+      "category": "NEURAL_CIRCUIT",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-015",
+      "label": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+      "category": "NEURAL_CIRCUIT",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "SYS-EMOTION",
+      "label": "Emotion, Threat Valuation & Affective Regulation System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "SYS-MEMORY-CONSOLIDATION",
+      "label": "Declarative & Spatial Memory Consolidation System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-TEMPORAL-LOBE",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPAL-FORMATION",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS-CA3",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-HIPPOCAMPUS-CA1",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-AMYGDALA",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-AMYGDALA-BLA",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-CA1",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-CA3",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-COMP-DENDRITIC-SPINE",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-NMDAR",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-PEP-BDNF",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CALMODULIN",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CAMKII",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CALCINEURIN",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CREB",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-015",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-032",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-033",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-034",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-035",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-040",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-007",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-008",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-015",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-EMOTION",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-MEMORY-CONSOLIDATION",
+      "target": "MODEL-024",
+      "relationType": "MODELED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

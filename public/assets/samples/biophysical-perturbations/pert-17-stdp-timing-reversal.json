@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-17-STDP-TIMING-REVERSAL",
+  "targetModelId": "MODEL-024",
+  "description": "STDP Pairing Flip (\u0394t = +10 ms LTP vs \u221210 ms LTD)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 1.5
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

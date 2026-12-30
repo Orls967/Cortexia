@@ -1,0 +1,23 @@
+{
+  "id": "REF-HILLE-2001",
+  "type": "book",
+  "title": "Ion Channels of Excitable Membranes (3rd Edition)",
+  "author": [
+    {
+      "family": "Hille",
+      "given": "B."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2001
+      ]
+    ]
+  },
+  "container-title": "Sinauer Associates / Oxford University Press",
+  "DOI": null,
+  "URL": "https://global.oup.com/",
+  "note": "Definitive biophysics reference on ion channel gating, selectivity filters, and Nernst/GHK thermodynamics",
+  "keyword": "Ion Channels, Nernst, GHK, Biophysics"
+}

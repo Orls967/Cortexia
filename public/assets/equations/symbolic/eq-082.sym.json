@@ -1,0 +1,33 @@
+{
+  "equationId": "EQ-082",
+  "name": "Watts-Strogatz Local and Global Clustering Coefficient",
+  "domain": "Network Science",
+  "latex": "C_i = \\frac{2t_i}{k_i(k_i - 1)}, \\qquad t_i = \\frac{1}{2}\\sum_{j,h} A_{ij}A_{ih}A_{jh}, \\qquad C = \\frac{1}{N}\\sum_{i=1}^N C_i",
+  "mathmlPath": "exports/mathml/eq-082.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "C_i",
+      "meaning": "Local clustering coefficient",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "t_i",
+      "meaning": "Number of triangles around node i",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-028"
+  ],
+  "references": [
+    "REF-WATTS-STROGATZ-1998",
+    "REF-RUBINOV-2010"
+  ],
+  "schemaVersion": "1.0.0"
+}

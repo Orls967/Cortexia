@@ -1,0 +1,27 @@
+{
+  "id": "REF-PETERSEN-POSNER-2012",
+  "type": "article-journal",
+  "title": "The attention system of the human brain: 20 years after",
+  "author": [
+    {
+      "family": "Petersen",
+      "given": "S. E."
+    },
+    {
+      "family": "Posner",
+      "given": "M. I."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2012
+      ]
+    ]
+  },
+  "container-title": "Annual Review of Neuroscience",
+  "DOI": "10.1146/annurev-neuro-062111-150525",
+  "URL": "https://doi.org/10.1146/annurev-neuro-062111-150525",
+  "note": "Alerting, orienting, and frontoparietal/cingulo-opercular executive attention networks",
+  "keyword": "Attention, Executive Control"
+}

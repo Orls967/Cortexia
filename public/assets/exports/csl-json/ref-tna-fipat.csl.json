@@ -1,0 +1,22 @@
+{
+  "id": "REF-TNA-FIPAT",
+  "type": "dataset",
+  "title": "Terminologia Neuroanatomica (TNA)",
+  "author": [
+    {
+      "literal": "Federative International Programme for Anatomical Terminology (FIPAT)"
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2017
+      ]
+    ]
+  },
+  "container-title": "International Federation of Associations of Anatomists (IFAA)",
+  "DOI": null,
+  "URL": "https://fipat.library.dal.ca/",
+  "note": "Official international standard for central and peripheral human neuroanatomical terminology",
+  "keyword": "Neuroanatomy, Nomenclature"
+}

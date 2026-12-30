@@ -1,0 +1,23 @@
+{
+  "id": "REF-BREAKSPEAR-2017",
+  "type": "article-journal",
+  "title": "Dynamic models of large-scale brain activity",
+  "author": [
+    {
+      "family": "Breakspear",
+      "given": "M."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2017
+      ]
+    ]
+  },
+  "container-title": "Nature Neuroscience",
+  "DOI": "10.1038/nn.4497",
+  "URL": "https://doi.org/10.1038/nn.4497",
+  "note": "Mathematical hierarchy linking microscopic spiking neurons, neural masses, and whole-brain connectomes",
+  "keyword": "Multi-Scale Modeling, Whole-Brain Dynamics"
+}

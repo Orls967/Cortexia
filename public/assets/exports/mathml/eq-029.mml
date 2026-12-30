@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-029 Analytical CUBA-LIF Steady-State f-I Curve: Exact closed-form firing frequency of a leaky integrate-and-fire neuron under constant current.">
+  <semantics>
+    <mrow><mrow><mi>f</mi><mo>(</mo><msub><mi>I</mi><mn>0</mn></msub><mo>)</mo></mrow><mo>=</mo><mrow><mo>≤</mo><mi>ft</mi><mo>[</mo><msub><mi>τ</mi><mi>ref</mi></msub><mo>+</mo><msub><mi>τ</mi><mi>m</mi></msub><mi>ln</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>/</mo><msub><mi>R</mi><mi>m</mi></msub><msub><mi>I</mi><mn>0</mn></msub><mo>+</mo><msub><mi>E</mi><mi>L</mi></msub><mo>-</mo><msub><mi>V</mi><mi>reset</mi></msub><msub><mi>R</mi><mi>m</mi></msub><msub><mi>I</mi><mn>0</mn></msub><mo>+</mo><msub><mi>E</mi><mi>L</mi></msub><mo>-</mo><msub><mi>V</mi><mi>th</mi></msub><mo>)</mo><msup><mo>]</mo><mi>-</mi></msup><mn>1</mn><mi>Theta</mi><mo>(</mo><msub><mi>I</mi><mn>0</mn></msub><mo>-</mo><msub><mi>I</mi><mi>rh</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">f(I_0) = \left[\tau_{\mathrm{ref}} + \tau_m \ln\left(\frac{R_m I_0 + E_L - V_{\mathrm{reset}}}{R_m I_0 + E_L - V_{\mathrm{th}}}\right)\right]^{-1} \Theta(I_0 - I_{\mathrm{rh}})</annotation>
+  </semantics>
+</math>

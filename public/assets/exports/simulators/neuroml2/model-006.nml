@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_006">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-006: Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) (Integrate-and-Fire (LIF), scale L3). Integrates excitatory and inhibitory conductances that dynamically modulate effective membrane resistance and time constant. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_006" description="Point-neuron LIF with reversal-potential synaptic conductances">
+    <Parameter name="C_m_COBA" dimension="pF" description="PARAM-023: COBA-LIF Total Membrane Capacitance (default=200.0 pF)" />
+    <Parameter name="g_L_COBA" dimension="nS" description="PARAM-024: COBA-LIF Leak Conductance (default=10.0 nS)" />
+    <Dynamics>
+      <StateVariable name="V" dimension="mV" exposure="V" />
+      <StateVariable name="g_E" dimension="nS" exposure="g_E" />
+      <StateVariable name="g_I" dimension="nS" exposure="g_I" />
+      <OnStart>
+        <StateAssignment variable="V" value="-70.0" />
+        <StateAssignment variable="g_E" value="0.0" />
+        <StateAssignment variable="g_I" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-006" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-030" name="Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE" lhsUnit="pA" rhsUnit="pA">C_m \frac{dV}{dt} = -g_L(V - E_L) - g_E(t)(V - E_E) - g_I(t)(V - E_I) + I_{\mathrm{ext}}(t)</equation>
+      <equation id="EQ-031" name="Effective Time Constant of Conductance-Driven Membrane" lhsUnit="ms" rhsUnit="ms">\tau_{\mathrm{eff}}(t) = \frac{C_m}{g_L + g_E(t) + g_I(t)}</equation>
+      <equation id="EQ-028" name="Integrate-and-Fire Threshold Reset and Refractory Rule" lhsUnit="mV" rhsUnit="mV">V(t^-) \ge V_{\mathrm{th}} \implies t_{\mathrm{sp}} = t, \quad V(t^+) \leftarrow V_{\mathrm{reset}}, \quad V(t) = V_{\mathrm{reset}} \ \forall t \in (t_{\mathrm{sp}}, t_{\mathrm{sp}}+\tau_{\mathrm{ref}}]</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-DESTEXHE-1994" />
+      <reference id="REF-GERSTNER-2014" />
+    </references>
+  </annotation>
+</neuroml>

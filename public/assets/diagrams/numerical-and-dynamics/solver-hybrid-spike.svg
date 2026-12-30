@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" role="img" aria-label="SOLVER-HYBRID-SPIKE Hybrid Event-Driven Spike Solver">
+  <rect x="1" y="1" width="518" height="238" rx="10" fill="#111827" stroke="#334155"/>
+  <rect x="16" y="12" width="152" height="22" rx="4" fill="#0D1422" stroke="#F43F5E"/>
+  <text x="92" y="27" text-anchor="middle" fill="#F43F5E" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">SOLVER-HYBRID-SPIKE</text>
+  <text x="178" y="27" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Hybrid Event-Driven Spike Solver</text>
+  <rect x="434" y="12" width="70" height="22" rx="4" fill="#0D1422" stroke="#1E293B"/>
+  <text x="469" y="27" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">O(h²)–O(h⁴)</text>
+
+  <rect x="18" y="54" width="240" height="150" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="28" y="70" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">TIME-STEP STENCIL (tₙ → tₙ₊₁)</text>
+  <path d="M42 164 C96 154 148 118 218 88" fill="none" stroke="#F43F5E" stroke-width="2.2"/><circle cx="42" cy="164" r="4.5" fill="#F43F5E"/><circle cx="144" cy="124" r="4.5" fill="#F59E0B"/><circle cx="218" cy="88" r="5" fill="#F1F5F9" stroke="#F43F5E" stroke-width="2"/><text x="130" y="184" text-anchor="middle" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">Exact / Event Propagator</text>
+
+  <rect x="274" y="54" width="228" height="150" rx="6" fill="#0A0E17" stroke="#1E293B"/>
+  <text x="284" y="70" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">STABILITY REGION (hλ-PLANE)</text>
+  <line x1="282" y1="129.0" x2="494" y2="129.0" stroke="#334155"/>
+  <line x1="429.0" y1="76" x2="429.0" y2="196" stroke="#334155"/>
+  <ellipse cx="393.0" cy="129.0" rx="44" ry="34" fill="#F43F5E" fill-opacity="0.24" stroke="#F43F5E" stroke-width="2"/><line x1="290.0" y1="86.0" x2="488.0" y2="86.0" stroke="#F59E0B" stroke-dasharray="4 3"/><text x="484.0" y="80.0" text-anchor="end" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">V_thresh reset</text>
+  <text x="492" y="125.0" text-anchor="end" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">Re</text>
+  <text x="433.0" y="84" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">Im</text>
+
+  <text x="18" y="224" fill="#CBD5E1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Root-interpolated spike &amp; reset</text>
+</svg>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_015">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-015: Electrical Gap-Junction Ohmic Coupling Model (Conductance-Based Synapses, scale L4). Direct bidirectional current flow across connexin-36 gap junctions synchronizing interneuron and olivary networks. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_015" description="Symmetric diffusive electrotonic coupling">
+    <Parameter name="g_gap" dimension="nS" description="PARAM-048: Electrical Gap-Junction Conductance (default=1.5 nS)" />
+    <Dynamics>
+      <StateVariable name="I_gap" dimension="pA" exposure="I_gap" />
+      <OnStart>
+        <StateAssignment variable="I_gap" value="0.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-015" solver="SOLVER-RK4" defaultDtMs="0.05">
+      <equation id="EQ-046" name="Electrical Gap-Junction Ohmic Coupling Current" lhsUnit="pA" rhsUnit="pA">I_{\mathrm{gap}, i} = \sum_{j} g_{\mathrm{gap}, ij}(V_j - V_i)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-KANDEL-2021" />
+    </references>
+  </annotation>
+</neuroml>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-076 Classical Fourth-Order Runge-Kutta (RK4) Step Update: Fourth-order accurate explicit ODE integrator with local truncation error O(h^5) and global error O(h^4).">
+  <semantics>
+    <mrow><mrow><msub><mi>y</mi><mi>n</mi></msub><mo>+</mo><mn>1</mn></mrow><mo>=</mo><mrow><msub><mi>y</mi><mi>n</mi></msub><mo>+</mo><mo>/</mo><mi>h</mi><mn>6</mn><mo>(</mo><msub><mi>k</mi><mn>1</mn></msub><mo>+</mo><mn>2</mn><msub><mi>k</mi><mn>2</mn></msub><mo>+</mo><mn>2</mn><msub><mi>k</mi><mn>3</mn></msub><mo>+</mo><msub><mi>k</mi><mn>4</mn></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\mathbf{y}_{n+1} = \mathbf{y}_n + \frac{h}{6}(\mathbf{k}_1 + 2\mathbf{k}_2 + 2\mathbf{k}_3 + \mathbf{k}_4)</annotation>
+  </semantics>
+</math>

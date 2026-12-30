@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-011",
+  "title": "FitzHugh-Nagumo Phase-Plane Nullcline & Separatrix Exploration",
+  "experimentType": "EXP_SINGLE_PARAM",
+  "modelId": "MODEL-004",
+  "primaryScale": "L3",
+  "hypothesis": "Phase-plane trajectories cross the cubic v-nullcline middle branch to execute a large excitable excursion before relaxing along w.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "durationMs": 200.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "I_ext",
+    "Initial state (v_0, w_0)"
+  ],
+  "dependentMetrics": [
+    "Phase-plane trajectory",
+    "Limit-cycle period"
+  ],
+  "validationCaseId": "VAL-FHN-001",
+  "references": [
+    "REF-FITZHUGH-1961"
+  ]
+}

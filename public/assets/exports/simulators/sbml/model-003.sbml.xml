@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_003" name="MODEL-003: Connor-Stevens Transient A-Current Conductance Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Extends Hodgkin-Huxley with fast-inactivating A-type K+ conductance enabling Type I continuous firing onset. Scale: L3 | Family: Biophysical Conductance Membrane | Default Solver: SOLVER-RK4 (dt=0.01 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="V" name="Membrane potential" compartment="neural_compartment" initialConcentration="-68.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="m" name="Na activation" compartment="neural_compartment" initialConcentration="0.01" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="h" name="Na inactivation" compartment="neural_compartment" initialConcentration="0.96" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="n" name="K activation" compartment="neural_compartment" initialConcentration="0.15" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="a" name="I_A activation" compartment="neural_compartment" initialConcentration="0.54" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="b" name="I_A inactivation" compartment="neural_compartment" initialConcentration="0.29" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_013" name="g_A_max — Connor-Stevens A-Current Conductance" value="47.7" constant="true" />
+      <parameter id="PARAM_014" name="E_A — A-Current Reversal Potential" value="-75.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="V">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>V</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="m">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>m</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="h">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>h</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="n">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>n</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="a">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>a</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="b">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>b</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

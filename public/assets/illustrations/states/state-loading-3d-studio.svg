@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160" width="220" height="160" role="img" aria-label="Loading 3D Studio...">
+  <rect width="220" height="160" rx="12" fill="#0D1422" stroke="#1E293B" stroke-width="1.5"/>
+  <style>@media(prefers-reduced-motion:reduce){.sp{animation:none!important}}.sp{transform-origin:110px 62px;animation:spin 2.2s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}</style><circle cx="110" cy="62" r="30" fill="none" stroke="#1E293B" stroke-width="3"/><path class="sp" d="M110,32 A30,30 0 0 1 140,62" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/><circle cx="110" cy="62" r="10" fill="#38BDF8" fill-opacity="0.25"/>
+  <text x="110" y="132" text-anchor="middle" fill="#F1F5F9" font-family="Inter,sans-serif" font-size="11.5" font-weight="600">Loading 3D Studio...</text>
+  <text x="110" y="147" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono,monospace" font-size="9">WebGL2 + BVH Initializing</text>
+</svg>

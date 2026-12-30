@@ -1,0 +1,23 @@
+{
+  "id": "REF-FITZHUGH-1961",
+  "type": "article-journal",
+  "title": "Impulses and physiological states in theoretical models of nerve membrane",
+  "author": [
+    {
+      "family": "FitzHugh",
+      "given": "R."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1961
+      ]
+    ]
+  },
+  "container-title": "Biophysical Journal",
+  "DOI": "10.1016/S0006-3495(61)86902-6",
+  "URL": "https://doi.org/10.1016/S0006-3495(61)86902-6",
+  "note": "2D cubic-linear phase-plane reduction of excitable nerve membranes",
+  "keyword": "Dynamical Systems, Phase Plane, FitzHugh-Nagumo"
+}

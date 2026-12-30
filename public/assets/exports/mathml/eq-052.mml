@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-052 Wilson-Cowan Inhibitory Population Rate ODE: Mean-field rate dynamics of the coupled inhibitory interneuron population.">
+  <semantics>
+    <mrow><mrow><msub><mi>τ</mi><mi>I</mi></msub><mo>/</mo><mi>dI</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mi>I</mi><mo>+</mo><mo>(</mo><mn>1</mn><mo>-</mo><msub><mi>r</mi><mi>I</mi></msub><mi>I</mi><mo>)</mo><mo>,</mo><mi>mathcal</mi><msub><mi>S</mi><mi>I</mi></msub><mo>(</mo><msub><mi>w</mi><mi>IE</mi></msub><mi>E</mi><mo>-</mo><msub><mi>w</mi><mi>II</mi></msub><mi>I</mi><mo>+</mo><msub><mi>Q</mi><mi>ext</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\tau_I \frac{dI}{dt} = -I + (1 - r_I I)\,\mathcal{S}_I(w_{IE}E - w_{II}I + Q_{\mathrm{ext}}(t))</annotation>
+  </semantics>
+</math>

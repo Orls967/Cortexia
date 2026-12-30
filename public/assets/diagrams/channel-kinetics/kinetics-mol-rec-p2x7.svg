@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="MOL-REC-P2X7 kinetics Purinergic ATP-Gated Ionotropic Receptor (P2X4 / P2X7)">
+  <rect width="720" height="340" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="24" y="20" width="146" height="24" rx="6" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8"/>
+  <text x="97" y="36" text-anchor="middle" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">MOL-REC-P2X7</text>
+  <text x="184" y="37" fill="#F8FAFC" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">Purinergic ATP-Gated Ionotropic Receptor (P2X4</text>
+  <text x="24" y="64" fill="#94A3B8" font-size="11.5" font-family="ui-monospace,monospace">Category: LIGAND_GATED_RECEPTOR · Specificity: Extracellular ATP -&gt; Na+/Ca2+/K+ · Subunits: P2RX4, P2RX7</text>
+  <line x1="24" y1="80" x2="696" y2="80" stroke="#1E293B"/>
+  
+            <rect x="44" y="102" width="302" height="178" rx="8" fill="#0F172A" stroke="#1E293B"/>
+            <text x="64" y="120" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">HILL DOSE–RESPONSE (n_H = 1.8)</text>
+            <line x1="64" y1="254" x2="324" y2="254" stroke="#475569"/>
+            <line x1="64" y1="124" x2="64" y2="254" stroke="#475569"/>
+            <path d="M64.0,254.0 L68.3,253.7 L72.7,253.1 L77.0,252.2 L81.3,251.0 L85.7,249.5 L90.0,247.8 L94.3,246.0 L98.7,244.0 L103.0,241.8 L107.3,239.6 L111.7,237.2 L116.0,234.8 L120.3,232.3 L124.7,229.8 L129.0,227.3 L133.3,224.7 L137.7,222.2 L142.0,219.7 L146.3,217.1 L150.7,214.7 L155.0,212.2 L159.3,209.8 L163.7,207.4 L168.0,205.1 L172.3,202.9 L176.7,200.7 L181.0,198.5 L185.3,196.4 L189.7,194.4 L194.0,192.4 L198.3,190.5 L202.7,188.6 L207.0,186.8 L211.3,185.1 L215.7,183.4 L220.0,181.8 L224.3,180.2 L228.7,178.7 L233.0,177.2 L237.3,175.8 L241.7,174.4 L246.0,173.1 L250.3,171.8 L254.7,170.5 L259.0,169.3 L263.3,168.2 L267.7,167.0 L272.0,166.0 L276.3,164.9 L280.7,163.9 L285.0,162.9 L289.3,162.0 L293.7,161.1 L298.0,160.2 L302.3,159.3 L306.7,158.5 L311.0,157.7 L315.3,156.9 L319.7,156.2 L324.0,155.4" fill="none" stroke="#38BDF8" stroke-width="2.5"/>
+            <text x="194" y="271" text-anchor="middle" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">log [Agonist] (µM) · EC50</text>
+
+            <rect x="386" y="102" width="306" height="178" rx="8" fill="#0F172A" stroke="#1E293B"/>
+            <text x="412" y="120" fill="#F59E0B" font-size="11" font-weight="700" font-family="ui-monospace,monospace">SYNAPTIC CONDUCTANCE g_syn(t) &amp; DECAY</text>
+            <line x1="412" y1="254" x2="678" y2="254" stroke="#475569"/>
+            <line x1="412" y1="124" x2="412" y2="254" stroke="#475569"/>
+            <path d="M412.0,254.0 L416.4,179.0 L420.9,153.5 L425.3,148.0 L429.7,150.3 L434.2,155.6 L438.6,161.7 L443.0,168.0 L447.5,173.9 L451.9,179.6 L456.3,184.9 L460.8,189.8 L465.2,194.4 L469.6,198.6 L474.1,202.6 L478.5,206.3 L482.9,209.7 L487.4,212.8 L491.8,215.8 L496.2,218.5 L500.7,221.0 L505.1,223.4 L509.5,225.6 L514.0,227.6 L518.4,229.5 L522.8,231.2 L527.3,232.9 L531.7,234.4 L536.1,235.8 L540.6,237.1 L545.0,238.3 L549.4,239.4 L553.9,240.5 L558.3,241.4 L562.7,242.3 L567.2,243.2 L571.6,243.9 L576.0,244.6 L580.5,245.3 L584.9,245.9 L589.3,246.5 L593.8,247.0 L598.2,247.5 L602.6,248.0 L607.1,248.4 L611.5,248.8 L615.9,249.2 L620.4,249.5 L624.8,249.9 L629.2,250.2 L633.7,250.4 L638.1,250.7 L642.5,250.9 L647.0,251.1 L651.4,251.3 L655.8,251.5 L660.3,251.7 L664.7,251.9 L669.1,252.0 L673.6,252.2 L678.0,252.3" fill="none" stroke="#F59E0B" stroke-width="2.5"/>
+            <text x="545" y="271" text-anchor="middle" fill="#94A3B8" font-size="9.5" font-family="ui-monospace,monospace">Time Post-Release (0 – 80 ms)</text>
+            
+  <text x="24" y="314" fill="#64748B" font-size="10.5" font-family="ui-monospace,monospace">CORTEXIA BIOPHYSICAL KINETICS · NON-CLINICAL MECHANISTIC REFERENCE · REF-TRAYNELIS-2010, REF-SIGEL-2012</text>
+</svg>

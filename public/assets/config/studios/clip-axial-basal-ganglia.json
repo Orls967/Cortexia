@@ -1,0 +1,14 @@
+{
+  "configType": "studio-clipping-plane",
+  "presetId": "clip-axial-basal-ganglia",
+  "description": "Axial Basal Ganglia Cut (Z = +5 mm)",
+  "planeNormal": [
+    0,
+    0,
+    1
+  ],
+  "planeConstant": 0.05,
+  "capColor": "#1e293b",
+  "showHelperGrid": true,
+  "schemaVersion": "1.0.0"
+}

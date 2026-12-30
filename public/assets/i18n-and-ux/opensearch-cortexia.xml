@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>CORTEXIA</ShortName>
+  <Description>Search 616 UCES neuroscience entities, 28 models, 108 equations, and 82 references in CORTEXIA.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <Url type="text/html" method="get" template="https://orls967.github.io/Cortexia/knowledge?q={searchTerms}"/>
+</OpenSearchDescription>

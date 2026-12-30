@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-001",
+  "title": "Hodgkin-Huxley Action Potential Threshold & Rheobase Step",
+  "experimentType": "EXP_SINGLE_PARAM",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Increasing external step current I_ext above ~6.2 uA/cm^2 triggers an all-or-none regenerative Na+ action potential.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 50.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "I_ext"
+  ],
+  "dependentMetrics": [
+    "Peak voltage V_max (mV)",
+    "First spike latency (ms)"
+  ],
+  "validationCaseId": "VAL-HH-002",
+  "references": [
+    "REF-HH-1952"
+  ]
+}

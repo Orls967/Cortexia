@@ -1,0 +1,141 @@
+{
+  "quizId": "QUIZ-MOD-07",
+  "moduleId": "MOD-07",
+  "title": "Oscillations, Neural Mass Models & Whole-Brain Connectomics",
+  "scaleFocus": "L7",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-07-01",
+      "difficulty": "foundational",
+      "stem": "In the Kuramoto model (MODEL-027), what does an order parameter R ≈ 1 indicate?",
+      "options": [
+        "Complete incoherence across oscillators",
+        "High global phase synchronization across cortical nodes",
+        "Zero coupling strength K = 0",
+        "Numerical divergence"
+      ],
+      "correctIndex": 1,
+      "rationale": "R = |(1/N) Σ exp(i θ_j)| ranges from 0 (desynchronized phases) to 1 (identical phase alignment).",
+      "linkedEntities": [
+        "MODEL-027"
+      ],
+      "linkedEquations": [
+        "EQ-077"
+      ],
+      "references": [
+        "REF-KURAMOTO-1984"
+      ]
+    },
+    {
+      "id": "Q-MOD-07-02",
+      "difficulty": "foundational",
+      "stem": "What frequency band characterizes the posterior eyes-closed resting human alpha rhythm?",
+      "options": [
+        "0.5–4 Hz",
+        "4–7 Hz",
+        "8–12 Hz",
+        "30–80 Hz"
+      ],
+      "correctIndex": 2,
+      "rationale": "Occipital-parietal alpha oscillations (8–12 Hz) peak during relaxed eyes-closed wakefulness and attenuate upon visual engagement.",
+      "linkedEntities": [
+        "MODEL-018"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-BUZSAKI-2006"
+      ]
+    },
+    {
+      "id": "Q-MOD-07-03",
+      "difficulty": "intermediate",
+      "stem": "What does the Jansen-Rit neural mass model (MODEL-018) combine to generate realistic cortical alpha and evoked potentials?",
+      "options": [
+        "Three interacting populations: pyramidal cells, excitatory interneurons, and inhibitory interneurons",
+        "Single Na+ ion channels",
+        "100,000 binary perceptrons",
+        "Vascular smooth muscle only"
+      ],
+      "correctIndex": 0,
+      "rationale": "Feedback loops between pyramidal cells and excitatory/inhibitory interneuron populations reproduce EEG alpha rhythms and epileptiform spikes.",
+      "linkedEntities": [
+        "MODEL-018"
+      ],
+      "linkedEquations": [
+        "EQ-045"
+      ],
+      "references": [
+        "REF-JANSEN-RIT-1995"
+      ]
+    },
+    {
+      "id": "Q-MOD-07-04",
+      "difficulty": "intermediate",
+      "stem": "What is a 'rich-club' in human structural brain connectomics?",
+      "options": [
+        "Regions with the lowest metabolic rate",
+        "A subset of high-degree hub regions (e.g., precuneus, superior frontal) more densely interconnected with each other than expected by chance",
+        "Only cerebellar lobules",
+        "Peripheral spinal ganglia"
+      ],
+      "correctIndex": 1,
+      "rationale": "Rich-club hubs form a central high-capacity communication backbone; ablating them sharply reduces global efficiency E_glob.",
+      "linkedEntities": [
+        "MODEL-028"
+      ],
+      "linkedEquations": [
+        "EQ-080"
+      ],
+      "references": [
+        "REF-SPORNS-2010"
+      ]
+    },
+    {
+      "id": "Q-MOD-07-05",
+      "difficulty": "advanced",
+      "stem": "Why is structural connectivity (SC) not identical to functional connectivity (FC)?",
+      "options": [
+        "SC is measured in Hz while FC is in meters",
+        "FC reflects dynamic statistical dependencies shaped by multi-step polysynaptic paths, conduction delays, and brain state atop the SC scaffold",
+        "FC ignores cortical regions",
+        "SC changes every 10 ms"
+      ],
+      "correctIndex": 1,
+      "rationale": "Two regions with no direct white-matter tract can still exhibit high FC via indirect network pathways and shared neuromodulatory state.",
+      "linkedEntities": [
+        "MODEL-028"
+      ],
+      "linkedEquations": [
+        "EQ-079"
+      ],
+      "references": [
+        "REF-SPORNS-2010"
+      ]
+    },
+    {
+      "id": "Q-MOD-07-06",
+      "difficulty": "advanced",
+      "stem": "What does high metastability SD(R(t)) signify in whole-brain coupled oscillator dynamics?",
+      "options": [
+        "Rigid epileptic hypersynchrony",
+        "Flexible transient integration and segregation between functional sub-networks near criticality",
+        "Complete cortical silence",
+        "Solver step-size overflow"
+      ],
+      "correctIndex": 1,
+      "rationale": "Operating near the critical coupling transition maximizes dynamic repertoire (metastability), enabling rapid switching among resting-state networks.",
+      "linkedEntities": [
+        "MODEL-027"
+      ],
+      "linkedEquations": [
+        "EQ-077"
+      ],
+      "references": [
+        "REF-DECO-2011"
+      ]
+    }
+  ]
+}

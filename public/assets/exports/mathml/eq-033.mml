@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-033 Ermentrout-Kopell Theta-Neuron Phase Transformation: Exact trigonometric transformation mapping QIF voltage (-inf, +inf) onto phase circle [-pi, pi].">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>d</mi><mi>θ</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>(</mo><mn>1</mn><mo>-</mo><mi>cos</mi><mi>θ</mi><mo>)</mo><mo>+</mo><mo>(</mo><mn>1</mn><mo>+</mo><mi>cos</mi><mi>θ</mi><mo>)</mo><mo>,</mo><mi>β</mi><msub><mi>I</mi><mi>ext</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{d\theta}{dt} = (1 - \cos\theta) + (1 + \cos\theta)\,\beta I_{\mathrm{ext}}(t)</annotation>
+  </semantics>
+</math>

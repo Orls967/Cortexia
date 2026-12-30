@@ -1,0 +1,269 @@
+{
+  "manifestId": "a11y-mechanisms-52",
+  "title": "Causal Feedback Loop Verbal Walkthroughs for 52 MECH-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 52,
+  "entries": [
+    {
+      "id": "MECH-001",
+      "altText": "Resting Membrane Potential Generation",
+      "longDescription": "Timescale Continuous steady state. Establishment of negative intracellular potential (-65 to -75 mV) via K2P leak channels and Na+/K+-ATPase gradients."
+    },
+    {
+      "id": "MECH-002",
+      "altText": "Nernst Electrochemical Equilibrium Balance",
+      "longDescription": "Timescale Microseconds to steady state. Thermodynamic balance between concentration gradient diffusion and electrical drift across a selective pore."
+    },
+    {
+      "id": "MECH-003",
+      "altText": "Electrogenic Na+/K+-ATPase Active Ion Pumping",
+      "longDescription": "Timescale Milliseconds to minutes. ATP-hydrolyzing extrusion of 3 Na+ for 2 K+ imported, maintaining ionic driving forces after spike trains."
+    },
+    {
+      "id": "MECH-004",
+      "altText": "Chloride Homeostasis & Developmental GABA Polarity Shift (NKCC1 to KCC2)",
+      "longDescription": "Timescale Days to developmental stages. Upregulation of KCC2 chloride extrusion lowers internal [Cl-], converting GABA_A responses from depolarizing to hyperpolarizing."
+    },
+    {
+      "id": "MECH-005",
+      "altText": "Membrane Capacitive Charging & RC Low-Pass Filtering",
+      "longDescription": "Timescale 1 to 50 ms. Lipid bilayer capacitance integrates current inputs with characteristic time constant tau_m = R_m * C_m."
+    },
+    {
+      "id": "MECH-006",
+      "altText": "Voltage-Sensor S4 Helix Translocation",
+      "longDescription": "Timescale 0.05 to 1 ms. Outward movement of positively charged arginine residues in S4 segments upon depolarization opens voltage-gated channel pores."
+    },
+    {
+      "id": "MECH-007",
+      "altText": "Action Potential Threshold & Regenerative Na+ Upstroke",
+      "longDescription": "Timescale 0.1 to 0.5 ms. Positive Hodgkin cycle where depolarization opens NaV m-gates, driving rapid inward I_Na toward E_Na."
+    },
+    {
+      "id": "MECH-008",
+      "altText": "Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate)",
+      "longDescription": "Timescale 0.5 to 2 ms. Intracellular III-IV linker IFM motif occludes the inner NaV pore shortly after activation, terminating the AP peak."
+    },
+    {
+      "id": "MECH-009",
+      "altText": "Delayed-Rectifier Potassium Repolarization & Afterhyperpolarization",
+      "longDescription": "Timescale 1 to 10 ms. Slowly activating Kv channels (n^4) conduct outward K+ current to restore resting potential and produce an undershoot toward E_K."
+    },
+    {
+      "id": "MECH-010",
+      "altText": "Absolute and Relative Refractory Periods",
+      "longDescription": "Timescale 1 to 15 ms. NaV inactivation prevents immediate re-excitation (absolute), while residual elevated g_K elevates threshold (relative)."
+    },
+    {
+      "id": "MECH-011",
+      "altText": "Anodal Break (Post-Inhibitory Rebound) Excitation",
+      "longDescription": "Timescale 5 to 50 ms. Prolonged hyperpolarization removes baseline NaV inactivation (increases h) and lowers Kv activation (n), triggering a rebound spike upon release."
+    },
+    {
+      "id": "MECH-012",
+      "altText": "Axon Initial Segment (AIS) Spike Initiation",
+      "longDescription": "Timescale 0.1 to 1 ms. High NaV1.6 density and electrical isolation at the distal AIS make it the lowest-threshold site for action potential initiation."
+    },
+    {
+      "id": "MECH-013",
+      "altText": "Unmyelinated Continuous Cable Conduction",
+      "longDescription": "Timescale Velocity 0.5 to 2 m/s. Local circuit axial currents continuously depolarize adjacent unmyelinated membrane segments with velocity proportional to sqrt(diameter)."
+    },
+    {
+      "id": "MECH-014",
+      "altText": "Myelinated Saltatory Conduction Across Nodes of Ranvier",
+      "longDescription": "Timescale Velocity 10 to 120 m/s. Low-capacitance myelin internodes guide fast electrotonic current between NaV1.6-dense Nodes of Ranvier, saving metabolic energy."
+    },
+    {
+      "id": "MECH-015",
+      "altText": "Action Potential Backpropagation into Dendrites (bAP)",
+      "longDescription": "Timescale 1 to 5 ms. Somatic spikes actively propagate retrogradely into apical/basal dendrites via NaV1.2 channels to provide the postsynaptic timing signal for STDP."
+    },
+    {
+      "id": "MECH-016",
+      "altText": "Type I (SNIC) vs Type II (Hopf) Neuronal Excitability",
+      "longDescription": "Timescale 10 to 1000 ms. Dynamical bifurcation mechanism distinguishing continuous zero-frequency onset (integrators) from discontinuous finite-frequency onset (resonators)."
+    },
+    {
+      "id": "MECH-017",
+      "altText": "Spike-Frequency Adaptation (M-Current & AHP Channels)",
+      "longDescription": "Timescale 50 to 500 ms. Gradual slowing of firing rate during sustained current injection mediated by Kv7 (I_M) and Ca2+-activated SK/BK potassium currents."
+    },
+    {
+      "id": "MECH-018",
+      "altText": "Thalamocortical Low-Threshold CaV3.1 T-Current Bursting",
+      "longDescription": "Timescale 20 to 200 ms. Hyperpolarization de-inactivates T-type Ca2+ channels, generating a slow Ca2+ crown capped by a high-frequency burst of Na+/K+ spikes."
+    },
+    {
+      "id": "MECH-019",
+      "altText": "Presynaptic CaV2.1/2.2 Microdomain Calcium Influx",
+      "longDescription": "Timescale 0.2 to 1 ms. Arriving action potential opens active-zone P/Q- and N-type Ca2+ channels, creating a localized 10–100 uM Ca2+ nanodomain."
+    },
+    {
+      "id": "MECH-020",
+      "altText": "SNARE Complex Zippering & Synaptotagmin-1 Vesicle Exocytosis",
+      "longDescription": "Timescale 0.1 to 0.5 ms. Ca2+ binding to Synaptotagmin-1 C2 domains triggers full trans-SNARE zippering and fusion pore opening within a fraction of a millisecond."
+    },
+    {
+      "id": "MECH-021",
+      "altText": "Vesicular Endocytosis, Re-acidification & Neurotransmitter Refilling",
+      "longDescription": "Timescale 100 ms to 20 s. Clathrin/dynamin membrane retrieval followed by V-ATPase proton pumping and VGLUT/VGAT vesicular reloading."
+    },
+    {
+      "id": "MECH-022",
+      "altText": "Fast AMPA-Mediated Excitatory Postsynaptic Transmission (EPSP)",
+      "longDescription": "Timescale 0.4 to 10 ms. Glutamate binding to postsynaptic AMPA receptors opens Na+/K+ channels (E_rev ~ 0 mV), generating rapid depolarizing EPSCs."
+    },
+    {
+      "id": "MECH-023",
+      "altText": "NMDA Receptor Coincidence Detection & Mg2+ Unblock",
+      "longDescription": "Timescale 2 to 150 ms. Requires concurrent presynaptic glutamate and postsynaptic depolarization to expel Mg2+ and admit Ca2+ into the dendritic spine."
+    },
+    {
+      "id": "MECH-024",
+      "altText": "Fast GABA_A Hyperpolarizing and Shunting Inhibition (IPSP)",
+      "longDescription": "Timescale 0.5 to 20 ms. GABA opens Cl-/HCO3- channels (E_GABA ~ -75 mV), hyperpolarizing the membrane and dividing excitatory input resistance (shunting)."
+    },
+    {
+      "id": "MECH-025",
+      "altText": "Slow Metabotropic GABA_B & GIRK Potassium Inhibition",
+      "longDescription": "Timescale 100 to 500 ms. GABA_B Gi/o beta-gamma subunits activate inwardly rectifying GIRK K+ channels and inhibit presynaptic CaV channels."
+    },
+    {
+      "id": "MECH-026",
+      "altText": "Electrical Gap-Junction Electrotonic Synchronization",
+      "longDescription": "Timescale < 0.1 ms. Direct ohmic current flow through Connexin-36 gap junctions phase-locks subthreshold potentials and spikes across coupled interneurons."
+    },
+    {
+      "id": "MECH-027",
+      "altText": "Dendritic Spatial and Temporal Synaptic Integration",
+      "longDescription": "Timescale 2 to 50 ms. Summation of asynchronous/synchronous EPSPs and IPSPs along passive and active dendritic cable compartments."
+    },
+    {
+      "id": "MECH-028",
+      "altText": "Dendritic NMDA and Calcium Plateau Potentials",
+      "longDescription": "Timescale 20 to 100 ms. Clustered synaptic input on a dendritic branch triggers regenerative local NMDA/CaV1.2 spikes that amplify somatic burst output."
+    },
+    {
+      "id": "MECH-029",
+      "altText": "Short-Term Synaptic Facilitation (Residual Ca2+ Accumulation)",
+      "longDescription": "Timescale 10 to 1000 ms. Closely spaced presynaptic spikes elevate residual terminal Ca2+, transiently boosting release probability u(t)."
+    },
+    {
+      "id": "MECH-030",
+      "altText": "Short-Term Synaptic Depression (Readily Releasable Pool Depletion)",
+      "longDescription": "Timescale 100 to 2000 ms. High-frequency stimulation exhausts docked vesicles faster than tau_rec replenishment, reducing postsynaptic EPSC amplitude."
+    },
+    {
+      "id": "MECH-031",
+      "altText": "Retrograde Endocannabinoid Suppression of Synaptic Transmission (DSI/DSE)",
+      "longDescription": "Timescale 1 to 60 s. Postsynaptic Ca2+ or mGluR1/5 activation synthesizes 2-AG, which diffuses retrogradely to presynaptic CB1 receptors to suppress transmitter release."
+    },
+    {
+      "id": "MECH-032",
+      "altText": "Early Long-Term Potentiation (E-LTP via CaMKII & AMPAR Insertion)",
+      "longDescription": "Timescale Minutes to 2 hours. NMDAR Ca2+ influx activates CaMKII Thr286 autophosphorylation, phosphorylating TARPs and inserting GluA1/GluA2 AMPARs into the PSD."
+    },
+    {
+      "id": "MECH-033",
+      "altText": "Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription)",
+      "longDescription": "Timescale Hours to lifetime. Sustained synaptic stimulation recruits PKA/ERK nuclear signaling and CREB-mediated synthesis of plasticity proteins (Arc, BDNF, PSD-95)."
+    },
+    {
+      "id": "MECH-034",
+      "altText": "NMDA- and mGluR-Dependent Long-Term Depression (LTD)",
+      "longDescription": "Timescale Minutes to days. Modest prolonged Ca2+ influx activates calcineurin (PP2B) and PP1, dephosphorylating AMPARs and driving clathrin-mediated endocytosis."
+    },
+    {
+      "id": "MECH-035",
+      "altText": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+      "longDescription": "Timescale 5 to 50 ms window. Bidirectional synapse modification governed by the millisecond order and interval between presynaptic spike arrival and postsynaptic bAP."
+    },
+    {
+      "id": "MECH-036",
+      "altText": "Inhibitory Spike-Timing-Dependent Plasticity (iSTDP)",
+      "longDescription": "Timescale 10 to 100 ms. Activity-dependent modification of GABAergic I-to-E synapses that equalizes excitatory and inhibitory currents across cortical neurons."
+    },
+    {
+      "id": "MECH-037",
+      "altText": "Dopamine-Modulated Three-Factor Corticostriatal Plasticity",
+      "longDescription": "Timescale 0.5 to 5 s eligibility. Coincident pre/post activity sets a decaying synaptic eligibility flag that converts into LTP or LTD only when gated by phasic dopamine RPE."
+    },
+    {
+      "id": "MECH-038",
+      "altText": "Multiplicative Homeostatic Synaptic Scaling",
+      "longDescription": "Timescale Hours to days. Cell-wide negative feedback scaling all excitatory PSD receptor weights up or down proportionally to stabilize mean firing rate."
+    },
+    {
+      "id": "MECH-039",
+      "altText": "Intrinsic Homeostatic Plasticity & AIS Relocation",
+      "longDescription": "Timescale Hours to days. Chronic activity perturbation adjusts voltage-gated Na+/K+ channel expression and shifts AIS position/length to tune intrinsic rheobase."
+    },
+    {
+      "id": "MECH-040",
+      "altText": "Structural Dendritic Spine Morphogenesis & Turnover",
+      "longDescription": "Timescale Minutes to weeks. Actin polymerization expands thin spines into stable mushroom spines during LTP, whereas LTD shrinks or eliminates weak spines."
+    },
+    {
+      "id": "MECH-041",
+      "altText": "Microglial Complement-Mediated Synaptic Pruning",
+      "longDescription": "Timescale Developmental days to weeks. Less-active synapses tagged with classical complement proteins C1q and C3 are engulfed by microglial CR3 receptors to refine circuits."
+    },
+    {
+      "id": "MECH-042",
+      "altText": "Excitatory-Inhibitory (E/I) Fluctuation-Driven Balanced State",
+      "longDescription": "Timescale Milliseconds. Strong recurrent excitation and inhibition cancel in the mean so membrane voltage hovers near threshold, driven by stochastic fluctuations."
+    },
+    {
+      "id": "MECH-043",
+      "altText": "Pyramidal-Interneuron Network Gamma (PING) Rhythm Generation",
+      "longDescription": "Timescale 12 to 33 ms period (30–80 Hz). Pyramidal volley recruits fast-spiking PV+ basket cells whose GABA_A decay (~8–15 ms) paces the next window of pyramidal firing."
+    },
+    {
+      "id": "MECH-044",
+      "altText": "Thalamocortical Alpha (8–12 Hz) & Sleep Spindle (11–16 Hz) Generation",
+      "longDescription": "Timescale 60 to 125 ms period. Reciprocal loop between thalamocortical relay neurons, GABAergic TRN neurons, and cortical Layer 4/6 columns."
+    },
+    {
+      "id": "MECH-045",
+      "altText": "Hippocampal Theta-Gamma Phase-Amplitude Coupling & Sharp-Wave Ripples",
+      "longDescription": "Timescale Theta 4–8 Hz / Ripple 150–250 Hz. Medial septal theta phase modulates local gamma bursts during active encoding; CA3 recurrent bursts drive high-frequency ripples during offline consolidation."
+    },
+    {
+      "id": "MECH-046",
+      "altText": "Collective Phase Synchronization of Coupled Neural Oscillators",
+      "longDescription": "Timescale 10 ms to seconds. Transition from incoherent phase drift to macroscopic phase locking when coupling strength K exceeds frequency dispersion 2*gamma."
+    },
+    {
+      "id": "MECH-047",
+      "altText": "Astrocytic Tripartite Glutamate Clearance & K+ Spatial Buffering",
+      "longDescription": "Timescale 1 to 100 ms. Perisynaptic astrocyte leaflets rapidly clear cleft glutamate via EAAT1/2 and redistribute excess extracellular K+ through Kir4.1 and Cx43 gap junctions."
+    },
+    {
+      "id": "MECH-048",
+      "altText": "Astrocyte-Neuron Lactate Shuttle (ANLS) Metabolic Coupling",
+      "longDescription": "Timescale Seconds to minutes. Synaptic glutamate uptake stimulates astrocytic aerobic glycolysis, exporting L-lactate via MCT1/4 to fuel neuronal MCT2 oxidative phosphorylation."
+    },
+    {
+      "id": "MECH-049",
+      "altText": "Neurovascular Coupling & Hemodynamic BOLD Response",
+      "longDescription": "Timescale 2 to 15 s. Synaptic and astrocytic signaling (NO, PGE2, EETs, K+) dilates local arterioles, increasing oxygenated blood flow (fMRI BOLD peak ~4–6 s lag)."
+    },
+    {
+      "id": "MECH-050",
+      "altText": "Ascending Monoaminergic & Cholinergic Gain Modulation",
+      "longDescription": "Timescale 100 ms to minutes. Volume transmission of NE (LC), ACh (basal forebrain), DA (VTA), and 5-HT (raphe) shifts neuronal f-I gain, M-current adaptation, and E/I ratio."
+    },
+    {
+      "id": "MECH-051",
+      "altText": "SCN Molecular Circadian TTFL & Sleep-Wake Flip-Flop Switching",
+      "longDescription": "Timescale Minutes to 24 hours. 24-hour CLOCK:BMAL1/PER:CRY transcriptional oscillations in SCN bias the mutually inhibitory VLPO sleep vs monoaminergic/orexin wake switch."
+    },
+    {
+      "id": "MECH-052",
+      "altText": "Persistent NMDA Reverberation & Attractor Decision Competition",
+      "longDescription": "Timescale 100 ms to 5 s. Slow NMDA decay (100 ms) sustains delay-period firing while shared interneuron inhibition forces winner-take-all choice commitment."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

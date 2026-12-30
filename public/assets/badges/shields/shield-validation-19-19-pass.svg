@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 22" width="214" height="22" role="img" aria-label="VALIDATION: 19/19 VAL-* PASS">
+  <rect width="86" height="22" rx="4" fill="#111827"/>
+  <rect x="86" width="128" height="22" rx="4" fill="#10B981"/>
+  <rect x="83" width="6" height="22" fill="#10B981"/>
+  <text x="43.0" y="14.5" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">VALIDATION</text>
+  <text x="150.0" y="14.5" text-anchor="middle" fill="#0A0E17" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="800">19/19 VAL-* PASS</text>
+</svg>

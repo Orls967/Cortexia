@@ -1,0 +1,13 @@
+/* CORTEXIA Theme: dark-observatory — Drop-in override for src/styles/tokens.css */
+:root[data-theme="dark-observatory"] {
+  --bg-canvas-primary: #0a0e17;
+  --bg-panel-elevated: #111827;
+  --bg-inspector-dock: #151e30;
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --accent-ice-blue: #38bdf8;
+  --accent-activity-violet: #a855f7;
+  --accent-indicator-amber: #f59e0b;
+  --status-valid-emerald: #10b981;
+  --status-error-rose: #f43f5e;
+}

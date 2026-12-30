@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-005",
+  "hubLabel": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L3",
+  "totalDegree": 37,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-005",
+      "label": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-CN-VIII",
+      "label": "Cranial Nerve VIII — Vestibulocochlear Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-RETINA",
+      "label": "Neural Retina (Photoreceptor, Bipolar, Amacrine & Ganglion Layers)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-COCHLEA-ORGAN-CORTI",
+      "label": "Cochlea & Organ of Corti",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-STELLATE-L4",
+      "label": "Neocortical Layer 4 Spiny Stellate Neuron",
+      "category": "CELL_TYPE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "CELL-GRANULE-DG",
+      "label": "Dentate Gyrus Granule Neuron",
+      "category": "CELL_TYPE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "CELL-GRANULE-CEREB",
+      "label": "Cerebellar Granule Neuron",
+      "category": "CELL_TYPE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "CELL-MOTOR-ALPHA",
+      "label": "Spinal Alpha Motor Neuron",
+      "category": "CELL_TYPE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "CELL-RETINAL-GANGLION",
+      "label": "Retinal Ganglion Cell (M, P & Melanopsin ipRGC)",
+      "category": "CELL_TYPE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-K2P-LEAK",
+      "label": "Two-Pore-Domain Background Leak Potassium Channel (K2P / TREK / TASK)",
+      "category": "ION_CHANNEL",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "MECH-001",
+      "label": "Resting Membrane Potential Generation",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "MECH-005",
+      "label": "Membrane Capacitive Charging & RC Low-Pass Filtering",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "MECH-010",
+      "label": "Absolute and Relative Refractory Periods",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-022",
+      "label": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
+      "category": "NEURAL_PATHWAY",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "SYS-AUDITORY",
+      "label": "Auditory System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-004",
+      "label": "Capacitive Transmembrane Current",
+      "category": "EQUATION",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-006",
+      "label": "Passive Membrane Time Constant",
+      "category": "EQUATION",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-027",
+      "label": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
+      "category": "EQUATION",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-028",
+      "label": "Integrate-and-Fire Threshold Reset and Refractory Rule",
+      "category": "EQUATION",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "EQ-029",
+      "label": "Analytical CUBA-LIF Steady-State f-I Curve",
+      "category": "EQUATION",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "EQ-038",
+      "label": "Sub-Step Linear Threshold Crossing Time Interpolation",
+      "category": "EQUATION",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "EQ-050",
+      "label": "Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE",
+      "category": "EQUATION",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "EQ-094",
+      "label": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
+      "category": "EQUATION",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-097",
+      "label": "Peri-Stimulus Time Histogram (PSTH)",
+      "category": "EQUATION",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "EQ-098",
+      "label": "Spike-Triggered Average (STA) Reverse Correlation",
+      "category": "EQUATION",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-018",
+      "label": "tau_m_LIF (LIF Membrane Time Constant)",
+      "category": "PARAMETER",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-019",
+      "label": "R_m_LIF (LIF Membrane Input Resistance)",
+      "category": "PARAMETER",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-020",
+      "label": "V_th_LIF (LIF Spike Threshold Potential)",
+      "category": "PARAMETER",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-021",
+      "label": "V_reset_LIF (LIF Post-Spike Reset Potential)",
+      "category": "PARAMETER",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-CN-VIII",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-RETINA",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-COCHLEA-ORGAN-CORTI",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-STELLATE-L4",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-GRANULE-DG",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-GRANULE-CEREB",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-MOTOR-ALPHA",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-RETINAL-GANGLION",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-K2P-LEAK",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-001",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-005",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-010",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-022",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-AUDITORY",
+      "target": "MODEL-005",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-004",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-006",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-027",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-028",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-029",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-038",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-050",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-094",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-097",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "EQ-098",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "PARAM-018",
+      "relationType": "PARAMETERIZED_BY"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "PARAM-019",
+      "relationType": "PARAMETERIZED_BY"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "PARAM-020",
+      "relationType": "PARAMETERIZED_BY"
+    },
+    {
+      "source": "MODEL-005",
+      "target": "PARAM-021",
+      "relationType": "PARAMETERIZED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

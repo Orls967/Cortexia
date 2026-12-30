@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 120" width="820" height="120" role="img" aria-label="Peripheral Nervous System anatomical division banner">
+  <rect x="1" y="1" width="818" height="118" rx="10" fill="#111827" stroke="#F59E0B" stroke-width="1.6"/>
+  <rect x="1" y="1" width="10" height="118" rx="4" fill="#F59E0B"/>
+  <text x="32" y="38" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="800">MOD-02 NEUROANATOMY DIVISION · PERIPHERAL_NERVOUS_SYSTEM</text>
+  <text x="32" y="72" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">Peripheral Nervous System</text>
+  <text x="32" y="98" fill="#94A3B8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">6 registered TNA/MNI structures · Synchronized with Studio A 3D &amp; UCES</text>
+  <circle cx="754" cy="60" r="36" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-width="1.8"/>
+  <text x="754" y="66" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="800">6</text>
+</svg>

@@ -1,0 +1,179 @@
+{
+  "manifestId": "a11y-circuits-34",
+  "title": "Step-by-Step Directional Pathway Narratives for 34 CIRC-*",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 34,
+  "entries": [
+    {
+      "id": "CIRC-001",
+      "altText": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
+      "longDescription": "Pathway across ANAT-THALAMUS to ANAT-NEOCORTEX-L456 to ANAT-NEOCORTEX-L23. Canonical vertical and recurrent processing loop across the six layers of mammalian neocortex."
+    },
+    {
+      "id": "CIRC-002",
+      "altText": "Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal)",
+      "longDescription": "Pathway across ANAT-THALAMUS to CELL-INTERNEURON-PV-BASKET to CELL-PYRAMIDAL-L23. Enforces millisecond coincidence detection by cutting off excitation within 1–3 ms of afferent arrival."
+    },
+    {
+      "id": "CIRC-003",
+      "altText": "Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket)",
+      "longDescription": "Pathway across CELL-PYRAMIDAL-L23 to CELL-INTERNEURON-PV-BASKET. Reciprocal excitation-inhibition loop generating 30–80 Hz gamma oscillations."
+    },
+    {
+      "id": "CIRC-004",
+      "altText": "Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft)",
+      "longDescription": "Pathway across CELL-PYRAMIDAL-L5 to CELL-INTERNEURON-SST to ANAT-NEOCORTEX-L23. Frequency-dependent facilitating inhibition gating distal dendritic Ca2+ and NMDA plateau spikes."
+    },
+    {
+      "id": "CIRC-005",
+      "altText": "Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite)",
+      "longDescription": "Pathway across CELL-INTERNEURON-VIP to CELL-INTERNEURON-SST to CELL-PYRAMIDAL-L23. Releases pyramidal apical dendrites from SST+ inhibition during attentional and behavioral engagement."
+    },
+    {
+      "id": "CIRC-006",
+      "altText": "Lateral Surround Inhibition Motif",
+      "longDescription": "Pathway across CELL-PYRAMIDAL-L23 to CELL-INTERNEURON-PV-BASKET to ANAT-POSTCENTRAL-GYRUS. Active cortical column suppresses adjacent columns to sharpen spatial and feature tuning."
+    },
+    {
+      "id": "CIRC-007",
+      "altText": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
+      "longDescription": "Pathway across ANAT-ENTORHINAL-CORTEX to ANAT-DENTATE-GYRUS to ANAT-HIPPOCAMPUS-CA3 to ANAT-HIPPOCAMPUS-CA1 to ANAT-SUBICULUM. Sequential perforant path, mossy fiber, and Schaffer collateral loop mediating episodic pattern separation and completion."
+    },
+    {
+      "id": "CIRC-008",
+      "altText": "Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft)",
+      "longDescription": "Pathway across ANAT-ENTORHINAL-CORTEX to ANAT-HIPPOCAMPUS-CA1. Direct monosynaptic projection from entorhinal Layer 3 to CA1 stratum lacunosum-moleculare for sensory-memory comparator gating."
+    },
+    {
+      "id": "CIRC-009",
+      "altText": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
+      "longDescription": "Pathway across ANAT-SUBICULUM to ANAT-FORNIX to ANAT-MAMMILLARY-BODIES to ANAT-THALAMUS to ANAT-CINGULATE-GYRUS to ANAT-ENTORHINAL-CORTEX. Medial limbic loop linking hippocampal output through diencephalon and cingulate cortex back to parahippocampal cortex."
+    },
+    {
+      "id": "CIRC-010",
+      "altText": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
+      "longDescription": "Pathway across ANAT-THALAMUS to ANAT-TRN to ANAT-NEOCORTEX-L456. Reciprocal glutamatergic thalamocortical and corticothalamic projections gated by the GABAergic TRN shell."
+    },
+    {
+      "id": "CIRC-011",
+      "altText": "Basal Ganglia Direct ('Go') Motor Loop",
+      "longDescription": "Pathway across ANAT-PRECENTRAL-GYRUS to ANAT-PUTAMEN to ANAT-GPI to ANAT-THALAMUS-VL. Striatal D1 dMSNs inhibit GPi/SNr, transiently disinhibiting VL/VA motor thalamus to initiate selected actions."
+    },
+    {
+      "id": "CIRC-012",
+      "altText": "Basal Ganglia Indirect ('No-Go') Suppressor Loop",
+      "longDescription": "Pathway across ANAT-PRECENTRAL-GYRUS to ANAT-PUTAMEN to ANAT-GPE to ANAT-STN to ANAT-GPI to ANAT-THALAMUS-VL. Striatal D2 iMSNs inhibit GPe, disinhibiting glutamatergic STN to boost GPi/SNr inhibition of thalamus."
+    },
+    {
+      "id": "CIRC-013",
+      "altText": "Basal Ganglia Hyperdirect ('Global Stop') Cortico-Subthalamic Pathway",
+      "longDescription": "Pathway across ANAT-IFG-BROCA to ANAT-STN to ANAT-GPI to ANAT-THALAMUS-VL. Fast monosynaptic prefrontal/premotor projection to STN that rapidly elevates GPi output to cancel ongoing responses."
+    },
+    {
+      "id": "CIRC-014",
+      "altText": "Cerebellar Cortico-Nuclear-Olivary Microzone Loop",
+      "longDescription": "Pathway across ANAT-PONS to ANAT-CEREBELLAR-CORTEX to ANAT-DENTATE-NUCLEUS to ANAT-RED-NUCLEUS to ANAT-INFERIOR-OLIVE. Parallel fibers and olivary climbing fibers converge on Purkinje cells to sculpt deep cerebellar nuclear output."
+    },
+    {
+      "id": "CIRC-015",
+      "altText": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+      "longDescription": "Pathway across ANAT-THALAMUS to ANAT-AMYGDALA-BLA to ANAT-OFC-VMPFC to ANAT-AMYGDALA-CEA to ANAT-PAG. BLA associates sensory cues with threat to drive CeA-PAG defensive outputs; vmPFC recruits intercalated GABA cells for extinction."
+    },
+    {
+      "id": "CIRC-016",
+      "altText": "Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC)",
+      "longDescription": "Pathway across ANAT-VTA to ANAT-NUCLEUS-ACCUMBENS to ANAT-OFC-VMPFC to ANAT-DLPFC. Broadcasts dopaminergic reward prediction errors from VTA to ventral striatum and prefrontal cortex."
+    },
+    {
+      "id": "CIRC-017",
+      "altText": "Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum)",
+      "longDescription": "Pathway across ANAT-SUBSTANTIA-NIGRA to ANAT-PUTAMEN to ANAT-CAUDATE-NUCLEUS. Modulates dorsal striatal D1 and D2 medium spiny neuron excitability to invigorate movement."
+    },
+    {
+      "id": "CIRC-018",
+      "altText": "Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin)",
+      "longDescription": "Pathway across ANAT-HYPOTHALAMUS to ANAT-LOCUS-COERULEUS to ANAT-RAPHE-NUCLEI. Mutually inhibitory bistable circuit between sleep-active VLPO and wake-active monoaminergic/orexinergic nuclei."
+    },
+    {
+      "id": "CIRC-019",
+      "altText": "Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1)",
+      "longDescription": "Pathway across ANAT-RETINA to ANAT-CN-II to ANAT-LGN to ANAT-CALCARINE-SULCUS. Primary retinotopic visual pathway conveying magnocellular, parvocellular, and koniocellular channels to primary visual cortex."
+    },
+    {
+      "id": "CIRC-020",
+      "altText": "Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF)",
+      "longDescription": "Pathway across ANAT-CALCARINE-SULCUS to ANAT-VISUAL-MT-V5 to ANAT-PARIETAL-LOBE to ANAT-FEF-IPS. Processes spatial location, optic flow motion, and visually guided reaching/saccadic actions."
+    },
+    {
+      "id": "CIRC-021",
+      "altText": "Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT)",
+      "longDescription": "Pathway across ANAT-CALCARINE-SULCUS to ANAT-OCCIPITAL-LOBE to ANAT-FUSIFORM-GYRUS to ANAT-TEMPORAL-LOBE. Hierarchical form, color, face, and invariant object recognition pathway along occipitotemporal cortex."
+    },
+    {
+      "id": "CIRC-022",
+      "altText": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
+      "longDescription": "Pathway across ANAT-COCHLEA-ORGAN-CORTI to ANAT-CN-VIII to ANAT-INFERIOR-COLLICULUS to ANAT-MGN to ANAT-SUPERIOR-TEMPORAL-GYRUS. Tonotopic brainstem and thalamic relay computing interaural time/level differences and spectral representations."
+    },
+    {
+      "id": "CIRC-023",
+      "altText": "Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway",
+      "longDescription": "Pathway across ANAT-DRG to ANAT-SPINAL-CORD to ANAT-MEDULLA-OBLONGATA to ANAT-THALAMUS-VPL to ANAT-POSTCENTRAL-GYRUS. Three-neuron ascending pathway for discriminative touch, vibration, and conscious proprioception."
+    },
+    {
+      "id": "CIRC-024",
+      "altText": "Anterolateral Spinothalamic Pain & Temperature Pathway",
+      "longDescription": "Pathway across ANAT-DRG to ANAT-SPINAL-DORSAL-HORN to ANAT-SPINOTHALAMIC-TRACT to ANAT-THALAMUS-VPL to ANAT-POSTCENTRAL-GYRUS to ANAT-INSULAR-LOBE. Segmentally decussating spinal tract conveying nociceptive and thermal signals to lateral sensory and medial affective pain networks."
+    },
+    {
+      "id": "CIRC-025",
+      "altText": "Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway",
+      "longDescription": "Pathway across ANAT-ACC to ANAT-PAG to ANAT-RAPHE-NUCLEI to ANAT-LOCUS-COERULEUS to ANAT-SPINAL-DORSAL-HORN. Top-down opioidergic and monoaminergic pain-gating circuit inhibiting nociceptive transmission in Rexed Laminae I/II."
+    },
+    {
+      "id": "CIRC-026",
+      "altText": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+      "longDescription": "Pathway across ANAT-PRECENTRAL-GYRUS to ANAT-INTERNAL-CAPSULE to ANAT-MIDBRAIN to ANAT-MEDULLA-OBLONGATA to ANAT-CORTICOSPINAL-TRACT to ANAT-SPINAL-VENTRAL-HORN. Direct descending cortical projection through the internal capsule and medullary pyramidal decussation to spinal motor pools."
+    },
+    {
+      "id": "CIRC-027",
+      "altText": "Vestibulo-Ocular Reflex (VOR) Three-Neuron Arc & Floccular Loop",
+      "longDescription": "Pathway across ANAT-CN-VIII to ANAT-VESTIBULAR-NUCLEI to ANAT-CN-VI to ANAT-CN-III to ANAT-FLOCCULONODULAR-LOBE. Stabilizes retinal images during head rotation via <10 ms counter-rotation of the eyes, calibrated by cerebellar Purkinje plasticity."
+    },
+    {
+      "id": "CIRC-028",
+      "altText": "Dorsal & Ventral Dual-Stream Language Network (STG <-> Arcuate/Uncinate <-> IFG)",
+      "longDescription": "Pathway across ANAT-SUPERIOR-TEMPORAL-GYRUS to ANAT-ARCUATE-FASCICULUS to ANAT-ANGULAR-SUPRAMARGINAL to ANAT-IFG-BROCA to ANAT-UNCINATE-FASCICULUS. Couples ventral lexical-semantic comprehension streams with dorsal phonological-articulatory production streams."
+    },
+    {
+      "id": "CIRC-029",
+      "altText": "Default Mode Network (DMN: PCC/Precuneus, vmPFC, Angular Gyrus, Hippocampus)",
+      "longDescription": "Pathway across ANAT-PCC to ANAT-OFC-VMPFC to ANAT-ANGULAR-SUPRAMARGINAL to ANAT-HIPPOCAMPAL-FORMATION. Intrinsic large-scale functional network active during autobiographical memory, prospection, and internal mentation."
+    },
+    {
+      "id": "CIRC-030",
+      "altText": "Frontoparietal Executive Control Network (dlPFC, IPS, Mediodorsal Thalamus, Caudate)",
+      "longDescription": "Pathway across ANAT-DLPFC to ANAT-FEF-IPS to ANAT-THALAMUS-MD to ANAT-CAUDATE-NUCLEUS. Distributed cognitive control and working-memory network dynamically reconfiguring task rules."
+    },
+    {
+      "id": "CIRC-031",
+      "altText": "Dorsal and Ventral Attention Networks (FEF-IPS vs TPJ-VFC-Insula)",
+      "longDescription": "Pathway across ANAT-FEF-IPS to ANAT-PARIETAL-LOBE to ANAT-ANGULAR-SUPRAMARGINAL to ANAT-INSULAR-LOBE. Coordinates top-down goal-directed spatial orienting (dorsal) with stimulus-driven circuit-breaking reorienting (ventral)."
+    },
+    {
+      "id": "CIRC-032",
+      "altText": "Cingulo-Opercular / Salience Network (dACC, Anterior Insula, Amygdala, PAG)",
+      "longDescription": "Pathway across ANAT-ACC to ANAT-INSULAR-LOBE to ANAT-AMYGDALA to ANAT-PAG. Detects homeostatically and behaviorally salient events and switches engagement between DMN and Frontoparietal Control Network."
+    },
+    {
+      "id": "CIRC-033",
+      "altText": "Whole-Brain Parcellated Structural Connectome Graph (68-Region Desikan-Killiany Benchmark)",
+      "longDescription": "Pathway across ANAT-LEFT-HEMISPHERE to ANAT-RIGHT-HEMISPHERE to ANAT-CORPUS-CALLOSUM to ANAT-PCC to ANAT-DLPFC. Macroscopic anatomical white-matter graph exhibiting small-world clustering, modular communities, and rich-club connector hubs."
+    },
+    {
+      "id": "CIRC-034",
+      "altText": "Synthetic Watts-Strogatz & Brunel In-Silico Benchmark Topology",
+      "longDescription": "Pathway across ANAT-NEOCORTEX-L23 to ANAT-NEOCORTEX-L456. Explicitly labeled synthetic simulation graph used for controlled rewiring, synchronization, and hub-lesion experiments."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

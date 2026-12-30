@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Meningeal Layers &amp; Cerebrospinal Fluid (CSF) Circulation Flow">
+  <rect width="960" height="540" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Meningeal Layers &amp; Cerebrospinal Fluid (CSF) Circulation Flow</text>
+  <text x="36" y="66" fill="#38BDF8" font-size="12" font-family="ui-monospace,monospace">CHOROID PLEXUS PRODUCTION (~500 mL/DAY) → VENTRICLES → SUBARACHNOID → VENOUS SINUS</text>
+  <line x1="36" y1="80" x2="924" y2="80" stroke="#1E293B" stroke-width="1"/>
+  
+        <!-- Left: 5-Layer Meninges Cross Section -->
+        <rect x="40" y="106" width="380" height="364" rx="12" fill="#0F172A" stroke="#334155"/>
+        <text x="60" y="134" fill="#F8FAFC" font-size="14" font-weight="700" font-family="ui-monospace,monospace">CRANIAL-MENINGEAL CROSS SECTION</text>
+        <rect x="60" y="152" width="340" height="44" rx="4" fill="#475569"/><text x="230" y="179" text-anchor="middle" fill="#F8FAFC" font-size="12" font-weight="700" font-family="Inter,system-ui,sans-serif">Cranium (Skull Bone)</text>
+        <rect x="60" y="200" width="340" height="40" rx="4" fill="#6366F1" fill-opacity="0.55"/><text x="230" y="225" text-anchor="middle" fill="#E0E7FF" font-size="12" font-weight="700" font-family="Inter,system-ui,sans-serif">Dura Mater (Periosteal + Meningeal)</text>
+        <rect x="60" y="244" width="340" height="32" rx="4" fill="#8B5CF6" fill-opacity="0.45"/><text x="230" y="265" text-anchor="middle" fill="#EDE9FE" font-size="12" font-family="Inter,system-ui,sans-serif">Arachnoid Mater</text>
+        <rect x="60" y="280" width="340" height="58" rx="4" fill="#0284C7" fill-opacity="0.45" stroke="#38BDF8" stroke-dasharray="4 3"/><text x="230" y="306" text-anchor="middle" fill="#BAE6FD" font-size="12.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Subarachnoid Space (CSF + Arteries)</text><text x="230" y="325" text-anchor="middle" fill="#7DD3FC" font-size="10.5" font-family="Inter,system-ui,sans-serif">Buoyancy, shock cushioning &amp; metabolic clearance</text>
+        <rect x="60" y="342" width="340" height="24" rx="4" fill="#10B981" fill-opacity="0.55"/><text x="230" y="358" text-anchor="middle" fill="#ECFDF5" font-size="11.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Pia Mater (Adherent to Cortex)</text>
+        <rect x="60" y="370" width="340" height="80" rx="6" fill="#F59E0B" fill-opacity="0.22" stroke="#F59E0B"/><text x="230" y="416" text-anchor="middle" fill="#FDE68A" font-size="13" font-weight="700" font-family="Inter,system-ui,sans-serif">Cerebral Cortex (Gray Matter)</text>
+
+        <!-- Right: CSF Flow Pipeline -->
+        <rect x="448" y="106" width="472" height="364" rx="12" fill="#0F172A" stroke="#38BDF8"/>
+        <text x="470" y="134" fill="#38BDF8" font-size="14" font-weight="700" font-family="ui-monospace,monospace">CSF CIRCULATION PATHWAY</text>
+        <g font-family="Inter,system-ui,sans-serif" font-size="12.5">
+          <rect x="478" y="154" width="412" height="42" rx="8" fill="#1E293B" stroke="#38BDF8"/><text x="684" y="180" text-anchor="middle" fill="#F8FAFC">1. Choroid Plexus (Lateral Ventricles) — CSF Secretion</text>
+          <line x1="684" y1="196" x2="684" y2="214" stroke="#38BDF8" stroke-width="2"/>
+          <rect x="478" y="214" width="412" height="42" rx="8" fill="#1E293B" stroke="#38BDF8"/><text x="684" y="240" text-anchor="middle" fill="#F8FAFC">2. Foramina of Monro → Third Ventricle → Cerebral Aqueduct</text>
+          <line x1="684" y1="256" x2="684" y2="274" stroke="#38BDF8" stroke-width="2"/>
+          <rect x="478" y="274" width="412" height="42" rx="8" fill="#1E293B" stroke="#38BDF8"/><text x="684" y="300" text-anchor="middle" fill="#F8FAFC">3. Fourth Ventricle → Foramina of Luschka &amp; Magendie</text>
+          <line x1="684" y1="316" x2="684" y2="334" stroke="#38BDF8" stroke-width="2"/>
+          <rect x="478" y="334" width="412" height="42" rx="8" fill="#0284C7" fill-opacity="0.35" stroke="#38BDF8"/><text x="684" y="360" text-anchor="middle" fill="#E0F2FE">4. Subarachnoid Space (Cranial &amp; Spinal Cisterns)</text>
+          <line x1="684" y1="376" x2="684" y2="394" stroke="#10B981" stroke-width="2"/>
+          <rect x="478" y="394" width="412" height="52" rx="8" fill="#064E3B" fill-opacity="0.4" stroke="#10B981"/><text x="684" y="418" text-anchor="middle" fill="#6EE7B7" font-weight="700">5. Arachnoid Granulations → Superior Sagittal Sinus</text><text x="684" y="436" text-anchor="middle" fill="#A7F3D0" font-size="11">Venous reabsorption &amp; glymphatic interstitial exchange</text>
+        </g>
+        
+  <line x1="36" y1="496" x2="924" y2="496" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="520" fill="#64748B" font-size="11" font-family="ui-monospace,monospace">CORTEXIA ATLAS SPACE PLATE 06 · ANAT-VENTRICULAR-SYSTEM &amp;amp; MENINGEAL PHYSIOLOGY</text>
+</svg>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-098 Spike-Triggered Average (STA) Reverse Correlation: Estimates the linear receptive-field filter of a spiking neuron under white-noise stimulation.">
+  <semantics>
+    <mrow><mrow><mi>STA</mi><mo>(</mo><mi>τ</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><msub><mi>N</mi><mi>sp</mi></msub><msub><mo>∑</mo><mi>f</mi></msub><mo>=</mo><msub><msup><mn>1</mn><mi>N</mi></msup><mi>sp</mi></msub><mi>s</mi><mo>(</mo><msup><mi>t</mi><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>-</mo><mi>τ</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\mathrm{STA}(\tau) = \frac{1}{N_{\mathrm{sp}}}\sum_{f=1}^{N_{\mathrm{sp}}} s(t^{(f)} - \tau)</annotation>
+  </semantics>
+</math>

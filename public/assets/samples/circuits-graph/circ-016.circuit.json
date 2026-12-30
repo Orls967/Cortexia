@@ -1,0 +1,76 @@
+{
+  "circuitId": "CIRC-016",
+  "name": "Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Dopamine",
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-VTA",
+      "mniMm": [
+        4.0,
+        -16.0,
+        -12.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-NUCLEUS-ACCUMBENS",
+      "mniMm": [
+        10.0,
+        12.0,
+        -8.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-OFC-VMPFC",
+      "mniMm": [
+        12.0,
+        42.0,
+        -14.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-DLPFC",
+      "mniMm": [
+        -42.0,
+        34.0,
+        28.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-VTA",
+      "target": "ANAT-NUCLEUS-ACCUMBENS",
+      "sign": -1,
+      "neurotransmitter": "Dopamine",
+      "estimatedDelayMs": 4.82
+    },
+    {
+      "source": "ANAT-NUCLEUS-ACCUMBENS",
+      "target": "ANAT-OFC-VMPFC",
+      "sign": -1,
+      "neurotransmitter": "Dopamine",
+      "estimatedDelayMs": 5.11
+    },
+    {
+      "source": "ANAT-OFC-VMPFC",
+      "target": "ANAT-DLPFC",
+      "sign": -1,
+      "neurotransmitter": "Dopamine",
+      "estimatedDelayMs": 11.48
+    }
+  ],
+  "references": [
+    "REF-SCHULTZ-1997"
+  ],
+  "schemaVersion": "1.0.0"
+}

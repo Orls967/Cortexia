@@ -1,0 +1,23 @@
+{
+  "id": "REF-TRAYNELIS-2010",
+  "type": "article-journal",
+  "title": "Glutamate receptor ion channels: structure, regulation, and function",
+  "author": [
+    {
+      "family": "Traynelis",
+      "given": "S. F., Wollmuth, L. P., McBain, C. J., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2010
+      ]
+    ]
+  },
+  "container-title": "Pharmacological Reviews",
+  "DOI": "10.1124/pr.109.002451",
+  "URL": "https://doi.org/10.1124/pr.109.002451",
+  "note": "Biophysics, subunit composition, and Mg2+ block of ionotropic glutamate receptors",
+  "keyword": "AMPA, NMDA, Kainate, Glutamate"
+}

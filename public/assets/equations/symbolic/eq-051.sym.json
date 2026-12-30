@@ -1,0 +1,42 @@
+{
+  "equationId": "EQ-051",
+  "name": "Wilson-Cowan Excitatory Population Rate ODE",
+  "domain": "Population Models",
+  "latex": "\\tau_E \\frac{dE}{dt} = -E + (1 - r_E E)\\,\\mathcal{S}_E(w_{EE}E - w_{EI}I + P_{\\mathrm{ext}}(t))",
+  "mathmlPath": "exports/mathml/eq-051.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "1/ms",
+    "rhsUnit": "1/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "E",
+      "meaning": "Excitatory active fraction",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "I",
+      "meaning": "Inhibitory active fraction",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "tau_E",
+      "meaning": "Excitatory time constant",
+      "unit": "ms"
+    },
+    {
+      "symbol": "w_EE",
+      "meaning": "E-to-E coupling weight",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-017"
+  ],
+  "references": [
+    "REF-WILSON-COWAN-1972"
+  ],
+  "schemaVersion": "1.0.0"
+}

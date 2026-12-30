@@ -1,0 +1,385 @@
+{
+  "hubId": "SYS-MOTOR",
+  "hubLabel": "Somatic Voluntary & Subcortical Motor Control System",
+  "category": "FUNCTIONAL_SYSTEM",
+  "scale": "L9",
+  "totalDegree": 60,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "SYS-MOTOR",
+      "label": "Somatic Voluntary & Subcortical Motor Control System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "label": "Human Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CNS",
+      "label": "Central Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "label": "Brain (Encephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "label": "Left Cerebral Hemisphere",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "label": "Corpus Callosum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "label": "Frontal Lobe",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "label": "Superior Frontal Gyrus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CENTRAL-SULCUS",
+      "label": "Central Sulcus (of Rolando)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-BASAL-GANGLIA",
+      "label": "Basal Ganglia Complex",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-STRIATUM",
+      "label": "Striatum (Dorsal & Ventral)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CAUDATE-NUCLEUS",
+      "label": "Caudate Nucleus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PUTAMEN",
+      "label": "Putamen",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-GPE",
+      "label": "Globus Pallidus Externus (GPe)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-GPI",
+      "label": "Globus Pallidus Internus (GPi)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-STN",
+      "label": "Subthalamic Nucleus (STN)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUBSTANTIA-NIGRA",
+      "label": "Substantia Nigra (SNc & SNr)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-THALAMUS-VL",
+      "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CEREBELLUM",
+      "label": "Cerebellum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CEREBELLAR-CORTEX",
+      "label": "Cerebellar Cortex (Molecular, Purkinje & Granule Layers)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CEREBELLAR-VERMIS",
+      "label": "Cerebellar Vermis & Fastigial Zone",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DENTATE-NUCLEUS",
+      "label": "Deep Cerebellar Nuclei (Dentate, Interposed & Fastigial)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "label": "Cerebellar Peduncles (Superior, Middle & Inferior)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-HINDBRAIN",
+      "label": "Hindbrain (Rhombencephalon)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SUPERIOR-COLLICULUS",
+      "label": "Superior Colliculus",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PONS",
+      "label": "Pons",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-MEDULLA-OBLONGATA",
+      "label": "Medulla Oblongata",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-NERVOUS-SYSTEM",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CNS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-ENCEPHALON",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-LEFT-HEMISPHERE",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CORPUS-CALLOSUM",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-FRONTAL-LOBE",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PRECENTRAL-GYRUS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CENTRAL-SULCUS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-NEOCORTEX-L456",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-BASAL-GANGLIA",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-STRIATUM",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CAUDATE-NUCLEUS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PUTAMEN",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-GPE",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-GPI",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-STN",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-SUBSTANTIA-NIGRA",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-THALAMUS-VL",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CEREBELLUM",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CEREBELLAR-CORTEX",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-CEREBELLAR-VERMIS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-DENTATE-NUCLEUS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-HINDBRAIN",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-SUPERIOR-COLLICULUS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-PONS",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    },
+    {
+      "source": "ANAT-MEDULLA-OBLONGATA",
+      "target": "SYS-MOTOR",
+      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

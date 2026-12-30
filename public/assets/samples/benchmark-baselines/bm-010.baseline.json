@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-010",
+  "workload": "20 Sequential Studio Switches Memory Soak",
+  "desktopBudgetSpec": "Heap \u0394 < 15 MB, 0 GL leak",
+  "mobileBudgetSpec": "Heap \u0394 < 15 MB, 0 crash",
+  "referenceDistributionMs": {
+    "p50": 88.5,
+    "p95": 128.3,
+    "p99": 161.1,
+    "ciFailThresholdMs": 201.4
+  },
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160" role="img" aria-label="Current-Based vs Conductance-Based Synaptic Saturation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="320" height="160" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="320" height="3" rx="1.5" fill="#10B981"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Current-Based vs Conductance-Based …</text>
+  <text x="304" y="23" text-anchor="end" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="10">EXP-021</text>
+  <rect x="14" y="42" width="292" height="86" rx="6" fill="#090D16" stroke="#1E293B"/><polyline points="22.0,80.0 26.7,80.2 31.4,80.6 36.0,81.4 40.7,82.5 45.4,83.9 50.1,85.5 54.7,87.4 59.4,89.6 64.1,91.9 68.8,94.4 73.5,97.1 78.1,99.9 82.8,102.8 87.5,105.8 92.2,108.7 96.8,111.7 101.5,114.6 106.2,117.5 110.9,120.2 115.6,122.9 120.2,125.3 124.9,127.5 129.6,129.6 134.3,131.3 138.9,132.8 143.6,134.1 148.3,135.0 153.0,135.6 157.7,136.0 162.3,136.0 167.0,135.6 171.7,135.0 176.4,134.1 181.1,132.8 185.7,131.3 190.4,129.6 195.1,127.5 199.8,125.3 204.4,122.9 209.1,120.2 213.8,117.5 218.5,114.6 223.2,111.7 227.8,108.7 232.5,105.8 237.2,102.8 241.9,99.9 246.5,97.1 251.2,94.4 255.9,91.9 260.6,89.6 265.3,87.4 269.9,85.5 274.6,83.9 279.3,82.5 284.0,81.4 288.6,80.6 293.3,80.2 298.0,80.0" fill="none" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="4 3"/><polyline points="22.0,104.0 26.7,96.4 31.4,89.1 36.0,82.6 40.7,77.4 45.4,74.0 50.1,72.6 54.7,73.4 59.4,76.5 64.1,81.7 68.8,88.6 73.5,96.9 78.1,105.8 82.8,114.9 87.5,123.3 92.2,130.6 96.8,136.1 101.5,139.4 106.2,140.2 110.9,138.4 115.6,134.1 120.2,127.7 124.9,119.4 129.6,110.0 134.3,100.0 138.9,90.3 143.6,81.4 148.3,74.2 153.0,69.0 157.7,66.3 162.3,66.3 167.0,69.0 171.7,74.2 176.4,81.4 181.1,90.3 185.7,100.0 190.4,110.0 195.1,119.4 199.8,127.7 204.4,134.1 209.1,138.4 213.8,140.2 218.5,139.4 223.2,136.1 227.8,130.6 232.5,123.3 237.2,114.9 241.9,105.8 246.5,96.9 251.2,88.6 255.9,81.7 260.6,76.5 265.3,73.4 269.9,72.6 274.6,74.0 279.3,77.4 284.0,82.6 288.6,89.1 293.3,96.4 298.0,104.0" fill="none" stroke="#10B981" stroke-width="2.4"/>
+  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">MODEL-011 · EXP_MODEL_COMPARISON</text>
+</svg>

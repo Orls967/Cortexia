@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-071 Multiplicative Soft-Bound STDP Weight Dependence: State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions.">
+  <semantics>
+    <mrow><mrow><msub><mi>A</mi><mi>+</mi></msub><mo>(</mo><mi>w</mi><mo>)</mo></mrow><mo>=</mo><mrow><msub><mi>eta</mi><mi>+</mi></msub><mo>(</mo><msub><mi>w</mi><mi>max</mi></msub><mo>-</mo><mi>w</mi><mo>)</mo><mo>,</mo><mi>qquad</mi><msub><mi>A</mi><mi>-</mi></msub><mo>(</mo><mi>w</mi><mo>)</mo><mo>=</mo><msub><mi>eta</mi><mi>-</mi></msub><mo>(</mo><mi>w</mi><mo>-</mo><msub><mi>w</mi><mi>min</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">A_+(w) = \eta_+(w_{\max} - w), \qquad A_-(w) = \eta_-(w - w_{\min})</annotation>
+  </semantics>
+</math>

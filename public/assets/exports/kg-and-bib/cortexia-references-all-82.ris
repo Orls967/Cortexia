@@ -1,0 +1,1125 @@
+TY  - JOUR
+ID  - REF-HH-1952
+TI  - A quantitative description of membrane current and its application to conduction and excitation in nerve
+AU  - Hodgkin, A. L.
+AU  - Huxley, A. F.
+PY  - 1952
+JO  - The Journal of Physiology
+DO  - 10.1113/jphysiol.1952.sp004764
+UR  - https://doi.org/10.1113/jphysiol.1952.sp004764
+KW  - Electrophysiology
+KW  - Action Potential
+KW  - Hodgkin-Huxley
+N1  - Governing membrane current equation, m3h Na+ and n4 K+ gating kinetics, squid giant axon parameters
+ER  - 
+
+TY  - JOUR
+ID  - REF-FITZHUGH-1961
+TI  - Impulses and physiological states in theoretical models of nerve membrane
+AU  - FitzHugh, R.
+PY  - 1961
+JO  - Biophysical Journal
+DO  - 10.1016/S0006-3495(61)86902-6
+UR  - https://doi.org/10.1016/S0006-3495(61)86902-6
+KW  - Dynamical Systems
+KW  - Phase Plane
+KW  - FitzHugh-Nagumo
+N1  - 2D cubic-linear phase-plane reduction of excitable nerve membranes
+ER  - 
+
+TY  - JOUR
+ID  - REF-NAGUMO-1962
+TI  - An active pulse transmission line simulating nerve axon
+AU  - Nagumo, J., Arimoto, S.
+AU  - Yoshizawa, S.
+PY  - 1962
+JO  - Proceedings of the IRE
+DO  - 10.1109/JRPROC.1962.288235
+UR  - https://doi.org/10.1109/JRPROC.1962.288235
+KW  - Excitable Media
+KW  - FitzHugh-Nagumo
+N1  - Active pulse propagation and circuit realization of the FitzHugh-Nagumo equations
+ER  - 
+
+TY  - JOUR
+ID  - REF-MORRIS-LECAR-1981
+TI  - Voltage oscillations in the barnacle giant muscle fiber
+AU  - Morris, C.
+AU  - Lecar, H.
+PY  - 1981
+JO  - Biophysical Journal
+DO  - 10.1016/S0006-3495(81)84782-0
+UR  - https://doi.org/10.1016/S0006-3495(81)84782-0
+KW  - Conductance Models
+KW  - Bifurcations
+KW  - Morris-Lecar
+N1  - 2D Ca2+/K+ conductance model and Type I vs Type II oscillatory bifurcations
+ER  - 
+
+TY  - JOUR
+ID  - REF-ABBOTT-1999
+TI  - Lapicque's introduction of the integrate-and-fire model neuron (1907)
+AU  - Abbott, L. F.
+PY  - 1999
+JO  - Brain Research Bulletin
+DO  - 10.1016/S0361-9230(99)00161-6
+UR  - https://doi.org/10.1016/S0361-9230(99)00161-6
+KW  - LIF
+KW  - Spiking Neurons
+N1  - Historical and mathematical formulation of leaky integrate-and-fire models
+ER  - 
+
+TY  - JOUR
+ID  - REF-BRETTE-GERSTNER-2005
+TI  - Adaptive exponential integrate-and-fire model as an effective description of neuronal activity
+AU  - Brette, R.
+AU  - Gerstner, W.
+PY  - 2005
+JO  - Journal of Neurophysiology
+DO  - 10.1152/jn.00686.2005
+UR  - https://doi.org/10.1152/jn.00686.2005
+KW  - AdEx
+KW  - Spike Adaptation
+N1  - AdEx exponential spike initiation and subthreshold/spike-triggered adaptation equations
+ER  - 
+
+TY  - JOUR
+ID  - REF-IZHIKEVICH-2003
+TI  - Simple model of spiking neurons
+AU  - Izhikevich, E. M.
+PY  - 2003
+JO  - IEEE Transactions on Neural Networks
+DO  - 10.1109/TNN.2003.820440
+UR  - https://doi.org/10.1109/TNN.2003.820440
+KW  - Izhikevich Model
+KW  - Firing Patterns
+N1  - 2D quadratic spiking model and canonical RS, IB, CH, FS, LTS parameter regimes
+ER  - 
+
+TY  - JOUR
+ID  - REF-RALL-1962
+TI  - Theory of physiological properties of dendrites
+AU  - Rall, W.
+PY  - 1962
+JO  - Annals of the New York Academy of Sciences
+DO  - 10.1111/j.1749-6632.1962.tb54120.x
+UR  - https://doi.org/10.1111/j.1749-6632.1962.tb54120.x
+KW  - Dendrites
+KW  - Cable Theory
+N1  - Passive cable PDE, electrotonic length constant, and 3/2 power law dendritic branching
+ER  - 
+
+TY  - JOUR
+ID  - REF-DESTEXHE-1994
+TI  - Synthesis of models for excitable membranes, synaptic transmission and neuromodulation using a common kinetic formalism
+AU  - Destexhe, A., Mainen, Z. F.
+AU  - Sejnowski, T. J.
+PY  - 1994
+JO  - Journal of Computational Neuroscience
+DO  - 10.1007/BF00961734
+UR  - https://doi.org/10.1007/BF00961734
+KW  - Synaptic Models
+KW  - AMPA
+KW  - NMDA
+KW  - GABA
+N1  - Kinetic Markov and bi-exponential conductance formulations for AMPA, NMDA, and GABA synapses
+ER  - 
+
+TY  - JOUR
+ID  - REF-TSODYKS-1997
+TI  - The neural code between neocortical pyramidal neurons depends on neurotransmitter release probability
+AU  - Tsodyks, M. V.
+AU  - Markram, H.
+PY  - 1997
+JO  - Proceedings of the National Academy of Sciences
+DO  - 10.1073/pnas.94.2.719
+UR  - https://doi.org/10.1073/pnas.94.2.719
+KW  - Short-Term Plasticity
+KW  - Synaptic Depression
+N1  - Tsodyks-Markram short-term synaptic depression and facilitation equations
+ER  - 
+
+TY  - JOUR
+ID  - REF-WILSON-COWAN-1972
+TI  - Excitatory and inhibitory interactions in localized populations of model neurons
+AU  - Wilson, H. R.
+AU  - Cowan, J. D.
+PY  - 1972
+JO  - Biophysical Journal
+DO  - 10.1016/S0006-3495(72)86068-5
+UR  - https://doi.org/10.1016/S0006-3495(72)86068-5
+KW  - Population Models
+KW  - Wilson-Cowan
+N1  - Coupled excitatory-inhibitory population rate ODEs, nullclines, bistability, and limit cycles
+ER  - 
+
+TY  - JOUR
+ID  - REF-JANSEN-RIT-1995
+TI  - Electroencephalogram and visual evoked potential generation in a mathematical model of coupled cortical columns
+AU  - Jansen, B. H.
+AU  - Rit, V. G.
+PY  - 1995
+JO  - Biological Cybernetics
+DO  - 10.1007/BF00199471
+UR  - https://doi.org/10.1007/BF00199471
+KW  - Neural Mass
+KW  - EEG Alpha
+KW  - Jansen-Rit
+N1  - Three-population cortical column neural mass model generating alpha rhythms and VEPs
+ER  - 
+
+TY  - JOUR
+ID  - REF-BRUNEL-2000
+TI  - Dynamics of sparsely connected networks of excitatory and inhibitory spiking neurons
+AU  - Brunel, N.
+PY  - 2000
+JO  - Journal of Computational Neuroscience
+DO  - 10.1023/A:1008925309027
+UR  - https://doi.org/10.1023/A:1008925309027
+KW  - Spiking Networks
+KW  - E/I Balance
+N1  - Phase diagram of sparse recurrent E/I networks (SR, AI, SI-fast, SI-slow regimes)
+ER  - 
+
+TY  - JOUR
+ID  - REF-VANVREESWIJK-1996
+TI  - Chaos in neuronal networks with balanced excitatory and inhibitory activity
+AU  - van Vreeswijk, C.
+AU  - Sompolinsky, H.
+PY  - 1996
+JO  - Science
+DO  - 10.1126/science.274.5293.1724
+UR  - https://doi.org/10.1126/science.274.5293.1724
+KW  - Balanced Networks
+KW  - Asynchronous Irregular
+N1  - Theoretical foundation of fluctuation-driven balanced excitatory and inhibitory cortical dynamics
+ER  - 
+
+TY  - JOUR
+ID  - REF-VOGELS-2011
+TI  - Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks
+AU  - Vogels, T. P., Sprekeler, H., Zenke, F., Clopath, C.
+AU  - Gerstner, W.
+PY  - 2011
+JO  - Science
+DO  - 10.1126/science.1211095
+UR  - https://doi.org/10.1126/science.1211095
+KW  - Inhibitory Plasticity
+KW  - E/I Balance
+N1  - Symmetric inhibitory STDP rule stabilizing cortical E/I balance around target firing rate
+ER  - 
+
+TY  - JOUR
+ID  - REF-BI-POO-1998
+TI  - Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type
+AU  - Bi, G. Q.
+AU  - Poo, M. M.
+PY  - 1998
+JO  - The Journal of Neuroscience
+DO  - 10.1523/JNEUROSCI.18-24-10464.1998
+UR  - https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998
+KW  - STDP
+KW  - Synaptic Plasticity
+N1  - Asymmetric millisecond timing window for LTP and LTD in pair-based STDP
+ER  - 
+
+TY  - JOUR
+ID  - REF-BLISS-LOMO-1973
+TI  - Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path
+AU  - Bliss, T. V. P.
+AU  - Lømo, T.
+PY  - 1973
+JO  - The Journal of Physiology
+DO  - 10.1113/jphysiol.1973.sp010273
+UR  - https://doi.org/10.1113/jphysiol.1973.sp010273
+KW  - LTP
+KW  - Hippocampus
+N1  - Discovery and physiological characterization of hippocampal long-term potentiation
+ER  - 
+
+TY  - JOUR
+ID  - REF-OJA-1982
+TI  - Simplified neuron model as a principal component analyzer
+AU  - Oja, E.
+PY  - 1982
+JO  - Journal of Mathematical Biology
+DO  - 10.1007/BF00275687
+UR  - https://doi.org/10.1007/BF00275687
+KW  - Hebbian Plasticity
+KW  - PCA
+N1  - Multiplicatively normalized Hebbian learning rule converging to first principal eigenvector
+ER  - 
+
+TY  - JOUR
+ID  - REF-BCM-1982
+TI  - Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex
+AU  - Bienenstock, E. L., Cooper, L. N.
+AU  - Munro, P. W.
+PY  - 1982
+JO  - The Journal of Neuroscience
+DO  - 10.1523/JNEUROSCI.02-01-00032.1982
+UR  - https://doi.org/10.1523/JNEUROSCI.02-01-00032.1982
+KW  - BCM Plasticity
+KW  - Visual Cortex
+N1  - Sliding modification threshold rule stabilizing bidirectional LTP/LTD
+ER  - 
+
+TY  - JOUR
+ID  - REF-TURRIGIANO-2008
+TI  - The self-tuning neuron: synaptic scaling of excitatory synapses
+AU  - Turrigiano, G. G.
+PY  - 2008
+JO  - Cell
+DO  - 10.1016/j.cell.2008.10.008
+UR  - https://doi.org/10.1016/j.cell.2008.10.008
+KW  - Homeostatic Plasticity
+KW  - Synaptic Scaling
+N1  - Multiplicative homeostatic synaptic scaling stabilizing firing rates against Hebbian runaway
+ER  - 
+
+TY  - JOUR
+ID  - REF-SCHULTZ-1997
+TI  - A neural substrate of prediction and reward
+AU  - Schultz, W., Dayan, P.
+AU  - Montague, P. R.
+PY  - 1997
+JO  - Science
+DO  - 10.1126/science.275.5306.1593
+UR  - https://doi.org/10.1126/science.275.5306.1593
+KW  - Dopamine
+KW  - Reward Prediction Error
+KW  - Reinforcement Learning
+N1  - Midbrain dopamine neurons encode temporal-difference reward prediction error
+ER  - 
+
+TY  - JOUR
+ID  - REF-KURAMOTO-1984
+TI  - Cooperative phenomena in coupled oscillator systems under external fields
+AU  - Kuramoto, Y.
+AU  - Acebrón, J. A. et al.
+PY  - 2005
+JO  - Reviews of Modern Physics
+DO  - 10.1103/RevModPhys.77.137
+UR  - https://doi.org/10.1103/RevModPhys.77.137
+KW  - Kuramoto Model
+KW  - Synchronization
+N1  - Canonical coupled phase-oscillator equations and order parameter synchronization threshold
+ER  - 
+
+TY  - JOUR
+ID  - REF-WATTS-STROGATZ-1998
+TI  - Collective dynamics of 'small-world' networks
+AU  - Watts, D. J.
+AU  - Strogatz, S. H.
+PY  - 1998
+JO  - Nature
+DO  - 10.1038/30918
+UR  - https://doi.org/10.1038/30918
+KW  - Small-World Networks
+KW  - Graph Theory
+N1  - Small-world network rewiring model combining high clustering and short path length
+ER  - 
+
+TY  - JOUR
+ID  - REF-NEWMAN-2006
+TI  - Modularity and community structure in networks
+AU  - Newman, M. E. J.
+PY  - 2006
+JO  - Proceedings of the National Academy of Sciences
+DO  - 10.1073/pnas.0601602103
+UR  - https://doi.org/10.1073/pnas.0601602103
+KW  - Modularity
+KW  - Community Detection
+N1  - Modularity quality function Q and spectral/greedy community detection in complex networks
+ER  - 
+
+TY  - JOUR
+ID  - REF-BULLMORE-2009
+TI  - Complex brain networks: graph theoretical analysis of structural and functional systems
+AU  - Bullmore, E.
+AU  - Sporns, O.
+PY  - 2009
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn2575
+UR  - https://doi.org/10.1038/nrn2575
+KW  - Connectomics
+KW  - Brain Networks
+N1  - Graph-theoretic principles of structural and functional brain network organization
+ER  - 
+
+TY  - JOUR
+ID  - REF-RUBINOV-2010
+TI  - Complex network measures of brain connectivity: uses and interpretations
+AU  - Rubinov, M.
+AU  - Sporns, O.
+PY  - 2010
+JO  - NeuroImage
+DO  - 10.1016/j.neuroimage.2009.10.003
+UR  - https://doi.org/10.1016/j.neuroimage.2009.10.003
+KW  - Graph Metrics
+KW  - Connectomics
+N1  - Mathematical definitions of degree, clustering, path length, efficiency, centrality, and modularity
+ER  - 
+
+TY  - JOUR
+ID  - REF-SPORNS-2005
+TI  - The Human Connectome: a structural description of the human brain
+AU  - Sporns, O., Tononi, G.
+AU  - Kötter, R.
+PY  - 2005
+JO  - PLoS Computational Biology
+DO  - 10.1371/journal.pcbi.0010042
+UR  - https://doi.org/10.1371/journal.pcbi.0010042
+KW  - Human Connectome
+KW  - Structural Connectivity
+N1  - Foundational definition of the multi-scale structural human connectome
+ER  - 
+
+TY  - JOUR
+ID  - REF-SANZ-LEON-2013
+TI  - The Virtual Brain: a simulator of primate brain network dynamics
+AU  - Sanz-Leon, P., Knock, S. A., Woodman, M. M., et al.
+PY  - 2013
+JO  - Frontiers in Neuroinformatics
+DO  - 10.3389/fninf.2013.00010
+UR  - https://doi.org/10.3389/fninf.2013.00010
+KW  - Brain Network Simulation
+KW  - Connectome Coupling
+N1  - Connectome-based neural mass coupling with tract delays and forward EEG/fMRI projections
+ER  - 
+
+TY  - JOUR
+ID  - REF-BREAKSPEAR-2017
+TI  - Dynamic models of large-scale brain activity
+AU  - Breakspear, M.
+PY  - 2017
+JO  - Nature Neuroscience
+DO  - 10.1038/nn.4497
+UR  - https://doi.org/10.1038/nn.4497
+KW  - Multi-Scale Modeling
+KW  - Whole-Brain Dynamics
+N1  - Mathematical hierarchy linking microscopic spiking neurons, neural masses, and whole-brain connectomes
+ER  - 
+
+TY  - JOUR
+ID  - REF-GOLDMAN-1943
+TI  - Potential, impedance, and rectification in membranes
+AU  - Goldman, D. E.
+PY  - 1943
+JO  - Journal of General Physiology
+DO  - 10.1085/jgp.27.1.37
+UR  - https://doi.org/10.1085/jgp.27.1.37
+KW  - Membrane Potential
+KW  - GHK Equation
+N1  - Constant-field electrodiffusion derivation of resting membrane potential
+ER  - 
+
+TY  - JOUR
+ID  - REF-HODGKIN-KATZ-1949
+TI  - The effect of sodium ions on the electrical activity of the giant axon of the squid
+AU  - Hodgkin, A. L.
+AU  - Katz, B.
+PY  - 1949
+JO  - The Journal of Physiology
+DO  - 10.1113/jphysiol.1949.sp004310
+UR  - https://doi.org/10.1113/jphysiol.1949.sp004310
+KW  - GHK Equation
+KW  - Sodium Hypothesis
+N1  - Goldman-Hodgkin-Katz voltage equation and role of Na+ permeability in action potential overshoot
+ER  - 
+
+TY  - JOUR
+ID  - REF-CATTERALL-2012
+TI  - Voltage-gated sodium channels at 60: structure, function and pathophysiology
+AU  - Catterall, W. A.
+PY  - 2012
+JO  - The Journal of Physiology
+DO  - 10.1113/jphysiol.2011.224204
+UR  - https://doi.org/10.1113/jphysiol.2011.224204
+KW  - Sodium Channels
+KW  - NaV Isoforms
+N1  - Structure, S4 voltage sensor, and fast inactivation mechanism of voltage-gated Na+ channels
+ER  - 
+
+TY  - JOUR
+ID  - REF-SUDHOF-2013
+TI  - Neurotransmitter release: the last millisecond in the life of a synaptic vesicle
+AU  - Südhof, T. C.
+PY  - 2013
+JO  - Neuron
+DO  - 10.1016/j.neuron.2013.10.022
+UR  - https://doi.org/10.1016/j.neuron.2013.10.022
+KW  - Synaptic Vesicle Cycle
+KW  - SNARE
+KW  - Synaptotagmin
+N1  - Molecular machinery of active zone docking, SNARE assembly, and Ca2+-triggered synaptotagmin fusion
+ER  - 
+
+TY  - JOUR
+ID  - REF-TRAYNELIS-2010
+TI  - Glutamate receptor ion channels: structure, regulation, and function
+AU  - Traynelis, S. F., Wollmuth, L. P., McBain, C. J., et al.
+PY  - 2010
+JO  - Pharmacological Reviews
+DO  - 10.1124/pr.109.002451
+UR  - https://doi.org/10.1124/pr.109.002451
+KW  - AMPA
+KW  - NMDA
+KW  - Kainate
+KW  - Glutamate
+N1  - Biophysics, subunit composition, and Mg2+ block of ionotropic glutamate receptors
+ER  - 
+
+TY  - JOUR
+ID  - REF-SIGEL-2012
+TI  - Structure, function, and modulation of GABAA receptors
+AU  - Sigel, E.
+AU  - Steinmann, M. E.
+PY  - 2012
+JO  - Journal of Biological Chemistry
+DO  - 10.1074/jbc.R112.386664
+UR  - https://doi.org/10.1074/jbc.R112.386664
+KW  - GABA_A Receptor
+KW  - Chloride Inhibition
+N1  - Pentameric structure and chloride conductance gating of GABAA receptors
+ER  - 
+
+TY  - JOUR
+ID  - REF-ARAQUE-1999
+TI  - Tripartite synapses: glia, the unacknowledged partner
+AU  - Araque, A., Parpura, V., Sanzgiri, R. P.
+AU  - Haydon, P. G.
+PY  - 1999
+JO  - Trends in Neurosciences
+DO  - 10.1016/S0166-2236(98)01349-6
+UR  - https://doi.org/10.1016/S0166-2236(98)01349-6
+KW  - Astrocytes
+KW  - Tripartite Synapse
+N1  - Bidirectional signaling between presynaptic, postsynaptic, and astrocytic compartments
+ER  - 
+
+TY  - JOUR
+ID  - REF-RANSOHOFF-2016
+TI  - How neuroinflammation contributes to neurodegeneration
+AU  - Ransohoff, R. M.
+PY  - 2016
+JO  - Science
+DO  - 10.1126/science.aag2590
+UR  - https://doi.org/10.1126/science.aag2590
+KW  - Microglia
+KW  - Neuroimmunology
+N1  - Microglial homeostatic surveillance, inflammatory signaling, and critique of binary polarization
+ER  - 
+
+TY  - JOUR
+ID  - REF-IADECOLA-2017
+TI  - The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease
+AU  - Iadecola, C.
+PY  - 2017
+JO  - Neuron
+DO  - 10.1016/j.neuron.2017.07.030
+UR  - https://doi.org/10.1016/j.neuron.2017.07.030
+KW  - Neurovascular Unit
+KW  - fMRI BOLD
+N1  - Cellular and molecular mechanisms of neurovascular coupling and hemodynamic responses
+ER  - 
+
+TY  - JOUR
+ID  - REF-KIPNIS-2016
+TI  - Multifaceted interactions between adaptive immunity and the central nervous system
+AU  - Kipnis, J.
+PY  - 2016
+JO  - Science
+DO  - 10.1126/science.aag2638
+UR  - https://doi.org/10.1126/science.aag2638
+KW  - Neuroimmunology
+KW  - Meningeal Immunity
+N1  - Meningeal lymphatic vessels and adaptive immune-neural interactions
+ER  - 
+
+TY  - JOUR
+ID  - REF-SILBEREIS-2016
+TI  - The cellular and molecular landscapes of the developing human central nervous system
+AU  - Silbereis, J. C., Pochareddy, S., Zhu, Y., Li, M.
+AU  - Sestan, N.
+PY  - 2016
+JO  - Neuron
+DO  - 10.1016/j.neuron.2015.12.008
+UR  - https://doi.org/10.1016/j.neuron.2015.12.008
+KW  - Developmental Neuroscience
+KW  - Corticogenesis
+N1  - Spatiotemporal neurogenesis, migration, synaptogenesis, and myelination in human brain development
+ER  - 
+
+TY  - JOUR
+ID  - REF-GAGE-2019
+TI  - Adult neurogenesis in mammals
+AU  - Gage, F. H.
+PY  - 2019
+JO  - Science
+DO  - 10.1126/science.aav6885
+UR  - https://doi.org/10.1126/science.aav6885
+KW  - Adult Neurogenesis
+KW  - Dentate Gyrus
+N1  - Mechanisms and species comparisons of mammalian adult hippocampal neurogenesis
+ER  - 
+
+TY  - JOUR
+ID  - REF-TAKAHASHI-2017
+TI  - Transcriptional architecture of the mammalian circadian clock
+AU  - Takahashi, J. S.
+PY  - 2017
+JO  - Nature Reviews Genetics
+DO  - 10.1038/nrg.2016.150
+UR  - https://doi.org/10.1038/nrg.2016.150
+KW  - Circadian Neuroscience
+KW  - SCN
+N1  - CLOCK:BMAL1 and PER:CRY transcriptional-translational feedback loops in the suprachiasmatic nucleus
+ER  - 
+
+TY  - JOUR
+ID  - REF-SCAMMELL-2017
+TI  - Neural circuitry of wakefulness and sleep
+AU  - Scammell, T. E., Arrigoni, E.
+AU  - Lipton, J. O.
+PY  - 2017
+JO  - Neuron
+DO  - 10.1016/j.neuron.2017.01.014
+UR  - https://doi.org/10.1016/j.neuron.2017.01.014
+KW  - Sleep and Arousal
+KW  - Hypothalamus
+N1  - Mutual inhibition flip-flop circuitry between ascending arousal nuclei, orexin, and VLPO
+ER  - 
+
+TY  - JOUR
+ID  - REF-BASBAUM-2009
+TI  - Cellular and molecular mechanisms of pain
+AU  - Basbaum, A. I., Bautista, D. M., Scherrer, G.
+AU  - Julius, D.
+PY  - 2009
+JO  - Cell
+DO  - 10.1016/j.cell.2009.09.028
+UR  - https://doi.org/10.1016/j.cell.2009.09.028
+KW  - Pain Processing
+KW  - Nociception
+N1  - Peripheral TRP/NaV nociceptors, dorsal horn sensitization, and descending PAG-RVM pain modulation
+ER  - 
+
+TY  - JOUR
+ID  - REF-DOUGLAS-MARTIN-2004
+TI  - Neuronal circuits of the neocortex
+AU  - Douglas, R. J.
+AU  - Martin, K. A. C.
+PY  - 2004
+JO  - Annual Review of Neuroscience
+DO  - 10.1146/annurev.neuro.27.070203.144152
+UR  - https://doi.org/10.1146/annurev.neuro.27.070203.144152
+KW  - Cortical Microcircuit
+KW  - Neocortex
+N1  - Canonical laminar L4-L2/3-L5-L6 excitation-inhibition microcircuit of neocortex
+ER  - 
+
+TY  - JOUR
+ID  - REF-ALEXANDER-1986
+TI  - Parallel organization of functionally segregated circuits linking basal ganglia and cortex
+AU  - Alexander, G. E., DeLong, M. R.
+AU  - Strick, P. L.
+PY  - 1986
+JO  - Annual Review of Neuroscience
+DO  - 10.1146/annurev.ne.09.030186.002041
+UR  - https://doi.org/10.1146/annurev.ne.09.030186.002041
+KW  - Basal Ganglia
+KW  - Motor/Prefrontal Loops
+N1  - Parallel motor, oculomotor, prefrontal, and limbic cortico-basal ganglia-thalamocortical loops
+ER  - 
+
+TY  - JOUR
+ID  - REF-FELLEMAN-VANESSEN-1991
+TI  - Distributed hierarchical processing in the primate cerebral cortex
+AU  - Felleman, D. J.
+AU  - Van Essen, D. C.
+PY  - 1991
+JO  - Cerebral Cortex
+DO  - 10.1093/cercor/1.1.1
+UR  - https://doi.org/10.1093/cercor/1.1.1
+KW  - Visual System
+KW  - Cortical Hierarchy
+N1  - Laminar rules for feedforward vs feedback connections across hierarchical visual areas
+ER  - 
+
+TY  - JOUR
+ID  - REF-SQUIRE-2004
+TI  - Memory systems of the brain: a brief history and current perspective
+AU  - Squire, L. R.
+PY  - 2004
+JO  - Neurobiology of Learning and Memory
+DO  - 10.1016/j.nlm.2004.06.005
+UR  - https://doi.org/10.1016/j.nlm.2004.06.005
+KW  - Memory Systems
+KW  - Hippocampus
+KW  - Striatum
+N1  - Taxonomy of declarative medial temporal vs non-declarative striatal/cerebellar/amygdala memory systems
+ER  - 
+
+TY  - JOUR
+ID  - REF-BADDELEY-2003
+TI  - Working memory: looking back and looking forward
+AU  - Baddeley, A.
+PY  - 2003
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn1201
+UR  - https://doi.org/10.1038/nrn1201
+KW  - Working Memory
+KW  - Executive Control
+N1  - Multicomponent working memory framework and frontoparietal substrates
+ER  - 
+
+TY  - JOUR
+ID  - REF-MILLER-COHEN-2001
+TI  - An integrative theory of prefrontal cortex function
+AU  - Miller, E. K.
+AU  - Cohen, J. D.
+PY  - 2001
+JO  - Annual Review of Neuroscience
+DO  - 10.1146/annurev.neuro.24.1.167
+UR  - https://doi.org/10.1146/annurev.neuro.24.1.167
+KW  - Prefrontal Cortex
+KW  - Cognitive Control
+N1  - Top-down active maintenance of task rules biasing competition in posterior pathways
+ER  - 
+
+TY  - JOUR
+ID  - REF-CORBETTA-SHULMAN-2002
+TI  - Control of goal-directed and stimulus-driven attention in the brain
+AU  - Corbetta, M.
+AU  - Shulman, G. L.
+PY  - 2002
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn755
+UR  - https://doi.org/10.1038/nrn755
+KW  - Attention
+KW  - Dorsal/Ventral Networks
+N1  - Segregation and interaction of dorsal FEF-IPS and ventral TPJ-VFC attention networks
+ER  - 
+
+TY  - JOUR
+ID  - REF-PETERSEN-POSNER-2012
+TI  - The attention system of the human brain: 20 years after
+AU  - Petersen, S. E.
+AU  - Posner, M. I.
+PY  - 2012
+JO  - Annual Review of Neuroscience
+DO  - 10.1146/annurev-neuro-062111-150525
+UR  - https://doi.org/10.1146/annurev-neuro-062111-150525
+KW  - Attention
+KW  - Executive Control
+N1  - Alerting, orienting, and frontoparietal/cingulo-opercular executive attention networks
+ER  - 
+
+TY  - JOUR
+ID  - REF-HICKOK-POEPPEL-2007
+TI  - The cortical organization of speech processing
+AU  - Hickok, G.
+AU  - Poeppel, D.
+PY  - 2007
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn2113
+UR  - https://doi.org/10.1038/nrn2113
+KW  - Language
+KW  - Dual-Stream Model
+N1  - Ventral lexical-semantic and dorsal auditory-motor streams in human speech processing
+ER  - 
+
+TY  - JOUR
+ID  - REF-RAICHLE-2015
+TI  - The brain's default mode network
+AU  - Raichle, M. E.
+PY  - 2015
+JO  - Annual Review of Neuroscience
+DO  - 10.1146/annurev-neuro-071013-014030
+UR  - https://doi.org/10.1146/annurev-neuro-071013-014030
+KW  - Default Mode Network
+KW  - Intrinsic Activity
+N1  - Anatomy, metabolism, and intrinsic dynamics of the default mode network (mPFC, PCC, angular gyrus)
+ER  - 
+
+TY  - JOUR
+ID  - REF-DEHAENE-CHANGEUX-2011
+TI  - Experimental and theoretical approaches to conscious processing
+AU  - Dehaene, S.
+AU  - Changeux, J. P.
+PY  - 2011
+JO  - Neuron
+DO  - 10.1016/j.neuron.2011.03.018
+UR  - https://doi.org/10.1016/j.neuron.2011.03.018
+KW  - Consciousness
+KW  - Global Neuronal Workspace
+N1  - Global Neuronal Workspace hypothesis and late frontoparietal ignition markers
+ER  - 
+
+TY  - JOUR
+ID  - REF-TONONI-2016
+TI  - Integrated information theory: from consciousness to its physical substrate
+AU  - Tononi, G., Boly, M., Massimini, M.
+AU  - Koch, C.
+PY  - 2016
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn.2016.44
+UR  - https://doi.org/10.1038/nrn.2016.44
+KW  - Consciousness
+KW  - Integrated Information Theory
+N1  - Theoretical postulates and cause-effect structure of Integrated Information Theory
+ER  - 
+
+TY  - JOUR
+ID  - REF-FRISTON-2010
+TI  - The free-energy principle: a unified brain theory?
+AU  - Friston, K.
+PY  - 2010
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn2787
+UR  - https://doi.org/10.1038/nrn2787
+KW  - Predictive Coding
+KW  - Free Energy Principle
+N1  - Hierarchical generative models, prediction error minimization, and active inference
+ER  - 
+
+TY  - JOUR
+ID  - REF-HUYS-2016
+TI  - Computational psychiatry as a bridge from neuroscience to clinical applications
+AU  - Huys, Q. J. M., Maia, T. V.
+AU  - Frank, M. J.
+PY  - 2016
+JO  - Nature Neuroscience
+DO  - 10.1038/nn.4238
+UR  - https://doi.org/10.1038/nn.4238
+KW  - Computational Psychiatry
+KW  - Theory-Driven Modeling
+N1  - Biophysical and reinforcement-learning theoretical models in computational psychiatry
+ER  - 
+
+TY  - JOUR
+ID  - REF-BUZSAKI-2012
+TI  - The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes
+AU  - Buzsáki, G., Anastassiou, C. A.
+AU  - Koch, C.
+PY  - 2012
+JO  - Nature Reviews Neuroscience
+DO  - 10.1038/nrn3241
+UR  - https://doi.org/10.1038/nrn3241
+KW  - EEG
+KW  - LFP
+KW  - Extracellular Fields
+N1  - Biophysical origin of LFP and EEG from synchronous postsynaptic currents in pyramidal dendrites
+ER  - 
+
+TY  - JOUR
+ID  - REF-WELCH-1967
+TI  - The use of fast Fourier transform for the estimation of power spectra: a method based on time averaging over short, modified periodograms
+AU  - Welch, P. D.
+PY  - 1967
+JO  - IEEE Transactions on Audio and Electroacoustics
+DO  - 10.1109/TAU.1967.1161901
+UR  - https://doi.org/10.1109/TAU.1967.1161901
+KW  - Welch PSD
+KW  - Spectral Estimation
+N1  - Windowed overlapped periodogram averaging for variance-reduced power spectral density estimation
+ER  - 
+
+TY  - JOUR
+ID  - REF-TALLON-BAUDRY-1996
+TI  - Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human
+AU  - Tallon-Baudry, C., Bertrand, O., Delpuech, C.
+AU  - Pernier, J.
+PY  - 1996
+JO  - The Journal of Neuroscience
+DO  - 10.1523/JNEUROSCI.16-13-04240.1996
+UR  - https://doi.org/10.1523/JNEUROSCI.16-13-04240.1996
+KW  - Morlet Wavelet
+KW  - Time-Frequency Analysis
+N1  - Complex Morlet wavelet decomposition separating evoked phase-locked vs induced gamma oscillations
+ER  - 
+
+TY  - JOUR
+ID  - REF-LACHAUX-1999
+TI  - Measuring phase synchrony in brain signals
+AU  - Lachaux, J. P., Rodriguez, E., Martinerie, J.
+AU  - Varela, F. J.
+PY  - 1999
+JO  - Human Brain Mapping
+DO  - 10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C
+UR  - https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C
+KW  - Phase-Locking Value
+KW  - Synchrony
+N1  - Formulation and statistical testing of Phase-Locking Value (PLV) in neural signals
+ER  - 
+
+TY  - JOUR
+ID  - REF-WOLPAW-2002
+TI  - Brain-computer interfaces for communication and control
+AU  - Wolpaw, J. R., Birbaumer, N., McFarland, D. J., Pfurtscheller, G.
+AU  - Vaughan, T. M.
+PY  - 2002
+JO  - Clinical Neurophysiology
+DO  - 10.1016/S1388-2457(02)00057-3
+UR  - https://doi.org/10.1016/S1388-2457(02)00057-3
+KW  - Neurotechnology
+KW  - BCI
+N1  - Signal acquisition, feature extraction, and translation algorithms in non-invasive and invasive BCIs
+ER  - 
+
+TY  - JOUR
+ID  - REF-EFRON-1979
+TI  - Bootstrap methods: another look at the jackknife
+AU  - Efron, B.
+PY  - 1979
+JO  - The Annals of Statistics
+DO  - 10.1214/aos/1176344552
+UR  - https://doi.org/10.1214/aos/1176344552
+KW  - Bootstrap
+KW  - Statistical Inference
+N1  - Nonparametric bootstrap resampling for standard error and confidence interval estimation
+ER  - 
+
+TY  - JOUR
+ID  - REF-BENJAMINI-HOCHBERG-1995
+TI  - Controlling the false discovery rate: a practical and powerful approach to multiple testing
+AU  - Benjamini, Y.
+AU  - Hochberg, Y.
+PY  - 1995
+JO  - Journal of the Royal Statistical Society: Series B
+DO  - 10.1111/j.2517-6161.1995.tb02031.x
+UR  - https://doi.org/10.1111/j.2517-6161.1995.tb02031.x
+KW  - FDR
+KW  - Multiple Testing
+N1  - Step-up procedure controlling expected False Discovery Rate across multiple comparisons
+ER  - 
+
+TY  - JOUR
+ID  - REF-DESIKAN-2006
+TI  - An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest
+AU  - Desikan, R. S., Ségonne, F., Fischl, B., et al.
+PY  - 2006
+JO  - NeuroImage
+DO  - 10.1016/j.neuroimage.2006.01.021
+UR  - https://doi.org/10.1016/j.neuroimage.2006.01.021
+KW  - Neuroanatomy
+KW  - Desikan-Killiany Atlas
+N1  - 34-region per hemisphere gyral cortical parcellation standard
+ER  - 
+
+TY  - JOUR
+ID  - REF-DESTRIEUX-2010
+TI  - Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature
+AU  - Destrieux, C., Fischl, B., Dale, A.
+AU  - Halgren, E.
+PY  - 2010
+JO  - NeuroImage
+DO  - 10.1016/j.neuroimage.2010.06.010
+UR  - https://doi.org/10.1016/j.neuroimage.2010.06.010
+KW  - Neuroanatomy
+KW  - Destrieux Atlas
+N1  - 74-region per hemisphere sulcal and gyral cortical parcellation
+ER  - 
+
+TY  - JOUR
+ID  - REF-GLASSER-2016
+TI  - A multi-modal parcellation of human cerebral cortex
+AU  - Glasser, M. F., Coalson, T. S., Robinson, E. C., et al.
+PY  - 2016
+JO  - Nature
+DO  - 10.1038/nature18933
+UR  - https://doi.org/10.1038/nature18933
+KW  - Cortical Parcellation
+KW  - HCP-MMP1.0
+N1  - 180-area per hemisphere multimodal human cortical parcellation
+ER  - 
+
+TY  - JOUR
+ID  - REF-AMUNTS-2020
+TI  - Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture
+AU  - Amunts, K., Mohlberg, H., Bludau, S.
+AU  - Zilles, K.
+PY  - 2020
+JO  - Science
+DO  - 10.1126/science.abb4588
+UR  - https://doi.org/10.1126/science.abb4588
+KW  - Cytoarchitecture
+KW  - Julich-Brain
+KW  - EBRAINS
+N1  - 3D probabilistic cytoarchitectonic atlas of the human brain
+ER  - 
+
+TY  - JOUR
+ID  - REF-HAWRYLYCZ-2012
+TI  - An anatomically comprehensive atlas of the adult human brain transcriptome
+AU  - Hawrylycz, M. J., Lein, E. S., Guillozet-Bongaarts, A. L., et al.
+PY  - 2012
+JO  - Nature
+DO  - 10.1038/nature11405
+UR  - https://doi.org/10.1038/nature11405
+KW  - Allen Brain Atlas
+KW  - Transcriptomics
+N1  - Allen Human Brain Atlas anatomical hierarchy and spatial gene expression
+ER  - 
+
+TY  - ELEC
+ID  - REF-NEUROMORPHO-2007
+TI  - NeuroMorpho.Org: a central resource for neuronal morphologies
+AU  - Ascoli, G. A., Donohue, D. E.
+AU  - Halavi, M.
+PY  - 2007
+JO  - The Journal of Neuroscience
+DO  - 10.1523/JNEUROSCI.2055-07.2007
+UR  - https://doi.org/10.1523/JNEUROSCI.2055-07.2007
+KW  - NeuroMorpho.Org
+KW  - SWC Morphology
+N1  - Standardized 3D SWC digital neuronal reconstruction repository and citation requirements
+ER  - 
+
+TY  - ELEC
+ID  - REF-MARKIEWICZ-2021
+TI  - The OpenNeuro resource for sharing of neuroscience data
+AU  - Markiewicz, C. J., Gorgolewski, K. J., Feingold, F., et al.
+PY  - 2021
+JO  - eLife
+DO  - 10.7554/eLife.71774
+UR  - https://doi.org/10.7554/eLife.71774
+KW  - OpenNeuro
+KW  - BIDS
+KW  - CC0
+N1  - OpenNeuro CC0 BIDS-compliant neuroimaging and electrophysiology repository
+ER  - 
+
+TY  - JOUR
+ID  - REF-GORGOLEWSKI-2016
+TI  - The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments
+AU  - Gorgolewski, K. J., Auer, T., Calhoun, V. D., et al.
+PY  - 2016
+JO  - Scientific Data
+DO  - 10.1038/sdata.2016.44
+UR  - https://doi.org/10.1038/sdata.2016.44
+KW  - BIDS Standard
+KW  - Metadata
+N1  - Brain Imaging Data Structure (BIDS) metadata and directory standard
+ER  - 
+
+TY  - JOUR
+ID  - REF-TEETERS-2015
+TI  - Neurodata Without Borders: creating a common data format for neurophysiology
+AU  - Teeters, J. L., Godfrey, K., Young, R., et al.
+PY  - 2015
+JO  - Neuron
+DO  - 10.1016/j.neuron.2015.10.025
+UR  - https://doi.org/10.1016/j.neuron.2015.10.025
+KW  - NWB
+KW  - Neurophysiology Data
+N1  - Foundational Neurodata Without Borders schema for cellular and systems electrophysiology
+ER  - 
+
+TY  - ELEC
+ID  - REF-RUBEL-2022
+TI  - The Neurodata Without Borders ecosystem for neurophysiological data science
+AU  - Rübel, O., Tritt, A., Ly, R., et al.
+PY  - 2022
+JO  - eLife
+DO  - 10.7554/eLife.78362
+UR  - https://doi.org/10.7554/eLife.78362
+KW  - NWB
+KW  - DANDI Archive
+N1  - NWB data standard and DANDI archive integration
+ER  - 
+
+TY  - ELEC
+ID  - REF-MCDOUGAL-2017
+TI  - Twenty years of ModelDB and beyond: building essential modeling tools for the future of neuroscience
+AU  - McDougal, R. A., Morse, T. M., Carnevale, T., et al.
+PY  - 2017
+JO  - Journal of Computational Neuroscience
+DO  - 10.1007/s10827-016-0623-7
+UR  - https://doi.org/10.1007/s10827-016-0623-7
+KW  - ModelDB
+KW  - Computational Models
+N1  - ModelDB curated repository of published computational neuroscience model implementations
+ER  - 
+
+TY  - BOOK
+ID  - REF-KANDEL-2021
+TI  - Principles of Neural Science (6th Edition)
+AU  - Kandel, E. R., Koester, J. D., Mack, S. H.
+AU  - Siegelbaum, S. A.
+PY  - 2021
+JO  - McGraw-Hill
+UR  - https://accessmedicine.mhmedical.com/
+KW  - Comprehensive Neuroscience
+KW  - Neurobiology
+N1  - Comprehensive reference for cellular, molecular, synaptic, systems, and cognitive neuroscience
+ER  - 
+
+TY  - BOOK
+ID  - REF-DAYAN-2001
+TI  - Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems
+AU  - Dayan, P.
+AU  - Abbott, L. F.
+PY  - 2001
+JO  - MIT Press
+UR  - https://mitpress.mit.edu/
+KW  - Theoretical Neuroscience
+KW  - Neural Coding
+KW  - Plasticity
+N1  - Quantitative formulations of neural encoding, membrane models, network dynamics, and plasticity
+ER  - 
+
+TY  - BOOK
+ID  - REF-GERSTNER-2014
+TI  - Neuronal Dynamics: From Single Neurons to Networks and Models of Cognition
+AU  - Gerstner, W., Kistler, W. M., Naud, R.
+AU  - Paninski, L.
+PY  - 2014
+JO  - Cambridge University Press
+DO  - 10.1017/CBO9781107447615
+UR  - https://doi.org/10.1017/CBO9781107447615
+KW  - Computational Neuroscience
+KW  - Spiking Networks
+KW  - AdEx
+N1  - Mathematical derivations of LIF, AdEx, phase planes, population dynamics, and decision attractors
+ER  - 
+
+TY  - BOOK
+ID  - REF-HILLE-2001
+TI  - Ion Channels of Excitable Membranes (3rd Edition)
+AU  - Hille, B.
+PY  - 2001
+JO  - Sinauer Associates / Oxford University Press
+UR  - https://global.oup.com/
+KW  - Ion Channels
+KW  - Nernst
+KW  - GHK
+KW  - Biophysics
+N1  - Definitive biophysics reference on ion channel gating, selectivity filters, and Nernst/GHK thermodynamics
+ER  - 
+
+TY  - BOOK
+ID  - REF-SUTTON-BARTO-2018
+TI  - Reinforcement Learning: An Introduction (2nd Edition)
+AU  - Sutton, R. S.
+AU  - Barto, A. G.
+PY  - 2018
+JO  - MIT Press
+UR  - http://incompleteideas.net/book/the-book-2nd.html
+KW  - Reinforcement Learning
+KW  - TD Learning
+N1  - Temporal-difference learning, value functions, eligibility traces, and dopamine RPE correspondence
+ER  - 
+
+TY  - ELEC
+ID  - REF-TNA-FIPAT
+TI  - Terminologia Neuroanatomica (TNA)
+AU  - Federative International Programme for Anatomical Terminology (FIPAT)
+PY  - 2017
+JO  - International Federation of Associations of Anatomists (IFAA)
+UR  - https://fipat.library.dal.ca/
+KW  - Neuroanatomy
+KW  - Nomenclature
+N1  - Official international standard for central and peripheral human neuroanatomical terminology
+ER  - 

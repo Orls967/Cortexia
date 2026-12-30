@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_017">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model (Neural Population Rate Models, scale L6). Coarse-grained firing rates of interacting excitatory and inhibitory populations exhibiting bistability and limit cycles. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_017" description="2D nonlinear mean-field population ODE system">
+    <Parameter name="w_EE_WC" dimension="dimensionless" description="PARAM-052: Wilson-Cowan Recurrent Excitatory Weight w_EE (default=16.0 dimensionless)" />
+    <Parameter name="w_EI_WC" dimension="dimensionless" description="PARAM-053: Wilson-Cowan Inhibitory-to-Excitatory Weight w_EI (default=12.0 dimensionless)" />
+    <Parameter name="w_IE_WC" dimension="dimensionless" description="PARAM-054: Wilson-Cowan Excitatory-to-Inhibitory Weight w_IE (default=15.0 dimensionless)" />
+    <Parameter name="P_ext_WC" dimension="dimensionless" description="PARAM-055: Wilson-Cowan External Excitatory Drive P_ext (default=1.25 dimensionless)" />
+    <Dynamics>
+      <StateVariable name="E" dimension="dimensionless" exposure="E" />
+      <StateVariable name="I" dimension="dimensionless" exposure="I" />
+      <OnStart>
+        <StateAssignment variable="E" value="0.1" />
+        <StateAssignment variable="I" value="0.05" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-017" solver="SOLVER-RK4" defaultDtMs="0.1">
+      <equation id="EQ-051" name="Wilson-Cowan Excitatory Population Rate ODE" lhsUnit="1/ms" rhsUnit="1/ms">\tau_E \frac{dE}{dt} = -E + (1 - r_E E)\,\mathcal{S}_E(w_{EE}E - w_{EI}I + P_{\mathrm{ext}}(t))</equation>
+      <equation id="EQ-052" name="Wilson-Cowan Inhibitory Population Rate ODE" lhsUnit="1/ms" rhsUnit="1/ms">\tau_I \frac{dI}{dt} = -I + (1 - r_I I)\,\mathcal{S}_I(w_{IE}E - w_{II}I + Q_{\mathrm{ext}}(t))</equation>
+      <equation id="EQ-053" name="Wilson-Cowan Zero-Baseline Logistic Transfer Function" lhsUnit="dimensionless" rhsUnit="dimensionless">\mathcal{S}_k(x) = \frac{1}{1 + \exp[-a_k(x - \theta_k)]} - \frac{1}{1 + \exp(a_k \theta_k)}</equation>
+      <equation id="EQ-054" name="2D Dynamical System Jacobian Trace-Determinant Stability" lhsUnit="1/ms" rhsUnit="1/ms">\lambda_{1,2} = \frac{\mathrm{Tr}(\mathbf{J}) \pm \sqrt{\mathrm{Tr}(\mathbf{J})^2 - 4\det(\mathbf{J})}}{2}</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-WILSON-COWAN-1972" />
+    </references>
+  </annotation>
+</neuroml>

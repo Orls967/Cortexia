@@ -1,0 +1,7 @@
+onset	duration	trial_type	value
+1.0	0.1	standard_1000Hz	10
+2.5	0.1	standard_1000Hz	10
+4.0	0.1	target_2000Hz_P300	20
+5.5	0.1	standard_1000Hz	10
+7.0	0.1	standard_1000Hz	10
+8.5	0.1	target_2000Hz_P300	20

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-027",
+  "title": "Jansen-Rit Cortical Column Alpha Rhythm & Visual Evoked Potential",
+  "experimentType": "EXP_SINGLE_PARAM",
+  "modelId": "MODEL-018",
+  "primaryScale": "L6",
+  "hypothesis": "Standard connectivity C=135 under noisy thalamic drive generates a prominent ~10 Hz alpha PSD peak; transient pulse input evokes a triphasic VEP.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 5000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Connectivity C_JR (68..270)",
+    "Mean thalamic input p(t)"
+  ],
+  "dependentMetrics": [
+    "Peak PSD frequency (Hz)",
+    "Alpha band power"
+  ],
+  "validationCaseId": "VAL-JR-001",
+  "references": [
+    "REF-JANSEN-RIT-1995"
+  ]
+}

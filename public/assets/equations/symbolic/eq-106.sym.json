@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-106",
+  "name": "Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold",
+  "domain": "Statistics",
+  "latex": "k_{\\max} = \\max\\left\\{k \\in \\{1,\\dots,m\\} : p_{(k)} \\le \\frac{k}{m}\\,q_{\\mathrm{FDR}}\\right\\}",
+  "mathmlPath": "exports/mathml/eq-106.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "p_(k)",
+      "meaning": "k-th smallest p-value",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "m",
+      "meaning": "Total hypothesis tests",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "q_FDR",
+      "meaning": "Target FDR level (e.g. 0.05)",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-028"
+  ],
+  "references": [
+    "REF-BENJAMINI-HOCHBERG-1995"
+  ],
+  "schemaVersion": "1.0.0"
+}

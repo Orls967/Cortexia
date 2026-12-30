@@ -1,0 +1,549 @@
+{
+  "manifestId": "a11y-equations-spoken-108",
+  "title": "ClearSpeak Spoken-Math Text Phrasing for All 108 EQ-001..108",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 108,
+  "entries": [
+    {
+      "id": "EQ-001",
+      "name": "Nernst Equilibrium Potential",
+      "clearSpeakSpoken": "Equation EQ-001, Nernst Equilibrium Potential: Reversal potential where net electrochemical flux of ion X is zero. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-002",
+      "name": "Goldman-Hodgkin-Katz (GHK) Voltage Equation",
+      "clearSpeakSpoken": "Equation EQ-002, Goldman-Hodgkin-Katz (GHK) Voltage Equation: Steady-state membrane potential governed by multi-ion permeabilities and concentration gradients. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-003",
+      "name": "GHK Constant-Field Ionic Current Equation",
+      "clearSpeakSpoken": "Equation EQ-003, GHK Constant-Field Ionic Current Equation: Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-004",
+      "name": "Capacitive Transmembrane Current",
+      "clearSpeakSpoken": "Equation EQ-004, Capacitive Transmembrane Current: Current required to charge the lipid bilayer membrane capacitance. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-005",
+      "name": "Ohmic Chord-Conductance Ionic Current",
+      "clearSpeakSpoken": "Equation EQ-005, Ohmic Chord-Conductance Ionic Current: Ionic current driven by conductance and electrochemical driving force (V - E_ion). Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-006",
+      "name": "Passive Membrane Time Constant",
+      "clearSpeakSpoken": "Equation EQ-006, Passive Membrane Time Constant: Characteristic exponential relaxation time of passive membrane voltage. Units on both sides are ms."
+    },
+    {
+      "id": "EQ-007",
+      "name": "Passive Dendritic Electrotonic Space Constant",
+      "clearSpeakSpoken": "Equation EQ-007, Passive Dendritic Electrotonic Space Constant: Characteristic distance over which steady-state subthreshold voltage decays by 1/e. Units on both sides are um."
+    },
+    {
+      "id": "EQ-008",
+      "name": "One-Dimensional Passive Cable PDE",
+      "clearSpeakSpoken": "Equation EQ-008, One-Dimensional Passive Cable PDE: Spatiotemporal diffusion and leak decay of subthreshold potential along a cylindrical neurite. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-009",
+      "name": "Rall 3/2 Power Law for Equivalent Dendritic Cylinder",
+      "clearSpeakSpoken": "Equation EQ-009, Rall 3/2 Power Law for Equivalent Dendritic Cylinder: Impedance-matching condition allowing a branched dendritic tree to collapse into an equivalent cylinder. Units on both sides are um^(3/2)."
+    },
+    {
+      "id": "EQ-010",
+      "name": "Multi-Compartment Coupled Membrane ODE",
+      "clearSpeakSpoken": "Equation EQ-010, Multi-Compartment Coupled Membrane ODE: Discrete spatial compartmentalization of the cable equation for branched neuron morphologies. Units on both sides are pA."
+    },
+    {
+      "id": "EQ-011",
+      "name": "Hodgkin-Huxley Master Membrane Balance Equation",
+      "clearSpeakSpoken": "Equation EQ-011, Hodgkin-Huxley Master Membrane Balance Equation: Four-variable conductance-based differential equation for squid giant axon excitability. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-012",
+      "name": "Hodgkin-Huxley Sodium Current",
+      "clearSpeakSpoken": "Equation EQ-012, Hodgkin-Huxley Sodium Current: Fast inward regeneratively activating and inactivating sodium current. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-013",
+      "name": "Hodgkin-Huxley Delayed-Rectifier Potassium Current",
+      "clearSpeakSpoken": "Equation EQ-013, Hodgkin-Huxley Delayed-Rectifier Potassium Current: Outward delayed-rectifier potassium current repolarizing the action potential. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-014",
+      "name": "Hodgkin-Huxley Ohmic Leak Current",
+      "clearSpeakSpoken": "Equation EQ-014, Hodgkin-Huxley Ohmic Leak Current: Voltage-independent background chloride/potassium leak current. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-015",
+      "name": "First-Order Hodgkin-Huxley Gating Kinetic ODE",
+      "clearSpeakSpoken": "Equation EQ-015, First-Order Hodgkin-Huxley Gating Kinetic ODE: Two-state Markov transition kinetics for voltage-dependent ion channel gates. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-016",
+      "name": "Steady-State Gating Activation and Time Constant",
+      "clearSpeakSpoken": "Equation EQ-016, Steady-State Gating Activation and Time Constant: Equilibrium open probability and voltage-dependent time constant of a gating particle. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-017",
+      "name": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
+      "clearSpeakSpoken": "Equation EQ-017, Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m): Voltage-dependent transition rate constants for sodium m gates. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-018",
+      "name": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
+      "clearSpeakSpoken": "Equation EQ-018, Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h): Voltage-dependent transition rate constants for sodium inactivation h gate. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-019",
+      "name": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
+      "clearSpeakSpoken": "Equation EQ-019, Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n): Voltage-dependent transition rate constants for potassium n gates. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-020",
+      "name": "Q10 Temperature Scaling Factor for Channel Kinetics",
+      "clearSpeakSpoken": "Equation EQ-020, Q10 Temperature Scaling Factor for Channel Kinetics: Arrhenius-like thermal acceleration of channel opening and closing rates. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-021",
+      "name": "Morris-Lecar Membrane Voltage ODE",
+      "clearSpeakSpoken": "Equation EQ-021, Morris-Lecar Membrane Voltage ODE: planar conductance-based membrane equation with instantaneous Ca2+ activation and slow K+ recovery. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-022",
+      "name": "Morris-Lecar Slow Potassium Recovery ODE",
+      "clearSpeakSpoken": "Equation EQ-022, Morris-Lecar Slow Potassium Recovery ODE: Slow potassium activation kinetics governing Type I SNIC vs Type II Hopf regimes. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-023",
+      "name": "Morris-Lecar Hyperbolic Tangent Steady-State Curves",
+      "clearSpeakSpoken": "Equation EQ-023, Morris-Lecar Hyperbolic Tangent Steady-State Curves: Boltzmann sigmoidal activation curves expressed in hyperbolic tangent form. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-024",
+      "name": "Connor-Stevens Transient A-Type Potassium Current (I_A)",
+      "clearSpeakSpoken": "Equation EQ-024, Connor-Stevens Transient A-Type Potassium Current (I_A): Inactivating potassium current linearizing the f-I curve to enable low-frequency Type I spiking. Units on both sides are uA/cm^2."
+    },
+    {
+      "id": "EQ-025",
+      "name": "FitzHugh-Nagumo Fast Activator-Slow Recovery System",
+      "clearSpeakSpoken": "Equation EQ-025, FitzHugh-Nagumo Fast Activator-Slow Recovery System: Canonical 2D cubic phase-plane reduction of neuronal excitability and relaxation oscillations. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-026",
+      "name": "FitzHugh-Nagumo Cubic and Linear Nullclines",
+      "clearSpeakSpoken": "Equation EQ-026, FitzHugh-Nagumo Cubic and Linear Nullclines: Phase-plane curves whose intersection determines fixed-point stability and Hopf bifurcations. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-027",
+      "name": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
+      "clearSpeakSpoken": "Equation EQ-027, Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE: Subthreshold linear RC membrane integration prior to threshold crossing. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-028",
+      "name": "Integrate-and-Fire Threshold Reset and Refractory Rule",
+      "clearSpeakSpoken": "Equation EQ-028, Integrate-and-Fire Threshold Reset and Refractory Rule: Discontinuous spike emission, reset, and absolute refractory clamping rule. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-029",
+      "name": "Analytical CUBA-LIF Steady-State f-I Curve",
+      "clearSpeakSpoken": "Equation EQ-029, Analytical CUBA-LIF Steady-State f-I Curve: Exact closed-form firing frequency of a leaky integrate-and-fire neuron under constant current. Units on both sides are Hz."
+    },
+    {
+      "id": "EQ-030",
+      "name": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE",
+      "clearSpeakSpoken": "Equation EQ-030, Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE: LIF neuron where synaptic inputs modulate total membrane conductance and effective time constant. Units on both sides are pA."
+    },
+    {
+      "id": "EQ-031",
+      "name": "Effective Time Constant of Conductance-Driven Membrane",
+      "clearSpeakSpoken": "Equation EQ-031, Effective Time Constant of Conductance-Driven Membrane: High-conductance synaptic bombardment shortens the membrane integration window. Units on both sides are ms."
+    },
+    {
+      "id": "EQ-032",
+      "name": "Quadratic Integrate-and-Fire (QIF) Normal Form ODE",
+      "clearSpeakSpoken": "Equation EQ-032, Quadratic Integrate-and-Fire (QIF) Normal Form ODE: Canonical normal form of a Type I neuron near a saddle-node on invariant circle (SNIC) bifurcation. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-033",
+      "name": "Ermentrout-Kopell Theta-Neuron Phase Transformation",
+      "clearSpeakSpoken": "Equation EQ-033, Ermentrout-Kopell Theta-Neuron Phase Transformation: Exact trigonometric transformation mapping QIF voltage (-inf, +inf) onto phase circle [-pi, pi]. Units on both sides are rad/ms."
+    },
+    {
+      "id": "EQ-034",
+      "name": "Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE",
+      "clearSpeakSpoken": "Equation EQ-034, Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE: Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w. Units on both sides are pA."
+    },
+    {
+      "id": "EQ-035",
+      "name": "AdEx Adaptation Current ODE and Spike Jump",
+      "clearSpeakSpoken": "Equation EQ-035, AdEx Adaptation Current ODE and Spike Jump: Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments. Units on both sides are pA/ms."
+    },
+    {
+      "id": "EQ-036",
+      "name": "Izhikevich 2D Phenomenological Spiking Voltage ODE",
+      "clearSpeakSpoken": "Equation EQ-036, Izhikevich 2D Phenomenological Spiking Voltage ODE: Quadratic voltage upswing reproducing realistic spike initiation latency and threshold variability. Units on both sides are mV/ms."
+    },
+    {
+      "id": "EQ-037",
+      "name": "Izhikevich Recovery Variable ODE and After-Spike Reset",
+      "clearSpeakSpoken": "Equation EQ-037, Izhikevich Recovery Variable ODE and After-Spike Reset: Four-parameter (a,b,c,d) reset law generating RS, IB, CH, FS, and LTS cortical firing classes. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-038",
+      "name": "Sub-Step Linear Threshold Crossing Time Interpolation",
+      "clearSpeakSpoken": "Equation EQ-038, Sub-Step Linear Threshold Crossing Time Interpolation: Eliminates grid-quantization artifacts in fixed-step integrate-and-fire simulations. Units on both sides are ms."
+    },
+    {
+      "id": "EQ-039",
+      "name": "Single-Exponential Current-Based Synaptic Filter",
+      "clearSpeakSpoken": "Equation EQ-039, Single-Exponential Current-Based Synaptic Filter: First-order instantaneous-rise exponential decay synaptic current filter. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-040",
+      "name": "Alpha-Function Postsynaptic Conductance Kernel",
+      "clearSpeakSpoken": "Equation EQ-040, Alpha-Function Postsynaptic Conductance Kernel: Smooth synaptic conductance waveform peaking at t - t_0 = tau_alpha. Units on both sides are nS."
+    },
+    {
+      "id": "EQ-041",
+      "name": "Second-Order ODE Cascade for Alpha-Function Synapse",
+      "clearSpeakSpoken": "Equation EQ-041, Second-Order ODE Cascade for Alpha-Function Synapse: Markov state-variable representation of alpha-function synapses for arbitrary spike trains. Units on both sides are nS/ms."
+    },
+    {
+      "id": "EQ-042",
+      "name": "Bi-Exponential Difference-of-Exponentials Synaptic Conductance",
+      "clearSpeakSpoken": "Equation EQ-042, Bi-Exponential Difference-of-Exponentials Synaptic Conductance: Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay. Units on both sides are nS."
+    },
+    {
+      "id": "EQ-043",
+      "name": "Bi-Exponential Peak Normalization Factor",
+      "clearSpeakSpoken": "Equation EQ-043, Bi-Exponential Peak Normalization Factor: Exact normalization ensuring peak conductance equals g_bar_syn for a single spike. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-044",
+      "name": "Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors",
+      "clearSpeakSpoken": "Equation EQ-044, Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors: Voltage-dependent relief of Mg2+ pore block endowing NMDARs with coincidence detection. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-045",
+      "name": "NMDA Voltage- and Ligand-Gated Synaptic Current",
+      "clearSpeakSpoken": "Equation EQ-045, NMDA Voltage- and Ligand-Gated Synaptic Current: Full NMDA postsynaptic current exhibiting negative slope conductance below -30 mV. Units on both sides are pA."
+    },
+    {
+      "id": "EQ-046",
+      "name": "Electrical Gap-Junction Ohmic Coupling Current",
+      "clearSpeakSpoken": "Equation EQ-046, Electrical Gap-Junction Ohmic Coupling Current: Bidirectional symmetric current across connexin-36 hemichannel gap junctions. Units on both sides are pA."
+    },
+    {
+      "id": "EQ-047",
+      "name": "Tsodyks-Markram Inter-Spike Recovery ODEs",
+      "clearSpeakSpoken": "Equation EQ-047, Tsodyks-Markram Inter-Spike Recovery ODEs: Continuous relaxation of presynaptic Ca2+ utilization u and vesicle pool recovery x between spikes. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-048",
+      "name": "Tsodyks-Markram Spike-Arrival Jump Update",
+      "clearSpeakSpoken": "Equation EQ-048, Tsodyks-Markram Spike-Arrival Jump Update: Discrete facilitation jump and vesicle pool depletion at each presynaptic action potential. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-049",
+      "name": "Steady-State Periodic Tsodyks-Markram Release Fraction",
+      "clearSpeakSpoken": "Equation EQ-049, Steady-State Periodic Tsodyks-Markram Release Fraction: Analytical stationary synaptic response under periodic spike train of frequency f. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-050",
+      "name": "Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE",
+      "clearSpeakSpoken": "Equation EQ-050, Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE: Stochastic colored-noise approximation of in-vivo cortical synaptic bombardment. Units on both sides are pA."
+    },
+    {
+      "id": "EQ-051",
+      "name": "Wilson-Cowan Excitatory Population Rate ODE",
+      "clearSpeakSpoken": "Equation EQ-051, Wilson-Cowan Excitatory Population Rate ODE: Mean-field rate dynamics of a localized excitatory neuronal population. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-052",
+      "name": "Wilson-Cowan Inhibitory Population Rate ODE",
+      "clearSpeakSpoken": "Equation EQ-052, Wilson-Cowan Inhibitory Population Rate ODE: Mean-field rate dynamics of the coupled inhibitory interneuron population. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-053",
+      "name": "Wilson-Cowan Zero-Baseline Logistic Transfer Function",
+      "clearSpeakSpoken": "Equation EQ-053, Wilson-Cowan Zero-Baseline Logistic Transfer Function: Population response function shifted so zero net input produces zero baseline rate. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-054",
+      "name": "2D Dynamical System Jacobian Trace-Determinant Stability",
+      "clearSpeakSpoken": "Equation EQ-054, 2D Dynamical System Jacobian Trace-Determinant Stability: Classifies fixed points as stable/unstable nodes, spirals, saddles, or Hopf bifurcations. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-055",
+      "name": "Jansen-Rit Postsynaptic Potential Second-Order ODE Operator",
+      "clearSpeakSpoken": "Equation EQ-055, Jansen-Rit Postsynaptic Potential Second-Order ODE Operator: Second-order linear differential operator converting firing rates into alpha-kernel PSPs. Units on both sides are mV/s^2."
+    },
+    {
+      "id": "EQ-056",
+      "name": "Jansen-Rit Population Firing-Rate Sigmoid",
+      "clearSpeakSpoken": "Equation EQ-056, Jansen-Rit Population Firing-Rate Sigmoid: Converts net somatic membrane depolarization into mean population spike rate. Units on both sides are Hz."
+    },
+    {
+      "id": "EQ-057",
+      "name": "Jansen-Rit Pyramidal EEG Dipole Proxy Signal",
+      "clearSpeakSpoken": "Equation EQ-057, Jansen-Rit Pyramidal EEG Dipole Proxy Signal: Net pyramidal apical-soma transmembrane potential proxy proportional to local EEG/VEP. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-058",
+      "name": "Wong-Wang Competing NMDA Decision Attractor SDE",
+      "clearSpeakSpoken": "Equation EQ-058, Wong-Wang Competing NMDA Decision Attractor SDE: Slow NMDA-mediated recurrent reverberation underlying perceptual decision accumulation. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-059",
+      "name": "Abbott-Chance Gain-Modulated Population Input-Output Function",
+      "clearSpeakSpoken": "Equation EQ-059, Abbott-Chance Gain-Modulated Population Input-Output Function: Smooth threshold-linear transfer function approximating a noisy LIF neuron population. Units on both sides are Hz."
+    },
+    {
+      "id": "EQ-060",
+      "name": "Kuramoto Coupled Phase Oscillator Network Equation",
+      "clearSpeakSpoken": "Equation EQ-060, Kuramoto Coupled Phase Oscillator Network Equation: Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. Units on both sides are rad/s."
+    },
+    {
+      "id": "EQ-061",
+      "name": "Kuramoto Complex Macroscopic Order Parameter",
+      "clearSpeakSpoken": "Equation EQ-061, Kuramoto Complex Macroscopic Order Parameter: Centroid of phases on the complex unit circle quantifying global network synchronization. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-062",
+      "name": "Kuramoto Critical Coupling and Order Parameter Bifurcation",
+      "clearSpeakSpoken": "Equation EQ-062, Kuramoto Critical Coupling and Order Parameter Bifurcation: Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-063",
+      "name": "Brunel Balanced Recurrent E/I Network Synaptic Drive",
+      "clearSpeakSpoken": "Equation EQ-063, Brunel Balanced Recurrent E/I Network Synaptic Drive: Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. Units on both sides are mV*ms."
+    },
+    {
+      "id": "EQ-064",
+      "name": "Balanced Network Mean and Variance of Synaptic Input",
+      "clearSpeakSpoken": "Equation EQ-064, Balanced Network Mean and Variance of Synaptic Input: Diffusion approximation showing how g > 4 cancels mean drift while maintaining large fluctuations. Units on both sides are mV."
+    },
+    {
+      "id": "EQ-065",
+      "name": "Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update",
+      "clearSpeakSpoken": "Equation EQ-065, Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update: Potentiates inhibition for near-coincident E/I spikes and depresses inhibition when E firing drops below rho_0. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-066",
+      "name": "Basic Rate-Based Correlation Hebbian Learning Rule",
+      "clearSpeakSpoken": "Equation EQ-066, Basic Rate-Based Correlation Hebbian Learning Rule: Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-067",
+      "name": "Oja Multiplicatively Normalized Hebbian PCA Rule",
+      "clearSpeakSpoken": "Equation EQ-067, Oja Multiplicatively Normalized Hebbian PCA Rule: Stabilizes Hebbian learning so weight vector norm converges to 1/sqrt(alpha) along the first principal component. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-068",
+      "name": "Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule",
+      "clearSpeakSpoken": "Equation EQ-068, Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule: Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M). Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-069",
+      "name": "Bi & Poo Pair-Based STDP Exponential Timing Window",
+      "clearSpeakSpoken": "Equation EQ-069, Bi & Poo Pair-Based STDP Exponential Timing Window: Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-070",
+      "name": "Online Local Eligibility Trace ODEs for Pair STDP",
+      "clearSpeakSpoken": "Equation EQ-070, Online Local Eligibility Trace ODEs for Pair STDP: Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-071",
+      "name": "Multiplicative Soft-Bound STDP Weight Dependence",
+      "clearSpeakSpoken": "Equation EQ-071, Multiplicative Soft-Bound STDP Weight Dependence: State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-072",
+      "name": "Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule",
+      "clearSpeakSpoken": "Equation EQ-072, Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule: Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-073",
+      "name": "Turrigiano Multiplicative Homeostatic Synaptic Scaling",
+      "clearSpeakSpoken": "Equation EQ-073, Turrigiano Multiplicative Homeostatic Synaptic Scaling: Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-074",
+      "name": "Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE)",
+      "clearSpeakSpoken": "Equation EQ-074, Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE): Difference between received plus discounted future value and expected value encoded by VTA dopamine bursts/pauses. Units on both sides are reward_unit."
+    },
+    {
+      "id": "EQ-075",
+      "name": "Three-Factor Dopamine-Modulated Eligibility Trace Plasticity",
+      "clearSpeakSpoken": "Equation EQ-075, Three-Factor Dopamine-Modulated Eligibility Trace Plasticity: Bridges millisecond Hebbian spike coincidence with delayed behavioral reward via decaying eligibility traces. Units on both sides are 1/ms."
+    },
+    {
+      "id": "EQ-076",
+      "name": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
+      "clearSpeakSpoken": "Equation EQ-076, Classical Fourth-Order Runge-Kutta (RK4) Step Update: Fourth-order accurate explicit ODE integrator with local truncation error O(h^5) and global error O(h^4). Units on both sides are state_unit."
+    },
+    {
+      "id": "EQ-077",
+      "name": "Rush-Larsen Exponential Euler Gating Update",
+      "clearSpeakSpoken": "Equation EQ-077, Rush-Larsen Exponential Euler Gating Update: Analytically integrates stiff linear gating equations over step h while holding voltage constant. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-078",
+      "name": "Euler-Maruyama Stochastic Differential Equation Update",
+      "clearSpeakSpoken": "Equation EQ-078, Euler-Maruyama Stochastic Differential Equation Update: First-order Ito stochastic integrator scaling Wiener increments by sqrt(h). Units on both sides are state_unit."
+    },
+    {
+      "id": "EQ-079",
+      "name": "Normalized Symmetric Graph Laplacian Matrix",
+      "clearSpeakSpoken": "Equation EQ-079, Normalized Symmetric Graph Laplacian Matrix: Operator governing diffusive eigenmodes and heat propagation across a structural connectome. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-080",
+      "name": "Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance",
+      "clearSpeakSpoken": "Equation EQ-080, Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance: Predicts functional covariance and correlation matrix analytically from structural connectivity W. Units on both sides are activity^2."
+    },
+    {
+      "id": "EQ-081",
+      "name": "Node Degree and Weighted Node Strength",
+      "clearSpeakSpoken": "Equation EQ-081, Node Degree and Weighted Node Strength: Fundamental local connectivity centrality of brain network node i. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-082",
+      "name": "Watts-Strogatz Local and Global Clustering Coefficient",
+      "clearSpeakSpoken": "Equation EQ-082, Watts-Strogatz Local and Global Clustering Coefficient: Fraction of a node's neighbors that are also directly connected to each other (cliquishness). Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-083",
+      "name": "Characteristic Path Length and Global Efficiency",
+      "clearSpeakSpoken": "Equation EQ-083, Characteristic Path Length and Global Efficiency: Quantifies global functional integration capacity across connected and disconnected graphs. Units on both sides are steps."
+    },
+    {
+      "id": "EQ-084",
+      "name": "Node Betweenness Centrality",
+      "clearSpeakSpoken": "Equation EQ-084, Node Betweenness Centrality: Identifies connector hubs acting as bridges along shortest communication paths. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-085",
+      "name": "Newman-Girvan Network Modularity Q",
+      "clearSpeakSpoken": "Equation EQ-085, Newman-Girvan Network Modularity Q: Measures segregation of a brain network into densely intra-connected modules relative to a null model. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-086",
+      "name": "Humphries-Gurney Small-Worldness Index (sigma_SW)",
+      "clearSpeakSpoken": "Equation EQ-086, Humphries-Gurney Small-Worldness Index (sigma_SW): Ratio of normalized clustering to normalized path length benchmarked against degree-preserving random graphs. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-087",
+      "name": "Squared Magnitude Response of Nth-Order Butterworth Filter",
+      "clearSpeakSpoken": "Equation EQ-087, Squared Magnitude Response of Nth-Order Butterworth Filter: Maximally flat passband IIR filter response applied zero-phase via forward-backward filtering. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-088",
+      "name": "Linear-Phase Windowed-Sinc FIR Filter Convolution",
+      "clearSpeakSpoken": "Equation EQ-088, Linear-Phase Windowed-Sinc FIR Filter Convolution: Finite impulse response convolution guaranteeing constant group delay across all frequencies. Units on both sides are uV."
+    },
+    {
+      "id": "EQ-089",
+      "name": "Discrete Fourier Transform (DFT)",
+      "clearSpeakSpoken": "Equation EQ-089, Discrete Fourier Transform (DFT): Decomposes a finite discrete-time neural signal into orthogonal complex sinusoids. Units on both sides are uV."
+    },
+    {
+      "id": "EQ-090",
+      "name": "Welch Averaged Modified Periodogram Power Spectral Density (PSD)",
+      "clearSpeakSpoken": "Equation EQ-090, Welch Averaged Modified Periodogram Power Spectral Density (PSD): Variance-reduced spectral power estimator averaging windowed periodograms across overlapped segments. Units on both sides are uV^2/Hz."
+    },
+    {
+      "id": "EQ-091",
+      "name": "Short-Time Fourier Transform (STFT) Spectrogram",
+      "clearSpeakSpoken": "Equation EQ-091, Short-Time Fourier Transform (STFT) Spectrogram: Sliding-window time-frequency power distribution subject to the Gabor-Heisenberg uncertainty limit. Units on both sides are uV^2."
+    },
+    {
+      "id": "EQ-092",
+      "name": "Complex Morlet Wavelet Kernel and Time-Frequency Transform",
+      "clearSpeakSpoken": "Equation EQ-092, Complex Morlet Wavelet Kernel and Time-Frequency Transform: Multi-resolution wavelet scaling temporal bandwidth inversely with frequency f_0. Units on both sides are 1/sqrt(s)."
+    },
+    {
+      "id": "EQ-093",
+      "name": "Event-Related Potential (ERP) Trial Average and SEM",
+      "clearSpeakSpoken": "Equation EQ-093, Event-Related Potential (ERP) Trial Average and SEM: Extracts phase-locked evoked neural responses while suppressing background noise by 1/sqrt(M). Units on both sides are uV."
+    },
+    {
+      "id": "EQ-094",
+      "name": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
+      "clearSpeakSpoken": "Equation EQ-094, Mean Firing Rate and Gaussian-Smoothed Population Rate: Converts discrete point-process spike times into continuous firing-rate trajectories. Units on both sides are Hz."
+    },
+    {
+      "id": "EQ-095",
+      "name": "Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2)",
+      "clearSpeakSpoken": "Equation EQ-095, Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2): Distinguishes regular pacemaker firing (CV -> 0) from irregular Poisson-like spiking (CV -> 1). Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-096",
+      "name": "Fano Factor of Spike-Count Variability",
+      "clearSpeakSpoken": "Equation EQ-096, Fano Factor of Spike-Count Variability: Ratio of spike-count variance to mean across trials or non-overlapping windows (F = 1 for homogeneous Poisson). Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-097",
+      "name": "Peri-Stimulus Time Histogram (PSTH)",
+      "clearSpeakSpoken": "Equation EQ-097, Peri-Stimulus Time Histogram (PSTH): Empirical trial-averaged firing rate time-locked to stimulus onset. Units on both sides are Hz."
+    },
+    {
+      "id": "EQ-098",
+      "name": "Spike-Triggered Average (STA) Reverse Correlation",
+      "clearSpeakSpoken": "Equation EQ-098, Spike-Triggered Average (STA) Reverse Correlation: Estimates the linear receptive-field filter of a spiking neuron under white-noise stimulation. Units on both sides are stimulus_unit."
+    },
+    {
+      "id": "EQ-099",
+      "name": "Normalized Spike-Train Cross-Correlogram (CCG)",
+      "clearSpeakSpoken": "Equation EQ-099, Normalized Spike-Train Cross-Correlogram (CCG): Measures millisecond spike timing correlation and putative monosynaptic delay peaks between neuron pairs. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-100",
+      "name": "Golomb-Rinzel Population Voltage Synchrony Index (chi)",
+      "clearSpeakSpoken": "Equation EQ-100, Golomb-Rinzel Population Voltage Synchrony Index (chi): Zero-lag network synchrony index scaling from O(N^-1/2) in asynchronous states to 1 in full synchrony. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-101",
+      "name": "Phase-Locking Value (PLV)",
+      "clearSpeakSpoken": "Equation EQ-101, Phase-Locking Value (PLV): Amplitude-independent measure of inter-site phase synchronization. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-102",
+      "name": "Magnitude-Squared Spectral Coherence",
+      "clearSpeakSpoken": "Equation EQ-102, Magnitude-Squared Spectral Coherence: Frequency-resolved linear phase and amplitude coupling between two neural signals. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-103",
+      "name": "Pearson Sample Linear Correlation Coefficient",
+      "clearSpeakSpoken": "Equation EQ-103, Pearson Sample Linear Correlation Coefficient: Normalized covariance measuring linear association (explicitly non-causal). Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-104",
+      "name": "Ordinary Least Squares (OLS) Linear Regression Estimator",
+      "clearSpeakSpoken": "Equation EQ-104, Ordinary Least Squares (OLS) Linear Regression Estimator: Linear model fit and explained variance fraction accompanied by residual diagnostics. Units on both sides are parameter_unit."
+    },
+    {
+      "id": "EQ-105",
+      "name": "Efron Nonparametric Bootstrap Standard Error and Percentile CI",
+      "clearSpeakSpoken": "Equation EQ-105, Efron Nonparametric Bootstrap Standard Error and Percentile CI: Distribution-free standard error and confidence interval estimation via resampling with replacement. Units on both sides are metric_unit."
+    },
+    {
+      "id": "EQ-106",
+      "name": "Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold",
+      "clearSpeakSpoken": "Equation EQ-106, Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold: Controls expected proportion of false positives across multichannel or multi-edge connectome comparisons. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-107",
+      "name": "Normalized Local Parameter Sensitivity Index",
+      "clearSpeakSpoken": "Equation EQ-107, Normalized Local Parameter Sensitivity Index: Quantifies relative percentage change in model output metric per percentage change in parameter p_k. Units on both sides are dimensionless."
+    },
+    {
+      "id": "EQ-108",
+      "name": "Akaike and Bayesian Information Criteria (AIC & BIC)",
+      "clearSpeakSpoken": "Equation EQ-108, Akaike and Bayesian Information Criteria (AIC & BIC): Penalized log-likelihood criteria balancing goodness-of-fit against model complexity. Units on both sides are nats."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

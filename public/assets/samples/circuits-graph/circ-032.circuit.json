@@ -1,0 +1,75 @@
+{
+  "circuitId": "CIRC-032",
+  "name": "Cingulo-Opercular / Salience Network (dACC, Anterior Insula, Amygdala, PAG)",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "Norepinephrine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-ACC",
+      "mniMm": [
+        0.0,
+        26.0,
+        24.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-INSULAR-LOBE",
+      "mniMm": [
+        38.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-AMYGDALA",
+      "mniMm": [
+        22.0,
+        -4.0,
+        -18.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-PAG",
+      "mniMm": [
+        0.0,
+        -28.0,
+        -8.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-ACC",
+      "target": "ANAT-INSULAR-LOBE",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 8.04
+    },
+    {
+      "source": "ANAT-INSULAR-LOBE",
+      "target": "ANAT-AMYGDALA",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.58
+    },
+    {
+      "source": "ANAT-AMYGDALA",
+      "target": "ANAT-PAG",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.68
+    }
+  ],
+  "references": [
+    "REF-PETERSEN-POSNER-2012"
+  ],
+  "schemaVersion": "1.0.0"
+}

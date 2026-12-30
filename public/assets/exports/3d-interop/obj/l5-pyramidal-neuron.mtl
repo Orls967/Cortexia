@@ -1,0 +1,7 @@
+# CORTEXIA v1.0.0 Wavefront Material — Cortical Layer 5 Pyramidal Neuron Morphology
+newmtl mat_l5-pyramidal-neuron
+Ka 0.08 0.10 0.14
+Kd 0.0627 0.7255 0.5059
+Ks 0.25 0.25 0.25
+Ns 48.0
+d 1.0

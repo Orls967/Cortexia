@@ -1,0 +1,14 @@
+{
+  "configType": "studio-clipping-plane",
+  "presetId": "clip-coronal-hippocampus",
+  "description": "Coronal Hippocampal Cut (Y = -15 mm)",
+  "planeNormal": [
+    0,
+    1,
+    0
+  ],
+  "planeConstant": -0.15,
+  "capColor": "#1e293b",
+  "showHelperGrid": true,
+  "schemaVersion": "1.0.0"
+}

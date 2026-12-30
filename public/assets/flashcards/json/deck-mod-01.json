@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-01",
+  "title": "MOD-01 · Whole-Brain Neuroanatomy & Spatial Orientation",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-01-01",
+      "front": "Define anatomical structure Human Nervous System (ANAT-NERVOUS-SYSTEM) and its parent division.",
+      "back": "Root anatomical hierarchy encompassing central and peripheral divisions of the human nervous system. [Division: ROOT]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-NERVOUS-SYSTEM",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-02",
+      "front": "Define anatomical structure Central Nervous System (ANAT-CNS) and its parent division.",
+      "back": "Encephalon (brain) and spinal cord enclosed within the cranial vault, vertebral canal, and meninges. [Division: ROOT]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-CNS",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-03",
+      "front": "Define anatomical structure Peripheral Nervous System (ANAT-PNS) and its parent division.",
+      "back": "Cranial nerves, spinal nerves, dorsal root ganglia, and autonomic ganglia outside the pial-glial limitans. [Division: PERIPHERAL_NERVOUS_SYSTEM]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-PNS",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-04",
+      "front": "Define anatomical structure Brain (Encephalon) (ANAT-ENCEPHALON) and its parent division.",
+      "back": "Intracranial division of the CNS comprising forebrain, midbrain, and hindbrain. [Division: ROOT]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-ENCEPHALON",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-05",
+      "front": "Define anatomical structure Forebrain (Prosencephalon) (ANAT-FOREBRAIN) and its parent division.",
+      "back": "Rostral brain vesicle comprising telencephalon (cerebral hemispheres, basal ganglia, limbic structures) and diencephalon. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-FOREBRAIN",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-06",
+      "front": "Define anatomical structure Telencephalon (Cerebrum) (ANAT-TELENCEPHALON) and its parent division.",
+      "back": "Cerebral cortex, subcortical white matter, basal ganglia, hippocampal formation, and amygdala. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-TELENCEPHALON",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-07",
+      "front": "Define anatomical structure Diencephalon (ANAT-DIENCEPHALON) and its parent division.",
+      "back": "Midline forebrain complex surrounding the third ventricle, including thalamus, hypothalamus, epithalamus, and subthalamus. [Division: THALAMUS_HYPOTHALAMUS]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-DIENCEPHALON",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-08",
+      "front": "Define anatomical structure Left Cerebral Hemisphere (ANAT-LEFT-HEMISPHERE) and its parent division.",
+      "back": "Left half of the cerebrum separated from the right hemisphere by the longitudinal cerebral fissure. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-LEFT-HEMISPHERE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-09",
+      "front": "Define anatomical structure Right Cerebral Hemisphere (ANAT-RIGHT-HEMISPHERE) and its parent division.",
+      "back": "Right half of the cerebrum linked to the left hemisphere via commissural tracts. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-RIGHT-HEMISPHERE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-10",
+      "front": "Define anatomical structure Corpus Callosum (ANAT-CORPUS-CALLOSUM) and its parent division.",
+      "back": "Largest commissural white-matter bundle (~200 million axons) comprising rostrum, genu, body, and splenium. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-CORPUS-CALLOSUM",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-11",
+      "front": "Define anatomical structure Anterior Commissure (ANAT-ANTERIOR-COMMISSURE) and its parent division.",
+      "back": "Compact commissural fiber bundle crossing rostral to the columns of the fornix. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-ANTERIOR-COMMISSURE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-12",
+      "front": "Define anatomical structure Posterior Commissure (ANAT-POSTERIOR-COMMISSURE) and its parent division.",
+      "back": "Dorsal epithalamic/pretectal commissure at the junction of third ventricle and cerebral aqueduct. [Division: HEMISPHERES_COMMISSURES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-POSTERIOR-COMMISSURE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-13",
+      "front": "Define anatomical structure Frontal Lobe (ANAT-FRONTAL-LOBE) and its parent division.",
+      "back": "Anterior cerebral lobe rostral to the central sulcus and superior to the lateral sulcus. [Division: CEREBRAL_LOBES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-FRONTAL-LOBE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-14",
+      "front": "Define anatomical structure Parietal Lobe (ANAT-PARIETAL-LOBE) and its parent division.",
+      "back": "Dorsoposterior cerebral lobe bounded by the central sulcus rostrally and parieto-occipital sulcus caudally. [Division: CEREBRAL_LOBES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-PARIETAL-LOBE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-15",
+      "front": "Define anatomical structure Temporal Lobe (ANAT-TEMPORAL-LOBE) and its parent division.",
+      "back": "Ventrolateral cerebral lobe inferior to the lateral (Sylvian) fissure. [Division: CEREBRAL_LOBES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-TEMPORAL-LOBE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-16",
+      "front": "Define anatomical structure Occipital Lobe (ANAT-OCCIPITAL-LOBE) and its parent division.",
+      "back": "Posterior cerebral lobe surrounding the calcarine sulcus. [Division: CEREBRAL_LOBES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-OCCIPITAL-LOBE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-17",
+      "front": "Define anatomical structure Insular Cortex (Insula) (ANAT-INSULAR-LOBE) and its parent division.",
+      "back": "Deep cerebral cortex buried within the floor of the lateral sulcus and covered by frontal/parietal/temporal opercula. [Division: CEREBRAL_LOBES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-INSULAR-LOBE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-18",
+      "front": "Define anatomical structure Limbic Lobe (ANAT-LIMBIC-LOBE) and its parent division.",
+      "back": "Medial cortical ring comprising cingulate, parahippocampal, and subcallosal gyri encircling the corpus callosum and diencephalon. [Division: CEREBRAL_LOBES]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-LIMBIC-LOBE",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-19",
+      "front": "Define anatomical structure Precentral Gyrus (Primary Motor Cortex, M1) (ANAT-PRECENTRAL-GYRUS) and its parent division.",
+      "back": "Frontal gyrus immediately anterior to the central sulcus corresponding to Brodmann Area 4. [Division: GYRI_AND_SULCI]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-PRECENTRAL-GYRUS",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-20",
+      "front": "Define anatomical structure Postcentral Gyrus (Primary Somatosensory Cortex, S1) (ANAT-POSTCENTRAL-GYRUS) and its parent division.",
+      "back": "Parietal gyrus immediately posterior to the central sulcus encompassing Brodmann Areas 3a, 3b, 1, and 2. [Division: GYRI_AND_SULCI]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-21",
+      "front": "Define anatomical structure Superior Frontal Gyrus (ANAT-SUPERIOR-FRONTAL-GYRUS) and its parent division.",
+      "back": "Dorsal frontal gyrus extending onto the medial surface including the supplementary motor area (SMA). [Division: GYRI_AND_SULCI]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-22",
+      "front": "Define anatomical structure Dorsolateral Prefrontal Cortex (dlPFC) (ANAT-DLPFC) and its parent division.",
+      "back": "Middle frontal gyral association cortex (BA 9/46) with dense recurrent Layer 3 pyramidal networks. [Division: CEREBRAL_CORTEX]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-DLPFC",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-23",
+      "front": "Define anatomical structure Inferior Frontal Gyrus (Pars Opercularis & Triangularis) (ANAT-IFG-BROCA) and its parent division.",
+      "back": "Ventrolateral frontal gyrus comprising pars opercularis (BA 44), pars triangularis (BA 45), and pars orbitalis (BA 47). [Division: GYRI_AND_SULCI]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-IFG-BROCA",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-24",
+      "front": "Define anatomical structure Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC) (ANAT-OFC-VMPFC) and its parent division.",
+      "back": "Ventral prefrontal cortex overlying the orbital plates and medial frontal wall (BA 10/11/14/25/32). [Division: CEREBRAL_CORTEX]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-OFC-VMPFC",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-01-25",
+      "front": "Define anatomical structure Superior Temporal Gyrus & Primary Auditory Cortex (A1) (ANAT-SUPERIOR-TEMPORAL-GYRUS) and its parent division.",
+      "back": "Dorsal temporal gyrus housing Heschl's transverse gyri (A1, BA 41/42) and Wernicke-related posterior STG (BA 22). [Division: GYRI_AND_SULCI]",
+      "hint": "Scale L7",
+      "scale": "L7",
+      "entityId": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "tags": [
+        "cortexia",
+        "mod-01",
+        "neuroanatomy"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

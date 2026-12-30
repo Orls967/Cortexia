@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Human Ventricular System: Lateral &amp; Anterior-Posterior Projections">
+  <rect width="960" height="540" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Human Ventricular System: Lateral &amp; Anterior-Posterior Projections</text>
+  <text x="36" y="66" fill="#38BDF8" font-size="12" font-family="ui-monospace,monospace">ANAT-VENTRICULAR-SYSTEM · LATERAL (ANTERIOR/OCCIPITAL/TEMPORAL HORNS), 3RD &amp;amp; 4TH VENTRICLES</text>
+  <line x1="36" y1="80" x2="924" y2="80" stroke="#1E293B" stroke-width="1"/>
+  
+        <rect x="44" y="106" width="424" height="364" rx="12" fill="#0F172A" stroke="#334155"/>
+        <text x="256" y="134" text-anchor="middle" fill="#38BDF8" font-size="14" font-weight="700" font-family="ui-monospace,monospace">LATERAL PROJECTION</text>
+        <ellipse cx="256" cy="292" rx="164" ry="118" fill="none" stroke="#334155" stroke-dasharray="5 4"/>
+        <!-- C-shaped Lateral Ventricle -->
+        <path d="M168,266 C188,205 292,198 334,254 C354,280 344,316 312,320 C272,324 236,304 222,286" fill="none" stroke="#38BDF8" stroke-width="24" stroke-linecap="round" stroke-opacity="0.72"/>
+        <!-- Occipital horn -->
+        <path d="M322,258 L378,274" stroke="#38BDF8" stroke-width="14" stroke-linecap="round" stroke-opacity="0.72"/>
+        <!-- 3rd ventricle + Aqueduct + 4th ventricle -->
+        <ellipse cx="252" cy="296" rx="18" ry="14" fill="#A855F7" fill-opacity="0.8"/>
+        <path d="M266,306 L296,356" stroke="#C084FC" stroke-width="5"/>
+        <polygon points="296,348 318,368 292,386 284,366" fill="#10B981" fill-opacity="0.82"/>
+        <text x="150" y="230" fill="#BAE6FD" font-size="11" font-family="Inter,system-ui,sans-serif">Anterior Horn</text>
+        <text x="366" y="252" fill="#BAE6FD" font-size="11" font-family="Inter,system-ui,sans-serif">Occipital Horn</text>
+        <text x="158" y="330" fill="#BAE6FD" font-size="11" font-family="Inter,system-ui,sans-serif">Inferior Horn</text>
+        <text x="328" y="380" fill="#6EE7B7" font-size="11" font-family="Inter,system-ui,sans-serif">4th Ventricle</text>
+
+        <rect x="492" y="106" width="424" height="364" rx="12" fill="#0F172A" stroke="#334155"/>
+        <text x="704" y="134" text-anchor="middle" fill="#38BDF8" font-size="14" font-weight="700" font-family="ui-monospace,monospace">CORONAL / ANTERIOR PROJECTION</text>
+        <ellipse cx="704" cy="288" rx="134" ry="124" fill="none" stroke="#334155" stroke-dasharray="5 4"/>
+        <!-- Butterfly bilateral ventricles -->
+        <path d="M694,254 C664,218 624,234 624,274 C624,306 648,322 668,312" fill="none" stroke="#38BDF8" stroke-width="20" stroke-linecap="round" stroke-opacity="0.75"/>
+        <path d="M714,254 C744,218 784,234 784,274 C784,306 760,322 740,312" fill="none" stroke="#38BDF8" stroke-width="20" stroke-linecap="round" stroke-opacity="0.75"/>
+        <rect x="698" y="276" width="12" height="44" rx="5" fill="#A855F7"/>
+        <line x1="704" y1="320" x2="704" y2="354" stroke="#C084FC" stroke-width="5"/>
+        <polygon points="704,352 728,372 704,394 680,372" fill="#10B981"/>
+        <text x="704" y="438" text-anchor="middle" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">Bilateral symmetry around midline Septum Pellucidum</text>
+        
+  <line x1="36" y1="496" x2="924" y2="496" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="520" fill="#64748B" font-size="11" font-family="ui-monospace,monospace">CORTEXIA ATLAS SPACE PLATE 07 · VENTRICULAR GEOMETRY PROJECTION</text>
+</svg>

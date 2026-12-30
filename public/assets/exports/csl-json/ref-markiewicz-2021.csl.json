@@ -1,0 +1,23 @@
+{
+  "id": "REF-MARKIEWICZ-2021",
+  "type": "dataset",
+  "title": "The OpenNeuro resource for sharing of neuroscience data",
+  "author": [
+    {
+      "family": "Markiewicz",
+      "given": "C. J., Gorgolewski, K. J., Feingold, F., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2021
+      ]
+    ]
+  },
+  "container-title": "eLife",
+  "DOI": "10.7554/eLife.71774",
+  "URL": "https://doi.org/10.7554/eLife.71774",
+  "note": "OpenNeuro CC0 BIDS-compliant neuroimaging and electrophysiology repository",
+  "keyword": "OpenNeuro, BIDS, CC0"
+}

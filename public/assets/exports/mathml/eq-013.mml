@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-013 Hodgkin-Huxley Delayed-Rectifier Potassium Current: Outward delayed-rectifier potassium current repolarizing the action potential.">
+  <semantics>
+    <mrow><mrow><msub><mi>I</mi><mi>K</mi></msub></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>K</mi></msub><msup><mi>n</mi><mn>4</mn></msup><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>K</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">I_K = \bar{g}_K n^4 (V - E_K)</annotation>
+  </semantics>
+</math>

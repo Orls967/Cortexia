@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-032",
+  "name": "Quadratic Integrate-and-Fire (QIF) Normal Form ODE",
+  "domain": "Spiking Neurons",
+  "latex": "\\tau_m \\frac{dV}{dt} = a_0(V - V_{\\mathrm{rest}})(V - V_c) + R_m I_{\\mathrm{ext}}(t)",
+  "mathmlPath": "exports/mathml/eq-032.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "mV",
+    "rhsUnit": "mV",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "V_rest",
+      "meaning": "Resting potential",
+      "unit": "mV"
+    },
+    {
+      "symbol": "V_c",
+      "meaning": "Critical threshold voltage",
+      "unit": "mV"
+    },
+    {
+      "symbol": "a_0",
+      "meaning": "Curvature coefficient",
+      "unit": "1/mV"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-007"
+  ],
+  "references": [
+    "REF-GERSTNER-2014"
+  ],
+  "schemaVersion": "1.0.0"
+}

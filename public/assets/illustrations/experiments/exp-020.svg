@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 160" width="320" height="160" role="img" aria-label="Single-Neuron Model Family Benchmark (HH vs AdEx vs LIF)">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="320" height="160" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="320" height="3" rx="1.5" fill="#10B981"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Single-Neuron Model Family Benchmar…</text>
+  <text x="304" y="23" text-anchor="end" fill="#10B981" font-family="JetBrains Mono, monospace" font-size="10">EXP-020</text>
+  <rect x="14" y="42" width="292" height="86" rx="6" fill="#090D16" stroke="#1E293B"/><polyline points="22.0,80.0 26.7,81.4 31.4,85.5 36.0,91.9 40.7,99.9 45.4,108.7 50.1,117.5 54.7,125.3 59.4,131.3 64.1,135.0 68.8,136.0 73.5,134.1 78.1,129.6 82.8,122.9 87.5,114.6 92.2,105.8 96.8,97.1 101.5,89.6 106.2,83.9 110.9,80.6 115.6,80.2 120.2,82.5 124.9,87.4 129.6,94.4 134.3,102.8 138.9,111.7 143.6,120.2 148.3,127.5 153.0,132.8 157.7,135.6 162.3,135.6 167.0,132.8 171.7,127.5 176.4,120.2 181.1,111.7 185.7,102.8 190.4,94.4 195.1,87.4 199.8,82.5 204.4,80.2 209.1,80.6 213.8,83.9 218.5,89.6 223.2,97.1 227.8,105.8 232.5,114.6 237.2,122.9 241.9,129.6 246.5,134.1 251.2,136.0 255.9,135.0 260.6,131.3 265.3,125.3 269.9,117.5 274.6,108.7 279.3,99.9 284.0,91.9 288.6,85.5 293.3,81.4 298.0,80.0" fill="none" stroke="#A855F7" stroke-opacity="0.7" stroke-width="1.6" stroke-dasharray="4 3"/><polyline points="22.0,104.0 26.7,99.4 31.4,94.8 36.0,90.2 40.7,85.9 45.4,81.9 50.1,78.3 54.7,75.3 59.4,73.0 64.1,71.4 68.8,70.7 73.5,70.8 78.1,71.8 82.8,73.7 87.5,76.5 92.2,80.0 96.8,84.3 101.5,89.1 106.2,94.4 110.9,100.1 115.6,106.0 120.2,111.8 124.9,117.6 129.6,123.0 134.3,128.0 138.9,132.4 143.6,136.1 148.3,138.9 153.0,140.9 157.7,141.9 162.3,141.9 167.0,140.9 171.7,138.9 176.4,136.1 181.1,132.4 185.7,128.0 190.4,123.0 195.1,117.6 199.8,111.8 204.4,106.0 209.1,100.1 213.8,94.4 218.5,89.1 223.2,84.3 227.8,80.0 232.5,76.5 237.2,73.7 241.9,71.8 246.5,70.8 251.2,70.7 255.9,71.4 260.6,73.0 265.3,75.3 269.9,78.3 274.6,81.9 279.3,85.9 284.0,90.2 288.6,94.8 293.3,99.4 298.0,104.0" fill="none" stroke="#10B981" stroke-width="2.4"/>
+  <text x="16" y="150" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">MODEL-008 · EXP_MODEL_COMPARISON</text>
+</svg>

@@ -1,0 +1,91 @@
+{
+  "circuitId": "CIRC-014",
+  "name": "Cerebellar Cortico-Nuclear-Olivary Microzone Loop",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-PONS",
+      "mniMm": [
+        0.0,
+        -28.0,
+        -28.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-CEREBELLAR-CORTEX",
+      "mniMm": [
+        24.0,
+        -62.0,
+        -30.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-DENTATE-NUCLEUS",
+      "mniMm": [
+        16.0,
+        -56.0,
+        -34.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-RED-NUCLEUS",
+      "mniMm": [
+        6.0,
+        -20.0,
+        -8.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-INFERIOR-OLIVE",
+      "mniMm": [
+        6.0,
+        -38.0,
+        -46.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-PONS",
+      "target": "ANAT-CEREBELLAR-CORTEX",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.94
+    },
+    {
+      "source": "ANAT-CEREBELLAR-CORTEX",
+      "target": "ANAT-DENTATE-NUCLEUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.8
+    },
+    {
+      "source": "ANAT-DENTATE-NUCLEUS",
+      "target": "ANAT-RED-NUCLEUS",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.59
+    },
+    {
+      "source": "ANAT-RED-NUCLEUS",
+      "target": "ANAT-INFERIOR-OLIVE",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.01
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

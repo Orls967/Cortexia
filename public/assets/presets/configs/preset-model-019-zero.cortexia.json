@@ -1,0 +1,48 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-019-zero",
+  "modelId": "MODEL-019",
+  "modelName": "Wong-Wang Two-Population Decision Attractor Model",
+  "presetId": "zero",
+  "label": "Zero coherence",
+  "description": "Noise alone breaks the symmetry.",
+  "sourceKernelFile": "src/kernels/models/populations.ts",
+  "experimentId": "EXP-028",
+  "numerical": {
+    "solver": "SOLVER-EULER-MARUYAMA",
+    "dtMs": 0.5,
+    "maxSafeDtMs": 1.0,
+    "durationMs": 500,
+    "seed": 4279
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "S_1": 0.1,
+    "S_2": 0.1
+  },
+  "parameters": {
+    "PARAM-059": {
+      "symbol": "J_self_WW",
+      "value": 0.2609,
+      "unit": "nA"
+    },
+    "PARAM-060": {
+      "symbol": "J_cross_WW",
+      "value": 0.0497,
+      "unit": "nA"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 50,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

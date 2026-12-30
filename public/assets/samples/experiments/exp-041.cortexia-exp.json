@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-041",
+  "title": "Digital Twin Exp B: Pair STDP Plasticity -> Directed Connectivity -> Population Recall",
+  "experimentType": "EXP_DIGITAL_TWIN",
+  "modelId": "MODEL-024",
+  "primaryScale": "L5",
+  "hypothesis": "Coupled pipeline: STDP training under patterned stimulation strengthens recurrent CA3-like assemblies, increasing clustering coefficient and enabling cue-triggered pattern completion.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 5000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "MULTI_STAGE_MECHANISTIC_AND_CONCEPTUAL"
+  },
+  "independentVariables": [
+    "STDP A_plus / A_minus",
+    "Cue stimulation overlap"
+  ],
+  "dependentMetrics": [
+    "Synaptic weight modularity Q",
+    "Cue-evoked recall firing rate (Hz)"
+  ],
+  "validationCaseId": "VAL-STDP-001",
+  "references": [
+    "REF-BI-POO-1998",
+    "REF-SQUIRE-2004"
+  ]
+}

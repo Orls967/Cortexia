@@ -1,0 +1,14 @@
+{
+  "stimulusId": "STIM-LINEAR-FI-RAMP",
+  "title": "Linear Current Ramp 0→400 pA (Continuous f–I Curve Sweep)",
+  "kind": "ramp",
+  "baseline": 0.0,
+  "amplitude": 10.0,
+  "startMs": 20.0,
+  "durationMs": 200.0,
+  "frequencyHz": 5.0,
+  "tauMs": null,
+  "sigma": null,
+  "seed": 1004,
+  "schemaVersion": "1.0.0"
+}

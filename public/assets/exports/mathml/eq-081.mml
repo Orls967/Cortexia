@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-081 Node Degree and Weighted Node Strength: Fundamental local connectivity centrality of brain network node i.">
+  <semantics>
+    <mrow><mrow><msub><mi>k</mi><mi>i</mi></msub></mrow><mo>=</mo><mrow><msub><mo>∑</mo><mi>j</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msub><mi>A</mi><mi>ij</mi></msub><mo>,</mo><mi>qquad</mi><msup><msub><mi>s</mi><mi>i</mi></msub><mi>out</mi></msup><mo>=</mo><msub><mo>∑</mo><mi>j</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msub><mi>W</mi><mi>ij</mi></msub><mo>,</mo><mi>qquad</mi><msup><msub><mi>s</mi><mi>i</mi></msub><mi>in</mi></msup><mo>=</mo><msub><mo>∑</mo><mi>j</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msub><mi>W</mi><mi>ji</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">k_i = \sum_{j=1}^N A_{ij}, \qquad s_i^{\mathrm{out}} = \sum_{j=1}^N W_{ij}, \qquad s_i^{\mathrm{in}} = \sum_{j=1}^N W_{ji}</annotation>
+  </semantics>
+</math>

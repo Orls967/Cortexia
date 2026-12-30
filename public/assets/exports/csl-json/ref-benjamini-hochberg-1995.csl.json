@@ -1,0 +1,27 @@
+{
+  "id": "REF-BENJAMINI-HOCHBERG-1995",
+  "type": "article-journal",
+  "title": "Controlling the false discovery rate: a practical and powerful approach to multiple testing",
+  "author": [
+    {
+      "family": "Benjamini",
+      "given": "Y."
+    },
+    {
+      "family": "Hochberg",
+      "given": "Y."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1995
+      ]
+    ]
+  },
+  "container-title": "Journal of the Royal Statistical Society: Series B",
+  "DOI": "10.1111/j.2517-6161.1995.tb02031.x",
+  "URL": "https://doi.org/10.1111/j.2517-6161.1995.tb02031.x",
+  "note": "Step-up procedure controlling expected False Discovery Rate across multiple comparisons",
+  "keyword": "FDR, Multiple Testing"
+}

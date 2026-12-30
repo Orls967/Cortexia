@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-013",
+  "title": "DANDI Extracellular Multi-Unit Hippocampal CA1 Theta & Place-Spiking Epoch",
+  "category": "ELECTROPHYSIOLOGY_TRACE",
+  "sourceRepository": "DANDI_ARCHIVE",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "CC-BY-4.0",
+  "attributionText": "DANDI Archive open NWB neurophysiology subset (Rübel et al., 2022).",
+  "format": "NWB_EXTRACTED_JSON",
+  "samplingRateHz": 1250.0,
+  "channelCount": 8,
+  "units": "uV, spike_timestamps_ms",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": 0.3165,
+      "ch_2": 0.4712,
+      "ch_3": 0.2808,
+      "ch_4": 0.3576
+    },
+    {
+      "index": 1,
+      "time_s": 0.0008,
+      "ch_1": 0.5639,
+      "ch_2": 0.5053,
+      "ch_3": 0.4525,
+      "ch_4": 0.5407
+    },
+    {
+      "index": 2,
+      "time_s": 0.0016,
+      "ch_1": 0.4857,
+      "ch_2": 0.519,
+      "ch_3": 0.609,
+      "ch_4": 0.4956
+    },
+    {
+      "index": 3,
+      "time_s": 0.0024,
+      "ch_1": 0.5304,
+      "ch_2": 0.533,
+      "ch_3": 0.4424,
+      "ch_4": 0.5445
+    },
+    {
+      "index": 4,
+      "time_s": 0.0032,
+      "ch_1": 0.7169,
+      "ch_2": 0.6475,
+      "ch_3": 0.5233,
+      "ch_4": 0.546
+    },
+    {
+      "index": 5,
+      "time_s": 0.004,
+      "ch_1": 0.5817,
+      "ch_2": 0.808,
+      "ch_3": 0.6885,
+      "ch_4": 0.8891
+    },
+    {
+      "index": 6,
+      "time_s": 0.0048,
+      "ch_1": 0.66,
+      "ch_2": 0.7399,
+      "ch_3": 0.6216,
+      "ch_4": 0.905
+    },
+    {
+      "index": 7,
+      "time_s": 0.0056,
+      "ch_1": 0.6222,
+      "ch_2": 0.8179,
+      "ch_3": 0.7179,
+      "ch_4": 0.8759
+    },
+    {
+      "index": 8,
+      "time_s": 0.0064,
+      "ch_1": 0.7207,
+      "ch_2": 0.7528,
+      "ch_3": 0.8801,
+      "ch_4": 0.8723
+    },
+    {
+      "index": 9,
+      "time_s": 0.0072,
+      "ch_1": 0.6493,
+      "ch_2": 0.9629,
+      "ch_3": 0.9806,
+      "ch_4": 0.8569
+    },
+    {
+      "index": 10,
+      "time_s": 0.008,
+      "ch_1": 0.7986,
+      "ch_2": 0.7599,
+      "ch_3": 0.7891,
+      "ch_4": 1.0637
+    },
+    {
+      "index": 11,
+      "time_s": 0.0088,
+      "ch_1": 0.5978,
+      "ch_2": 0.956,
+      "ch_3": 0.9095,
+      "ch_4": 0.9595
+    },
+    {
+      "index": 12,
+      "time_s": 0.0096,
+      "ch_1": 0.8343,
+      "ch_2": 0.948,
+      "ch_3": 0.8748,
+      "ch_4": 1.0655
+    },
+    {
+      "index": 13,
+      "time_s": 0.0104,
+      "ch_1": 0.8285,
+      "ch_2": 0.7881,
+      "ch_3": 0.9584,
+      "ch_4": 1.1378
+    },
+    {
+      "index": 14,
+      "time_s": 0.0112,
+      "ch_1": 1.0073,
+      "ch_2": 1.0065,
+      "ch_3": 0.8694,
+      "ch_4": 1.0473
+    },
+    {
+      "index": 15,
+      "time_s": 0.012,
+      "ch_1": 0.9459,
+      "ch_2": 1.0256,
+      "ch_3": 1.0752,
+      "ch_4": 1.0259
+    },
+    {
+      "index": 16,
+      "time_s": 0.0128,
+      "ch_1": 0.8733,
+      "ch_2": 0.9075,
+      "ch_3": 0.8101,
+      "ch_4": 1.0076
+    },
+    {
+      "index": 17,
+      "time_s": 0.0136,
+      "ch_1": 0.9175,
+      "ch_2": 1.0364,
+      "ch_3": 0.8645,
+      "ch_4": 1.0151
+    },
+    {
+      "index": 18,
+      "time_s": 0.0144,
+      "ch_1": 1.1212,
+      "ch_2": 0.9978,
+      "ch_3": 0.9855,
+      "ch_4": 0.9516
+    },
+    {
+      "index": 19,
+      "time_s": 0.0152,
+      "ch_1": 1.1344,
+      "ch_2": 0.8939,
+      "ch_3": 1.0004,
+      "ch_4": 0.8041
+    },
+    {
+      "index": 20,
+      "time_s": 0.016,
+      "ch_1": 0.8904,
+      "ch_2": 0.9946,
+      "ch_3": 1.0984,
+      "ch_4": 1.021
+    },
+    {
+      "index": 21,
+      "time_s": 0.0168,
+      "ch_1": 1.0023,
+      "ch_2": 0.9621,
+      "ch_3": 1.1918,
+      "ch_4": 0.7489
+    },
+    {
+      "index": 22,
+      "time_s": 0.0176,
+      "ch_1": 0.9112,
+      "ch_2": 0.8194,
+      "ch_3": 1.0563,
+      "ch_4": 0.8334
+    },
+    {
+      "index": 23,
+      "time_s": 0.0184,
+      "ch_1": 1.2193,
+      "ch_2": 0.852,
+      "ch_3": 1.0322,
+      "ch_4": 0.6832
+    }
+  ]
+}

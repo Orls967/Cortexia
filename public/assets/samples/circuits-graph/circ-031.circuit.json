@@ -1,0 +1,76 @@
+{
+  "circuitId": "CIRC-031",
+  "name": "Dorsal and Ventral Attention Networks (FEF-IPS vs TPJ-VFC-Insula)",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "Acetylcholine",
+    "Norepinephrine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-FEF-IPS",
+      "mniMm": [
+        -30.0,
+        -6.0,
+        50.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-PARIETAL-LOBE",
+      "mniMm": [
+        30.0,
+        -45.0,
+        48.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "mniMm": [
+        -46.0,
+        -54.0,
+        38.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-INSULAR-LOBE",
+      "mniMm": [
+        38.0,
+        6.0,
+        2.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-FEF-IPS",
+      "target": "ANAT-PARIETAL-LOBE",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 11.93
+    },
+    {
+      "source": "ANAT-PARIETAL-LOBE",
+      "target": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 12.86
+    },
+    {
+      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "target": "ANAT-INSULAR-LOBE",
+      "sign": 0,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 18.22
+    }
+  ],
+  "references": [
+    "REF-CORBETTA-SHULMAN-2002"
+  ],
+  "schemaVersion": "1.0.0"
+}

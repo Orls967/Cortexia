@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-042",
+  "name": "Bi-Exponential Difference-of-Exponentials Synaptic Conductance",
+  "domain": "Synaptic Models",
+  "latex": "g_{\\mathrm{syn}}(t) = \\bar{g}_{\\mathrm{syn}} \\mathcal{N} \\left[\\exp\\left(-\\frac{\\Delta t}{\\tau_d}\\right) - \\exp\\left(-\\frac{\\Delta t}{\\tau_r}\\right)\\right] \\Theta(\\Delta t)",
+  "mathmlPath": "exports/mathml/eq-042.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "nS",
+    "rhsUnit": "nS",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "tau_r",
+      "meaning": "Rise time constant",
+      "unit": "ms"
+    },
+    {
+      "symbol": "tau_d",
+      "meaning": "Decay time constant",
+      "unit": "ms"
+    },
+    {
+      "symbol": "N",
+      "meaning": "Peak normalization factor",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-013"
+  ],
+  "references": [
+    "REF-DESTEXHE-1994"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,29 @@
+#separator:tab
+#html:false
+#tags column:4
+#deck:CORTEXIA::MOD-05
+Describe the wiring & functional role of circuit Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6) (CIRC-001).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal) (CIRC-002).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket) (CIRC-003).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft) (CIRC-004).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite) (CIRC-005).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Lateral Surround Inhibition Motif (CIRC-006).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum) (CIRC-007).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft) (CIRC-008).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC) (CIRC-009).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Thalamocortical-Reticular (TC – TRN – Cortex) Loop (CIRC-010).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Basal Ganglia Direct ('Go') Motor Loop (CIRC-011).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Basal Ganglia Indirect ('No-Go') Suppressor Loop (CIRC-012).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Basal Ganglia Hyperdirect ('Global Stop') Cortico-Subthalamic Pathway (CIRC-013).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Cerebellar Cortico-Nuclear-Olivary Microzone Loop (CIRC-014).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC) (CIRC-015).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC) (CIRC-016).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum) (CIRC-017).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin) (CIRC-018).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1) (CIRC-019).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF) (CIRC-020).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT) (CIRC-021).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1) (CIRC-022).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway (CIRC-023).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Anterolateral Spinothalamic Pain & Temperature Pathway (CIRC-024).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+Describe the wiring & functional role of circuit Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway (CIRC-025).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits

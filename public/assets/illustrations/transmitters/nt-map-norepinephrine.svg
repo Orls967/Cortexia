@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" width="420" height="260" role="img" aria-label="Norepinephrine — Locus Coeruleus">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="420" height="260" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="420" height="3" rx="1.5" fill="#FB7185"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Norepinephrine — Locus Coeruleus</text>
+  <text x="404" y="23" text-anchor="end" fill="#FB7185" font-family="JetBrains Mono, monospace" font-size="10">MOL-NT-NOREPINEPHRINE</text>
+  <path d="M90,145 C88,82 155,56 235,62 C308,68 345,112 336,162 C328,195 280,208 242,195 L235,222 L205,222 L208,188 C148,192 94,178 90,145 Z" fill="#0D1422" stroke="#334155" stroke-width="1.6"/><path d="M252,182 Q195.0,80 138,108" fill="none" stroke="#FB7185" stroke-width="2.4" marker-end="url(#arrC)"/><circle cx="138" cy="108" r="5" fill="#FB7185"/><path d="M252,182 Q233.5,60 215,88" fill="none" stroke="#FB7185" stroke-width="2.4" marker-end="url(#arrC)"/><circle cx="215" cy="88" r="5" fill="#FB7185"/><path d="M252,182 Q278.5,114 305,142" fill="none" stroke="#FB7185" stroke-width="2.4" marker-end="url(#arrC)"/><circle cx="305" cy="142" r="5" fill="#FB7185"/><circle cx="252" cy="182" r="8" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="16" y="250" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">LC Ascending Arousal &amp; Signal-to-Noise Gain</text>
+</svg>

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-013",
+  "title": "COBA-LIF High-Conductance State & Shunting Inhibition",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-006",
+  "primaryScale": "L3",
+  "hypothesis": "Simultaneous balanced E/I conductance bombardment slashes effective membrane time constant tau_eff and divisively shunts EPSPs.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 300.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "g_E baseline (nS)",
+    "g_I shunting conductance (nS)"
+  ],
+  "dependentMetrics": [
+    "Effective time constant tau_eff (ms)",
+    "EPSP peak attenuation"
+  ],
+  "validationCaseId": "VAL-LIF-001",
+  "references": [
+    "REF-DESTEXHE-1994"
+  ]
+}

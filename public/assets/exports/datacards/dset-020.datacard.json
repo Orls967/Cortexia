@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-020",
+  "name": "DSET-020",
+  "description": "50 synthetic spike trains with known analytical firing rates, CV_ISI=1.0 vs 0.2, Fano factor, and 2.0 ms monosynaptic cross-correlation peaks.",
+  "license": "SYNTHETIC_INTERNAL",
+  "modality": "Multimodal",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

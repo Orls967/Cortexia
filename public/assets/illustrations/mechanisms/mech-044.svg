@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" role="img" aria-label="Thalamocortical Alpha (8–12 Hz) &amp; Sleep Spindle (11–16 Hz) Generation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="480" height="280" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="3" rx="1.5" fill="#A855F7"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Thalamocortical Alpha (8–12 Hz) &amp; Sleep Spindle (11–1…</text>
+  <text x="464" y="23" text-anchor="end" fill="#A855F7" font-family="JetBrains Mono, monospace" font-size="10">MECH-044</text>
+  <rect x="24" y="44" width="432" height="178" rx="8" fill="#090D16" stroke="#1E293B"/><line x1="24" y1="148" x2="456" y2="148" stroke="#1E293B" stroke-dasharray="4 3"/><polyline points="36.0,148.0 40.6,139.6 45.2,130.9 49.8,122.9 54.3,116.2 58.9,111.8 63.5,110.1 68.1,111.5 72.7,116.2 77.3,124.0 81.8,134.3 86.4,146.4 91.0,159.3 95.6,171.8 100.2,182.9 104.8,191.5 109.3,196.8 113.9,198.2 118.5,195.5 123.1,188.8 127.7,178.7 132.3,165.9 136.9,151.7 141.4,137.1 146.0,123.4 150.6,111.9 155.2,103.4 159.8,98.6 164.4,98.0 168.9,101.4 173.5,108.4 178.1,118.4 182.7,130.3 187.3,143.2 191.9,155.8 196.4,167.1 201.0,176.2 205.6,182.5 210.2,185.6 214.8,185.5 219.4,182.3 224.0,176.7 228.5,169.2 233.1,160.8 237.7,152.1 242.3,144.1 246.9,137.3 251.5,132.1 256.0,128.9 260.6,127.7 265.2,128.3 269.8,130.4 274.4,133.7 279.0,137.6 283.6,141.8 288.1,145.8 292.7,149.2 297.3,152.0 301.9,153.9 306.5,155.0 311.1,155.4 315.6,155.1 320.2,154.3 324.8,153.2 329.4,152.0 334.0,150.6 338.6,149.1 343.1,147.6 347.7,146.2 352.3,144.7 356.9,143.4 361.5,142.2 366.1,141.2 370.7,140.7 375.2,140.7 379.8,141.4 384.4,142.9 389.0,145.3 393.6,148.4 398.2,152.2 402.7,156.3 407.3,160.4 411.9,164.1 416.5,166.8 421.1,168.3 425.7,168.0 430.2,165.7 434.8,161.5 439.4,155.5 444.0,148.0" fill="none" stroke="#A855F7" stroke-width="2.8" stroke-linecap="round"/><text x="32" y="64" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">OSCILLATIONS_AND_SYNCHRONY · Scale L6 · Timescale: 60 to 125 ms period</text><text x="32" y="210" fill="#CBD5E1" font-family="Inter,sans-serif" font-size="10.5">Reciprocal loop between thalamocortical relay neurons, GABAergic TR…</text>
+  <text x="16" y="270" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">UCES Physiological Mechanism · L6</text>
+</svg>

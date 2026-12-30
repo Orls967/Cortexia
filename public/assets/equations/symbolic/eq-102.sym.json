@@ -1,0 +1,33 @@
+{
+  "equationId": "EQ-102",
+  "name": "Magnitude-Squared Spectral Coherence",
+  "domain": "Signal Processing",
+  "latex": "C_{xy}(f) = \\frac{|P_{xy}(f)|^2}{P_{xx}(f)\\,P_{yy}(f)} \\in [0, 1]",
+  "mathmlPath": "exports/mathml/eq-102.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "P_xy(f)",
+      "meaning": "Cross-spectral density",
+      "unit": "uV^2/Hz"
+    },
+    {
+      "symbol": "P_xx, P_yy",
+      "meaning": "Auto-spectral densities",
+      "unit": "uV^2/Hz"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-018",
+    "MODEL-028"
+  ],
+  "references": [
+    "REF-WELCH-1967"
+  ],
+  "schemaVersion": "1.0.0"
+}

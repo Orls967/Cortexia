@@ -1,0 +1,54 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-026-conditioning",
+  "modelId": "MODEL-026",
+  "modelName": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
+  "presetId": "conditioning",
+  "label": "Pavlovian conditioning with omission probe",
+  "description": "The error transfers from reward to cue; omitting the reward gives a negative dip.",
+  "sourceKernelFile": "src/kernels/models/plasticity.ts",
+  "experimentId": "EXP-036",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "maxSafeDtMs": 10.0,
+    "durationMs": 500,
+    "seed": 4267
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V_0": 0.0,
+    "delta": 0.0,
+    "e_ij": 0.0
+  },
+  "parameters": {
+    "PARAM-076": {
+      "symbol": "alpha_TDRL",
+      "value": 0.15,
+      "unit": "dimensionless"
+    },
+    "PARAM-077": {
+      "symbol": "gamma_TDRL",
+      "value": 0.95,
+      "unit": "dimensionless"
+    },
+    "PARAM-078": {
+      "symbol": "tau_e_TDRL",
+      "value": 1000.0,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 500,
+    "maxDurationMs": 50000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

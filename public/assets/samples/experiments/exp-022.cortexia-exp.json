@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-022",
+  "title": "AMPA vs GABA_A Bi-Exponential Postsynaptic Kinetic Comparison",
+  "experimentType": "EXP_MULTI_PARAM",
+  "modelId": "MODEL-013",
+  "primaryScale": "L4",
+  "hypothesis": "Contrasts fast AMPA excitation (rise 0.4 ms, decay 2 ms) against slower GABA_A chloride inhibition (decay 8 ms) and temporal summation.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 150.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "tau_r_AMPA",
+    "tau_d_AMPA",
+    "tau_d_GABAA"
+  ],
+  "dependentMetrics": [
+    "EPSP/IPSP integral (mV*ms)",
+    "Peak latency (ms)"
+  ],
+  "validationCaseId": "VAL-SYN-001",
+  "references": [
+    "REF-DESTEXHE-1994"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "REF-DESIKAN-2006",
+  "type": "article-journal",
+  "title": "An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest",
+  "author": [
+    {
+      "family": "Desikan",
+      "given": "R. S., Ségonne, F., Fischl, B., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2006
+      ]
+    ]
+  },
+  "container-title": "NeuroImage",
+  "DOI": "10.1016/j.neuroimage.2006.01.021",
+  "URL": "https://doi.org/10.1016/j.neuroimage.2006.01.021",
+  "note": "34-region per hemisphere gyral cortical parcellation standard",
+  "keyword": "Neuroanatomy, Desikan-Killiany Atlas"
+}

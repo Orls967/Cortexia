@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Glial cells",
+  "slug": "glial-cells",
+  "targetRegistryPrefix": "CELL-",
+  "tiers": {
+    "hover": true,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap selects astrocyte/oligodendrocyte/microglia/ependymal cell",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "REF-WOLPAW-2002",
+  "type": "article-journal",
+  "title": "Brain-computer interfaces for communication and control",
+  "author": [
+    {
+      "family": "Wolpaw",
+      "given": "J. R., Birbaumer, N., McFarland, D. J., Pfurtscheller, G."
+    },
+    {
+      "family": "Vaughan",
+      "given": "T. M."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2002
+      ]
+    ]
+  },
+  "container-title": "Clinical Neurophysiology",
+  "DOI": "10.1016/S1388-2457(02)00057-3",
+  "URL": "https://doi.org/10.1016/S1388-2457(02)00057-3",
+  "note": "Signal acquisition, feature extraction, and translation algorithms in non-invasive and invasive BCIs",
+  "keyword": "Neurotechnology, BCI"
+}

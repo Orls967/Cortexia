@@ -1,0 +1,27 @@
+{
+  "id": "REF-RUBINOV-2010",
+  "type": "article-journal",
+  "title": "Complex network measures of brain connectivity: uses and interpretations",
+  "author": [
+    {
+      "family": "Rubinov",
+      "given": "M."
+    },
+    {
+      "family": "Sporns",
+      "given": "O."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2010
+      ]
+    ]
+  },
+  "container-title": "NeuroImage",
+  "DOI": "10.1016/j.neuroimage.2009.10.003",
+  "URL": "https://doi.org/10.1016/j.neuroimage.2009.10.003",
+  "note": "Mathematical definitions of degree, clustering, path length, efficiency, centrality, and modularity",
+  "keyword": "Graph Metrics, Connectomics"
+}

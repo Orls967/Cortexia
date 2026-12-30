@@ -1,0 +1,58 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-017-bistable",
+  "modelId": "MODEL-017",
+  "modelName": "Wilson-Cowan Excitatory-Inhibitory Population Model",
+  "presetId": "bistable",
+  "label": "Bistable working-memory regime",
+  "description": "Wilson & Cowan (1972) hysteresis parameters: a transient cue switches the network from the resting state into a persistent high-activity state.",
+  "sourceKernelFile": "src/kernels/models/populations.ts",
+  "experimentId": "EXP-026",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.5,
+    "durationMs": 500,
+    "seed": 4271
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "E": 0.1,
+    "I": 0.05
+  },
+  "parameters": {
+    "PARAM-052": {
+      "symbol": "w_EE_WC",
+      "value": 16.0,
+      "unit": "dimensionless"
+    },
+    "PARAM-053": {
+      "symbol": "w_EI_WC",
+      "value": 12.0,
+      "unit": "dimensionless"
+    },
+    "PARAM-054": {
+      "symbol": "w_IE_WC",
+      "value": 15.0,
+      "unit": "dimensionless"
+    },
+    "PARAM-055": {
+      "symbol": "P_ext_WC",
+      "value": 1.25,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 200,
+    "maxDurationMs": 20000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

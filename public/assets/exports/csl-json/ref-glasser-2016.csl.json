@@ -1,0 +1,23 @@
+{
+  "id": "REF-GLASSER-2016",
+  "type": "article-journal",
+  "title": "A multi-modal parcellation of human cerebral cortex",
+  "author": [
+    {
+      "family": "Glasser",
+      "given": "M. F., Coalson, T. S., Robinson, E. C., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2016
+      ]
+    ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/nature18933",
+  "URL": "https://doi.org/10.1038/nature18933",
+  "note": "180-area per hemisphere multimodal human cortical parcellation",
+  "keyword": "Cortical Parcellation, HCP-MMP1.0"
+}

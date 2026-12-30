@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" role="img" aria-label="Pyramidal-Interneuron Network Gamma (PING) Rhythm Generation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="480" height="280" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="3" rx="1.5" fill="#A855F7"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Pyramidal-Interneuron Network Gamma (PING) Rhythm Gen…</text>
+  <text x="464" y="23" text-anchor="end" fill="#A855F7" font-family="JetBrains Mono, monospace" font-size="10">MECH-043</text>
+  <rect x="24" y="44" width="432" height="178" rx="8" fill="#090D16" stroke="#1E293B"/><line x1="24" y1="148" x2="456" y2="148" stroke="#1E293B" stroke-dasharray="4 3"/><polyline points="36.0,148.0 40.6,133.7 45.2,121.4 49.8,114.6 54.3,115.7 58.9,125.2 63.5,141.3 68.1,160.4 72.7,177.8 77.3,189.0 81.8,190.6 86.4,181.7 91.0,163.9 95.6,141.4 100.2,119.4 104.8,103.7 109.3,98.3 113.9,104.9 118.5,122.3 123.1,146.2 127.7,170.9 132.3,190.3 136.9,199.6 141.4,196.4 146.0,181.6 150.6,158.8 155.2,133.7 159.8,112.5 164.4,100.1 168.9,99.5 173.5,110.5 178.1,129.9 182.7,152.9 187.3,173.7 191.9,187.5 196.4,191.1 201.0,184.5 205.6,169.6 210.2,150.7 214.8,132.6 219.4,119.5 224.0,114.1 228.5,117.1 233.1,127.0 237.7,140.8 242.3,154.8 246.9,165.6 251.5,171.1 256.0,170.6 260.6,164.9 265.2,156.1 269.8,146.7 274.4,139.0 279.0,134.6 283.6,133.9 288.1,136.6 292.7,141.4 297.3,146.9 301.9,151.6 306.5,154.7 311.1,155.7 315.6,154.8 320.2,152.6 324.8,149.7 329.4,146.8 334.0,144.5 338.6,143.1 343.1,142.8 347.7,143.7 352.3,145.6 356.9,148.2 361.5,151.2 366.1,153.8 370.7,155.4 375.2,155.4 379.8,153.4 384.4,149.4 389.0,144.2 393.6,138.9 398.2,134.9 402.7,133.8 407.3,136.3 411.9,142.5 416.5,151.3 421.1,160.7 425.7,168.3 430.2,171.6 434.8,169.1 439.4,160.8 444.0,148.0" fill="none" stroke="#A855F7" stroke-width="2.8" stroke-linecap="round"/><text x="32" y="64" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">OSCILLATIONS_AND_SYNCHRONY · Scale L5 · Timescale: 12 to 33 ms period (30–80 Hz)</text><text x="32" y="210" fill="#CBD5E1" font-family="Inter,sans-serif" font-size="10.5">Pyramidal volley recruits fast-spiking PV+ basket cells whose GABA_…</text>
+  <text x="16" y="270" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">UCES Physiological Mechanism · L5</text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "stimulusId": "STIM-VOLTAGE-CLAMP-STEPS",
+  "title": "Multi-Step Voltage-Clamp Staircase (−80 → +40 mV, I–V Curve)",
+  "kind": "step",
+  "baseline": 0.0,
+  "amplitude": 10.0,
+  "startMs": 20.0,
+  "durationMs": 200.0,
+  "frequencyHz": 5.0,
+  "tauMs": null,
+  "sigma": null,
+  "seed": 1010,
+  "schemaVersion": "1.0.0"
+}

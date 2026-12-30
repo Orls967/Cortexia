@@ -1,0 +1,23 @@
+{
+  "id": "REF-GOLDMAN-1943",
+  "type": "article-journal",
+  "title": "Potential, impedance, and rectification in membranes",
+  "author": [
+    {
+      "family": "Goldman",
+      "given": "D. E."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1943
+      ]
+    ]
+  },
+  "container-title": "Journal of General Physiology",
+  "DOI": "10.1085/jgp.27.1.37",
+  "URL": "https://doi.org/10.1085/jgp.27.1.37",
+  "note": "Constant-field electrodiffusion derivation of resting membrane potential",
+  "keyword": "Membrane Potential, GHK Equation"
+}

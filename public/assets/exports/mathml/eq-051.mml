@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-051 Wilson-Cowan Excitatory Population Rate ODE: Mean-field rate dynamics of a localized excitatory neuronal population.">
+  <semantics>
+    <mrow><mrow><msub><mi>τ</mi><mi>E</mi></msub><mo>/</mo><mi>dE</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mi>E</mi><mo>+</mo><mo>(</mo><mn>1</mn><mo>-</mo><msub><mi>r</mi><mi>E</mi></msub><mi>E</mi><mo>)</mo><mo>,</mo><mi>mathcal</mi><msub><mi>S</mi><mi>E</mi></msub><mo>(</mo><msub><mi>w</mi><mi>EE</mi></msub><mi>E</mi><mo>-</mo><msub><mi>w</mi><mi>EI</mi></msub><mi>I</mi><mo>+</mo><msub><mi>P</mi><mi>ext</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\tau_E \frac{dE}{dt} = -E + (1 - r_E E)\,\mathcal{S}_E(w_{EE}E - w_{EI}I + P_{\mathrm{ext}}(t))</annotation>
+  </semantics>
+</math>

@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-036",
+  "name": "Izhikevich 2D Phenomenological Spiking Voltage ODE",
+  "domain": "Spiking Neurons",
+  "latex": "\\frac{dv}{dt} = 0.04v^2 + 5v + 140 - u + I_{\\mathrm{ext}}(t)",
+  "mathmlPath": "exports/mathml/eq-036.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "mV/ms",
+    "rhsUnit": "mV/ms",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "v",
+      "meaning": "Membrane potential",
+      "unit": "mV"
+    },
+    {
+      "symbol": "u",
+      "meaning": "Membrane recovery variable",
+      "unit": "pA-scaled"
+    },
+    {
+      "symbol": "I_ext",
+      "meaning": "Input current",
+      "unit": "pA-scaled"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-009"
+  ],
+  "references": [
+    "REF-IZHIKEVICH-2003"
+  ],
+  "schemaVersion": "1.0.0"
+}

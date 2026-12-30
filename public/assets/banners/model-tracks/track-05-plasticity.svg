@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 210" width="920" height="210" role="img" aria-label="5 · Learning &amp; Plasticity">
+  <rect width="920" height="210" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="9" height="210" rx="4" fill="#10B981"/>
+  <text x="36" y="42" fill="#10B981" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">CORTEXIA MODEL TRACK · RECOMMENDED START: MODEL-024 · 4 MODELS</text>
+  <text x="36" y="84" fill="#F8FAFC" font-size="28" font-weight="800" font-family="Inter,system-ui,sans-serif">5 · Learning &amp; Plasticity</text>
+  <text x="36" y="116" fill="#CBD5E1" font-size="15" font-family="Inter,system-ui,sans-serif">How connections change with experience</text>
+  <rect x="36" y="152" width="76" height="28" rx="6" fill="#1E293B" fill-opacity="1.0" stroke="#334155"/><text x="74" y="170" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-023</text><rect x="120" y="152" width="76" height="28" rx="6" fill="#10B981" fill-opacity="0.26" stroke="#10B981"/><text x="158" y="170" text-anchor="middle" fill="#10B981" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-024</text><rect x="204" y="152" width="76" height="28" rx="6" fill="#1E293B" fill-opacity="1.0" stroke="#334155"/><text x="242" y="170" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-025</text><rect x="288" y="152" width="76" height="28" rx="6" fill="#1E293B" fill-opacity="1.0" stroke="#334155"/><text x="326" y="170" text-anchor="middle" fill="#CBD5E1" font-size="10" font-weight="700" font-family="ui-monospace,monospace">MODEL-026</text>
+</svg>

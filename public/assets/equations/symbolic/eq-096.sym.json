@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-096",
+  "name": "Fano Factor of Spike-Count Variability",
+  "domain": "Spike Analytics",
+  "latex": "F(W) = \\frac{\\mathrm{Var}(N_{\\mathrm{sp}}(W))}{\\mathbb{E}[N_{\\mathrm{sp}}(W)]}",
+  "mathmlPath": "exports/mathml/eq-096.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "F(W)",
+      "meaning": "Fano factor in counting window W",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "N_sp(W)",
+      "meaning": "Spike count in window W",
+      "unit": "spikes"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-021"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

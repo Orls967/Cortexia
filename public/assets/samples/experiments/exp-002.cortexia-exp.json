@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-002",
+  "title": "Hodgkin-Huxley Repetitive Firing f-I Curve Sweep",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Sweeping constant current I_ext from 0 to 30 uA/cm^2 reveals a Type II discontinuous onset of repetitive spiking near 65 Hz.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 200.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "I_ext (0..30 uA/cm^2)"
+  ],
+  "dependentMetrics": [
+    "Firing rate f (Hz)",
+    "Mean ISI (ms)"
+  ],
+  "validationCaseId": "VAL-HH-002",
+  "references": [
+    "REF-HH-1952",
+    "REF-GERSTNER-2014"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-028",
+  "title": "Wong-Wang Perceptual Decision Psychometric & Chronometric Curves",
+  "experimentType": "EXP_STOCHASTIC_REPEAT",
+  "modelId": "MODEL-019",
+  "primaryScale": "L9",
+  "hypothesis": "Increasing motion coherence c_coh speeds up reaction time and shifts choice probability sigmoidally via competing NMDA attractor ramping.",
+  "executionConfig": {
+    "solverId": "SOLVER-EULER-MARUYAMA",
+    "dtMs": 0.5,
+    "durationMs": 3000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Stimulus coherence c_coh (0..51.2%)"
+  ],
+  "dependentMetrics": [
+    "Choice accuracy (%)",
+    "Mean decision reaction time (ms)"
+  ],
+  "validationCaseId": "VAL-WC-001",
+  "references": [
+    "REF-GERSTNER-2014"
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "circuitId": "CIRC-011",
+  "name": "Basal Ganglia Direct ('Go') Motor Loop",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA",
+    "Dopamine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-PRECENTRAL-GYRUS",
+      "mniMm": [
+        -36.0,
+        -18.0,
+        56.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-PUTAMEN",
+      "mniMm": [
+        26.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-GPI",
+      "mniMm": [
+        16.0,
+        -4.0,
+        -2.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-THALAMUS-VL",
+      "mniMm": [
+        14.0,
+        -12.0,
+        10.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-PRECENTRAL-GYRUS",
+      "target": "ANAT-PUTAMEN",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 14.1
+    },
+    {
+      "source": "ANAT-PUTAMEN",
+      "target": "ANAT-GPI",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 2.05
+    },
+    {
+      "source": "ANAT-GPI",
+      "target": "ANAT-THALAMUS-VL",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 2.43
+    }
+  ],
+  "references": [
+    "REF-ALEXANDER-1986"
+  ],
+  "schemaVersion": "1.0.0"
+}

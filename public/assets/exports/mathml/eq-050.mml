@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-050 Ornstein-Uhlenbeck Colored Synaptic Background Noise SDE: Stochastic colored-noise approximation of in-vivo cortical synaptic bombardment.">
+  <semantics>
+    <mrow><mrow><msub><mi>dI</mi><mi>OU</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>-</mo><mo>/</mo><msub><mi>I</mi><mi>OU</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>-</mo><msub><mi>μ</mi><mi>I</mi></msub><msub><mi>τ</mi><mi>OU</mi></msub><mo>,</mo><mi>dt</mi><mo>+</mo><msub><mi>σ</mi><mi>I</mi></msub><mo>√</mo><mo>/</mo><mn>2</mn><msub><mi>τ</mi><mi>OU</mi></msub><mo>,</mo><msub><mi>dW</mi><mi>t</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">dI_{\mathrm{OU}}(t) = -\frac{I_{\mathrm{OU}}(t) - \mu_I}{\tau_{\mathrm{OU}}}\,dt + \sigma_I \sqrt{\frac{2}{\tau_{\mathrm{OU}}}}\,dW_t</annotation>
+  </semantics>
+</math>

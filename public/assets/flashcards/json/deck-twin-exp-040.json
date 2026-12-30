@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-TWIN-EXP-040",
+  "title": "TWIN EXP-040 · Multi-Scale Excitability Digital Twin",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-TWIN-EXP-040-01",
+      "front": "[EXP-040] Explain EQ-001 (Nernst Equilibrium Potential) in membrane excitability.",
+      "back": "Reversal potential where net electrochemical flux of ion X is zero. | E_X = \\frac{RT}{zF} \\ln\\left(\\frac{[X]_{\\mathrm{out}}}{[X]_{\\mathrm{in}}}\\right)",
+      "hint": "Units: mV",
+      "scale": "L3",
+      "entityId": "EQ-001",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-02",
+      "front": "[EXP-040] Explain EQ-002 (Goldman-Hodgkin-Katz (GHK) Voltage Equation) in membrane excitability.",
+      "back": "Steady-state membrane potential governed by multi-ion permeabilities and concentration gradients. | V_m = \\frac{RT}{F} \\ln\\left(\\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}\\right)",
+      "hint": "Units: mV",
+      "scale": "L3",
+      "entityId": "EQ-002",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-03",
+      "front": "[EXP-040] Explain EQ-003 (GHK Constant-Field Ionic Current Equation) in membrane excitability.",
+      "back": "Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane. | I_X = P_X z^2 \\frac{V F^2}{RT} \\frac{[X]_i - [X]_o \\exp(-zVF/RT)}{1 - \\exp(-zVF/RT)}",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-003",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-04",
+      "front": "[EXP-040] Explain EQ-004 (Capacitive Transmembrane Current) in membrane excitability.",
+      "back": "Current required to charge the lipid bilayer membrane capacitance. | I_C = C_m \\frac{dV}{dt}",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-004",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-05",
+      "front": "[EXP-040] Explain EQ-005 (Ohmic Chord-Conductance Ionic Current) in membrane excitability.",
+      "back": "Ionic current driven by conductance and electrochemical driving force (V - E_ion). | I_{\\mathrm{ion}} = g_{\\mathrm{ion}}(V, t)\\,(V - E_{\\mathrm{ion}})",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-005",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-06",
+      "front": "[EXP-040] Explain EQ-006 (Passive Membrane Time Constant) in membrane excitability.",
+      "back": "Characteristic exponential relaxation time of passive membrane voltage. | \\tau_m = R_m C_m = \\frac{C_m}{g_L}",
+      "hint": "Units: ms",
+      "scale": "L3",
+      "entityId": "EQ-006",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-07",
+      "front": "[EXP-040] Explain EQ-007 (Passive Dendritic Electrotonic Space Constant) in membrane excitability.",
+      "back": "Characteristic distance over which steady-state subthreshold voltage decays by 1/e. | \\lambda = \\sqrt{\\frac{r_m}{r_i}} = \\sqrt{\\frac{d R_m}{4 R_i}}",
+      "hint": "Units: um",
+      "scale": "L3",
+      "entityId": "EQ-007",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-08",
+      "front": "[EXP-040] Explain EQ-008 (One-Dimensional Passive Cable PDE) in membrane excitability.",
+      "back": "Spatiotemporal diffusion and leak decay of subthreshold potential along a cylindrical neurite. | \\tau_m \\frac{\\partial V}{\\partial t} = \\lambda^2 \\frac{\\partial^2 V}{\\partial x^2} - (V - E_L) + r_m i_{\\mathrm{ext}}(x,t)",
+      "hint": "Units: mV",
+      "scale": "L3",
+      "entityId": "EQ-008",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-09",
+      "front": "[EXP-040] Explain EQ-009 (Rall 3/2 Power Law for Equivalent Dendritic Cylinder) in membrane excitability.",
+      "back": "Impedance-matching condition allowing a branched dendritic tree to collapse into an equivalent cylinder. | d_{\\mathrm{parent}}^{3/2} = \\sum_{k} d_{\\mathrm{daughter}, k}^{3/2}",
+      "hint": "Units: um^(3/2)",
+      "scale": "L3",
+      "entityId": "EQ-009",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-10",
+      "front": "[EXP-040] Explain EQ-010 (Multi-Compartment Coupled Membrane ODE) in membrane excitability.",
+      "back": "Discrete spatial compartmentalization of the cable equation for branched neuron morphologies. | C_k \\frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \\sum_{j \\in \\mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\\mathrm{syn},k}(t)",
+      "hint": "Units: pA",
+      "scale": "L3",
+      "entityId": "EQ-010",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-11",
+      "front": "[EXP-040] Explain EQ-011 (Hodgkin-Huxley Master Membrane Balance Equation) in membrane excitability.",
+      "back": "Four-variable conductance-based differential equation for squid giant axon excitability. | C_m \\frac{dV}{dt} = I_{\\mathrm{ext}}(t) - \\bar{g}_{Na} m^3 h (V - E_{Na}) - \\bar{g}_K n^4 (V - E_K) - \\bar{g}_L (V - E_L)",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-011",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-12",
+      "front": "[EXP-040] Explain EQ-012 (Hodgkin-Huxley Sodium Current) in membrane excitability.",
+      "back": "Fast inward regeneratively activating and inactivating sodium current. | I_{Na} = \\bar{g}_{Na} m^3 h (V - E_{Na})",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-012",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-13",
+      "front": "[EXP-040] Explain EQ-013 (Hodgkin-Huxley Delayed-Rectifier Potassium Current) in membrane excitability.",
+      "back": "Outward delayed-rectifier potassium current repolarizing the action potential. | I_K = \\bar{g}_K n^4 (V - E_K)",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-013",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-14",
+      "front": "[EXP-040] Explain EQ-014 (Hodgkin-Huxley Ohmic Leak Current) in membrane excitability.",
+      "back": "Voltage-independent background chloride/potassium leak current. | I_L = \\bar{g}_L (V - E_L)",
+      "hint": "Units: uA/cm^2",
+      "scale": "L3",
+      "entityId": "EQ-014",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-15",
+      "front": "[EXP-040] Explain EQ-015 (First-Order Hodgkin-Huxley Gating Kinetic ODE) in membrane excitability.",
+      "back": "Two-state Markov transition kinetics for voltage-dependent ion channel gates. | \\frac{dx}{dt} = \\phi_T \\left[\\alpha_x(V)(1 - x) - \\beta_x(V)x\\right] = \\phi_T \\frac{x_\\infty(V) - x}{\\tau_x(V)}",
+      "hint": "Units: 1/ms",
+      "scale": "L3",
+      "entityId": "EQ-015",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-16",
+      "front": "[EXP-040] Role & canonical value of C_m (PARAM-001)?",
+      "back": "Specific Membrane Capacitance = 1.0 uF/cm^2.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-001",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-17",
+      "front": "[EXP-040] Role & canonical value of g_Na_max (PARAM-002)?",
+      "back": "Maximum Sodium Conductance = 120.0 mS/cm^2.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-002",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-18",
+      "front": "[EXP-040] Role & canonical value of g_K_max (PARAM-003)?",
+      "back": "Maximum Delayed-Rectifier Potassium Conductance = 36.0 mS/cm^2.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-003",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-19",
+      "front": "[EXP-040] Role & canonical value of g_L (PARAM-004)?",
+      "back": "Membrane Leak Conductance = 0.3 mS/cm^2.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-004",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-20",
+      "front": "[EXP-040] Role & canonical value of E_Na (PARAM-005)?",
+      "back": "Sodium Reversal Potential = 50.0 mV.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-005",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-21",
+      "front": "[EXP-040] Role & canonical value of E_K (PARAM-006)?",
+      "back": "Potassium Reversal Potential = -77.0 mV.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-006",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-22",
+      "front": "[EXP-040] Role & canonical value of E_L (PARAM-007)?",
+      "back": "Leak Reversal Potential = -54.387 mV.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-007",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-23",
+      "front": "[EXP-040] Role & canonical value of T_celsius (PARAM-008)?",
+      "back": "Operating Temperature = 6.3 degC.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-008",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-24",
+      "front": "[EXP-040] Role & canonical value of C_m_ML (PARAM-009)?",
+      "back": "Morris-Lecar Membrane Capacitance = 20.0 uF/cm^2.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-009",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-040-25",
+      "front": "[EXP-040] Role & canonical value of g_Ca_ML (PARAM-010)?",
+      "back": "Morris-Lecar Calcium Conductance = 4.4 mS/cm^2.",
+      "hint": "Biophysics",
+      "scale": "L3",
+      "entityId": "PARAM-010",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-040"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

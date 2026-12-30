@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-03-4AP-KA-BLOCK",
+  "targetModelId": "MODEL-003",
+  "description": "4-AP Block of Transient A-Type K+ Current (g_A \u00d7 0.10)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 0.1
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

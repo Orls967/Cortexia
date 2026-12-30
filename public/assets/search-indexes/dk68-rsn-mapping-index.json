@@ -1,0 +1,815 @@
+{
+  "parcelCount": 68,
+  "parcels": [
+    {
+      "id": "lh-bankssts",
+      "hemi": "L",
+      "name": "bankssts",
+      "lobe": "Temporal",
+      "coords": [
+        -52,
+        -44,
+        6
+      ]
+    },
+    {
+      "id": "lh-caudalanteriorcingulate",
+      "hemi": "L",
+      "name": "caudalanteriorcingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        -6,
+        18,
+        28
+      ]
+    },
+    {
+      "id": "lh-caudalmiddlefrontal",
+      "hemi": "L",
+      "name": "caudalmiddlefrontal",
+      "lobe": "Frontal",
+      "coords": [
+        -38,
+        10,
+        48
+      ]
+    },
+    {
+      "id": "lh-cuneus",
+      "hemi": "L",
+      "name": "cuneus",
+      "lobe": "Occipital",
+      "coords": [
+        -8,
+        -80,
+        20
+      ]
+    },
+    {
+      "id": "lh-entorhinal",
+      "hemi": "L",
+      "name": "entorhinal",
+      "lobe": "Temporal",
+      "coords": [
+        -24,
+        -8,
+        -32
+      ]
+    },
+    {
+      "id": "lh-fusiform",
+      "hemi": "L",
+      "name": "fusiform",
+      "lobe": "Temporal",
+      "coords": [
+        -34,
+        -44,
+        -20
+      ]
+    },
+    {
+      "id": "lh-inferiorparietal",
+      "hemi": "L",
+      "name": "inferiorparietal",
+      "lobe": "Parietal",
+      "coords": [
+        -44,
+        -64,
+        30
+      ]
+    },
+    {
+      "id": "lh-inferiortemporal",
+      "hemi": "L",
+      "name": "inferiortemporal",
+      "lobe": "Temporal",
+      "coords": [
+        -50,
+        -32,
+        -24
+      ]
+    },
+    {
+      "id": "lh-isthmuscingulate",
+      "hemi": "L",
+      "name": "isthmuscingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        -8,
+        -46,
+        14
+      ]
+    },
+    {
+      "id": "lh-lateraloccipital",
+      "hemi": "L",
+      "name": "lateraloccipital",
+      "lobe": "Occipital",
+      "coords": [
+        -32,
+        -86,
+        2
+      ]
+    },
+    {
+      "id": "lh-lateralorbitofrontal",
+      "hemi": "L",
+      "name": "lateralorbitofrontal",
+      "lobe": "Frontal",
+      "coords": [
+        -26,
+        34,
+        -14
+      ]
+    },
+    {
+      "id": "lh-lingual",
+      "hemi": "L",
+      "name": "lingual",
+      "lobe": "Occipital",
+      "coords": [
+        -14,
+        -68,
+        -4
+      ]
+    },
+    {
+      "id": "lh-medialorbitofrontal",
+      "hemi": "L",
+      "name": "medialorbitofrontal",
+      "lobe": "Frontal",
+      "coords": [
+        -6,
+        40,
+        -16
+      ]
+    },
+    {
+      "id": "lh-middletemporal",
+      "hemi": "L",
+      "name": "middletemporal",
+      "lobe": "Temporal",
+      "coords": [
+        -58,
+        -26,
+        -12
+      ]
+    },
+    {
+      "id": "lh-parahippocampal",
+      "hemi": "L",
+      "name": "parahippocampal",
+      "lobe": "Temporal",
+      "coords": [
+        -24,
+        -30,
+        -16
+      ]
+    },
+    {
+      "id": "lh-paracentral",
+      "hemi": "L",
+      "name": "paracentral",
+      "lobe": "Frontal",
+      "coords": [
+        -8,
+        -28,
+        58
+      ]
+    },
+    {
+      "id": "lh-parsopercularis",
+      "hemi": "L",
+      "name": "parsopercularis",
+      "lobe": "Frontal",
+      "coords": [
+        -48,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "lh-parsorbitalis",
+      "hemi": "L",
+      "name": "parsorbitalis",
+      "lobe": "Frontal",
+      "coords": [
+        -44,
+        34,
+        -8
+      ]
+    },
+    {
+      "id": "lh-parstriangularis",
+      "hemi": "L",
+      "name": "parstriangularis",
+      "lobe": "Frontal",
+      "coords": [
+        -48,
+        28,
+        6
+      ]
+    },
+    {
+      "id": "lh-pericalcarine",
+      "hemi": "L",
+      "name": "pericalcarine",
+      "lobe": "Occipital",
+      "coords": [
+        -12,
+        -80,
+        6
+      ]
+    },
+    {
+      "id": "lh-postcentral",
+      "hemi": "L",
+      "name": "postcentral",
+      "lobe": "Parietal",
+      "coords": [
+        -42,
+        -26,
+        52
+      ]
+    },
+    {
+      "id": "lh-posteriorcingulate",
+      "hemi": "L",
+      "name": "posteriorcingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        -6,
+        -22,
+        36
+      ]
+    },
+    {
+      "id": "lh-precentral",
+      "hemi": "L",
+      "name": "precentral",
+      "lobe": "Frontal",
+      "coords": [
+        -38,
+        -10,
+        52
+      ]
+    },
+    {
+      "id": "lh-precuneus",
+      "hemi": "L",
+      "name": "precuneus",
+      "lobe": "Parietal",
+      "coords": [
+        -10,
+        -58,
+        40
+      ]
+    },
+    {
+      "id": "lh-rostralanteriorcingulate",
+      "hemi": "L",
+      "name": "rostralanteriorcingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        -6,
+        36,
+        6
+      ]
+    },
+    {
+      "id": "lh-rostralmiddlefrontal",
+      "hemi": "L",
+      "name": "rostralmiddlefrontal",
+      "lobe": "Frontal",
+      "coords": [
+        -34,
+        44,
+        20
+      ]
+    },
+    {
+      "id": "lh-superiorfrontal",
+      "hemi": "L",
+      "name": "superiorfrontal",
+      "lobe": "Frontal",
+      "coords": [
+        -14,
+        28,
+        50
+      ]
+    },
+    {
+      "id": "lh-superiorparietal",
+      "hemi": "L",
+      "name": "superiorparietal",
+      "lobe": "Parietal",
+      "coords": [
+        -24,
+        -60,
+        56
+      ]
+    },
+    {
+      "id": "lh-superiortemporal",
+      "hemi": "L",
+      "name": "superiortemporal",
+      "lobe": "Temporal",
+      "coords": [
+        -56,
+        -14,
+        -2
+      ]
+    },
+    {
+      "id": "lh-supramarginal",
+      "hemi": "L",
+      "name": "supramarginal",
+      "lobe": "Parietal",
+      "coords": [
+        -54,
+        -38,
+        32
+      ]
+    },
+    {
+      "id": "lh-frontalpole",
+      "hemi": "L",
+      "name": "frontalpole",
+      "lobe": "Frontal",
+      "coords": [
+        -10,
+        62,
+        -6
+      ]
+    },
+    {
+      "id": "lh-temporalpole",
+      "hemi": "L",
+      "name": "temporalpole",
+      "lobe": "Temporal",
+      "coords": [
+        -36,
+        12,
+        -34
+      ]
+    },
+    {
+      "id": "lh-transversetemporal",
+      "hemi": "L",
+      "name": "transversetemporal",
+      "lobe": "Temporal",
+      "coords": [
+        -46,
+        -22,
+        10
+      ]
+    },
+    {
+      "id": "lh-insula",
+      "hemi": "L",
+      "name": "insula",
+      "lobe": "Insula",
+      "coords": [
+        -36,
+        2,
+        4
+      ]
+    },
+    {
+      "id": "rh-bankssts",
+      "hemi": "R",
+      "name": "bankssts",
+      "lobe": "Temporal",
+      "coords": [
+        52,
+        -44,
+        6
+      ]
+    },
+    {
+      "id": "rh-caudalanteriorcingulate",
+      "hemi": "R",
+      "name": "caudalanteriorcingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        6,
+        18,
+        28
+      ]
+    },
+    {
+      "id": "rh-caudalmiddlefrontal",
+      "hemi": "R",
+      "name": "caudalmiddlefrontal",
+      "lobe": "Frontal",
+      "coords": [
+        38,
+        10,
+        48
+      ]
+    },
+    {
+      "id": "rh-cuneus",
+      "hemi": "R",
+      "name": "cuneus",
+      "lobe": "Occipital",
+      "coords": [
+        8,
+        -80,
+        20
+      ]
+    },
+    {
+      "id": "rh-entorhinal",
+      "hemi": "R",
+      "name": "entorhinal",
+      "lobe": "Temporal",
+      "coords": [
+        24,
+        -8,
+        -32
+      ]
+    },
+    {
+      "id": "rh-fusiform",
+      "hemi": "R",
+      "name": "fusiform",
+      "lobe": "Temporal",
+      "coords": [
+        34,
+        -44,
+        -20
+      ]
+    },
+    {
+      "id": "rh-inferiorparietal",
+      "hemi": "R",
+      "name": "inferiorparietal",
+      "lobe": "Parietal",
+      "coords": [
+        44,
+        -64,
+        30
+      ]
+    },
+    {
+      "id": "rh-inferiortemporal",
+      "hemi": "R",
+      "name": "inferiortemporal",
+      "lobe": "Temporal",
+      "coords": [
+        50,
+        -32,
+        -24
+      ]
+    },
+    {
+      "id": "rh-isthmuscingulate",
+      "hemi": "R",
+      "name": "isthmuscingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        8,
+        -46,
+        14
+      ]
+    },
+    {
+      "id": "rh-lateraloccipital",
+      "hemi": "R",
+      "name": "lateraloccipital",
+      "lobe": "Occipital",
+      "coords": [
+        32,
+        -86,
+        2
+      ]
+    },
+    {
+      "id": "rh-lateralorbitofrontal",
+      "hemi": "R",
+      "name": "lateralorbitofrontal",
+      "lobe": "Frontal",
+      "coords": [
+        26,
+        34,
+        -14
+      ]
+    },
+    {
+      "id": "rh-lingual",
+      "hemi": "R",
+      "name": "lingual",
+      "lobe": "Occipital",
+      "coords": [
+        14,
+        -68,
+        -4
+      ]
+    },
+    {
+      "id": "rh-medialorbitofrontal",
+      "hemi": "R",
+      "name": "medialorbitofrontal",
+      "lobe": "Frontal",
+      "coords": [
+        6,
+        40,
+        -16
+      ]
+    },
+    {
+      "id": "rh-middletemporal",
+      "hemi": "R",
+      "name": "middletemporal",
+      "lobe": "Temporal",
+      "coords": [
+        58,
+        -26,
+        -12
+      ]
+    },
+    {
+      "id": "rh-parahippocampal",
+      "hemi": "R",
+      "name": "parahippocampal",
+      "lobe": "Temporal",
+      "coords": [
+        24,
+        -30,
+        -16
+      ]
+    },
+    {
+      "id": "rh-paracentral",
+      "hemi": "R",
+      "name": "paracentral",
+      "lobe": "Frontal",
+      "coords": [
+        8,
+        -28,
+        58
+      ]
+    },
+    {
+      "id": "rh-parsopercularis",
+      "hemi": "R",
+      "name": "parsopercularis",
+      "lobe": "Frontal",
+      "coords": [
+        48,
+        14,
+        14
+      ]
+    },
+    {
+      "id": "rh-parsorbitalis",
+      "hemi": "R",
+      "name": "parsorbitalis",
+      "lobe": "Frontal",
+      "coords": [
+        44,
+        34,
+        -8
+      ]
+    },
+    {
+      "id": "rh-parstriangularis",
+      "hemi": "R",
+      "name": "parstriangularis",
+      "lobe": "Frontal",
+      "coords": [
+        48,
+        28,
+        6
+      ]
+    },
+    {
+      "id": "rh-pericalcarine",
+      "hemi": "R",
+      "name": "pericalcarine",
+      "lobe": "Occipital",
+      "coords": [
+        12,
+        -80,
+        6
+      ]
+    },
+    {
+      "id": "rh-postcentral",
+      "hemi": "R",
+      "name": "postcentral",
+      "lobe": "Parietal",
+      "coords": [
+        42,
+        -26,
+        52
+      ]
+    },
+    {
+      "id": "rh-posteriorcingulate",
+      "hemi": "R",
+      "name": "posteriorcingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        6,
+        -22,
+        36
+      ]
+    },
+    {
+      "id": "rh-precentral",
+      "hemi": "R",
+      "name": "precentral",
+      "lobe": "Frontal",
+      "coords": [
+        38,
+        -10,
+        52
+      ]
+    },
+    {
+      "id": "rh-precuneus",
+      "hemi": "R",
+      "name": "precuneus",
+      "lobe": "Parietal",
+      "coords": [
+        10,
+        -58,
+        40
+      ]
+    },
+    {
+      "id": "rh-rostralanteriorcingulate",
+      "hemi": "R",
+      "name": "rostralanteriorcingulate",
+      "lobe": "Cingulate",
+      "coords": [
+        6,
+        36,
+        6
+      ]
+    },
+    {
+      "id": "rh-rostralmiddlefrontal",
+      "hemi": "R",
+      "name": "rostralmiddlefrontal",
+      "lobe": "Frontal",
+      "coords": [
+        34,
+        44,
+        20
+      ]
+    },
+    {
+      "id": "rh-superiorfrontal",
+      "hemi": "R",
+      "name": "superiorfrontal",
+      "lobe": "Frontal",
+      "coords": [
+        14,
+        28,
+        50
+      ]
+    },
+    {
+      "id": "rh-superiorparietal",
+      "hemi": "R",
+      "name": "superiorparietal",
+      "lobe": "Parietal",
+      "coords": [
+        24,
+        -60,
+        56
+      ]
+    },
+    {
+      "id": "rh-superiortemporal",
+      "hemi": "R",
+      "name": "superiortemporal",
+      "lobe": "Temporal",
+      "coords": [
+        56,
+        -14,
+        -2
+      ]
+    },
+    {
+      "id": "rh-supramarginal",
+      "hemi": "R",
+      "name": "supramarginal",
+      "lobe": "Parietal",
+      "coords": [
+        54,
+        -38,
+        32
+      ]
+    },
+    {
+      "id": "rh-frontalpole",
+      "hemi": "R",
+      "name": "frontalpole",
+      "lobe": "Frontal",
+      "coords": [
+        10,
+        62,
+        -6
+      ]
+    },
+    {
+      "id": "rh-temporalpole",
+      "hemi": "R",
+      "name": "temporalpole",
+      "lobe": "Temporal",
+      "coords": [
+        36,
+        12,
+        -34
+      ]
+    },
+    {
+      "id": "rh-transversetemporal",
+      "hemi": "R",
+      "name": "transversetemporal",
+      "lobe": "Temporal",
+      "coords": [
+        46,
+        -22,
+        10
+      ]
+    },
+    {
+      "id": "rh-insula",
+      "hemi": "R",
+      "name": "insula",
+      "lobe": "Insula",
+      "coords": [
+        36,
+        2,
+        4
+      ]
+    }
+  ],
+  "rsns": [
+    [
+      "rsn-dmn-default-mode",
+      "Default Mode Network (DMN)",
+      "mPFC · PCC/Precuneus · Angular Gyrus · Hippocampus"
+    ],
+    [
+      "rsn-sn-salience",
+      "Salience Network (SN)",
+      "Anterior Insula · dACC · Amygdala · Ventral Striatum"
+    ],
+    [
+      "rsn-fpn-central-executive",
+      "Frontoparietal Control Network (FPN)",
+      "dlPFC · Posterior Parietal Cortex · Intraparietal Sulcus"
+    ],
+    [
+      "rsn-dan-dorsal-attention",
+      "Dorsal Attention Network (DAN)",
+      "Frontal Eye Fields (FEF) · Superior Parietal Lobule"
+    ],
+    [
+      "rsn-van-ventral-attention",
+      "Ventral Attention Network (VAN)",
+      "Right TPJ · Ventral Frontal Cortex (VFC)"
+    ],
+    [
+      "rsn-smn-sensorimotor",
+      "Sensorimotor Network (SMN)",
+      "Precentral M1 · Postcentral S1 · SMA · Cerebellum"
+    ],
+    [
+      "rsn-vis-visual",
+      "Visual Cortical Network (VIS)",
+      "Calcarine V1 · Extrastriate V2–V5/MT · Fusiform"
+    ],
+    [
+      "rsn-aud-auditory",
+      "Auditory Perisylvian Network (AUD)",
+      "Heschl Gyrus A1 · Planum Temporale · Superior Temporal"
+    ],
+    [
+      "rsn-lim-limbic-affective",
+      "Limbic Affective Network (LIM)",
+      "Orbitofrontal · Temporal Pole · Amygdala · Subgenual ACC"
+    ],
+    [
+      "rsn-lang-perisylvian",
+      "Language Perisylvian Network (LANG)",
+      "Broca IFG (BA44/45) · Wernicke STG (BA22) · Arcuate"
+    ],
+    [
+      "rsn-ctc-cerebello-thalamo",
+      "Cerebello-Thalamo-Cortical Loop (CTC)",
+      "Cerebellar Cortex · Dentate · VL Thalamus · M1/PFC"
+    ],
+    [
+      "rsn-rew-mesolimbic-reward",
+      "Mesolimbic Reward Network (REW)",
+      "VTA · Nucleus Accumbens · Ventral Pallidum · vmPFC"
+    ]
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-028 Integrate-and-Fire Threshold Reset and Refractory Rule: Discontinuous spike emission, reset, and absolute refractory clamping rule.">
+  <semantics>
+    <mrow><mrow><mi>V</mi><mo>(</mo><msup><mi>t</mi><mi>-</mi></msup><mo>)</mo><mo>≥</mo><msub><mi>V</mi><mi>th</mi></msub><mi>implies</mi><msub><mi>t</mi><mi>sp</mi></msub></mrow><mo>=</mo><mrow><mi>t</mi><mo>,</mo><mi>quad</mi><mi>V</mi><mo>(</mo><msup><mi>t</mi><mi>+</mi></msup><mo>)</mo><mo>≤</mo><mi>ftarrow</mi><msub><mi>V</mi><mi>reset</mi></msub><mo>,</mo><mi>quad</mi><mi>V</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>=</mo><msub><mi>V</mi><mi>reset</mi></msub><mi>forall</mi><mi>t</mi><mi>in</mi><mo>(</mo><msub><mi>t</mi><mi>sp</mi></msub><mo>,</mo><msub><mi>t</mi><mi>sp</mi></msub><mo>+</mo><msub><mi>τ</mi><mi>ref</mi></msub><mo>]</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">V(t^-) \ge V_{\mathrm{th}} \implies t_{\mathrm{sp}} = t, \quad V(t^+) \leftarrow V_{\mathrm{reset}}, \quad V(t) = V_{\mathrm{reset}} \ \forall t \in (t_{\mathrm{sp}}, t_{\mathrm{sp}}+\tau_{\mathrm{ref}}]</annotation>
+  </semantics>
+</math>

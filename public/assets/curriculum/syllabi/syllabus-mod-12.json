@@ -1,0 +1,49 @@
+{
+  "syllabusId": "SYLLABUS-MOD-12",
+  "moduleId": "MOD-12",
+  "weekNumber": 12,
+  "title": "Scientific Provenance, Knowledge Graphs & Digital Twins",
+  "scaleFocus": "L9",
+  "primaryRoute": "/knowledge",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L9.",
+    "Execute and perturb MODEL-001, MODEL-024, MODEL-028 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-001",
+      "MODEL-024",
+      "MODEL-028"
+    ],
+    "experiments": [
+      "EXP-040",
+      "EXP-041",
+      "EXP-042"
+    ],
+    "quiz": "quizzes/quiz-mod-12.json",
+    "flashcardsJson": "flashcards/json/deck-mod-12.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-12.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-001.ipynb",
+      "notebooks-ipynb/nb-model-024.ipynb",
+      "notebooks-ipynb/nb-model-028.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

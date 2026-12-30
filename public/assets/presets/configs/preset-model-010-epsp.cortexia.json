@@ -1,0 +1,48 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-010-epsp",
+  "modelId": "MODEL-010",
+  "modelName": "Passive Cable & Multi-Compartment Rall Dendritic Model",
+  "presetId": "epsp",
+  "label": "Distal EPSC: temporal filtering",
+  "description": "A brief synaptic current at the distal end arrives attenuated, delayed and broadened.",
+  "sourceKernelFile": "src/kernels/models/cable.ts",
+  "experimentId": "EXP-018",
+  "numerical": {
+    "solver": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "maxSafeDtMs": 0.2,
+    "durationMs": 500,
+    "seed": 4201
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V_1": -70.0,
+    "V_N": -70.0
+  },
+  "parameters": {
+    "PARAM-036": {
+      "symbol": "lambda_cable",
+      "value": 250.0,
+      "unit": "um"
+    },
+    "PARAM-037": {
+      "symbol": "N_comp_cable",
+      "value": 20.0,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 50,
+    "maxDurationMs": 5000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

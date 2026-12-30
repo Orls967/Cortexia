@@ -1,0 +1,27 @@
+{
+  "id": "REF-BLISS-LOMO-1973",
+  "type": "article-journal",
+  "title": "Long-lasting potentiation of synaptic transmission in the dentate area of the anaesthetized rabbit following stimulation of the perforant path",
+  "author": [
+    {
+      "family": "Bliss",
+      "given": "T. V. P."
+    },
+    {
+      "family": "Lømo",
+      "given": "T."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1973
+      ]
+    ]
+  },
+  "container-title": "The Journal of Physiology",
+  "DOI": "10.1113/jphysiol.1973.sp010273",
+  "URL": "https://doi.org/10.1113/jphysiol.1973.sp010273",
+  "note": "Discovery and physiological characterization of hippocampal long-term potentiation",
+  "keyword": "LTP, Hippocampus"
+}

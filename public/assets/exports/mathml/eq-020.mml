@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-020 Q10 Temperature Scaling Factor for Channel Kinetics: Arrhenius-like thermal acceleration of channel opening and closing rates.">
+  <semantics>
+    <mrow><mrow><msub><mi>φ</mi><mi>T</mi></msub></mrow><mo>=</mo><mrow><msup><msub><mi>Q</mi><mn>10</mn></msub><mi>(</mi></msup><mi>T</mi><mo>-</mo><msub><mi>T</mi><mn>0</mn></msub><mo>)</mo><mo>/</mo><mn>10</mn></mrow></mrow>
+    <annotation encoding="application/x-tex">\phi_T = Q_{10}^{(T - T_0)/10}</annotation>
+  </semantics>
+</math>

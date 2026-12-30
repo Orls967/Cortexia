@@ -1,0 +1,17 @@
+{
+  "@context": "https://schema.org/",
+  "@type": "Dataset",
+  "identifier": "DSET-012",
+  "name": "DSET-012",
+  "description": "Subthreshold and suprathreshold current-clamp voltage traces illustrating human pyramidal spike-frequency adaptation and sag.",
+  "license": "ALLEN_NONCOMMERCIAL",
+  "modality": "Multimodal",
+  "provenance": "EMPIRICAL_CURATED_SUBSET",
+  "creator": "Open Neuroscience Consortium",
+  "educationalUse": "Computational neuroscience research & education (non-clinical)",
+  "adrCompliance": [
+    "ADR-010",
+    "ADR-012"
+  ],
+  "schemaVersion": "1.0.0"
+}

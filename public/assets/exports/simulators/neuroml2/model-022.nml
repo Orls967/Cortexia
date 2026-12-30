@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_022">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network (Spiking Neural Networks (SNN), scale L5). Demonstrates how symmetric inhibitory STDP on I-to-E synapses establishes detailed E/I balance and cortical memory stability. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_022" description="Recurrent spiking network with self-organizing iSTDP">
+    <Parameter name="rho0_Vogels" dimension="Hz" description="PARAM-066: Vogels Target Postsynaptic Firing Rate rho_0 (default=5.0 Hz)" />
+    <Parameter name="eta_Vogels" dimension="dimensionless" description="PARAM-067: Vogels Inhibitory Plasticity Learning Rate (default=0.001 dimensionless)" />
+    <Dynamics>
+      <StateVariable name="V_i" dimension="mV" exposure="V_i" />
+      <StateVariable name="w_IE" dimension="nS" exposure="w_IE" />
+      <OnStart>
+        <StateAssignment variable="V_mean" value="-65.0" />
+        <StateAssignment variable="w_IE_mean" value="1.0" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-022" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
+      <equation id="EQ-065" name="Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update" lhsUnit="dimensionless" rhsUnit="dimensionless">\Delta w_{ij}^{IE}(\Delta t) = \eta_{\mathrm{iSTDP}}\left(\exp\left(-\frac{|\Delta t|}{\tau_{\mathrm{STDP}}}\right) - \alpha\right), \qquad \alpha = 2\rho_0 \tau_{\mathrm{STDP}}</equation>
+      <equation id="EQ-063" name="Brunel Balanced Recurrent E/I Network Synaptic Drive" lhsUnit="mV*ms" rhsUnit="mV*ms">R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-VOGELS-2011" />
+    </references>
+  </annotation>
+</neuroml>

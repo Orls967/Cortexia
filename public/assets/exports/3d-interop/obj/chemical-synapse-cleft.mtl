@@ -1,0 +1,7 @@
+# CORTEXIA v1.0.0 Wavefront Material — Excitatory Chemical Synapse & Active Zone
+newmtl mat_chemical-synapse-cleft
+Ka 0.08 0.10 0.14
+Kd 0.9608 0.6196 0.0431
+Ks 0.25 0.25 0.25
+Ns 48.0
+d 1.0

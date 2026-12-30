@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 32" width="280" height="32" role="img" aria-label="CORTEXIA Figure Export Watermark">
+  <rect x="0.5" y="0.5" width="279" height="31" rx="4" fill="#FFFFFF" fill-opacity="0.9" stroke="#CBD5E1"/>
+  <circle cx="16" cy="16" r="7" fill="none" stroke="#0369A1" stroke-width="1.8"/>
+  <circle cx="16" cy="16" r="2.2" fill="#0E7490"/>
+  <text x="30" y="19.5" fill="#334155" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">CORTEXIA v1.0 · SYNTHETIC / REPRODUCIBLE</text>
+</svg>

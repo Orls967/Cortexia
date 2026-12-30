@@ -1,0 +1,23 @@
+{
+  "id": "REF-CATTERALL-2012",
+  "type": "article-journal",
+  "title": "Voltage-gated sodium channels at 60: structure, function and pathophysiology",
+  "author": [
+    {
+      "family": "Catterall",
+      "given": "W. A."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2012
+      ]
+    ]
+  },
+  "container-title": "The Journal of Physiology",
+  "DOI": "10.1113/jphysiol.2011.224204",
+  "URL": "https://doi.org/10.1113/jphysiol.2011.224204",
+  "note": "Structure, S4 voltage sensor, and fast inactivation mechanism of voltage-gated Na+ channels",
+  "keyword": "Sodium Channels, NaV Isoforms"
+}

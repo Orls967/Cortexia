@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-014",
+  "title": "Quadratic Integrate-and-Fire (QIF) SNIC Latency Scaling",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-007",
+  "primaryScale": "L3",
+  "hypothesis": "Near rheobase I_rh, first-spike latency scales inversely with sqrt(I - I_rh), characteristic of a saddle-node bifurcation.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.05,
+    "durationMs": 500.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "I_ext near rheobase"
+  ],
+  "dependentMetrics": [
+    "First-spike latency T_lat (ms)"
+  ],
+  "validationCaseId": "VAL-LIF-001",
+  "references": [
+    "REF-GERSTNER-2014"
+  ]
+}

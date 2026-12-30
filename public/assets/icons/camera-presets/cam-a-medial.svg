@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="Camera preset cam-a-medial">
+  <rect x="1" y="1" width="22" height="22" rx="5" fill="#0D1422" stroke="#334155"/>
+  <path d="M5 13 C5 7 10 5 15 6 C19 7 20 11 19 15 L12 15 L12 11 L7 13 Z" fill="none" stroke="#06B6D4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="21" text-anchor="end" fill="#06B6D4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="6.5" font-weight="800">M</text>
+</svg>

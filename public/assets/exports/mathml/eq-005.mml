@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-005 Ohmic Chord-Conductance Ionic Current: Ionic current driven by conductance and electrochemical driving force (V - E_ion).">
+  <semantics>
+    <mrow><mrow><msub><mi>I</mi><mi>ion</mi></msub></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>ion</mi></msub><mo>(</mo><mi>V</mi><mo>,</mo><mi>t</mi><mo>)</mo><mo>,</mo><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>ion</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">I_{\mathrm{ion}} = g_{\mathrm{ion}}(V, t)\,(V - E_{\mathrm{ion}})</annotation>
+  </semantics>
+</math>

@@ -1,0 +1,23 @@
+{
+  "id": "REF-IZHIKEVICH-2003",
+  "type": "article-journal",
+  "title": "Simple model of spiking neurons",
+  "author": [
+    {
+      "family": "Izhikevich",
+      "given": "E. M."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2003
+      ]
+    ]
+  },
+  "container-title": "IEEE Transactions on Neural Networks",
+  "DOI": "10.1109/TNN.2003.820440",
+  "URL": "https://doi.org/10.1109/TNN.2003.820440",
+  "note": "2D quadratic spiking model and canonical RS, IB, CH, FS, LTS parameter regimes",
+  "keyword": "Izhikevich Model, Firing Patterns"
+}

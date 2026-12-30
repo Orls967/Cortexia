@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-005",
+  "title": "Allen Human Brain Atlas Anatomical Ontology & Ion-Channel Gene Expression Summary",
+  "category": "ANATOMICAL_ATLAS",
+  "sourceRepository": "ALLEN_BRAIN_ATLAS",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "ALLEN_NONCOMMERCIAL",
+  "attributionText": "Allen Institute for Brain Science; Hawrylycz et al. (2012) Nature. Non-commercial educational citation required on same page.",
+  "format": "JSON_PARCELLATION",
+  "samplingRateHz": 256,
+  "channelCount": 90,
+  "units": "z-score log2 expression",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": -0.9033,
+      "ch_2": -0.9632,
+      "ch_3": -0.9176,
+      "ch_4": -1.0315
+    },
+    {
+      "index": 1,
+      "time_s": 0.00391,
+      "ch_1": -0.8481,
+      "ch_2": -0.7816,
+      "ch_3": -0.8741,
+      "ch_4": -0.7563
+    },
+    {
+      "index": 2,
+      "time_s": 0.00781,
+      "ch_1": -0.8398,
+      "ch_2": -0.7294,
+      "ch_3": -0.674,
+      "ch_4": -0.3075
+    },
+    {
+      "index": 3,
+      "time_s": 0.01172,
+      "ch_1": -0.5331,
+      "ch_2": -0.402,
+      "ch_3": -0.0524,
+      "ch_4": -0.0502
+    },
+    {
+      "index": 4,
+      "time_s": 0.01562,
+      "ch_1": -0.1745,
+      "ch_2": -0.225,
+      "ch_3": 0.1162,
+      "ch_4": 0.336
+    },
+    {
+      "index": 5,
+      "time_s": 0.01953,
+      "ch_1": -0.2597,
+      "ch_2": 0.1501,
+      "ch_3": 0.4098,
+      "ch_4": 0.897
+    },
+    {
+      "index": 6,
+      "time_s": 0.02344,
+      "ch_1": -0.0809,
+      "ch_2": 0.3576,
+      "ch_3": 0.6115,
+      "ch_4": 0.9811
+    },
+    {
+      "index": 7,
+      "time_s": 0.02734,
+      "ch_1": 0.0775,
+      "ch_2": 0.5091,
+      "ch_3": 0.8232,
+      "ch_4": 1.265
+    },
+    {
+      "index": 8,
+      "time_s": 0.03125,
+      "ch_1": 0.2573,
+      "ch_2": 0.6229,
+      "ch_3": 0.9247,
+      "ch_4": 0.88
+    },
+    {
+      "index": 9,
+      "time_s": 0.03516,
+      "ch_1": 0.5201,
+      "ch_2": 0.967,
+      "ch_3": 1.0393,
+      "ch_4": 0.5559
+    },
+    {
+      "index": 10,
+      "time_s": 0.03906,
+      "ch_1": 0.663,
+      "ch_2": 0.9005,
+      "ch_3": 0.7734,
+      "ch_4": 0.1582
+    },
+    {
+      "index": 11,
+      "time_s": 0.04297,
+      "ch_1": 0.6498,
+      "ch_2": 1.0997,
+      "ch_3": 0.67,
+      "ch_4": -0.0666
+    },
+    {
+      "index": 12,
+      "time_s": 0.04688,
+      "ch_1": 0.8827,
+      "ch_2": 1.0041,
+      "ch_3": 0.1203,
+      "ch_4": -0.4639
+    },
+    {
+      "index": 13,
+      "time_s": 0.05078,
+      "ch_1": 0.9726,
+      "ch_2": 0.8553,
+      "ch_3": -0.004,
+      "ch_4": -0.9398
+    },
+    {
+      "index": 14,
+      "time_s": 0.05469,
+      "ch_1": 0.8447,
+      "ch_2": 0.5299,
+      "ch_3": -0.32,
+      "ch_4": -0.9192
+    },
+    {
+      "index": 15,
+      "time_s": 0.05859,
+      "ch_1": 0.8591,
+      "ch_2": 0.2685,
+      "ch_3": -0.7385,
+      "ch_4": -1.0014
+    },
+    {
+      "index": 16,
+      "time_s": 0.0625,
+      "ch_1": 0.8227,
+      "ch_2": -0.0373,
+      "ch_3": -0.9608,
+      "ch_4": -0.7688
+    },
+    {
+      "index": 17,
+      "time_s": 0.06641,
+      "ch_1": 0.767,
+      "ch_2": -0.176,
+      "ch_3": -0.8823,
+      "ch_4": -0.5856
+    },
+    {
+      "index": 18,
+      "time_s": 0.07031,
+      "ch_1": 0.7568,
+      "ch_2": -0.3187,
+      "ch_3": -1.024,
+      "ch_4": -0.1136
+    },
+    {
+      "index": 19,
+      "time_s": 0.07422,
+      "ch_1": 0.756,
+      "ch_2": -0.6786,
+      "ch_3": -0.7508,
+      "ch_4": 0.3965
+    },
+    {
+      "index": 20,
+      "time_s": 0.07812,
+      "ch_1": 0.4434,
+      "ch_2": -0.7794,
+      "ch_3": -0.608,
+      "ch_4": 0.8039
+    },
+    {
+      "index": 21,
+      "time_s": 0.08203,
+      "ch_1": 0.2421,
+      "ch_2": -0.9432,
+      "ch_3": -0.3496,
+      "ch_4": 1.0008
+    },
+    {
+      "index": 22,
+      "time_s": 0.08594,
+      "ch_1": 0.0023,
+      "ch_2": -0.8967,
+      "ch_3": 0.0399,
+      "ch_4": 0.8674
+    },
+    {
+      "index": 23,
+      "time_s": 0.08984,
+      "ch_1": 0.0299,
+      "ch_2": -0.7538,
+      "ch_3": 0.4302,
+      "ch_4": 1.0392
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-025",
+  "title": "Tsodyks-Markram Short-Term Depression vs Facilitation Filter",
+  "experimentType": "EXP_BASELINE_INTERVENTION",
+  "modelId": "MODEL-016",
+  "primaryScale": "L4",
+  "hypothesis": "A 20 Hz spike train depresses monotonically in high-U0 pyramidal-pyramidal synapses (low-pass filter) but facilitates in low-U0 pyramidal-SST synapses (band/high-pass).",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 600.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "U0_STP",
+    "tau_rec_STP",
+    "tau_facil_STP",
+    "Train frequency (Hz)"
+  ],
+  "dependentMetrics": [
+    "Normalized EPSC_10 / EPSC_1 ratio"
+  ],
+  "validationCaseId": "VAL-STP-001",
+  "references": [
+    "REF-TSODYKS-1997"
+  ]
+}

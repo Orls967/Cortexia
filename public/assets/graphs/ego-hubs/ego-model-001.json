@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-001",
+  "hubLabel": "Hodgkin-Huxley Conductance-Based Membrane Model",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L3",
+  "totalDegree": 88,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-001",
+      "label": "Hodgkin-Huxley Conductance-Based Membrane Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-PNS",
+      "label": "Peripheral Nervous System",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SPINAL-CORD",
+      "label": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-SPINAL-VENTRAL-HORN",
+      "label": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CORTICOSPINAL-TRACT",
+      "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-DRG",
+      "label": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-III",
+      "label": "Cranial Nerve III — Oculomotor Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-IV",
+      "label": "Cranial Nerve IV — Trochlear Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-V",
+      "label": "Cranial Nerve V — Trigeminal Nerve & Ganglion",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-VI",
+      "label": "Cranial Nerve VI — Abducens Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-VII",
+      "label": "Cranial Nerve VII — Facial Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-IX",
+      "label": "Cranial Nerve IX — Glossopharyngeal Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-XI",
+      "label": "Cranial Nerve XI — Accessory Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CN-XII",
+      "label": "Cranial Nerve XII — Hypoglossal Nerve",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA1",
+      "label": "Hippocampal CA1 Pyramidal Neuron",
+      "category": "CELL_TYPE",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PURKINJE",
+      "label": "Cerebellar Purkinje Neuron",
+      "category": "CELL_TYPE",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "CELL-MOTOR-ALPHA",
+      "label": "Spinal Alpha Motor Neuron",
+      "category": "CELL_TYPE",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-SENSORY-DRG",
+      "label": "Dorsal Root Ganglion Pseudounipolar Sensory Neuron",
+      "category": "CELL_TYPE",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "CELL-SCHWANN",
+      "label": "Peripheral Myelinating Schwann Cell",
+      "category": "CELL_TYPE",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "CELL-COMP-AIS",
+      "label": "Axon Initial Segment (AIS) & Node of Ranvier Compartment",
+      "category": "CELLULAR_COMPONENT",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-NAV1-1",
+      "label": "Voltage-Gated Sodium Channel NaV1.1",
+      "category": "ION_CHANNEL",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-NAV1-2",
+      "label": "Voltage-Gated Sodium Channel NaV1.2",
+      "category": "ION_CHANNEL",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-NAV1-6",
+      "label": "Voltage-Gated Sodium Channel NaV1.6",
+      "category": "ION_CHANNEL",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-NAV1-7",
+      "label": "Peripheral Nociceptive Sodium Channel NaV1.7",
+      "category": "ION_CHANNEL",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-KV1-1",
+      "label": "Low-Threshold Delayed-Rectifier Potassium Channel Kv1.1",
+      "category": "ION_CHANNEL",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-KV2-1",
+      "label": "Somatic Delayed-Rectifier Potassium Channel Kv2.1",
+      "category": "ION_CHANNEL",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-KV3-1",
+      "label": "Ultra-Fast Repolarizing Potassium Channel Kv3.1",
+      "category": "ION_CHANNEL",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "MOL-CH-K2P-LEAK",
+      "label": "Two-Pore-Domain Background Leak Potassium Channel (K2P / TREK / TASK)",
+      "category": "ION_CHANNEL",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-PNS",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-PRECENTRAL-GYRUS",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-SPINAL-CORD",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-SPINAL-VENTRAL-HORN",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CORTICOSPINAL-TRACT",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-DRG",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-III",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-IV",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-V",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-VI",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-VII",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-IX",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-XI",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CN-XII",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PYRAMIDAL-CA1",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PURKINJE",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-MOTOR-ALPHA",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-SENSORY-DRG",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-SCHWANN",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-COMP-AIS",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-NAV1-1",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-NAV1-2",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-NAV1-6",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-NAV1-7",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-KV1-1",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-KV2-1",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-KV3-1",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-CH-K2P-LEAK",
+      "target": "MODEL-001",
+      "relationType": "MODELED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

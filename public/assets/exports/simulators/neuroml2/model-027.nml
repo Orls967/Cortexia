@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_027">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-027: Kuramoto Coupled Phase Oscillator Network (Coupled Neural Oscillators &amp; Graphs, scale L8). Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_027" description="N-node delay-coupled phase oscillator ODE/SDE system">
+    <Parameter name="K_Kuramoto" dimension="rad/s" description="PARAM-079: Kuramoto Global Coupling Strength K (default=4.0 rad/s)" />
+    <Parameter name="f0_Kuramoto" dimension="Hz" description="PARAM-080: Mean Intrinsic Oscillator Frequency f_0 (default=10.0 Hz)" />
+    <Parameter name="gamma_Kuramoto" dimension="rad/s" description="PARAM-081: Lorentzian Frequency Dispersion Half-Width gamma (default=1.0 rad/s)" />
+    <Dynamics>
+      <StateVariable name="theta_i" dimension="rad" exposure="theta_i" />
+      <StateVariable name="R" dimension="dimensionless" exposure="R" />
+      <OnStart>
+        <StateAssignment variable="R" value="0.1" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-027" solver="SOLVER-RK4" defaultDtMs="0.5">
+      <equation id="EQ-060" name="Kuramoto Coupled Phase Oscillator Network Equation" lhsUnit="rad/s" rhsUnit="rad/s">\frac{d\theta_i}{dt} = \omega_i + \frac{K}{N}\sum_{j=1}^{N} A_{ij} \sin\left(\theta_j(t - \tau_{ij}) - \theta_i(t)\right) + \sigma\xi_i(t)</equation>
+      <equation id="EQ-061" name="Kuramoto Complex Macroscopic Order Parameter" lhsUnit="dimensionless" rhsUnit="dimensionless">R(t)\,e^{i\Psi(t)} = \frac{1}{N}\sum_{j=1}^{N} e^{i\theta_j(t)}</equation>
+      <equation id="EQ-062" name="Kuramoto Critical Coupling and Order Parameter Bifurcation" lhsUnit="dimensionless" rhsUnit="dimensionless">K_c = 2\gamma, \qquad R_{\infty}(K) = \sqrt{1 - \frac{K_c}{K}} \quad (K \ge K_c)</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-KURAMOTO-1984" />
+      <reference id="REF-BREAKSPEAR-2017" />
+    </references>
+  </annotation>
+</neuroml>

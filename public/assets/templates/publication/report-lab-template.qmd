@@ -1,0 +1,10 @@
+---
+title: "CORTEXIA Computational Neuroscience Lab Report"
+format: html
+---
+
+## 1. Objective & Model Provenance
+Specify `MODEL-*`, solver (`SOLVER-RK4`), `dt`, deterministic `seed`, and ADR-010 educational disclaimer.
+
+## 2. Quantitative Results
+Insert exported CSV traces and `validation/convergence/conv-*.svg` verification figures.

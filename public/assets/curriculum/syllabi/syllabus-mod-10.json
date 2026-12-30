@@ -1,0 +1,45 @@
+{
+  "syllabusId": "SYLLABUS-MOD-10",
+  "moduleId": "MOD-10",
+  "weekNumber": 10,
+  "title": "Neural Signal Processing & Time-Series Analytics",
+  "scaleFocus": "L9",
+  "primaryRoute": "/analytics/signals",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L9.",
+    "Execute and perturb MODEL-018, MODEL-027 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-018",
+      "MODEL-027"
+    ],
+    "experiments": [
+      "EXP-031"
+    ],
+    "quiz": "quizzes/quiz-mod-10.json",
+    "flashcardsJson": "flashcards/json/deck-mod-10.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-10.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-018.ipynb",
+      "notebooks-ipynb/nb-model-027.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

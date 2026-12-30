@@ -1,0 +1,47 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-020-noffi",
+  "modelId": "MODEL-020",
+  "modelName": "Feedforward Spiking Cascade / Synfire Network",
+  "presetId": "noFfi",
+  "label": "Without feedforward inhibition",
+  "description": "g_ffi = 0 widens the integration window, so a dispersed packet can still ignite the chain.",
+  "sourceKernelFile": "src/kernels/models/networks.ts",
+  "experimentId": "EXP-029",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.25,
+    "durationMs": 500,
+    "seed": 4250
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V_mean": -70.0
+  },
+  "parameters": {
+    "PARAM-061": {
+      "symbol": "p_ff_SNN",
+      "value": 0.25,
+      "unit": "dimensionless"
+    },
+    "PARAM-062": {
+      "symbol": "J_ff_SNN",
+      "value": 0.4,
+      "unit": "mV"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 3000,
+    "maxDurationMs": 5000,
+    "workerMemoryBudgetMb": 128
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

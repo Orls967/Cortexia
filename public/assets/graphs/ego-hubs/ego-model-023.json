@@ -1,0 +1,385 @@
+{
+  "hubId": "MODEL-023",
+  "hubLabel": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+  "category": "MATHEMATICAL_MODEL",
+  "scale": "L4",
+  "totalDegree": 39,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "MODEL-023",
+      "label": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+      "category": "MATHEMATICAL_MODEL",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "ANAT-CALCARINE-SULCUS",
+      "label": "Calcarine Sulcus & Primary Visual Cortex (V1)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CEREBELLUM",
+      "label": "Cerebellum",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CEREBELLAR-CORTEX",
+      "label": "Cerebellar Cortex (Molecular, Purkinje & Granule Layers)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-CEREBELLAR-VERMIS",
+      "label": "Cerebellar Vermis & Fastigial Zone",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-FLOCCULONODULAR-LOBE",
+      "label": "Flocculonodular Lobe (Vestibulocerebellum)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-VESTIBULAR-NUCLEI",
+      "label": "Vestibular Nuclear Complex (Superior, Lateral, Medial, Inferior)",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "ANAT-INFERIOR-OLIVE",
+      "label": "Inferior Olivary Complex",
+      "category": "ANATOMICAL_STRUCTURE",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "CELL-PURKINJE",
+      "label": "Cerebellar Purkinje Neuron",
+      "category": "CELL_TYPE",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "CELL-GRANULE-CEREB",
+      "label": "Cerebellar Granule Neuron",
+      "category": "CELL_TYPE",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "MOL-REC-MGLUR1-5",
+      "label": "Group I Metabotropic Glutamate Receptors (mGluR1 / mGluR5)",
+      "category": "RECEPTOR",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CAMKII",
+      "label": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
+      "category": "MOLECULE",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-CALCINEURIN",
+      "label": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
+      "category": "MOLECULE",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "MOL-SIG-PLC-IP3-PKC",
+      "label": "Phospholipase C-Beta (PLCbeta) – IP3 / DAG – PKC Cascade",
+      "category": "MOLECULE",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-032",
+      "label": "Early Long-Term Potentiation (E-LTP via CaMKII & AMPAR Insertion)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "MECH-033",
+      "label": "Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "MECH-034",
+      "label": "NMDA- and mGluR-Dependent Long-Term Depression (LTD)",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-014",
+      "label": "Cerebellar Cortico-Nuclear-Olivary Microzone Loop",
+      "category": "NEURAL_CIRCUIT",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-021",
+      "label": "Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT)",
+      "category": "NEURAL_PATHWAY",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "CIRC-027",
+      "label": "Vestibulo-Ocular Reflex (VOR) Three-Neuron Arc & Floccular Loop",
+      "category": "NEURAL_CIRCUIT",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "SYS-VISUAL",
+      "label": "Visual System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "SYS-VESTIBULAR",
+      "label": "Vestibular Balance & Gaze Stabilization System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "SYS-MOTOR",
+      "label": "Somatic Voluntary & Subcortical Motor Control System",
+      "category": "FUNCTIONAL_SYSTEM",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "COG-MEMORY-LT",
+      "label": "Long-Term Memory Systems (Declarative vs Non-Declarative)",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "COG-LEARNING",
+      "label": "Multi-Mechanism Neural Learning (Hebbian, Error-Driven & Reinforcement)",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "DOM-PLAST",
+      "label": "Multi-Timescale Neuroplasticity",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "DOM-LEARN",
+      "label": "Biological & Computational Learning and Memory",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "EQ-066",
+      "label": "Basic Rate-Based Correlation Hebbian Learning Rule",
+      "category": "EQUATION",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-067",
+      "label": "Oja Multiplicatively Normalized Hebbian PCA Rule",
+      "category": "EQUATION",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-CALCARINE-SULCUS",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CEREBELLUM",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CEREBELLAR-CORTEX",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-CEREBELLAR-VERMIS",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-FLOCCULONODULAR-LOBE",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-VESTIBULAR-NUCLEI",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "ANAT-INFERIOR-OLIVE",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-PURKINJE",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CELL-GRANULE-CEREB",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-REC-MGLUR1-5",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CAMKII",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-CALCINEURIN",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MOL-SIG-PLC-IP3-PKC",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-032",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-033",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MECH-034",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-014",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-021",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "CIRC-027",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-VISUAL",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-VESTIBULAR",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "SYS-MOTOR",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "COG-MEMORY-LT",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "COG-LEARNING",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "DOM-PLAST",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "DOM-LEARN",
+      "target": "MODEL-023",
+      "relationType": "MODELED_BY"
+    },
+    {
+      "source": "MODEL-023",
+      "target": "EQ-066",
+      "relationType": "GOVERNED_BY_EQUATION"
+    },
+    {
+      "source": "MODEL-023",
+      "target": "EQ-067",
+      "relationType": "GOVERNED_BY_EQUATION"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,59 @@
+{
+  "circuitId": "CIRC-004",
+  "name": "Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft)",
+  "category": "LOCAL_MICROCIRCUIT_MOTIF",
+  "primaryScale": "L5",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "CELL-PYRAMIDAL-L5",
+      "mniMm": [
+        9.1,
+        -40.5,
+        -5.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "CELL-INTERNEURON-SST",
+      "mniMm": [
+        33.7,
+        -5.4,
+        9.2
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-NEOCORTEX-L23",
+      "mniMm": [
+        17.2,
+        36.2,
+        17.6
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "CELL-PYRAMIDAL-L5",
+      "target": "CELL-INTERNEURON-SST",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.53
+    },
+    {
+      "source": "CELL-INTERNEURON-SST",
+      "target": "ANAT-NEOCORTEX-L23",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.59
+    }
+  ],
+  "references": [
+    "REF-TSODYKS-1997"
+  ],
+  "schemaVersion": "1.0.0"
+}

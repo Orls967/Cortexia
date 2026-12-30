@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Lateral Cortical Landmarks: Major Gyri, Sulci &amp; Lobe Boundaries">
+  <rect width="960" height="540" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Lateral Cortical Landmarks: Major Gyri, Sulci &amp; Lobe Boundaries</text>
+  <text x="36" y="66" fill="#38BDF8" font-size="12" font-family="ui-monospace,monospace">LEFT HEMISPHERE LATERAL CONVEXITY · FIPAT TERMINOLOGIA NEUROANATOMICA</text>
+  <line x1="36" y1="80" x2="924" y2="80" stroke="#1E293B" stroke-width="1"/>
+  
+        <path d="M170,310 C150,210 250,126 420,124 C570,122 690,185 710,275 C725,342 665,392 585,390 C515,388 470,362 420,378 C355,398 250,390 198,354 C178,340 174,328 170,310 Z" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+        <!-- Central Sulcus -->
+        <path d="M442,126 C432,188 416,246 402,296" fill="none" stroke="#EF4444" stroke-width="4" stroke-linecap="round"/>
+        <!-- Lateral (Sylvian) Fissure -->
+        <path d="M276,336 C365,302 456,282 544,264" fill="none" stroke="#F59E0B" stroke-width="4" stroke-linecap="round"/>
+        <!-- Parieto-Occipital Sulcus -->
+        <path d="M618,168 C602,216 592,254 584,292" fill="none" stroke="#A855F7" stroke-width="3.5" stroke-dasharray="6 4"/>
+        <!-- Callout labels -->
+        <g font-family="Inter,system-ui,sans-serif" font-size="13" font-weight="600">
+          <text x="275" y="218" fill="#7DD3FC">FRONTAL LOBE</text>
+          <text x="255" y="240" fill="#94A3B8" font-size="11">Precentral Gyrus (M1)</text>
+          <text x="482" y="206" fill="#C084FC">PARIETAL LOBE</text>
+          <text x="478" y="226" fill="#94A3B8" font-size="11">Postcentral Gyrus (S1)</text>
+          <text x="615" y="294" fill="#34D399">OCCIPITAL</text>
+          <text x="620" y="314" fill="#94A3B8" font-size="11">V1 / Cuneus</text>
+          <text x="380" y="346" fill="#FBBF24">TEMPORAL LOBE</text>
+          <text x="372" y="366" fill="#94A3B8" font-size="11">Superior Temporal Gyrus</text>
+        </g>
+        <!-- Legend box -->
+        <rect x="740" y="114" width="186" height="220" rx="10" fill="#0F172A" stroke="#334155"/>
+        <text x="756" y="142" fill="#F8FAFC" font-size="13" font-weight="700" font-family="ui-monospace,monospace">PRIMARY SULCI</text>
+        <line x1="756" y1="168" x2="788" y2="168" stroke="#EF4444" stroke-width="4"/><text x="798" y="172" fill="#FCA5A5" font-size="12" font-family="Inter,system-ui,sans-serif">Central Sulcus</text>
+        <line x1="756" y1="204" x2="788" y2="204" stroke="#F59E0B" stroke-width="4"/><text x="798" y="208" fill="#FDE68A" font-size="12" font-family="Inter,system-ui,sans-serif">Sylvian Fissure</text>
+        <line x1="756" y1="240" x2="788" y2="240" stroke="#A855F7" stroke-width="3.5" stroke-dasharray="5 3"/><text x="798" y="244" fill="#D8B4FE" font-size="12" font-family="Inter,system-ui,sans-serif">Parieto-Occip.</text>
+        <text x="756" y="284" fill="#94A3B8" font-size="11" font-family="Inter,system-ui,sans-serif">Gyri = cortical ridges</text>
+        <text x="756" y="304" fill="#94A3B8" font-size="11" font-family="Inter,system-ui,sans-serif">Sulci = cortical grooves</text>
+        
+  <line x1="36" y1="496" x2="924" y2="496" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="520" fill="#64748B" font-size="11" font-family="ui-monospace,monospace">CORTEXIA ATLAS SPACE PLATE 05 · ANAT-CEREBRAL-CORTEX SURFACE NOMENCLATURE</text>
+</svg>

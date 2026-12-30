@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-044 Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors: Voltage-dependent relief of Mg2+ pore block endowing NMDARs with coincidence detection.">
+  <semantics>
+    <mrow><mrow><mi>B</mi><mo>(</mo><mi>V</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mn>1</mn><mo>+</mo><mo>/</mo><mo>[</mo><msup><mi>Mg</mi><mn>2</mn></msup><mo>+</mo><msub><mo>]</mo><mi>out</mi></msub><mn>3.57</mn><mo>,</mo><mi>mM</mi><mi>exp</mi><mo>(</mo><mo>-</mo><mn>0.062</mn><mo>,</mo><msup><mi>mV</mi><mi>-</mi></msup><mn>1</mn><mo>,</mo><mi>V</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">B(V) = \frac{1}{1 + \frac{[\mathrm{Mg}^{2+}]_{\mathrm{out}}}{3.57\,\mathrm{mM}} \exp(-0.062\,\mathrm{mV}^{-1}\,V)}</annotation>
+  </semantics>
+</math>

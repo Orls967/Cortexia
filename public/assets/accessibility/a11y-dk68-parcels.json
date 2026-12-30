@@ -1,0 +1,281 @@
+{
+  "manifestId": "a11y-dk68-parcels",
+  "title": "Hemispheric Locator Descriptions for All 68 Desikan-Killiany Parcels",
+  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "entryCount": 68,
+  "entries": [
+    {
+      "id": "{'id': 'lh-bankssts', 'hemi': 'L', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [-52, -44, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-bankssts', 'hemi': 'L', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [-52, -44, 6]}."
+    },
+    {
+      "id": "{'id': 'lh-caudalanteriorcingulate', 'hemi': 'L', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 18, 28]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-caudalanteriorcingulate', 'hemi': 'L', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 18, 28]}."
+    },
+    {
+      "id": "{'id': 'lh-caudalmiddlefrontal', 'hemi': 'L', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [-38, 10, 48]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-caudalmiddlefrontal', 'hemi': 'L', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [-38, 10, 48]}."
+    },
+    {
+      "id": "{'id': 'lh-cuneus', 'hemi': 'L', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [-8, -80, 20]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-cuneus', 'hemi': 'L', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [-8, -80, 20]}."
+    },
+    {
+      "id": "{'id': 'lh-entorhinal', 'hemi': 'L', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [-24, -8, -32]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-entorhinal', 'hemi': 'L', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [-24, -8, -32]}."
+    },
+    {
+      "id": "{'id': 'lh-fusiform', 'hemi': 'L', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [-34, -44, -20]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-fusiform', 'hemi': 'L', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [-34, -44, -20]}."
+    },
+    {
+      "id": "{'id': 'lh-inferiorparietal', 'hemi': 'L', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [-44, -64, 30]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-inferiorparietal', 'hemi': 'L', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [-44, -64, 30]}."
+    },
+    {
+      "id": "{'id': 'lh-inferiortemporal', 'hemi': 'L', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [-50, -32, -24]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-inferiortemporal', 'hemi': 'L', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [-50, -32, -24]}."
+    },
+    {
+      "id": "{'id': 'lh-isthmuscingulate', 'hemi': 'L', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [-8, -46, 14]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-isthmuscingulate', 'hemi': 'L', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [-8, -46, 14]}."
+    },
+    {
+      "id": "{'id': 'lh-lateraloccipital', 'hemi': 'L', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [-32, -86, 2]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-lateraloccipital', 'hemi': 'L', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [-32, -86, 2]}."
+    },
+    {
+      "id": "{'id': 'lh-lateralorbitofrontal', 'hemi': 'L', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [-26, 34, -14]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-lateralorbitofrontal', 'hemi': 'L', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [-26, 34, -14]}."
+    },
+    {
+      "id": "{'id': 'lh-lingual', 'hemi': 'L', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [-14, -68, -4]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-lingual', 'hemi': 'L', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [-14, -68, -4]}."
+    },
+    {
+      "id": "{'id': 'lh-medialorbitofrontal', 'hemi': 'L', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [-6, 40, -16]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-medialorbitofrontal', 'hemi': 'L', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [-6, 40, -16]}."
+    },
+    {
+      "id": "{'id': 'lh-middletemporal', 'hemi': 'L', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [-58, -26, -12]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-middletemporal', 'hemi': 'L', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [-58, -26, -12]}."
+    },
+    {
+      "id": "{'id': 'lh-parahippocampal', 'hemi': 'L', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [-24, -30, -16]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parahippocampal', 'hemi': 'L', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [-24, -30, -16]}."
+    },
+    {
+      "id": "{'id': 'lh-paracentral', 'hemi': 'L', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [-8, -28, 58]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-paracentral', 'hemi': 'L', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [-8, -28, 58]}."
+    },
+    {
+      "id": "{'id': 'lh-parsopercularis', 'hemi': 'L', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [-48, 14, 14]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parsopercularis', 'hemi': 'L', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [-48, 14, 14]}."
+    },
+    {
+      "id": "{'id': 'lh-parsorbitalis', 'hemi': 'L', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [-44, 34, -8]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parsorbitalis', 'hemi': 'L', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [-44, 34, -8]}."
+    },
+    {
+      "id": "{'id': 'lh-parstriangularis', 'hemi': 'L', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [-48, 28, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-parstriangularis', 'hemi': 'L', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [-48, 28, 6]}."
+    },
+    {
+      "id": "{'id': 'lh-pericalcarine', 'hemi': 'L', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [-12, -80, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-pericalcarine', 'hemi': 'L', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [-12, -80, 6]}."
+    },
+    {
+      "id": "{'id': 'lh-postcentral', 'hemi': 'L', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [-42, -26, 52]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-postcentral', 'hemi': 'L', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [-42, -26, 52]}."
+    },
+    {
+      "id": "{'id': 'lh-posteriorcingulate', 'hemi': 'L', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, -22, 36]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-posteriorcingulate', 'hemi': 'L', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, -22, 36]}."
+    },
+    {
+      "id": "{'id': 'lh-precentral', 'hemi': 'L', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [-38, -10, 52]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-precentral', 'hemi': 'L', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [-38, -10, 52]}."
+    },
+    {
+      "id": "{'id': 'lh-precuneus', 'hemi': 'L', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [-10, -58, 40]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-precuneus', 'hemi': 'L', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [-10, -58, 40]}."
+    },
+    {
+      "id": "{'id': 'lh-rostralanteriorcingulate', 'hemi': 'L', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 36, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-rostralanteriorcingulate', 'hemi': 'L', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [-6, 36, 6]}."
+    },
+    {
+      "id": "{'id': 'lh-rostralmiddlefrontal', 'hemi': 'L', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [-34, 44, 20]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-rostralmiddlefrontal', 'hemi': 'L', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [-34, 44, 20]}."
+    },
+    {
+      "id": "{'id': 'lh-superiorfrontal', 'hemi': 'L', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [-14, 28, 50]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-superiorfrontal', 'hemi': 'L', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [-14, 28, 50]}."
+    },
+    {
+      "id": "{'id': 'lh-superiorparietal', 'hemi': 'L', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [-24, -60, 56]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-superiorparietal', 'hemi': 'L', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [-24, -60, 56]}."
+    },
+    {
+      "id": "{'id': 'lh-superiortemporal', 'hemi': 'L', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [-56, -14, -2]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-superiortemporal', 'hemi': 'L', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [-56, -14, -2]}."
+    },
+    {
+      "id": "{'id': 'lh-supramarginal', 'hemi': 'L', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [-54, -38, 32]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-supramarginal', 'hemi': 'L', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [-54, -38, 32]}."
+    },
+    {
+      "id": "{'id': 'lh-frontalpole', 'hemi': 'L', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [-10, 62, -6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-frontalpole', 'hemi': 'L', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [-10, 62, -6]}."
+    },
+    {
+      "id": "{'id': 'lh-temporalpole', 'hemi': 'L', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [-36, 12, -34]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-temporalpole', 'hemi': 'L', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [-36, 12, -34]}."
+    },
+    {
+      "id": "{'id': 'lh-transversetemporal', 'hemi': 'L', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [-46, -22, 10]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-transversetemporal', 'hemi': 'L', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [-46, -22, 10]}."
+    },
+    {
+      "id": "{'id': 'lh-insula', 'hemi': 'L', 'name': 'insula', 'lobe': 'Insula', 'coords': [-36, 2, 4]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'lh-insula', 'hemi': 'L', 'name': 'insula', 'lobe': 'Insula', 'coords': [-36, 2, 4]}."
+    },
+    {
+      "id": "{'id': 'rh-bankssts', 'hemi': 'R', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [52, -44, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-bankssts', 'hemi': 'R', 'name': 'bankssts', 'lobe': 'Temporal', 'coords': [52, -44, 6]}."
+    },
+    {
+      "id": "{'id': 'rh-caudalanteriorcingulate', 'hemi': 'R', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 18, 28]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-caudalanteriorcingulate', 'hemi': 'R', 'name': 'caudalanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 18, 28]}."
+    },
+    {
+      "id": "{'id': 'rh-caudalmiddlefrontal', 'hemi': 'R', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [38, 10, 48]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-caudalmiddlefrontal', 'hemi': 'R', 'name': 'caudalmiddlefrontal', 'lobe': 'Frontal', 'coords': [38, 10, 48]}."
+    },
+    {
+      "id": "{'id': 'rh-cuneus', 'hemi': 'R', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [8, -80, 20]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-cuneus', 'hemi': 'R', 'name': 'cuneus', 'lobe': 'Occipital', 'coords': [8, -80, 20]}."
+    },
+    {
+      "id": "{'id': 'rh-entorhinal', 'hemi': 'R', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [24, -8, -32]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-entorhinal', 'hemi': 'R', 'name': 'entorhinal', 'lobe': 'Temporal', 'coords': [24, -8, -32]}."
+    },
+    {
+      "id": "{'id': 'rh-fusiform', 'hemi': 'R', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [34, -44, -20]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-fusiform', 'hemi': 'R', 'name': 'fusiform', 'lobe': 'Temporal', 'coords': [34, -44, -20]}."
+    },
+    {
+      "id": "{'id': 'rh-inferiorparietal', 'hemi': 'R', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [44, -64, 30]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-inferiorparietal', 'hemi': 'R', 'name': 'inferiorparietal', 'lobe': 'Parietal', 'coords': [44, -64, 30]}."
+    },
+    {
+      "id": "{'id': 'rh-inferiortemporal', 'hemi': 'R', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [50, -32, -24]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-inferiortemporal', 'hemi': 'R', 'name': 'inferiortemporal', 'lobe': 'Temporal', 'coords': [50, -32, -24]}."
+    },
+    {
+      "id": "{'id': 'rh-isthmuscingulate', 'hemi': 'R', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [8, -46, 14]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-isthmuscingulate', 'hemi': 'R', 'name': 'isthmuscingulate', 'lobe': 'Cingulate', 'coords': [8, -46, 14]}."
+    },
+    {
+      "id": "{'id': 'rh-lateraloccipital', 'hemi': 'R', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [32, -86, 2]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-lateraloccipital', 'hemi': 'R', 'name': 'lateraloccipital', 'lobe': 'Occipital', 'coords': [32, -86, 2]}."
+    },
+    {
+      "id": "{'id': 'rh-lateralorbitofrontal', 'hemi': 'R', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [26, 34, -14]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-lateralorbitofrontal', 'hemi': 'R', 'name': 'lateralorbitofrontal', 'lobe': 'Frontal', 'coords': [26, 34, -14]}."
+    },
+    {
+      "id": "{'id': 'rh-lingual', 'hemi': 'R', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [14, -68, -4]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-lingual', 'hemi': 'R', 'name': 'lingual', 'lobe': 'Occipital', 'coords': [14, -68, -4]}."
+    },
+    {
+      "id": "{'id': 'rh-medialorbitofrontal', 'hemi': 'R', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [6, 40, -16]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-medialorbitofrontal', 'hemi': 'R', 'name': 'medialorbitofrontal', 'lobe': 'Frontal', 'coords': [6, 40, -16]}."
+    },
+    {
+      "id": "{'id': 'rh-middletemporal', 'hemi': 'R', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [58, -26, -12]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-middletemporal', 'hemi': 'R', 'name': 'middletemporal', 'lobe': 'Temporal', 'coords': [58, -26, -12]}."
+    },
+    {
+      "id": "{'id': 'rh-parahippocampal', 'hemi': 'R', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [24, -30, -16]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parahippocampal', 'hemi': 'R', 'name': 'parahippocampal', 'lobe': 'Temporal', 'coords': [24, -30, -16]}."
+    },
+    {
+      "id": "{'id': 'rh-paracentral', 'hemi': 'R', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [8, -28, 58]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-paracentral', 'hemi': 'R', 'name': 'paracentral', 'lobe': 'Frontal', 'coords': [8, -28, 58]}."
+    },
+    {
+      "id": "{'id': 'rh-parsopercularis', 'hemi': 'R', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [48, 14, 14]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parsopercularis', 'hemi': 'R', 'name': 'parsopercularis', 'lobe': 'Frontal', 'coords': [48, 14, 14]}."
+    },
+    {
+      "id": "{'id': 'rh-parsorbitalis', 'hemi': 'R', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [44, 34, -8]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parsorbitalis', 'hemi': 'R', 'name': 'parsorbitalis', 'lobe': 'Frontal', 'coords': [44, 34, -8]}."
+    },
+    {
+      "id": "{'id': 'rh-parstriangularis', 'hemi': 'R', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [48, 28, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-parstriangularis', 'hemi': 'R', 'name': 'parstriangularis', 'lobe': 'Frontal', 'coords': [48, 28, 6]}."
+    },
+    {
+      "id": "{'id': 'rh-pericalcarine', 'hemi': 'R', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [12, -80, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-pericalcarine', 'hemi': 'R', 'name': 'pericalcarine', 'lobe': 'Occipital', 'coords': [12, -80, 6]}."
+    },
+    {
+      "id": "{'id': 'rh-postcentral', 'hemi': 'R', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [42, -26, 52]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-postcentral', 'hemi': 'R', 'name': 'postcentral', 'lobe': 'Parietal', 'coords': [42, -26, 52]}."
+    },
+    {
+      "id": "{'id': 'rh-posteriorcingulate', 'hemi': 'R', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, -22, 36]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-posteriorcingulate', 'hemi': 'R', 'name': 'posteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, -22, 36]}."
+    },
+    {
+      "id": "{'id': 'rh-precentral', 'hemi': 'R', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [38, -10, 52]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-precentral', 'hemi': 'R', 'name': 'precentral', 'lobe': 'Frontal', 'coords': [38, -10, 52]}."
+    },
+    {
+      "id": "{'id': 'rh-precuneus', 'hemi': 'R', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [10, -58, 40]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-precuneus', 'hemi': 'R', 'name': 'precuneus', 'lobe': 'Parietal', 'coords': [10, -58, 40]}."
+    },
+    {
+      "id": "{'id': 'rh-rostralanteriorcingulate', 'hemi': 'R', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 36, 6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-rostralanteriorcingulate', 'hemi': 'R', 'name': 'rostralanteriorcingulate', 'lobe': 'Cingulate', 'coords': [6, 36, 6]}."
+    },
+    {
+      "id": "{'id': 'rh-rostralmiddlefrontal', 'hemi': 'R', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [34, 44, 20]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-rostralmiddlefrontal', 'hemi': 'R', 'name': 'rostralmiddlefrontal', 'lobe': 'Frontal', 'coords': [34, 44, 20]}."
+    },
+    {
+      "id": "{'id': 'rh-superiorfrontal', 'hemi': 'R', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [14, 28, 50]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-superiorfrontal', 'hemi': 'R', 'name': 'superiorfrontal', 'lobe': 'Frontal', 'coords': [14, 28, 50]}."
+    },
+    {
+      "id": "{'id': 'rh-superiorparietal', 'hemi': 'R', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [24, -60, 56]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-superiorparietal', 'hemi': 'R', 'name': 'superiorparietal', 'lobe': 'Parietal', 'coords': [24, -60, 56]}."
+    },
+    {
+      "id": "{'id': 'rh-superiortemporal', 'hemi': 'R', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [56, -14, -2]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-superiortemporal', 'hemi': 'R', 'name': 'superiortemporal', 'lobe': 'Temporal', 'coords': [56, -14, -2]}."
+    },
+    {
+      "id": "{'id': 'rh-supramarginal', 'hemi': 'R', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [54, -38, 32]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-supramarginal', 'hemi': 'R', 'name': 'supramarginal', 'lobe': 'Parietal', 'coords': [54, -38, 32]}."
+    },
+    {
+      "id": "{'id': 'rh-frontalpole', 'hemi': 'R', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [10, 62, -6]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-frontalpole', 'hemi': 'R', 'name': 'frontalpole', 'lobe': 'Frontal', 'coords': [10, 62, -6]}."
+    },
+    {
+      "id": "{'id': 'rh-temporalpole', 'hemi': 'R', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [36, 12, -34]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-temporalpole', 'hemi': 'R', 'name': 'temporalpole', 'lobe': 'Temporal', 'coords': [36, 12, -34]}."
+    },
+    {
+      "id": "{'id': 'rh-transversetemporal', 'hemi': 'R', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [46, -22, 10]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-transversetemporal', 'hemi': 'R', 'name': 'transversetemporal', 'lobe': 'Temporal', 'coords': [46, -22, 10]}."
+    },
+    {
+      "id": "{'id': 'rh-insula', 'hemi': 'R', 'name': 'insula', 'lobe': 'Insula', 'coords': [36, 2, 4]}",
+      "longDescription": "Desikan-Killiany cortical parcel {'id': 'rh-insula', 'hemi': 'R', 'name': 'insula', 'lobe': 'Insula', 'coords': [36, 2, 4]}."
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

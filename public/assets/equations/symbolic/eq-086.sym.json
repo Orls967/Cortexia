@@ -1,0 +1,38 @@
+{
+  "equationId": "EQ-086",
+  "name": "Humphries-Gurney Small-Worldness Index (sigma_SW)",
+  "domain": "Network Science",
+  "latex": "\\sigma_{\\mathrm{SW}} = \\frac{C / C_{\\mathrm{rand}}}{L / L_{\\mathrm{rand}}}",
+  "mathmlPath": "exports/mathml/eq-086.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "sigma_SW",
+      "meaning": "Small-world scalar (>1 for small-world)",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "C_rand",
+      "meaning": "Null-model clustering",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "L_rand",
+      "meaning": "Null-model path length",
+      "unit": "steps"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-028"
+  ],
+  "references": [
+    "REF-WATTS-STROGATZ-1998",
+    "REF-BULLMORE-2009"
+  ],
+  "schemaVersion": "1.0.0"
+}

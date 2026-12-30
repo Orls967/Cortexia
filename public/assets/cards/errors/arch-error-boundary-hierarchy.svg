@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" role="img" aria-label="CORTEXIA ErrorBoundary Fault Isolation Hierarchy">
+  <rect width="880" height="440" rx="14" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="32" y="40" fill="#F8FAFC" font-size="20" font-weight="700" font-family="Inter,system-ui,sans-serif">CORTEXIA Fault Isolation &amp; ErrorBoundary Hierarchy</text>
+  <text x="32" y="60" fill="#94A3B8" font-size="12" font-family="ui-monospace,monospace">Nested React ErrorBoundaries + Web Worker Watchdog + WebGL Context Recovery</text>
+  <!-- Root Shell -->
+  <rect x="260" y="84" width="360" height="58" rx="10" fill="#1E293B" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="440" y="108" text-anchor="middle" fill="#38BDF8" font-size="13" font-weight="700" font-family="ui-monospace,monospace">RootAppErrorBoundary</text>
+  <text x="440" y="128" text-anchor="middle" fill="#CBD5E1" font-size="11" font-family="Inter,system-ui,sans-serif">Preserves navigation, theme &amp; localStorage workspace export</text>
+  <!-- Connector lines -->
+  <path d="M440,142 L440,168 M120,168 L760,168 M120,168 L120,192 M333,168 L333,192 M547,168 L547,192 M760,168 L760,192" stroke="#475569" stroke-width="1.5" fill="none"/>
+  <!-- 4 Isolated Subsystem Boundaries -->
+  <g font-family="Inter,system-ui,sans-serif">
+    <rect x="28" y="192" width="184" height="132" rx="10" fill="#111827" stroke="#F59E0B" stroke-width="1.4"/>
+    <text x="120" y="216" text-anchor="middle" fill="#FBBF24" font-size="12" font-weight="700">3D Studio Boundary</text>
+    <text x="120" y="240" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_WEBGL_CONTEXT_LOST</text>
+    <text x="120" y="258" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_ASSET_LOAD_FAILED</text>
+    <rect x="44" y="276" width="152" height="34" rx="6" fill="#064E3B" fill-opacity="0.4" stroke="#10B981"/>
+    <text x="120" y="297" text-anchor="middle" fill="#6EE7B7" font-size="10">2D Atlas Fallback + Restore</text>
+
+    <rect x="241" y="192" width="184" height="132" rx="10" fill="#111827" stroke="#EF4444" stroke-width="1.4"/>
+    <text x="333" y="216" text-anchor="middle" fill="#F87171" font-size="12" font-weight="700">Worker Pool Boundary</text>
+    <text x="333" y="240" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_NUMERICAL_DIVERGENCE</text>
+    <text x="333" y="258" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_ENVELOPE / TIMEOUT</text>
+    <rect x="257" y="276" width="152" height="34" rx="6" fill="#064E3B" fill-opacity="0.4" stroke="#10B981"/>
+    <text x="333" y="297" text-anchor="middle" fill="#6EE7B7" font-size="10">Kill &amp; Respawn + Clamp dt</text>
+
+    <rect x="455" y="192" width="184" height="132" rx="10" fill="#111827" stroke="#A855F7" stroke-width="1.4"/>
+    <text x="547" y="216" text-anchor="middle" fill="#C084FC" font-size="12" font-weight="700">Data &amp; Importer Boundary</text>
+    <text x="547" y="240" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_DATASET_PARSE_INVALID</text>
+    <text x="547" y="258" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_SCHEMA_VALIDATION</text>
+    <rect x="471" y="276" width="152" height="34" rx="6" fill="#064E3B" fill-opacity="0.4" stroke="#10B981"/>
+    <text x="547" y="297" text-anchor="middle" fill="#6EE7B7" font-size="10">Line-Level Zod Diagnostics</text>
+
+    <rect x="668" y="192" width="184" height="132" rx="10" fill="#111827" stroke="#06B6D4" stroke-width="1.4"/>
+    <text x="760" y="216" text-anchor="middle" fill="#22D3EE" font-size="12" font-weight="700">UCES Inspector Boundary</text>
+    <text x="760" y="240" text-anchor="middle" fill="#CBD5E1" font-size="10.5">ERR_EXPLANATION_INCOMPLETE</text>
+    <text x="760" y="258" text-anchor="middle" fill="#CBD5E1" font-size="10.5">Zero Fabricated Text Policy</text>
+    <rect x="684" y="276" width="152" height="34" rx="6" fill="#064E3B" fill-opacity="0.4" stroke="#10B981"/>
+    <text x="760" y="297" text-anchor="middle" fill="#6EE7B7" font-size="10">Show Entity ID + Parent Link</text>
+  </g>
+  <!-- Bottom Telemetry Ribbon -->
+  <rect x="28" y="352" width="824" height="62" rx="10" fill="#0F172A" stroke="#334155"/>
+  <text x="48" y="378" fill="#38BDF8" font-size="12" font-weight="700" font-family="ui-monospace,monospace">DEGRADATION PRINCIPLE: LOCAL CONTAINMENT WITHOUT CROSS-PANEL COLLAPSE</text>
+  <text x="48" y="399" fill="#94A3B8" font-size="11.5" font-family="Inter,system-ui,sans-serif">A WebGL context loss in Studio A never aborts an active ODE sweep; a worker divergence never clears the Knowledge Explorer.</text>
+</svg>

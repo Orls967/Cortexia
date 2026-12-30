@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 280" width="480" height="280" role="img" aria-label="SNARE Complex Zippering &amp; Synaptotagmin-1 Vesicle Exocytosis">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="480" height="280" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="480" height="3" rx="1.5" fill="#38BDF8"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">SNARE Complex Zippering &amp; Synaptotagmin-1 Vesicle Exo…</text>
+  <text x="464" y="23" text-anchor="end" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10">MECH-020</text>
+  <rect x="24" y="44" width="432" height="178" rx="8" fill="#090D16" stroke="#1E293B"/><line x1="24" y1="148" x2="456" y2="148" stroke="#1E293B" stroke-dasharray="4 3"/><polyline points="36.0,195.0 40.6,195.0 45.2,195.0 49.8,195.0 54.3,195.0 58.9,195.0 63.5,195.0 68.1,195.0 72.7,195.0 77.3,195.0 81.8,195.0 86.4,195.0 91.0,195.0 95.6,195.0 100.2,195.0 104.8,195.0 109.3,195.0 113.9,195.0 118.5,190.4 123.1,172.1 127.7,159.7 132.3,151.8 136.9,146.9 141.4,144.2 146.0,143.1 150.6,143.2 155.2,143.9 159.8,145.2 164.4,146.8 168.9,148.7 173.5,150.6 178.1,152.6 182.7,154.6 187.3,156.6 191.9,158.5 196.4,160.4 201.0,162.2 205.6,163.9 210.2,165.6 214.8,167.2 219.4,168.7 224.0,170.1 228.5,171.4 233.1,172.7 237.7,173.9 242.3,175.1 246.9,176.1 251.5,177.2 256.0,178.1 260.6,179.1 265.2,179.9 269.8,180.8 274.4,181.5 279.0,182.3 283.6,183.0 288.1,183.6 292.7,184.2 297.3,184.8 301.9,185.4 306.5,185.9 311.1,186.4 315.6,186.9 320.2,187.3 324.8,187.7 329.4,188.1 334.0,188.5 338.6,188.9 343.1,189.2 347.7,189.5 352.3,189.8 356.9,190.1 361.5,190.4 366.1,190.6 370.7,190.9 375.2,191.1 379.8,191.3 384.4,191.5 389.0,191.7 393.6,191.9 398.2,192.0 402.7,192.2 407.3,192.4 411.9,192.5 416.5,192.6 421.1,192.8 425.7,192.9 430.2,193.0 434.8,193.1 439.4,193.2 444.0,193.3" fill="none" stroke="#38BDF8" stroke-width="2.8" stroke-linecap="round"/><text x="32" y="64" fill="#94A3B8" font-family="JetBrains Mono,monospace" font-size="10">SYNAPTIC_TRANSMISSION · Scale L1 · Timescale: 0.1 to 0.5 ms</text><text x="32" y="210" fill="#CBD5E1" font-family="Inter,sans-serif" font-size="10.5">Ca2+ binding to Synaptotagmin-1 C2 domains triggers full trans-SNAR…</text>
+  <text x="16" y="270" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">UCES Physiological Mechanism · L1</text>
+</svg>

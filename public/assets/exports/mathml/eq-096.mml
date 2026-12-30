@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-096 Fano Factor of Spike-Count Variability: Ratio of spike-count variance to mean across trials or non-overlapping windows (F = 1 for homogeneous Poisson).">
+  <semantics>
+    <mrow><mrow><mi>F</mi><mo>(</mo><mi>W</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mi>Var</mi><mo>(</mo><msub><mi>N</mi><mi>sp</mi></msub><mo>(</mo><mi>W</mi><mo>)</mo><mo>)</mo><mi>mathbb</mi><mi>E</mi><mo>[</mo><msub><mi>N</mi><mi>sp</mi></msub><mo>(</mo><mi>W</mi><mo>)</mo><mo>]</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">F(W) = \frac{\mathrm{Var}(N_{\mathrm{sp}}(W))}{\mathbb{E}[N_{\mathrm{sp}}(W)]}</annotation>
+  </semantics>
+</math>

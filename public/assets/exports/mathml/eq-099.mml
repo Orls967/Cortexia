@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-099 Normalized Spike-Train Cross-Correlogram (CCG): Measures millisecond spike timing correlation and putative monosynaptic delay peaks between neuron pairs.">
+  <semantics>
+    <mrow><mrow><msub><mi>C</mi><mi>ij</mi></msub><mo>(</mo><mi>τ</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mi>T</mi><mo>√</mo><msub><mi>r</mi><mi>i</mi></msub><msub><mi>r</mi><mi>j</mi></msub><msub><mo>∑</mo><mi>f</mi></msub><mo>,</mo><mi>g</mi><mi>mathbb</mi><mi>I</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mi>τ</mi><mo>-</mo><mo>/</mo><mi>Δ</mi><mn>2</mn><mo>≤</mo><msup><msub><mi>t</mi><mi>i</mi></msub><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>-</mo><msup><msub><mi>t</mi><mi>j</mi></msub><mi>(</mi></msup><mi>g</mi><mo>)</mo><mi>τ</mi><mo>+</mo><mo>/</mo><mi>Δ</mi><mn>2</mn><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">C_{ij}(\tau) = \frac{1}{T\sqrt{r_i r_j}}\sum_{f,g} \mathbb{I}\!\left(\tau - \frac{\Delta}{2} \le t_i^{(f)} - t_j^{(g)} &lt; \tau + \frac{\Delta}{2}\right)</annotation>
+  </semantics>
+</math>

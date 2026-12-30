@@ -1,0 +1,53 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-016-highfreq",
+  "modelId": "MODEL-016",
+  "modelName": "Tsodyks-Markram Short-Term Synaptic Plasticity (STP)",
+  "presetId": "highfreq",
+  "label": "Depressing synapse at 50 Hz",
+  "description": "Higher rate deepens steady-state depression.",
+  "sourceKernelFile": "src/kernels/models/synapses.ts",
+  "experimentId": "EXP-025",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.5,
+    "durationMs": 500,
+    "seed": 4305
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "u": 0.5,
+    "x": 1.0
+  },
+  "parameters": {
+    "PARAM-049": {
+      "symbol": "U0_STP",
+      "value": 0.5,
+      "unit": "dimensionless"
+    },
+    "PARAM-050": {
+      "symbol": "tau_rec_STP",
+      "value": 800.0,
+      "unit": "ms"
+    },
+    "PARAM-051": {
+      "symbol": "tau_facil_STP",
+      "value": 20.0,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 4000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

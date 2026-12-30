@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-008",
+  "title": "Numerical Solver Stability & Convergence Comparison (FE vs RK4 vs Rush-Larsen)",
+  "experimentType": "EXP_MODEL_COMPARISON",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Forward Euler exhibits oscillatory errors or divergence above dt=0.04 ms whereas RK4 and Rush-Larsen remain stable and accurate.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 50.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Solver algorithm",
+    "Time step dt (0.002..0.05 ms)"
+  ],
+  "dependentMetrics": [
+    "L_inf voltage error (mV)",
+    "Empirical convergence order p"
+  ],
+  "validationCaseId": "VAL-HH-001",
+  "references": [
+    "REF-DAYAN-2001"
+  ]
+}

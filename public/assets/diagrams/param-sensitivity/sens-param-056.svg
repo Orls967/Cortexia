@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 236" width="460" height="236" role="img" aria-label="PARAM-056 sensitivity Jansen-Rit Excitatory Synaptic Gain A">
+  <rect width="460" height="236" rx="12" fill="#0A0E17" stroke="#1E293B" stroke-width="1.4"/>
+  <text x="20" y="28" fill="#38BDF8" font-size="11" font-weight="700" font-family="ui-monospace,monospace">PARAM-056 · MODEL-018 · A_JR (mV)</text>
+  <text x="20" y="48" fill="#F8FAFC" font-size="13.5" font-weight="700" font-family="Inter,system-ui,sans-serif">Jansen-Rit Excitatory Synaptic Gain A</text>
+  <rect x="44" y="62" width="376" height="128" rx="8" fill="#0F172A" stroke="#334155"/>
+  <line x1="139.4" y1="68" x2="139.4" y2="184" stroke="#F59E0B" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <path d="M54.0,178.0 L61.1,178.0 L68.2,178.0 L75.4,178.0 L82.5,178.0 L89.6,178.0 L96.7,178.0 L103.8,178.0 L111.0,178.0 L118.1,178.0 L125.2,178.0 L132.3,178.0 L139.4,170.6 L146.6,165.7 L153.7,161.6 L160.8,157.8 L167.9,154.3 L175.0,151.0 L182.2,147.8 L189.3,144.8 L196.4,141.8 L203.5,139.0 L210.6,136.2 L217.8,133.5 L224.9,130.8 L232.0,128.3 L239.1,125.7 L246.2,123.2 L253.4,120.8 L260.5,118.4 L267.6,116.0 L274.7,113.7 L281.8,111.4 L289.0,109.1 L296.1,106.9 L303.2,104.7 L310.3,102.5 L317.4,100.3 L324.6,98.2 L331.7,96.1 L338.8,94.0 L345.9,91.9 L353.0,89.8 L360.2,87.8 L367.3,85.8 L374.4,83.8 L381.5,81.8 L388.6,79.8 L395.8,77.9 L402.9,75.9 L410.0,74.0" fill="none" stroke="#38BDF8" stroke-width="2.6"/>
+  <circle cx="139.4" cy="170.6" r="5.5" fill="#F59E0B" stroke="#0A0E17" stroke-width="1.5"/>
+  <text x="54" y="206" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">min=1</text>
+  <text x="139.4" y="206" text-anchor="middle" fill="#FBBF24" font-size="10" font-weight="700" font-family="ui-monospace,monospace">def=3.25</text>
+  <text x="410" y="206" text-anchor="end" fill="#94A3B8" font-size="10" font-family="ui-monospace,monospace">max=10</text>
+  <text x="20" y="224" fill="#6EE7B7" font-size="10" font-family="ui-monospace,monospace">Threshold Onset (Class I/II) · 1D Local Sensitivity</text>
+</svg>

@@ -1,0 +1,42 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-015-cc",
+  "modelId": "MODEL-015",
+  "modelName": "Electrical Gap-Junction Ohmic Coupling Model",
+  "presetId": "cc",
+  "label": "Subthreshold coupling coefficient",
+  "description": "Small step to cell 1; compare measured and analytical coupling.",
+  "sourceKernelFile": "src/kernels/models/synapses.ts",
+  "experimentId": "EXP-024",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "maxSafeDtMs": 0.2,
+    "durationMs": 500,
+    "seed": 4300
+  },
+  "stimulus": {
+    "kind": "step",
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "I_gap": 0.0
+  },
+  "parameters": {
+    "PARAM-048": {
+      "symbol": "g_gap",
+      "value": 1.5,
+      "unit": "nS"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 2000,
+    "maxDurationMs": 5000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

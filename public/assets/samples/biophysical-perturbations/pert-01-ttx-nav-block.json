@@ -1,0 +1,10 @@
+{
+  "perturbationId": "PERT-01-TTX-NAV-BLOCK",
+  "targetModelId": "MODEL-001",
+  "description": "TTX Block of Voltage-Gated Na+ Channels (g_Na \u00d7 0.05)",
+  "parameterMultipliers": {
+    "primaryConductanceOrCoupling": 0.1
+  },
+  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
+  "schemaVersion": "1.0.0"
+}

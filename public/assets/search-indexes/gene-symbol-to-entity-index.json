@@ -1,0 +1,387 @@
+{
+  "geneCount": 126,
+  "geneToEntities": {
+    "SCN1A": [
+      "MOL-CH-NAV1-1"
+    ],
+    "SCN2A": [
+      "MOL-CH-NAV1-2"
+    ],
+    "SCN8A": [
+      "MOL-CH-NAV1-6"
+    ],
+    "SCN9A": [
+      "MOL-CH-NAV1-7"
+    ],
+    "KCNA1": [
+      "MOL-CH-KV1-1"
+    ],
+    "KCNB1": [
+      "MOL-CH-KV2-1"
+    ],
+    "KCNC1": [
+      "MOL-CH-KV3-1"
+    ],
+    "KCND2": [
+      "MOL-CH-KV4-2"
+    ],
+    "KCNQ2": [
+      "MOL-CH-KV7-2"
+    ],
+    "KCNQ3": [
+      "MOL-CH-KV7-2"
+    ],
+    "CACNA1C": [
+      "MOL-CH-CAV1-2"
+    ],
+    "CACNA1A": [
+      "MOL-CH-CAV2-1"
+    ],
+    "CACNA1B": [
+      "MOL-CH-CAV2-2"
+    ],
+    "CACNA1G": [
+      "MOL-CH-CAV3-1"
+    ],
+    "HCN1": [
+      "MOL-CH-HCN1"
+    ],
+    "HCN2": [
+      "MOL-CH-HCN1"
+    ],
+    "KCNK2": [
+      "MOL-CH-K2P-LEAK"
+    ],
+    "KCNK3": [
+      "MOL-CH-K2P-LEAK"
+    ],
+    "GRIA1": [
+      "MOL-REC-AMPAR"
+    ],
+    "GRIA2": [
+      "MOL-REC-AMPAR"
+    ],
+    "GRIA3": [
+      "MOL-REC-AMPAR"
+    ],
+    "GRIA4": [
+      "MOL-REC-AMPAR"
+    ],
+    "GRIN1": [
+      "MOL-REC-NMDAR"
+    ],
+    "GRIN2A": [
+      "MOL-REC-NMDAR"
+    ],
+    "GRIN2B": [
+      "MOL-REC-NMDAR"
+    ],
+    "GRIK1": [
+      "MOL-REC-KAINATE"
+    ],
+    "GRIK2": [
+      "MOL-REC-KAINATE"
+    ],
+    "GRIK4": [
+      "MOL-REC-KAINATE"
+    ],
+    "GABRA1": [
+      "MOL-REC-GABAA"
+    ],
+    "GABRB2": [
+      "MOL-REC-GABAA"
+    ],
+    "GABRG2": [
+      "MOL-REC-GABAA"
+    ],
+    "CHRNA7": [
+      "MOL-REC-NACHR-A7"
+    ],
+    "CHRNA4": [
+      "MOL-REC-NACHR-A7"
+    ],
+    "CHRNB2": [
+      "MOL-REC-NACHR-A7"
+    ],
+    "HTR3A": [
+      "MOL-REC-5HT3"
+    ],
+    "HTR3B": [
+      "MOL-REC-5HT3"
+    ],
+    "GLRA1": [
+      "MOL-REC-GLYCINE"
+    ],
+    "GLRB": [
+      "MOL-REC-GLYCINE"
+    ],
+    "P2RX4": [
+      "MOL-REC-P2X7"
+    ],
+    "P2RX7": [
+      "MOL-REC-P2X7"
+    ],
+    "GRM1": [
+      "MOL-REC-MGLUR1-5"
+    ],
+    "GRM5": [
+      "MOL-REC-MGLUR1-5"
+    ],
+    "GRM2": [
+      "MOL-REC-MGLUR2-3"
+    ],
+    "GRM3": [
+      "MOL-REC-MGLUR2-3"
+    ],
+    "GABBR1": [
+      "MOL-REC-GABAB"
+    ],
+    "GABBR2": [
+      "MOL-REC-GABAB"
+    ],
+    "DRD1": [
+      "MOL-REC-DRD1"
+    ],
+    "DRD5": [
+      "MOL-REC-DRD1"
+    ],
+    "DRD2": [
+      "MOL-REC-DRD2"
+    ],
+    "DRD3": [
+      "MOL-REC-DRD2"
+    ],
+    "DRD4": [
+      "MOL-REC-DRD2"
+    ],
+    "ADRB1": [
+      "MOL-REC-ADRENERGIC-B1"
+    ],
+    "ADRA2A": [
+      "MOL-REC-ADRENERGIC-B1"
+    ],
+    "CHRM1": [
+      "MOL-REC-MUSCARINIC-M1"
+    ],
+    "CHRM2": [
+      "MOL-REC-MUSCARINIC-M1"
+    ],
+    "HTR1A": [
+      "MOL-REC-5HT1A-2A"
+    ],
+    "HTR2A": [
+      "MOL-REC-5HT1A-2A"
+    ],
+    "CNR1": [
+      "MOL-REC-CB1"
+    ],
+    "OPRM1": [
+      "MOL-REC-MOR-OREXIN"
+    ],
+    "HCRTR1": [
+      "MOL-REC-MOR-OREXIN"
+    ],
+    "HCRTR2": [
+      "MOL-REC-MOR-OREXIN"
+    ],
+    "SLC17A7": [
+      "MOL-NT-GLUTAMATE",
+      "MOL-TRANS-VESICULAR"
+    ],
+    "GLS": [
+      "MOL-NT-GLUTAMATE"
+    ],
+    "GAD1": [
+      "MOL-NT-GABA"
+    ],
+    "GAD2": [
+      "MOL-NT-GABA"
+    ],
+    "TH": [
+      "MOL-NT-DOPAMINE",
+      "MOL-NT-NOREPINEPHRINE"
+    ],
+    "DDC": [
+      "MOL-NT-DOPAMINE",
+      "MOL-NT-SEROTONIN"
+    ],
+    "TPH2": [
+      "MOL-NT-SEROTONIN"
+    ],
+    "CHAT": [
+      "MOL-NT-ACETYLCHOLINE"
+    ],
+    "ACHE": [
+      "MOL-NT-ACETYLCHOLINE",
+      "MOL-VES-ACHE"
+    ],
+    "DBH": [
+      "MOL-NT-NOREPINEPHRINE"
+    ],
+    "HDC": [
+      "MOL-NT-HISTAMINE"
+    ],
+    "HNMT": [
+      "MOL-NT-HISTAMINE"
+    ],
+    "SLC6A5": [
+      "MOL-NT-GLYCINE-ATP"
+    ],
+    "VNUT": [
+      "MOL-NT-GLYCINE-ATP"
+    ],
+    "HCRT": [
+      "MOL-PEP-OREXIN"
+    ],
+    "POMC": [
+      "MOL-PEP-ENDORPHIN-ENK"
+    ],
+    "PENK": [
+      "MOL-PEP-ENDORPHIN-ENK"
+    ],
+    "PDYN": [
+      "MOL-PEP-ENDORPHIN-ENK"
+    ],
+    "TAC1": [
+      "MOL-PEP-SUBSTANCE-P"
+    ],
+    "CALCA": [
+      "MOL-PEP-SUBSTANCE-P"
+    ],
+    "OXT": [
+      "MOL-PEP-OXYTOCIN-AVP"
+    ],
+    "AVP": [
+      "MOL-PEP-OXYTOCIN-AVP"
+    ],
+    "NPY": [
+      "MOL-PEP-NPY-VIP"
+    ],
+    "VIP": [
+      "MOL-PEP-NPY-VIP"
+    ],
+    "BDNF": [
+      "MOL-PEP-BDNF"
+    ],
+    "NTRK2": [
+      "MOL-PEP-BDNF"
+    ],
+    "ATP1A3": [
+      "MOL-PUMP-NAK-ATPASE"
+    ],
+    "ATP1A2": [
+      "MOL-PUMP-NAK-ATPASE"
+    ],
+    "ATP2B1": [
+      "MOL-PUMP-PMCA-NCX"
+    ],
+    "SLC8A1": [
+      "MOL-PUMP-PMCA-NCX"
+    ],
+    "SLC12A5 (KCC2)": [
+      "MOL-TRANS-KCC2-NKCC1"
+    ],
+    "SLC12A2 (NKCC1)": [
+      "MOL-TRANS-KCC2-NKCC1"
+    ],
+    "SLC1A3": [
+      "MOL-TRANS-EAAT2"
+    ],
+    "SLC1A2": [
+      "MOL-TRANS-EAAT2"
+    ],
+    "SLC6A1": [
+      "MOL-TRANS-GAT1"
+    ],
+    "SLC6A11": [
+      "MOL-TRANS-GAT1"
+    ],
+    "SLC6A3": [
+      "MOL-TRANS-MONOAMINE"
+    ],
+    "SLC6A4": [
+      "MOL-TRANS-MONOAMINE"
+    ],
+    "SLC6A2": [
+      "MOL-TRANS-MONOAMINE"
+    ],
+    "SLC32A1": [
+      "MOL-TRANS-VESICULAR"
+    ],
+    "SLC18A2": [
+      "MOL-TRANS-VESICULAR"
+    ],
+    "SLC18A3": [
+      "MOL-TRANS-VESICULAR"
+    ],
+    "VAMP2": [
+      "MOL-VES-SNARE"
+    ],
+    "STX1A": [
+      "MOL-VES-SNARE"
+    ],
+    "SNAP25": [
+      "MOL-VES-SNARE"
+    ],
+    "SYT1": [
+      "MOL-VES-SYT1"
+    ],
+    "CALM1": [
+      "MOL-SIG-CALMODULIN"
+    ],
+    "CALM2": [
+      "MOL-SIG-CALMODULIN"
+    ],
+    "CALM3": [
+      "MOL-SIG-CALMODULIN"
+    ],
+    "CAMK2A": [
+      "MOL-SIG-CAMKII"
+    ],
+    "PPP3CA": [
+      "MOL-SIG-CALCINEURIN"
+    ],
+    "PPP1CA": [
+      "MOL-SIG-CALCINEURIN"
+    ],
+    "ADCY1": [
+      "MOL-SIG-CAMP-PKA"
+    ],
+    "PRKACA": [
+      "MOL-SIG-CAMP-PKA"
+    ],
+    "PLCB1": [
+      "MOL-SIG-PLC-IP3-PKC"
+    ],
+    "ITPR1": [
+      "MOL-SIG-PLC-IP3-PKC"
+    ],
+    "PRKCA": [
+      "MOL-SIG-PLC-IP3-PKC"
+    ],
+    "CREB1": [
+      "MOL-SIG-CREB"
+    ],
+    "FOS": [
+      "MOL-SIG-CREB"
+    ],
+    "ARC": [
+      "MOL-SIG-CREB"
+    ],
+    "DLG4": [
+      "MOL-SIG-PSD95"
+    ],
+    "CLOCK": [
+      "MOL-SIG-CLOCK-BMAL1"
+    ],
+    "ARNTL": [
+      "MOL-SIG-CLOCK-BMAL1"
+    ],
+    "PER1": [
+      "MOL-SIG-CLOCK-BMAL1"
+    ],
+    "CRY1": [
+      "MOL-SIG-CLOCK-BMAL1"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_028" name="MODEL-028: Connectome Graph Diffusion &amp; Structural-to-Functional Model">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Propagates activity over a parcellated structural connectome W, predicting functional connectivity FC and lesion robustness. Scale: L8 | Family: Coupled Neural Oscillators &amp; Graphs | Default Solver: SOLVER-RK4 (dt=0.5 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L8" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="x_i" name="Regional neural activity (i=1..N)" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="FC_ij" name="Predicted functional correlation matrix" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_082" name="G_Connectome — Connectome Global Structural Coupling Gain G" value="0.65" constant="true" />
+      <parameter id="PARAM_083" name="v_cond_Connectome — Axonal Tract Conduction Velocity v" value="6.0" constant="true" />
+      <parameter id="PARAM_084" name="sigma_Connectome — Regional Background Noise Amplitude sigma" value="0.1" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="x_i">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>x_i</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="FC_ij">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>FC_ij</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

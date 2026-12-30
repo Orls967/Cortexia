@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-031 Effective Time Constant of Conductance-Driven Membrane: High-conductance synaptic bombardment shortens the membrane integration window.">
+  <semantics>
+    <mrow><mrow><msub><mi>τ</mi><mi>eff</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><msub><mi>C</mi><mi>m</mi></msub><msub><mi>g</mi><mi>L</mi></msub><mo>+</mo><msub><mi>g</mi><mi>E</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo><mo>+</mo><msub><mi>g</mi><mi>I</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\tau_{\mathrm{eff}}(t) = \frac{C_m}{g_L + g_E(t) + g_I(t)}</annotation>
+  </semantics>
+</math>

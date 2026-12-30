@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-TWIN-EXP-041",
+  "title": "TWIN EXP-041 · 68-Region Connectome PLV & Lesion Twin",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-TWIN-EXP-041-01",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-073 (Turrigiano Multiplicative Homeostatic Synaptic Scaling)?",
+      "back": "Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. | \\tau_r \\frac{d\\bar{r}_i}{dt} = -\\bar{r}_i + S_i(t), \\qquad \\tau_H \\frac{dw_{ij}}{dt} = \\gamma_H(r_{\\mathrm{target}} - \\bar{r}_i)w_{ij}",
+      "hint": "Plasticity",
+      "scale": "L7",
+      "entityId": "EQ-073",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-02",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-074 (Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE))?",
+      "back": "Difference between received plus discounted future value and expected value encoded by VTA dopamine bursts/pauses. | \\delta_t = r_t + \\gamma V(s_{t+1}) - V(s_t)",
+      "hint": "Reinforcement Learning",
+      "scale": "L7",
+      "entityId": "EQ-074",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-03",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-075 (Three-Factor Dopamine-Modulated Eligibility Trace Plasticity)?",
+      "back": "Bridges millisecond Hebbian spike coincidence with delayed behavioral reward via decaying eligibility traces. | \\frac{de_{ij}}{dt} = -\\frac{e_{ij}}{\\tau_e} + \\mathrm{Hebb}(r_j, r_i), \\qquad \\frac{dw_{ij}}{dt} = \\eta_{\\mathrm{DA}}\\,\\delta_{\\mathrm{DA}}(t)\\,e_{ij}(t)",
+      "hint": "Reinforcement Learning",
+      "scale": "L7",
+      "entityId": "EQ-075",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-04",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-076 (Classical Fourth-Order Runge-Kutta (RK4) Step Update)?",
+      "back": "Fourth-order accurate explicit ODE integrator with local truncation error O(h^5) and global error O(h^4). | \\mathbf{y}_{n+1} = \\mathbf{y}_n + \\frac{h}{6}(\\mathbf{k}_1 + 2\\mathbf{k}_2 + 2\\mathbf{k}_3 + \\mathbf{k}_4)",
+      "hint": "Numerical Solvers",
+      "scale": "L7",
+      "entityId": "EQ-076",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-05",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-077 (Rush-Larsen Exponential Euler Gating Update)?",
+      "back": "Analytically integrates stiff linear gating equations over step h while holding voltage constant. | x_{n+1} = x_\\infty(V_n) + (x_n - x_\\infty(V_n))\\exp\\left(-\\frac{h}{\\tau_x(V_n)}\\right)",
+      "hint": "Numerical Solvers",
+      "scale": "L7",
+      "entityId": "EQ-077",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-06",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-078 (Euler-Maruyama Stochastic Differential Equation Update)?",
+      "back": "First-order Ito stochastic integrator scaling Wiener increments by sqrt(h). | \\mathbf{y}_{n+1} = \\mathbf{y}_n + \\mathbf{f}(t_n, \\mathbf{y}_n)h + \\mathbf{G}(t_n, \\mathbf{y}_n)\\sqrt{h}\\,\\boldsymbol{\\xi}_n, \\qquad \\boldsymbol{\\xi}_n \\sim \\mathcal{N}(\\mathbf{0}, \\mathbf{I})",
+      "hint": "Numerical Solvers",
+      "scale": "L7",
+      "entityId": "EQ-078",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-07",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-079 (Normalized Symmetric Graph Laplacian Matrix)?",
+      "back": "Operator governing diffusive eigenmodes and heat propagation across a structural connectome. | \\mathbf{L}_{\\mathrm{sym}} = \\mathbf{I} - \\mathbf{D}^{-1/2}\\mathbf{W}\\mathbf{D}^{-1/2}, \\qquad D_{ii} = \\sum_{j=1}^N W_{ij}",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-079",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-08",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-080 (Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance)?",
+      "back": "Predicts functional covariance and correlation matrix analytically from structural connectivity W. | \\mathbf{C} = \\frac{\\sigma^2 \\tau_x}{2}(\\mathbf{I} - G\\tilde{\\mathbf{W}})^{-1}(\\mathbf{I} - G\\tilde{\\mathbf{W}}^\\top)^{-1}",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-080",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-09",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-081 (Node Degree and Weighted Node Strength)?",
+      "back": "Fundamental local connectivity centrality of brain network node i. | k_i = \\sum_{j=1}^N A_{ij}, \\qquad s_i^{\\mathrm{out}} = \\sum_{j=1}^N W_{ij}, \\qquad s_i^{\\mathrm{in}} = \\sum_{j=1}^N W_{ji}",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-081",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-10",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-082 (Watts-Strogatz Local and Global Clustering Coefficient)?",
+      "back": "Fraction of a node's neighbors that are also directly connected to each other (cliquishness). | C_i = \\frac{2t_i}{k_i(k_i - 1)}, \\qquad t_i = \\frac{1}{2}\\sum_{j,h} A_{ij}A_{ih}A_{jh}, \\qquad C = \\frac{1}{N}\\sum_{i=1}^N C_i",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-082",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-11",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-083 (Characteristic Path Length and Global Efficiency)?",
+      "back": "Quantifies global functional integration capacity across connected and disconnected graphs. | L = \\frac{1}{N(N-1)}\\sum_{i \\neq j} d_{ij}, \\qquad E_{\\mathrm{glob}} = \\frac{1}{N(N-1)}\\sum_{i \\neq j} \\frac{1}{d_{ij}}",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-083",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-12",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-084 (Node Betweenness Centrality)?",
+      "back": "Identifies connector hubs acting as bridges along shortest communication paths. | b_i = \\frac{1}{(N-1)(N-2)}\\sum_{\\substack{s \\neq i \\neq t \\\\ s \\neq t}} \\frac{\\sigma_{st}(i)}{\\sigma_{st}}",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-084",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-13",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-085 (Newman-Girvan Network Modularity Q)?",
+      "back": "Measures segregation of a brain network into densely intra-connected modules relative to a null model. | Q = \\frac{1}{2m}\\sum_{i,j}\\left[W_{ij} - \\gamma_{\\mathrm{res}}\\frac{s_i s_j}{2m}\\right]\\delta(c_i, c_j)",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-085",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-14",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-086 (Humphries-Gurney Small-Worldness Index (sigma_SW))?",
+      "back": "Ratio of normalized clustering to normalized path length benchmarked against degree-preserving random graphs. | \\sigma_{\\mathrm{SW}} = \\frac{C / C_{\\mathrm{rand}}}{L / L_{\\mathrm{rand}}}",
+      "hint": "Network Science",
+      "scale": "L7",
+      "entityId": "EQ-086",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-15",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-087 (Squared Magnitude Response of Nth-Order Butterworth Filter)?",
+      "back": "Maximally flat passband IIR filter response applied zero-phase via forward-backward filtering. | |H(j\\omega)|^2 = \\frac{1}{1 + (\\omega / \\omega_c)^{2N}}",
+      "hint": "Signal Processing",
+      "scale": "L7",
+      "entityId": "EQ-087",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-16",
+      "front": "[EXP-041] Connectome/oscillator relation EQ-088 (Linear-Phase Windowed-Sinc FIR Filter Convolution)?",
+      "back": "Finite impulse response convolution guaranteeing constant group delay across all frequencies. | y[n] = \\sum_{k=0}^{M} b_k x[n - k]",
+      "hint": "Signal Processing",
+      "scale": "L7",
+      "entityId": "EQ-088",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-17",
+      "front": "[EXP-041] Role of region Parahippocampal Gyrus in macro-networks?",
+      "back": "Medial temporal gyrus encompassing entorhinal, perirhinal, and parahippocampal cortices.",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-18",
+      "front": "[EXP-041] Role of region Central Sulcus (of Rolando) in macro-networks?",
+      "back": "Deep landmark sulcus separating the frontal lobe (M1) from the parietal lobe (S1).",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-CENTRAL-SULCUS",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-19",
+      "front": "[EXP-041] Role of region Lateral Sulcus (Sylvian Fissure) in macro-networks?",
+      "back": "Deep cleft separating frontal and parietal lobes superiorly from the temporal lobe inferiorly, housing the insula.",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-LATERAL-SULCUS",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-20",
+      "front": "[EXP-041] Role of region Calcarine Sulcus & Primary Visual Cortex (V1) in macro-networks?",
+      "back": "Medial occipital sulcus flanked by striate cortex (Brodmann Area 17 / V1, Gennari's stripe in Layer 4B).",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-CALCARINE-SULCUS",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-21",
+      "front": "[EXP-041] Role of region Neocortical Supragranular Layers (Layers I–III) in macro-networks?",
+      "back": "Superficial cortical laminae containing apical tufts (L1) and dense cortico-cortical pyramidal neurons (L2/3).",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-NEOCORTEX-L23",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-22",
+      "front": "[EXP-041] Role of region Neocortical Granular & Infragranular Layers (Layers IV–VI) in macro-networks?",
+      "back": "Thalamorecipient granular Layer IV, subcortically projecting Layer V pyramidal cells, and corticothalamic Layer VI.",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-23",
+      "front": "[EXP-041] Role of region Hippocampal Formation in macro-networks?",
+      "back": "Medial temporal allocortical complex comprising dentate gyrus, hippocampus proper (CA3/CA2/CA1), subiculum, and entorhinal interface.",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-HIPPOCAMPAL-FORMATION",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-24",
+      "front": "[EXP-041] Role of region Hippocampus Proper (Cornu Ammonis) in macro-networks?",
+      "back": "Three-layered archicortical structure subdivided into CA3, CA2, and CA1 fields along the hippocampal transverse axis.",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-HIPPOCAMPUS",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-041-25",
+      "front": "[EXP-041] Role of region Dentate Gyrus (DG) in macro-networks?",
+      "back": "Dense granule-cell layer receiving perforant path axons from entorhinal cortex and projecting unmyelinated mossy fibers to CA3.",
+      "hint": "L7 Connectome",
+      "scale": "L7",
+      "entityId": "ANAT-DENTATE-GYRUS",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-041"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

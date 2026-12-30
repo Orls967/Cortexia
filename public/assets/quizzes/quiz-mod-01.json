@@ -1,0 +1,132 @@
+{
+  "quizId": "QUIZ-MOD-01",
+  "moduleId": "MOD-01",
+  "title": "Whole-Brain Neuroanatomy & Spatial Orientation",
+  "scaleFocus": "L7",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-01-01",
+      "difficulty": "foundational",
+      "stem": "Which anatomical coordinate convention defines +X Right, +Y Anterior, and +Z Superior in neuroimaging atlases?",
+      "options": [
+        "RAS+",
+        "LPS+",
+        "Talairach-Left",
+        "FIPAT-Ventral"
+      ],
+      "correctIndex": 0,
+      "rationale": "RAS+ (+Right, +Anterior, +Superior) is the standard neuroimaging convention used by MNI152 and Three.js stereotaxic viewers.",
+      "linkedEntities": [
+        "ANAT-CNS"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DESIKAN-2006"
+      ]
+    },
+    {
+      "id": "Q-MOD-01-02",
+      "difficulty": "foundational",
+      "stem": "How many cortical parcels (across left and right hemispheres) comprise the canonical Desikan-Killiany atlas in CORTEXIA?",
+      "options": [
+        "34",
+        "68",
+        "180",
+        "360"
+      ],
+      "correctIndex": 1,
+      "rationale": "The Desikan-Killiany parcellation defines 34 gyral regions per hemisphere, totaling 68 bilateral cortical parcels.",
+      "linkedEntities": [
+        "ANAT-CEREBRAL-CORTEX"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DESIKAN-2006"
+      ]
+    },
+    {
+      "id": "Q-MOD-01-03",
+      "difficulty": "intermediate",
+      "stem": "Which structure separates the frontal lobe from the parietal lobe on the lateral cortical convexity?",
+      "options": [
+        "Sylvian (lateral) fissure",
+        "Parieto-occipital sulcus",
+        "Central sulcus (of Rolando)",
+        "Calcarine sulcus"
+      ],
+      "correctIndex": 2,
+      "rationale": "The central sulcus forms the canonical boundary between the precentral gyrus (frontal) and postcentral gyrus (parietal).",
+      "linkedEntities": [
+        "ANAT-FRONTAL-LOBE",
+        "ANAT-PARIETAL-LOBE"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-01-04",
+      "difficulty": "intermediate",
+      "stem": "Which dural/meningeal compartment contains cerebrospinal fluid (CSF) bathing cortical vessels?",
+      "options": [
+        "Epidural space",
+        "Subdural space",
+        "Subarachnoid space",
+        "Pial basement membrane"
+      ],
+      "correctIndex": 2,
+      "rationale": "CSF circulates from the fourth ventricle through the foramina of Magendie and Luschka into the subarachnoid space.",
+      "linkedEntities": [
+        "ANAT-VENTRICULAR-SYSTEM"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-01-05",
+      "difficulty": "advanced",
+      "stem": "Why does CORTEXIA attach a distributed-network disclaimer to every single-region anatomical detail page?",
+      "options": [
+        "Because cortical volume cannot be rendered in WebGL",
+        "Because complex cognition emerges from multi-region networks rather than isolated phrenological localization",
+        "Because Desikan-Killiany lacks subcortical labels",
+        "Because MRI resolution is below 1 cm"
+      ],
+      "correctIndex": 1,
+      "rationale": "Modern systems neuroscience rejects strict single-region phrenology; cognitive functions emerge from dynamic distributed circuits.",
+      "linkedEntities": [
+        "ANAT-NERVOUS-SYSTEM"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-TNA-FIPAT"
+      ]
+    },
+    {
+      "id": "Q-MOD-01-06",
+      "difficulty": "advanced",
+      "stem": "Which deep white-matter commissural tract is the primary interhemispheric conduit linking homologous cortical areas?",
+      "options": [
+        "Internal capsule",
+        "Corpus callosum",
+        "Arcuate fasciculus",
+        "Uncinate fasciculus"
+      ],
+      "correctIndex": 1,
+      "rationale": "The corpus callosum contains ~200 million axons connecting homologous left and right neocortical regions.",
+      "linkedEntities": [
+        "ANAT-CORPUS-CALLOSUM"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    }
+  ]
+}

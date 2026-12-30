@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "format": "cortexia-research-bundle",
+  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
+  "exportedAt": "2026-12-29T00:00:00.000Z",
+  "runs": [
+    {
+      "runId": "RUN-STARTER-TWIN-C",
+      "modelId": "MODEL-027",
+      "modelName": "Kuramoto Coupled Phase Oscillator Network",
+      "timestamp": "2026-12-29T00:00:00.000Z",
+      "status": "COMPLETED",
+      "config": {
+        "solver": "rk4",
+        "dtMs": 0.05,
+        "durationMs": 100,
+        "seed": 42,
+        "params": {
+          "K": 1.8,
+          "velocity_m_s": 6.0
+        },
+        "initial": {},
+        "stimulus": {
+          "kind": "step",
+          "amplitude": 10,
+          "startMs": 10,
+          "durationMs": 60
+        }
+      },
+      "metrics": {
+        "mean_plv": 0.64,
+        "order_param_r": 0.71
+      }
+    }
+  ],
+  "notebooks": [
+    {
+      "id": "nb-starter-digital-twin-exp040-042",
+      "title": "5-Tier Educational Brain Digital Twin Showcase (EXP-040..042)",
+      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "linkedEntityIds": [
+        "EXP-040",
+        "EXP-041",
+        "EXP-042",
+        "MODEL-027",
+        "MODEL-028"
+      ],
+      "content": "# 5-Tier Educational Brain Digital Twin Showcase (EXP-040..042)\n\n## Objective\nReproducible educational starter notebook for **MODEL-027** (Kuramoto Coupled Phase Oscillator Network).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "clusters": [
+    {
+      "clusterId": 1,
+      "meanRateHz": 12.7,
+      "spikeCount": 60
+    },
+    {
+      "clusterId": 2,
+      "meanRateHz": 16.9,
+      "spikeCount": 75
+    },
+    {
+      "clusterId": 3,
+      "meanRateHz": 21.1,
+      "spikeCount": 90
+    },
+    {
+      "clusterId": 4,
+      "meanRateHz": 25.3,
+      "spikeCount": 105
+    }
+  ]
+}

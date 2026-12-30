@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 180" width="460" height="180" role="img" aria-label="Validation Oracle Ready to Execute">
+  <rect x="1" y="1" width="458" height="178" rx="10" fill="#111827" stroke="#334155" stroke-dasharray="6 4"/>
+  <circle cx="230" cy="54" r="24" fill="#10B981" fill-opacity="0.16" stroke="#10B981" stroke-width="1.8"/>
+  <circle cx="230" cy="54" r="6" fill="#10B981"/>
+  <text x="230" y="106" text-anchor="middle" fill="#F1F5F9" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Validation Oracle Ready to Execute</text>
+  <text x="230" y="132" text-anchor="middle" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Run the active model to verify quantitative tolerances against pub</text>
+  <text x="230" y="150" text-anchor="middle" fill="#94A3B8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">lished benchmarks.</text>
+</svg>

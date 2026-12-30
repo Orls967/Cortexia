@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-079 Normalized Symmetric Graph Laplacian Matrix: Operator governing diffusive eigenmodes and heat propagation across a structural connectome.">
+  <semantics>
+    <mrow><mrow><msub><mi>L</mi><mi>sym</mi></msub></mrow><mo>=</mo><mrow><mi>I</mi><mo>-</mo><msup><mi>D</mi><mi>-</mi></msup><mn>1</mn><mo>/</mo><mn>2</mn><mi>W</mi><msup><mi>D</mi><mi>-</mi></msup><mn>1</mn><mo>/</mo><mn>2</mn><mo>,</mo><mi>qquad</mi><msub><mi>D</mi><mi>ii</mi></msub><mo>=</mo><msub><mo>∑</mo><mi>j</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msub><mi>W</mi><mi>ij</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">\mathbf{L}_{\mathrm{sym}} = \mathbf{I} - \mathbf{D}^{-1/2}\mathbf{W}\mathbf{D}^{-1/2}, \qquad D_{ii} = \sum_{j=1}^N W_{ij}</annotation>
+  </semantics>
+</math>

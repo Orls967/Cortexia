@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_019">
+  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-019: Wong-Wang Two-Population Decision Attractor Model (Neural Population Rate Models, scale L6). Models perceptual evidence accumulation and working memory persistence via slow NMDA recurrent excitation and mutual inhibition. Non-clinical educational model.</notes>
+  <ComponentType name="Cortexia_model_019" description="2D stochastic NMDA attractor SDE system">
+    <Parameter name="J_self_WW" dimension="nA" description="PARAM-059: Wong-Wang Recurrent NMDA Self-Excitation J_11 (default=0.2609 nA)" />
+    <Parameter name="J_cross_WW" dimension="nA" description="PARAM-060: Wong-Wang Mutual Cross-Inhibition J_12 (default=0.0497 nA)" />
+    <Dynamics>
+      <StateVariable name="S_1" dimension="dimensionless" exposure="S_1" />
+      <StateVariable name="S_2" dimension="dimensionless" exposure="S_2" />
+      <OnStart>
+        <StateAssignment variable="S_1" value="0.1" />
+        <StateAssignment variable="S_2" value="0.1" />
+      </OnStart>
+    </Dynamics>
+  </ComponentType>
+  <annotation>
+    <cortexiaEquations modelId="MODEL-019" solver="SOLVER-EULER-MARUYAMA" defaultDtMs="0.5">
+      <equation id="EQ-058" name="Wong-Wang Competing NMDA Decision Attractor SDE" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dS_i}{dt} = -\frac{S_i}{\tau_S} + (1 - S_i)\gamma H(x_i), \qquad i \in \{1, 2\}</equation>
+      <equation id="EQ-059" name="Abbott-Chance Gain-Modulated Population Input-Output Function" lhsUnit="Hz" rhsUnit="Hz">H(x_i) = \frac{a x_i - b}{1 - \exp[-d(a x_i - b)]}</equation>
+      <equation id="EQ-078" name="Euler-Maruyama Stochastic Differential Equation Update" lhsUnit="state_unit" rhsUnit="state_unit">\mathbf{y}_{n+1} = \mathbf{y}_n + \mathbf{f}(t_n, \mathbf{y}_n)h + \mathbf{G}(t_n, \mathbf{y}_n)\sqrt{h}\,\boldsymbol{\xi}_n, \qquad \boldsymbol{\xi}_n \sim \mathcal{N}(\mathbf{0}, \mathbf{I})</equation>
+    </cortexiaEquations>
+    <references>
+      <reference id="REF-GERSTNER-2014" />
+    </references>
+  </annotation>
+</neuroml>

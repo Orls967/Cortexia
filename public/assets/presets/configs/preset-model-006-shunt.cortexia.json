@@ -1,0 +1,49 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-006-shunt",
+  "modelId": "MODEL-006",
+  "modelName": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)",
+  "presetId": "shunt",
+  "label": "Strong shunting inhibition",
+  "description": "Raising inhibitory rate lowers gain without large hyperpolarization.",
+  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
+  "experimentId": "EXP-013",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.25,
+    "durationMs": 500,
+    "seed": 4230
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V": -70.0,
+    "g_E": 0.0,
+    "g_I": 0.0
+  },
+  "parameters": {
+    "PARAM-023": {
+      "symbol": "C_m_COBA",
+      "value": 200.0,
+      "unit": "pF"
+    },
+    "PARAM-024": {
+      "symbol": "g_L_COBA",
+      "value": 10.0,
+      "unit": "nS"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 4000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "REF-HAWRYLYCZ-2012",
+  "type": "article-journal",
+  "title": "An anatomically comprehensive atlas of the adult human brain transcriptome",
+  "author": [
+    {
+      "family": "Hawrylycz",
+      "given": "M. J., Lein, E. S., Guillozet-Bongaarts, A. L., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2012
+      ]
+    ]
+  },
+  "container-title": "Nature",
+  "DOI": "10.1038/nature11405",
+  "URL": "https://doi.org/10.1038/nature11405",
+  "note": "Allen Human Brain Atlas anatomical hierarchy and spatial gene expression",
+  "keyword": "Allen Brain Atlas, Transcriptomics"
+}

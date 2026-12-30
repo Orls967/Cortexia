@@ -1,0 +1,42 @@
+{
+  "equationId": "EQ-059",
+  "name": "Abbott-Chance Gain-Modulated Population Input-Output Function",
+  "domain": "Population Models",
+  "latex": "H(x_i) = \\frac{a x_i - b}{1 - \\exp[-d(a x_i - b)]}",
+  "mathmlPath": "exports/mathml/eq-059.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "Hz",
+    "rhsUnit": "Hz",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "x_i",
+      "meaning": "Total synaptic current to pool i",
+      "unit": "nA"
+    },
+    {
+      "symbol": "a",
+      "meaning": "Linear gain",
+      "unit": "Hz/nA"
+    },
+    {
+      "symbol": "b",
+      "meaning": "Threshold shift",
+      "unit": "Hz"
+    },
+    {
+      "symbol": "d",
+      "meaning": "Curvature",
+      "unit": "s"
+    }
+  ],
+  "variableCount": 4,
+  "relatedModelIds": [
+    "MODEL-019"
+  ],
+  "references": [
+    "REF-GERSTNER-2014"
+  ],
+  "schemaVersion": "1.0.0"
+}

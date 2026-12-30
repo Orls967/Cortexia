@@ -1,0 +1,33 @@
+{
+  "equationId": "EQ-097",
+  "name": "Peri-Stimulus Time Histogram (PSTH)",
+  "domain": "Spike Analytics",
+  "latex": "r_{\\mathrm{PSTH}}(k\\Delta_{\\mathrm{bin}}) = \\frac{n_k}{M_{\\mathrm{trials}}\\,\\Delta_{\\mathrm{bin}}}",
+  "mathmlPath": "exports/mathml/eq-097.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "Hz",
+    "rhsUnit": "Hz",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "n_k",
+      "meaning": "Total spikes in bin k across M trials",
+      "unit": "spikes"
+    },
+    {
+      "symbol": "Delta_bin",
+      "meaning": "Histogram bin width",
+      "unit": "s"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-005",
+    "MODEL-021"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "REF-ARAQUE-1999",
+  "type": "article-journal",
+  "title": "Tripartite synapses: glia, the unacknowledged partner",
+  "author": [
+    {
+      "family": "Araque",
+      "given": "A., Parpura, V., Sanzgiri, R. P."
+    },
+    {
+      "family": "Haydon",
+      "given": "P. G."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1999
+      ]
+    ]
+  },
+  "container-title": "Trends in Neurosciences",
+  "DOI": "10.1016/S0166-2236(98)01349-6",
+  "URL": "https://doi.org/10.1016/S0166-2236(98)01349-6",
+  "note": "Bidirectional signaling between presynaptic, postsynaptic, and astrocytic compartments",
+  "keyword": "Astrocytes, Tripartite Synapse"
+}

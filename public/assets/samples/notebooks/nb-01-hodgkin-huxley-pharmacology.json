@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "1.0.0",
+  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
+  "notebooks": [
+    {
+      "id": "nb-01-hodgkin-huxley-pharmacology",
+      "title": "Hodgkin–Huxley Ion Channel Pharmacology (TTX & TEA)",
+      "primaryModelOrMethod": "MODEL-001",
+      "linkedExperiments": [
+        "EXP-001",
+        "EXP-003"
+      ],
+      "createdAt": "2026-12-29T00:00:00Z",
+      "markdown": "# Hodgkin–Huxley Ion Channel Pharmacology (TTX & TEA)\n\n## Hypothesis\nCompare control step firing (10 µA/cm²) against 80% Na+ block (TTX) and 75% K+ block (TEA). Record peak voltage, AP half-width, and firing frequency.\n\n## Protocol\n1. Open `/lab/MODEL-001` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
+    }
+  ],
+  "runs": []
+}

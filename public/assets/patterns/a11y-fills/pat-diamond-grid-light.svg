@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="pat-diamond-grid-light">
+  <defs>
+    <pattern id="pat-diamond-grid-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <rect width="16" height="16" fill="#F8FAFC"/>
+      <path d="M8,0 L16,8 L8,16 L0,8 Z" fill="none" stroke="#0F172A" stroke-width="1.5" stroke-opacity="0.82"/>
+    </pattern>
+  </defs>
+  <rect width="64" height="64" fill="url(#pat-diamond-grid-light)"/>
+</svg>

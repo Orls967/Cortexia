@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "synonyms": {
+    "hh": [
+      "MODEL-001",
+      "Hodgkin-Huxley",
+      "potensial aksi",
+      "action potential"
+    ],
+    "potensial aksi": [
+      "MODEL-001",
+      "MECH-002",
+      "action potential",
+      "spike"
+    ],
+    "hipokampus": [
+      "ANAT-HIPPOCAMPUS",
+      "CIRC-HIPP-TRISYNAPTIC",
+      "CA1",
+      "CA3",
+      "DG"
+    ],
+    "amigdala": [
+      "ANAT-AMYGDALA",
+      "COG-EMOTION-REG"
+    ],
+    "dmn": [
+      "Default Mode Network",
+      "rsn-dmn",
+      "precuneus"
+    ],
+    "plv": [
+      "Phase-Locking Value",
+      "EQ-086",
+      "MODEL-027",
+      "EXP-041"
+    ],
+    "stdp": [
+      "MODEL-024",
+      "EQ-065",
+      "EXP-042",
+      "plastisitas sinaptik"
+    ],
+    "kuramoto": [
+      "MODEL-027",
+      "EQ-077",
+      "sinkronisasi fase"
+    ],
+    "brunel": [
+      "MODEL-021",
+      "E-I spiking network",
+      "asynchronous irregular"
+    ],
+    "basal ganglia": [
+      "ANAT-BASAL-GANGLIA",
+      "subcort-caudate-lh",
+      "subcort-putamen-lh",
+      "STN"
+    ],
+    "nmda": [
+      "MODEL-014",
+      "MOL-REC-NMDA",
+      "Mg2+ block",
+      "coincidence detector"
+    ],
+    "mielin": [
+      "CELL-OLIGODENDROCYTE",
+      "CELL-SCHWANN",
+      "saltatory conduction"
+    ]
+  }
+}

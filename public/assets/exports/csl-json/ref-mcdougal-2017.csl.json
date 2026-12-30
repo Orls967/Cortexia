@@ -1,0 +1,23 @@
+{
+  "id": "REF-MCDOUGAL-2017",
+  "type": "dataset",
+  "title": "Twenty years of ModelDB and beyond: building essential modeling tools for the future of neuroscience",
+  "author": [
+    {
+      "family": "McDougal",
+      "given": "R. A., Morse, T. M., Carnevale, T., et al."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        2017
+      ]
+    ]
+  },
+  "container-title": "Journal of Computational Neuroscience",
+  "DOI": "10.1007/s10827-016-0623-7",
+  "URL": "https://doi.org/10.1007/s10827-016-0623-7",
+  "note": "ModelDB curated repository of published computational neuroscience model implementations",
+  "keyword": "ModelDB, Computational Models"
+}

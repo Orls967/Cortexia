@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-049 Steady-State Periodic Tsodyks-Markram Release Fraction: Analytical stationary synaptic response under periodic spike train of frequency f.">
+  <semantics>
+    <mrow><mrow><msub><mi>u</mi><mi>(</mi></msub><mi>f</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><msub><mi>U</mi><mn>0</mn></msub><mn>1</mn><mo>-</mo><mo>(</mo><mn>1</mn><mo>-</mo><msub><mi>U</mi><mn>0</mn></msub><mo>)</mo><mi>exp</mi><mo>(</mo><mo>-</mo><mn>1</mn><mo>/</mo><mo>(</mo><mi>f</mi><msub><mi>τ</mi><mi>facil</mi></msub><mo>)</mo><mo>)</mo><mo>,</mo><mi>qquad</mi><msub><mi>x</mi><mi>(</mi></msub><mi>f</mi><mo>)</mo><mo>=</mo><mo>/</mo><mn>1</mn><mo>-</mo><mi>exp</mi><mo>(</mo><mo>-</mo><mn>1</mn><mo>/</mo><mo>(</mo><mi>f</mi><msub><mi>τ</mi><mi>rec</mi></msub><mo>)</mo><mo>)</mo><mn>1</mn><mo>-</mo><mo>(</mo><mn>1</mn><mo>-</mo><msub><mi>u</mi><mi>)</mi></msub><mi>exp</mi><mo>(</mo><mo>-</mo><mn>1</mn><mo>/</mo><mo>(</mo><mi>f</mi><msub><mi>τ</mi><mi>rec</mi></msub><mo>)</mo><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">u_{\infty}(f) = \frac{U_0}{1 - (1 - U_0)\exp(-1/(f\tau_{\mathrm{facil}}))}, \qquad x_{\infty}(f) = \frac{1 - \exp(-1/(f\tau_{\mathrm{rec}}))}{1 - (1 - u_{\infty})\exp(-1/(f\tau_{\mathrm{rec}}))}</annotation>
+  </semantics>
+</math>

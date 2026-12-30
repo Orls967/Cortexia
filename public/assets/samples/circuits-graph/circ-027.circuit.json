@@ -1,0 +1,92 @@
+{
+  "circuitId": "CIRC-027",
+  "name": "Vestibulo-Ocular Reflex (VOR) Three-Neuron Arc & Floccular Loop",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA",
+    "Acetylcholine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-CN-VIII",
+      "mniMm": [
+        18.0,
+        -36.0,
+        -36.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-VESTIBULAR-NUCLEI",
+      "mniMm": [
+        10.0,
+        -40.0,
+        -36.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-CN-VI",
+      "mniMm": [
+        4.0,
+        -32.0,
+        -34.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-CN-III",
+      "mniMm": [
+        4.0,
+        -18.0,
+        -16.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-FLOCCULONODULAR-LOBE",
+      "mniMm": [
+        20.0,
+        -48.0,
+        -42.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-CN-VIII",
+      "target": "ANAT-VESTIBULAR-NUCLEI",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.5
+    },
+    {
+      "source": "ANAT-VESTIBULAR-NUCLEI",
+      "target": "ANAT-CN-VI",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 1.7
+    },
+    {
+      "source": "ANAT-CN-VI",
+      "target": "ANAT-CN-III",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 3.8
+    },
+    {
+      "source": "ANAT-CN-III",
+      "target": "ANAT-FLOCCULONODULAR-LOBE",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.13
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

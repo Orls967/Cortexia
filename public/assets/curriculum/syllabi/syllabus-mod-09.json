@@ -1,0 +1,48 @@
+{
+  "syllabusId": "SYLLABUS-MOD-09",
+  "moduleId": "MOD-09",
+  "weekNumber": 9,
+  "title": "Computational Modeling & Numerical Solver Engineering",
+  "scaleFocus": "L9",
+  "primaryRoute": "/lab/MODEL-001",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L9.",
+    "Execute and perturb MODEL-005, MODEL-008, MODEL-009 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-005",
+      "MODEL-008",
+      "MODEL-009"
+    ],
+    "experiments": [
+      "EXP-008",
+      "EXP-012"
+    ],
+    "quiz": "quizzes/quiz-mod-09.json",
+    "flashcardsJson": "flashcards/json/deck-mod-09.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-09.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-005.ipynb",
+      "notebooks-ipynb/nb-model-008.ipynb",
+      "notebooks-ipynb/nb-model-009.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

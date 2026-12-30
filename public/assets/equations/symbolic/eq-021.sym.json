@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-021",
+  "name": "Morris-Lecar Membrane Voltage ODE",
+  "domain": "Conductance Models",
+  "latex": "C_m \\frac{dV}{dt} = I_{\\mathrm{ext}} - \\bar{g}_{Ca} M_\\infty(V)(V - E_{Ca}) - \\bar{g}_K W(V - E_K) - \\bar{g}_L(V - E_L)",
+  "mathmlPath": "exports/mathml/eq-021.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "uA/cm^2",
+    "rhsUnit": "uA/cm^2",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "V",
+      "meaning": "Membrane voltage",
+      "unit": "mV"
+    },
+    {
+      "symbol": "W",
+      "meaning": "Slow K+ recovery gate",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "M_inf",
+      "meaning": "Instantaneous Ca2+ activation",
+      "unit": "dimensionless"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-002"
+  ],
+  "references": [
+    "REF-MORRIS-LECAR-1981"
+  ],
+  "schemaVersion": "1.0.0"
+}

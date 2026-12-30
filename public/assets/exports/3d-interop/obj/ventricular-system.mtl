@@ -1,0 +1,7 @@
+# CORTEXIA v1.0.0 Wavefront Material — Human Cerebral Ventricular System
+newmtl mat_ventricular-system
+Ka 0.08 0.10 0.14
+Kd 0.6588 0.3333 0.9686
+Ks 0.25 0.25 0.25
+Ns 48.0
+d 1.0

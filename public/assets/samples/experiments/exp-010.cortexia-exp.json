@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-010",
+  "title": "Connor-Stevens A-Current Linearization of Low-Frequency Firing",
+  "experimentType": "EXP_BASELINE_INTERVENTION",
+  "modelId": "MODEL-003",
+  "primaryScale": "L3",
+  "hypothesis": "Presence of transient inactivating K+ conductance g_A delays inter-spike depolarization to permit arbitrarily slow Type I spiking.",
+  "executionConfig": {
+    "solverId": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 300.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "g_A_max (0 vs 47.7 mS/cm^2)",
+    "I_ext"
+  ],
+  "dependentMetrics": [
+    "Minimum sustainable firing rate (Hz)"
+  ],
+  "validationCaseId": "VAL-ML-001",
+  "references": [
+    "REF-DAYAN-2001"
+  ]
+}

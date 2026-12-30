@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-047 Tsodyks-Markram Inter-Spike Recovery ODEs: Continuous relaxation of presynaptic Ca2+ utilization u and vesicle pool recovery x between spikes.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><mi>du</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mo>/</mo><msub><mi>U</mi><mn>0</mn></msub><mo>-</mo><mi>u</mi><msub><mi>τ</mi><mi>facil</mi></msub><mo>,</mo><mi>qquad</mi><mo>/</mo><mi>dx</mi><mi>dt</mi><mo>=</mo><mo>/</mo><mn>1</mn><mo>-</mo><mi>x</mi><msub><mi>τ</mi><mi>rec</mi></msub></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{du}{dt} = \frac{U_0 - u}{\tau_{\mathrm{facil}}}, \qquad \frac{dx}{dt} = \frac{1 - x}{\tau_{\mathrm{rec}}}</annotation>
+  </semantics>
+</math>

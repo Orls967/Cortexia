@@ -1,0 +1,133 @@
+{
+  "quizId": "QUIZ-MOD-05",
+  "moduleId": "MOD-05",
+  "title": "Local Microcircuits & Canonical Cortical Motifs",
+  "scaleFocus": "L5",
+  "passingScore": 0.7,
+  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
+  "schemaVersion": "1.0.0",
+  "questions": [
+    {
+      "id": "Q-MOD-05-01",
+      "difficulty": "foundational",
+      "stem": "In the canonical six-layer neocortical microcircuit, which layer is the principal recipient of core thalamocortical sensory input?",
+      "options": [
+        "Layer 1",
+        "Layer 2/3",
+        "Layer 4",
+        "Layer 6"
+      ],
+      "correctIndex": 2,
+      "rationale": "Granular Layer 4 spiny stellate and star pyramidal neurons receive primary feedforward thalamic relay axons.",
+      "linkedEntities": [
+        "CIRC-CORTICAL-COLUMN"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-DOUGLAS-MARTIN-2004"
+      ]
+    },
+    {
+      "id": "Q-MOD-05-02",
+      "difficulty": "foundational",
+      "stem": "What is the primary projection target of Layer 5 thick-tufted pyramidal neurons?",
+      "options": [
+        "Only Layer 1 interneurons",
+        "Subcortical targets including brainstem, superior colliculus, striatum, and spinal cord",
+        "Olfactory bulb only",
+        "Retinal photoreceptors"
+      ],
+      "correctIndex": 1,
+      "rationale": "Layer 5 pyramidal tract (PT) neurons form the main subcortical motor and descending output of neocortex.",
+      "linkedEntities": [
+        "CELL-PYRAMIDAL-L5"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-05-03",
+      "difficulty": "intermediate",
+      "stem": "In the hippocampal trisynaptic loop, what is the canonical feedforward sequence of excitatory projections?",
+      "options": [
+        "CA1 → CA3 → DG",
+        "EC → Dentate Gyrus → CA3 → CA1",
+        "Subiculum → DG → EC → CA3",
+        "CA3 → EC → DG → CA1"
+      ],
+      "correctIndex": 1,
+      "rationale": "Perforant path (EC→DG), mossy fibers (DG→CA3), and Schaffer collaterals (CA3→CA1) form the classic trisynaptic pathway.",
+      "linkedEntities": [
+        "CIRC-HIPP-TRISYNAPTIC"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-05-04",
+      "difficulty": "intermediate",
+      "stem": "In the Brunel (2000) E-I spiking network (MODEL-021), which regime best approximates awake cortical irregular spiking?",
+      "options": [
+        "Synchronous Regular (SR)",
+        "Asynchronous Irregular (AI) achieved under inhibition-dominated balance (g > 4)",
+        "Complete quiescence",
+        "Deterministic 500 Hz phase-lock"
+      ],
+      "correctIndex": 1,
+      "rationale": "When recurrent inhibition outweighs excitation (g > 4) with sufficient external drive, balanced fluctuations generate realistic AI spiking (CV ≈ 1).",
+      "linkedEntities": [
+        "MODEL-021"
+      ],
+      "linkedEquations": [
+        "EQ-055"
+      ],
+      "references": [
+        "REF-BRUNEL-2000"
+      ]
+    },
+    {
+      "id": "Q-MOD-05-05",
+      "difficulty": "advanced",
+      "stem": "How do the direct (D1) and indirect (D2) basal ganglia pathways exert opposing influences on thalamocortical motor drive?",
+      "options": [
+        "Both directly excite spinal motor neurons",
+        "Direct pathway disinhibits thalamus (GPi inhibition); indirect pathway increases GPi inhibition of thalamus via GPe–STN",
+        "Direct pathway uses acetylcholine; indirect uses serotonin",
+        "They act exclusively during sleep"
+      ],
+      "correctIndex": 1,
+      "rationale": "D1 MSNs inhibit GPi/SNr (releasing thalamus from tonic inhibition), whereas D2 MSNs suppress GPe, disinhibiting STN to amplify GPi brake.",
+      "linkedEntities": [
+        "CIRC-BASAL-GANGLIA"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-KANDEL-2021"
+      ]
+    },
+    {
+      "id": "Q-MOD-05-06",
+      "difficulty": "advanced",
+      "stem": "Why do hippocampal CA1 sharp-wave ripples (150–250 Hz) occur predominantly during quiet wakefulness and NREM sleep?",
+      "options": [
+        "Because acetylcholine is maximal",
+        "Reduced cholinergic tone disinhibits CA3 recurrent collaterals, driving synchronous CA3→CA1 replay bursts",
+        "Because cortical blood flow stops",
+        "Because Na+ channels shut off"
+      ],
+      "correctIndex": 1,
+      "rationale": "Low subcortical acetylcholine releases CA3 recurrent auto-associative networks to replay compressed sequential engrams into CA1.",
+      "linkedEntities": [
+        "CIRC-HIPP-TRISYNAPTIC"
+      ],
+      "linkedEquations": [],
+      "references": [
+        "REF-BUZSAKI-2006"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-070 Online Local Eligibility Trace ODEs for Pair STDP: Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories.">
+  <semantics>
+    <mrow><mrow><mo>/</mo><msub><mi>dx</mi><mi>pre</mi></msub><mi>dt</mi></mrow><mo>=</mo><mrow><mo>-</mo><mo>/</mo><msub><mi>x</mi><mi>pre</mi></msub><msub><mi>τ</mi><mi>+</mi></msub><mo>+</mo><msub><mo>∑</mo><mi>f</mi></msub><mi>δ</mi><mo>(</mo><mi>t</mi><mo>-</mo><msup><msub><mi>t</mi><mi>pre</mi></msub><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>)</mo><mo>,</mo><mi>qquad</mi><mo>/</mo><msub><mi>dy</mi><mi>post</mi></msub><mi>dt</mi><mo>=</mo><mo>-</mo><mo>/</mo><msub><mi>y</mi><mi>post</mi></msub><msub><mi>τ</mi><mi>-</mi></msub><mo>+</mo><msub><mo>∑</mo><mi>f</mi></msub><mi>δ</mi><mo>(</mo><mi>t</mi><mo>-</mo><msup><msub><mi>t</mi><mi>post</mi></msub><mi>(</mi></msup><mi>f</mi><mo>)</mo><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">\frac{dx_{\mathrm{pre}}}{dt} = -\frac{x_{\mathrm{pre}}}{\tau_+} + \sum_f \delta(t - t_{\mathrm{pre}}^{(f)}), \qquad \frac{dy_{\mathrm{post}}}{dt} = -\frac{y_{\mathrm{post}}}{\tau_-} + \sum_f \delta(t - t_{\mathrm{post}}^{(f)})</annotation>
+  </semantics>
+</math>

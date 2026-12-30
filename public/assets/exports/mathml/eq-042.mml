@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-042 Bi-Exponential Difference-of-Exponentials Synaptic Conductance: Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay.">
+  <semantics>
+    <mrow><mrow><msub><mi>g</mi><mi>syn</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>syn</mi></msub><mi>mathcal</mi><mi>N</mi><mo>≤</mo><mi>ft</mi><mo>[</mo><mi>exp</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>-</mo><mo>/</mo><mi>Δ</mi><mi>t</mi><msub><mi>τ</mi><mi>d</mi></msub><mo>)</mo><mo>-</mo><mi>exp</mi><mo>≤</mo><mi>ft</mi><mo>(</mo><mo>-</mo><mo>/</mo><mi>Δ</mi><mi>t</mi><msub><mi>τ</mi><mi>r</mi></msub><mo>)</mo><mo>]</mo><mi>Theta</mi><mo>(</mo><mi>Δ</mi><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \mathcal{N} \left[\exp\left(-\frac{\Delta t}{\tau_d}\right) - \exp\left(-\frac{\Delta t}{\tau_r}\right)\right] \Theta(\Delta t)</annotation>
+  </semantics>
+</math>

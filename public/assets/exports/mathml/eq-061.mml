@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-061 Kuramoto Complex Macroscopic Order Parameter: Centroid of phases on the complex unit circle quantifying global network synchronization.">
+  <semantics>
+    <mrow><mrow><mi>R</mi><mo>(</mo><mi>t</mi><mo>)</mo><mo>,</mo><msup><mi>e</mi><mi>i</mi></msup><mi>Psi</mi><mo>(</mo><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mi>N</mi><msub><mo>∑</mo><mi>j</mi></msub><mo>=</mo><msup><mn>1</mn><mi>N</mi></msup><msup><mi>e</mi><mi>i</mi></msup><msub><mi>θ</mi><mi>j</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">R(t)\,e^{i\Psi(t)} = \frac{1}{N}\sum_{j=1}^{N} e^{i\theta_j(t)}</annotation>
+  </semantics>
+</math>

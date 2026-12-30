@@ -1,0 +1,37 @@
+{
+  "equationId": "EQ-089",
+  "name": "Discrete Fourier Transform (DFT)",
+  "domain": "Signal Processing",
+  "latex": "X[k] = \\sum_{n=0}^{N-1} w[n]\\,x[n]\\,\\exp\\left(-j\\frac{2\\pi kn}{N}\\right), \\qquad f_k = \\frac{k f_s}{N}",
+  "mathmlPath": "exports/mathml/eq-089.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "uV",
+    "rhsUnit": "uV",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "X[k]",
+      "meaning": "Complex Fourier coefficient",
+      "unit": "uV"
+    },
+    {
+      "symbol": "w[n]",
+      "meaning": "Taper window",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "f_s",
+      "meaning": "Sampling rate",
+      "unit": "Hz"
+    }
+  ],
+  "variableCount": 3,
+  "relatedModelIds": [
+    "MODEL-018"
+  ],
+  "references": [
+    "REF-WELCH-1967"
+  ],
+  "schemaVersion": "1.0.0"
+}

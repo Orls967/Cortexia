@@ -1,0 +1,249 @@
+{
+  "cognitiveEntityId": "COG-PERCEPTION",
+  "paradigm": "Hierarchical Oddball & Predictive-Coding Kanizsa Illusion Task",
+  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
+  "trialCount": 40,
+  "trials": [
+    {
+      "trial": 1,
+      "condition": "incongruent_low",
+      "rtMs": 656.5,
+      "correct": 1
+    },
+    {
+      "trial": 2,
+      "condition": "congruent_high",
+      "rtMs": 449.6,
+      "correct": 1
+    },
+    {
+      "trial": 3,
+      "condition": "incongruent_low",
+      "rtMs": 608.5,
+      "correct": 0
+    },
+    {
+      "trial": 4,
+      "condition": "congruent_high",
+      "rtMs": 476.6,
+      "correct": 1
+    },
+    {
+      "trial": 5,
+      "condition": "incongruent_low",
+      "rtMs": 556.8,
+      "correct": 1
+    },
+    {
+      "trial": 6,
+      "condition": "congruent_high",
+      "rtMs": 341.0,
+      "correct": 1
+    },
+    {
+      "trial": 7,
+      "condition": "incongruent_low",
+      "rtMs": 523.4,
+      "correct": 0
+    },
+    {
+      "trial": 8,
+      "condition": "congruent_high",
+      "rtMs": 487.4,
+      "correct": 1
+    },
+    {
+      "trial": 9,
+      "condition": "incongruent_low",
+      "rtMs": 609.1,
+      "correct": 1
+    },
+    {
+      "trial": 10,
+      "condition": "congruent_high",
+      "rtMs": 411.2,
+      "correct": 1
+    },
+    {
+      "trial": 11,
+      "condition": "incongruent_low",
+      "rtMs": 642.3,
+      "correct": 1
+    },
+    {
+      "trial": 12,
+      "condition": "congruent_high",
+      "rtMs": 458.9,
+      "correct": 0
+    },
+    {
+      "trial": 13,
+      "condition": "incongruent_low",
+      "rtMs": 583.2,
+      "correct": 1
+    },
+    {
+      "trial": 14,
+      "condition": "congruent_high",
+      "rtMs": 469.2,
+      "correct": 1
+    },
+    {
+      "trial": 15,
+      "condition": "incongruent_low",
+      "rtMs": 559.1,
+      "correct": 0
+    },
+    {
+      "trial": 16,
+      "condition": "congruent_high",
+      "rtMs": 556.5,
+      "correct": 1
+    },
+    {
+      "trial": 17,
+      "condition": "incongruent_low",
+      "rtMs": 602.5,
+      "correct": 0
+    },
+    {
+      "trial": 18,
+      "condition": "congruent_high",
+      "rtMs": 449.5,
+      "correct": 0
+    },
+    {
+      "trial": 19,
+      "condition": "incongruent_low",
+      "rtMs": 643.8,
+      "correct": 1
+    },
+    {
+      "trial": 20,
+      "condition": "congruent_high",
+      "rtMs": 594.7,
+      "correct": 1
+    },
+    {
+      "trial": 21,
+      "condition": "incongruent_low",
+      "rtMs": 469.2,
+      "correct": 1
+    },
+    {
+      "trial": 22,
+      "condition": "congruent_high",
+      "rtMs": 507.9,
+      "correct": 1
+    },
+    {
+      "trial": 23,
+      "condition": "incongruent_low",
+      "rtMs": 560.3,
+      "correct": 1
+    },
+    {
+      "trial": 24,
+      "condition": "congruent_high",
+      "rtMs": 380.0,
+      "correct": 0
+    },
+    {
+      "trial": 25,
+      "condition": "incongruent_low",
+      "rtMs": 574.2,
+      "correct": 1
+    },
+    {
+      "trial": 26,
+      "condition": "congruent_high",
+      "rtMs": 422.5,
+      "correct": 1
+    },
+    {
+      "trial": 27,
+      "condition": "incongruent_low",
+      "rtMs": 555.5,
+      "correct": 1
+    },
+    {
+      "trial": 28,
+      "condition": "congruent_high",
+      "rtMs": 492.5,
+      "correct": 1
+    },
+    {
+      "trial": 29,
+      "condition": "incongruent_low",
+      "rtMs": 556.6,
+      "correct": 0
+    },
+    {
+      "trial": 30,
+      "condition": "congruent_high",
+      "rtMs": 560.5,
+      "correct": 1
+    },
+    {
+      "trial": 31,
+      "condition": "incongruent_low",
+      "rtMs": 596.4,
+      "correct": 1
+    },
+    {
+      "trial": 32,
+      "condition": "congruent_high",
+      "rtMs": 433.0,
+      "correct": 1
+    },
+    {
+      "trial": 33,
+      "condition": "incongruent_low",
+      "rtMs": 510.8,
+      "correct": 1
+    },
+    {
+      "trial": 34,
+      "condition": "congruent_high",
+      "rtMs": 482.1,
+      "correct": 1
+    },
+    {
+      "trial": 35,
+      "condition": "incongruent_low",
+      "rtMs": 480.0,
+      "correct": 1
+    },
+    {
+      "trial": 36,
+      "condition": "congruent_high",
+      "rtMs": 320.8,
+      "correct": 1
+    },
+    {
+      "trial": 37,
+      "condition": "incongruent_low",
+      "rtMs": 580.2,
+      "correct": 1
+    },
+    {
+      "trial": 38,
+      "condition": "congruent_high",
+      "rtMs": 468.9,
+      "correct": 1
+    },
+    {
+      "trial": 39,
+      "condition": "incongruent_low",
+      "rtMs": 593.9,
+      "correct": 1
+    },
+    {
+      "trial": 40,
+      "condition": "congruent_high",
+      "rtMs": 442.2,
+      "correct": 1
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

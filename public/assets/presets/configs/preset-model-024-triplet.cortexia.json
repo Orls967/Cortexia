@@ -1,0 +1,59 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-024-triplet",
+  "modelId": "MODEL-024",
+  "modelName": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+  "presetId": "triplet",
+  "label": "Triplet rule (visual-cortex minimal model)",
+  "description": "A₂⁺ = 0, A₃⁺ = 6.5×10⁻³, A₂⁻ = 7.1×10⁻³, τ_y = 114 ms: potentiation grows with pairing frequency.",
+  "sourceKernelFile": "src/kernels/models/plasticity.ts",
+  "experimentId": null,
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.5,
+    "durationMs": 500,
+    "seed": 4261
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "w": 0.5,
+    "x_pre": 0.0,
+    "y_post": 0.0
+  },
+  "parameters": {
+    "PARAM-070": {
+      "symbol": "tau_plus_STDP",
+      "value": 16.8,
+      "unit": "ms"
+    },
+    "PARAM-071": {
+      "symbol": "tau_minus_STDP",
+      "value": 33.7,
+      "unit": "ms"
+    },
+    "PARAM-072": {
+      "symbol": "A_plus_STDP",
+      "value": 0.01,
+      "unit": "dimensionless"
+    },
+    "PARAM-073": {
+      "symbol": "A_minus_STDP",
+      "value": 0.0105,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 5000,
+    "maxDurationMs": 20000,
+    "workerMemoryBudgetMb": 128
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

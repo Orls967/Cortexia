@@ -1,0 +1,43 @@
+{
+  "syllabusId": "SYLLABUS-MOD-01",
+  "moduleId": "MOD-01",
+  "weekNumber": 1,
+  "title": "Whole-Brain Neuroanatomy & Spatial Orientation",
+  "scaleFocus": "L7",
+  "primaryRoute": "/explore/anatomy",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L7.",
+    "Execute and perturb MODEL-028 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-028"
+    ],
+    "experiments": [
+      "EXP-038"
+    ],
+    "quiz": "quizzes/quiz-mod-01.json",
+    "flashcardsJson": "flashcards/json/deck-mod-01.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-01.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-028.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

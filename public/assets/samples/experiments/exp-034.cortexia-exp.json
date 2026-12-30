@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-034",
+  "title": "Bi & Poo Pair-Based STDP Asymmetric Timing Curve Sweep",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-024",
+  "primaryScale": "L4",
+  "hypothesis": "Sweeping spike-time difference Delta_t = t_post - t_pre from -100 to +100 ms reproduces the exponential LTP (Delta_t > 0) and LTD (Delta_t < 0) window.",
+  "executionConfig": {
+    "solverId": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 2000.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "Delta_t (-100..+100 ms)",
+    "Weight bound mode (Additive vs Multiplicative)"
+  ],
+  "dependentMetrics": [
+    "Percentage weight change Delta_w (%)"
+  ],
+  "validationCaseId": "VAL-STDP-001",
+  "references": [
+    "REF-BI-POO-1998"
+  ]
+}

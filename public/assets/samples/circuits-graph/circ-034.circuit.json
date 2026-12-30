@@ -1,0 +1,44 @@
+{
+  "circuitId": "CIRC-034",
+  "name": "Synthetic Watts-Strogatz & Brunel In-Silico Benchmark Topology",
+  "category": "LARGE_SCALE_BRAIN_NETWORK",
+  "primaryScale": "L8",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-NEOCORTEX-L23",
+      "mniMm": [
+        -5.3,
+        -41.5,
+        -0.8
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "mniMm": [
+        28.8,
+        -22.3,
+        -13.7
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-NEOCORTEX-L23",
+      "target": "ANAT-NEOCORTEX-L456",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.87
+    }
+  ],
+  "references": [
+    "REF-WATTS-STROGATZ-1998",
+    "REF-BRUNEL-2000"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,81 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "color": {
+    "bg": {
+      "canvasPrimary": {
+        "$value": "#0a0e17",
+        "$type": "color"
+      },
+      "panelElevated": {
+        "$value": "#111827",
+        "$type": "color"
+      },
+      "inspectorDock": {
+        "$value": "#151e30",
+        "$type": "color"
+      },
+      "controlInput": {
+        "$value": "#1e293b",
+        "$type": "color"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "#f1f5f9",
+        "$type": "color"
+      },
+      "secondary": {
+        "$value": "#cbd5e1",
+        "$type": "color"
+      },
+      "muted": {
+        "$value": "#94a3b8",
+        "$type": "color"
+      }
+    },
+    "accent": {
+      "iceBlue": {
+        "$value": "#38bdf8",
+        "$type": "color"
+      },
+      "neuralCyan": {
+        "$value": "#06b6d4",
+        "$type": "color"
+      },
+      "activityViolet": {
+        "$value": "#a855f7",
+        "$type": "color"
+      },
+      "indicatorAmber": {
+        "$value": "#f59e0b",
+        "$type": "color"
+      },
+      "validEmerald": {
+        "$value": "#10b981",
+        "$type": "color"
+      },
+      "errorRose": {
+        "$value": "#f43f5e",
+        "$type": "color"
+      }
+    }
+  },
+  "dimension": {
+    "topbarHeight": {
+      "$value": "48px",
+      "$type": "dimension"
+    },
+    "subbarHeight": {
+      "$value": "36px",
+      "$type": "dimension"
+    },
+    "railWidth": {
+      "$value": "248px",
+      "$type": "dimension"
+    },
+    "inspectorWidth": {
+      "$value": "390px",
+      "$type": "dimension"
+    }
+  }
+}

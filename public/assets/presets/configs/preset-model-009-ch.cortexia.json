@@ -1,0 +1,58 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-009-ch",
+  "modelId": "MODEL-009",
+  "modelName": "Izhikevich 2D Phenomenological Spiking Model",
+  "presetId": "CH",
+  "label": "Chattering (CH)",
+  "description": "c = −50, d = 2: repetitive high-frequency bursts.",
+  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
+  "experimentId": "EXP-016",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.5,
+    "durationMs": 500,
+    "seed": 4240
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "v": -65.0,
+    "u": -13.0
+  },
+  "parameters": {
+    "PARAM-032": {
+      "symbol": "a_Izh",
+      "value": 0.02,
+      "unit": "1/ms"
+    },
+    "PARAM-033": {
+      "symbol": "b_Izh",
+      "value": 0.2,
+      "unit": "dimensionless"
+    },
+    "PARAM-034": {
+      "symbol": "c_Izh",
+      "value": -65.0,
+      "unit": "mV"
+    },
+    "PARAM-035": {
+      "symbol": "d_Izh",
+      "value": 8.0,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 5000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

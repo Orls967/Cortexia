@@ -1,0 +1,210 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_DATASET_PREVIEW_SUBSET",
+  "datasetId": "DSET-018",
+  "title": "Human 68-Region Empirical Resting-State Functional Connectivity Matrix",
+  "category": "FUNCTIONAL_AND_NETWORK",
+  "sourceRepository": "OPENNEURO",
+  "provenanceType": "SYNTHETIC_BENCHMARK",
+  "registryProvenanceNote": "EMPIRICAL_CURATED_SUBSET",
+  "license": "CC0-1.0",
+  "attributionText": "Group-average 68-region resting-state functional correlation matrix paired with DSET-017.",
+  "format": "CONNECTOME_MATRIX_JSON",
+  "samplingRateHz": 256,
+  "channelCount": 68,
+  "units": "Pearson_r",
+  "previewRows": [
+    {
+      "index": 0,
+      "time_s": 0.0,
+      "ch_1": -0.7814,
+      "ch_2": -0.8348,
+      "ch_3": -0.6807,
+      "ch_4": -0.6273
+    },
+    {
+      "index": 1,
+      "time_s": 0.00391,
+      "ch_1": -0.6126,
+      "ch_2": -0.4167,
+      "ch_3": -0.6813,
+      "ch_4": -0.4242
+    },
+    {
+      "index": 2,
+      "time_s": 0.00781,
+      "ch_1": -0.4453,
+      "ch_2": -0.3775,
+      "ch_3": 0.0765,
+      "ch_4": -0.022
+    },
+    {
+      "index": 3,
+      "time_s": 0.01172,
+      "ch_1": -0.2983,
+      "ch_2": -0.0369,
+      "ch_3": -0.0199,
+      "ch_4": 0.3156
+    },
+    {
+      "index": 4,
+      "time_s": 0.01562,
+      "ch_1": 0.034,
+      "ch_2": 0.1651,
+      "ch_3": 0.4179,
+      "ch_4": 0.8613
+    },
+    {
+      "index": 5,
+      "time_s": 0.01953,
+      "ch_1": 0.2658,
+      "ch_2": 0.5314,
+      "ch_3": 0.7178,
+      "ch_4": 0.9207
+    },
+    {
+      "index": 6,
+      "time_s": 0.02344,
+      "ch_1": 0.2424,
+      "ch_2": 0.597,
+      "ch_3": 0.832,
+      "ch_4": 0.9347
+    },
+    {
+      "index": 7,
+      "time_s": 0.02734,
+      "ch_1": 0.3975,
+      "ch_2": 0.7061,
+      "ch_3": 1.0218,
+      "ch_4": 0.9011
+    },
+    {
+      "index": 8,
+      "time_s": 0.03125,
+      "ch_1": 0.8304,
+      "ch_2": 0.8994,
+      "ch_3": 0.9761,
+      "ch_4": 0.639
+    },
+    {
+      "index": 9,
+      "time_s": 0.03516,
+      "ch_1": 0.7689,
+      "ch_2": 1.0744,
+      "ch_3": 0.8598,
+      "ch_4": 0.2661
+    },
+    {
+      "index": 10,
+      "time_s": 0.03906,
+      "ch_1": 0.8718,
+      "ch_2": 0.9255,
+      "ch_3": 0.3904,
+      "ch_4": -0.2606
+    },
+    {
+      "index": 11,
+      "time_s": 0.04297,
+      "ch_1": 0.9041,
+      "ch_2": 0.7404,
+      "ch_3": 0.2537,
+      "ch_4": -0.4439
+    },
+    {
+      "index": 12,
+      "time_s": 0.04688,
+      "ch_1": 0.9072,
+      "ch_2": 0.7107,
+      "ch_3": -0.2357,
+      "ch_4": -0.8807
+    },
+    {
+      "index": 13,
+      "time_s": 0.05078,
+      "ch_1": 0.9223,
+      "ch_2": 0.5233,
+      "ch_3": -0.5258,
+      "ch_4": -0.8893
+    },
+    {
+      "index": 14,
+      "time_s": 0.05469,
+      "ch_1": 0.9219,
+      "ch_2": 0.1447,
+      "ch_3": -0.8562,
+      "ch_4": -0.9358
+    },
+    {
+      "index": 15,
+      "time_s": 0.05859,
+      "ch_1": 0.955,
+      "ch_2": -0.0309,
+      "ch_3": -0.694,
+      "ch_4": -0.6242
+    },
+    {
+      "index": 16,
+      "time_s": 0.0625,
+      "ch_1": 0.7202,
+      "ch_2": -0.3545,
+      "ch_3": -0.951,
+      "ch_4": -0.5249
+    },
+    {
+      "index": 17,
+      "time_s": 0.06641,
+      "ch_1": 0.7242,
+      "ch_2": -0.5275,
+      "ch_3": -0.9355,
+      "ch_4": 0.0295
+    },
+    {
+      "index": 18,
+      "time_s": 0.07031,
+      "ch_1": 0.6135,
+      "ch_2": -0.7462,
+      "ch_3": -0.8235,
+      "ch_4": 0.5193
+    },
+    {
+      "index": 19,
+      "time_s": 0.07422,
+      "ch_1": 0.3543,
+      "ch_2": -0.9401,
+      "ch_3": -0.5674,
+      "ch_4": 0.7334
+    },
+    {
+      "index": 20,
+      "time_s": 0.07812,
+      "ch_1": 0.1005,
+      "ch_2": -1.1225,
+      "ch_3": -0.4122,
+      "ch_4": 0.8474
+    },
+    {
+      "index": 21,
+      "time_s": 0.08203,
+      "ch_1": -0.2282,
+      "ch_2": -1.0586,
+      "ch_3": 0.1464,
+      "ch_4": 0.9814
+    },
+    {
+      "index": 22,
+      "time_s": 0.08594,
+      "ch_1": -0.3031,
+      "ch_2": -1.0519,
+      "ch_3": 0.3679,
+      "ch_4": 0.9475
+    },
+    {
+      "index": 23,
+      "time_s": 0.08984,
+      "ch_1": -0.4415,
+      "ch_2": -0.8701,
+      "ch_3": 0.7123,
+      "ch_4": 0.8472
+    }
+  ]
+}

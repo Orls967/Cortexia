@@ -1,0 +1,58 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-013-kinetics",
+  "modelId": "MODEL-013",
+  "modelName": "Bi-Exponential AMPA & GABA_A Conductance Synapse",
+  "presetId": "kinetics",
+  "label": "AMPA vs GABA_A kinetics (voltage clamp at −60 mV)",
+  "description": "Both receptors activated by the same spike.",
+  "sourceKernelFile": "src/kernels/models/synapses.ts",
+  "experimentId": "EXP-022",
+  "numerical": {
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.25,
+    "durationMs": 500,
+    "seed": 4293
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "A": 0.0,
+    "B": 0.0
+  },
+  "parameters": {
+    "PARAM-042": {
+      "symbol": "tau_r_AMPA",
+      "value": 0.4,
+      "unit": "ms"
+    },
+    "PARAM-043": {
+      "symbol": "tau_d_AMPA",
+      "value": 2.0,
+      "unit": "ms"
+    },
+    "PARAM-044": {
+      "symbol": "tau_d_GABAA",
+      "value": 8.0,
+      "unit": "ms"
+    },
+    "PARAM-045": {
+      "symbol": "E_GABAA",
+      "value": -75.0,
+      "unit": "mV"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 4000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

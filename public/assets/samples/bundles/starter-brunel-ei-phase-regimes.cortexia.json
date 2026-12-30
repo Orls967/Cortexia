@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "format": "cortexia-research-bundle",
+  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
+  "exportedAt": "2026-12-29T00:00:00.000Z",
+  "runs": [
+    {
+      "runId": "RUN-STARTER-BRUNEL-AI",
+      "modelId": "MODEL-021",
+      "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+      "timestamp": "2026-12-29T00:00:00.000Z",
+      "status": "COMPLETED",
+      "config": {
+        "solver": "rk4",
+        "dtMs": 0.05,
+        "durationMs": 100,
+        "seed": 42,
+        "params": {
+          "g": 5.0,
+          "eta": 2.0
+        },
+        "initial": {},
+        "stimulus": {
+          "kind": "step",
+          "amplitude": 10,
+          "startMs": 10,
+          "durationMs": 60
+        }
+      },
+      "metrics": {
+        "cv_isi": 0.89,
+        "mean_rate_hz": 28.4
+      }
+    },
+    {
+      "runId": "RUN-STARTER-BRUNEL-SR",
+      "modelId": "MODEL-021",
+      "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+      "timestamp": "2026-12-29T00:00:00.000Z",
+      "status": "COMPLETED",
+      "config": {
+        "solver": "rk4",
+        "dtMs": 0.05,
+        "durationMs": 100,
+        "seed": 42,
+        "params": {
+          "g": 3.0,
+          "eta": 2.0
+        },
+        "initial": {},
+        "stimulus": {
+          "kind": "step",
+          "amplitude": 10,
+          "startMs": 10,
+          "durationMs": 60
+        }
+      },
+      "metrics": {
+        "cv_isi": 0.18,
+        "mean_rate_hz": 92.1
+      }
+    }
+  ],
+  "notebooks": [
+    {
+      "id": "nb-starter-brunel-ei-phase-regimes",
+      "title": "Brunel (g, eta) Balanced E/I Network Regimes (AI vs SR)",
+      "updatedAt": "2026-12-29T00:00:00.000Z",
+      "linkedEntityIds": [
+        "CIRC-003",
+        "MECH-042",
+        "MODEL-021",
+        "EXP-030"
+      ],
+      "content": "# Brunel (g, eta) Balanced E/I Network Regimes (AI vs SR)\n\n## Objective\nReproducible educational starter notebook for **MODEL-021** (Brunel Sparse Balanced Recurrent E/I Spiking Network).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
+    }
+  ]
+}

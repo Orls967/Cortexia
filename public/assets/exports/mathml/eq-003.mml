@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-003 GHK Constant-Field Ionic Current Equation: Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane.">
+  <semantics>
+    <mrow><mrow><msub><mi>I</mi><mi>X</mi></msub></mrow><mo>=</mo><mrow><msub><mi>P</mi><mi>X</mi></msub><msup><mi>z</mi><mn>2</mn></msup><mo>/</mo><mi>V</mi><msup><mi>F</mi><mn>2</mn></msup><mi>RT</mi><mo>/</mo><mo>[</mo><mi>X</mi><msub><mo>]</mo><mi>i</mi></msub><mo>-</mo><mo>[</mo><mi>X</mi><msub><mo>]</mo><mi>o</mi></msub><mi>exp</mi><mo>(</mo><mo>-</mo><mi>zVF</mi><mo>/</mo><mi>RT</mi><mo>)</mo><mn>1</mn><mo>-</mo><mi>exp</mi><mo>(</mo><mo>-</mo><mi>zVF</mi><mo>/</mo><mi>RT</mi><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">I_X = P_X z^2 \frac{V F^2}{RT} \frac{[X]_i - [X]_o \exp(-zVF/RT)}{1 - \exp(-zVF/RT)}</annotation>
+  </semantics>
+</math>

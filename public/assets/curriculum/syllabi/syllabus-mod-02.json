@@ -1,0 +1,43 @@
+{
+  "syllabusId": "SYLLABUS-MOD-02",
+  "moduleId": "MOD-02",
+  "weekNumber": 2,
+  "title": "Cellular & Glial Neurobiology",
+  "scaleFocus": "L4",
+  "primaryRoute": "/explore/cellular",
+  "estimatedMinutes": 90,
+  "bloomObjectives": [
+    "Explain core biological structures and computational abstractions at scale L4.",
+    "Execute and perturb MODEL-010 inside CORTEXIA Computational Lab.",
+    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
+  ],
+  "linkedAssets": {
+    "models": [
+      "MODEL-010"
+    ],
+    "experiments": [
+      "EXP-018"
+    ],
+    "quiz": "quizzes/quiz-mod-02.json",
+    "flashcardsJson": "flashcards/json/deck-mod-02.json",
+    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-02.tsv",
+    "notebooks": [
+      "notebooks-ipynb/nb-model-010.ipynb"
+    ]
+  },
+  "rubric100Points": [
+    {
+      "criterion": "Conceptual & UCES Terminology Mastery",
+      "points": 30
+    },
+    {
+      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
+      "points": 40
+    },
+    {
+      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
+      "points": 30
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

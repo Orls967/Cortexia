@@ -1,0 +1,18 @@
+{
+  "locale": "es",
+  "language": "Español",
+  "schemaVersion": "1.0.0",
+  "terms": {
+    "appTagline": "Plataforma de Neurociencia Computacional y Sistemas Cerebrales",
+    "disclaimer": "Uso exclusivamente educativo y teórico; no clínico ni diagnóstico.",
+    "actionPotential": "Potencial de Acción",
+    "synapticPlasticity": "Plasticidad Sináptica (STDP / LTP / LTD)",
+    "connectome": "Conectoma Cerebral Estructural y Funcional",
+    "restingStateNetwork": "Red Funcional en Estado de Reposo (RSN)",
+    "numericalSolver": "Integrador Numérico ODE/SDE",
+    "phaseLockingValue": "Valor de Bloqueo de Fase (PLV)",
+    "hoverTooltip": "Vista Previa",
+    "inspectorDrawer": "Inspector UCES",
+    "detailPage": "Página Completa de Entidad"
+  }
+}

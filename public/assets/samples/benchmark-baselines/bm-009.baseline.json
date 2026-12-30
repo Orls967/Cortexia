@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-009",
+  "workload": "Morlet Wavelet Spectrogram (10s\u00d740 freqs)",
+  "desktopBudgetSpec": "Worker \u2264 150 ms",
+  "mobileBudgetSpec": "Worker \u2264 400 ms",
+  "referenceDistributionMs": {
+    "p50": 80.0,
+    "p95": 116.0,
+    "p99": 145.6,
+    "ciFailThresholdMs": 182.0
+  },
+  "schemaVersion": "1.0.0"
+}

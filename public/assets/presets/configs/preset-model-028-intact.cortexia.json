@@ -1,0 +1,52 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-028-intact",
+  "modelId": "MODEL-028",
+  "modelName": "Connectome Graph Diffusion & Structural-to-Functional Model",
+  "presetId": "intact",
+  "label": "Intact synthetic connectome",
+  "description": "Simulated FC follows the closed-form prediction and correlates with structure.",
+  "sourceKernelFile": "src/kernels/models/connectome.ts",
+  "experimentId": "EXP-038",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "maxSafeDtMs": 2.0,
+    "durationMs": 500,
+    "seed": 4219
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "x_mean": 0.0
+  },
+  "parameters": {
+    "PARAM-082": {
+      "symbol": "G_Connectome",
+      "value": 0.65,
+      "unit": "dimensionless"
+    },
+    "PARAM-083": {
+      "symbol": "v_cond_Connectome",
+      "value": 6.0,
+      "unit": "m/s"
+    },
+    "PARAM-084": {
+      "symbol": "sigma_Connectome",
+      "value": 0.1,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 180,
+    "maxDurationMs": 30000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

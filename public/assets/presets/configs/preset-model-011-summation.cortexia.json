@@ -1,0 +1,47 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-011-summation",
+  "modelId": "MODEL-011",
+  "modelName": "Single-Exponential Current-Based Synapse",
+  "presetId": "summation",
+  "label": "Temporal summation (100 Hz × 10)",
+  "description": "Linear summation of successive currents.",
+  "sourceKernelFile": "src/kernels/models/synapses.ts",
+  "experimentId": "EXP-021",
+  "numerical": {
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.5,
+    "durationMs": 500,
+    "seed": 4287
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "s": 0.0
+  },
+  "parameters": {
+    "PARAM-038": {
+      "symbol": "tau_syn_cuba",
+      "value": 5.0,
+      "unit": "ms"
+    },
+    "PARAM-039": {
+      "symbol": "w_syn_cuba",
+      "value": 50.0,
+      "unit": "pA"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 5000,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

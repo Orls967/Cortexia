@@ -1,0 +1,27 @@
+{
+  "id": "REF-LACHAUX-1999",
+  "type": "article-journal",
+  "title": "Measuring phase synchrony in brain signals",
+  "author": [
+    {
+      "family": "Lachaux",
+      "given": "J. P., Rodriguez, E., Martinerie, J."
+    },
+    {
+      "family": "Varela",
+      "given": "F. J."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1999
+      ]
+    ]
+  },
+  "container-title": "Human Brain Mapping",
+  "DOI": "10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C",
+  "URL": "https://doi.org/10.1002/(SICI)1097-0193(1999)8:4<194::AID-HBM4>3.0.CO;2-C",
+  "note": "Formulation and statistical testing of Phase-Locking Value (PLV) in neural signals",
+  "keyword": "Phase-Locking Value, Synchrony"
+}

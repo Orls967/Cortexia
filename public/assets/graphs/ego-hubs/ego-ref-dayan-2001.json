@@ -1,0 +1,385 @@
+{
+  "hubId": "REF-DAYAN-2001",
+  "hubLabel": "Dayan, P., & Abbott, L. F. (2001)",
+  "category": "SCIENTIFIC_REFERENCE",
+  "scale": "L9",
+  "totalDegree": 58,
+  "displayedNeighborCount": 28,
+  "nodes": [
+    {
+      "id": "REF-DAYAN-2001",
+      "label": "Dayan, P., & Abbott, L. F. (2001)",
+      "category": "SCIENTIFIC_REFERENCE",
+      "x": 360.0,
+      "y": 250.0,
+      "isHub": true
+    },
+    {
+      "id": "MECH-005",
+      "label": "Membrane Capacitive Charging & RC Low-Pass Filtering",
+      "category": "PHYSIOLOGICAL_MECHANISM",
+      "x": 360.0,
+      "y": 78.0,
+      "isHub": false
+    },
+    {
+      "id": "COG-LEARNING",
+      "label": "Multi-Mechanism Neural Learning (Hebbian, Error-Driven & Reinforcement)",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 388.5,
+      "y": 125.2,
+      "isHub": false
+    },
+    {
+      "id": "DOM-THEORY",
+      "label": "Theoretical & Mathematical Neuroscience",
+      "category": "COGNITIVE_CONCEPT",
+      "x": 434.6,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-010",
+      "label": "Multi-Compartment Coupled Membrane ODE",
+      "category": "EQUATION",
+      "x": 439.8,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "EQ-017",
+      "label": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
+      "category": "EQUATION",
+      "x": 494.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-018",
+      "label": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
+      "category": "EQUATION",
+      "x": 475.3,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "EQ-019",
+      "label": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
+      "category": "EQUATION",
+      "x": 527.7,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "EQ-024",
+      "label": "Connor-Stevens Transient A-Type Potassium Current (I_A)",
+      "category": "EQUATION",
+      "x": 488.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-027",
+      "label": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
+      "category": "EQUATION",
+      "x": 527.7,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "EQ-029",
+      "label": "Analytical CUBA-LIF Steady-State f-I Curve",
+      "category": "EQUATION",
+      "x": 475.3,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "EQ-039",
+      "label": "Single-Exponential Current-Based Synaptic Filter",
+      "category": "EQUATION",
+      "x": 494.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "EQ-040",
+      "label": "Alpha-Function Postsynaptic Conductance Kernel",
+      "category": "EQUATION",
+      "x": 439.8,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "EQ-066",
+      "label": "Basic Rate-Based Correlation Hebbian Learning Rule",
+      "category": "EQUATION",
+      "x": 434.6,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-076",
+      "label": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
+      "category": "EQUATION",
+      "x": 388.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-094",
+      "label": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
+      "category": "EQUATION",
+      "x": 360.0,
+      "y": 422.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-095",
+      "label": "Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2)",
+      "category": "EQUATION",
+      "x": 331.5,
+      "y": 374.8,
+      "isHub": false
+    },
+    {
+      "id": "EQ-096",
+      "label": "Fano Factor of Spike-Count Variability",
+      "category": "EQUATION",
+      "x": 285.4,
+      "y": 405.0,
+      "isHub": false
+    },
+    {
+      "id": "EQ-097",
+      "label": "Peri-Stimulus Time Histogram (PSTH)",
+      "category": "EQUATION",
+      "x": 280.2,
+      "y": 350.1,
+      "isHub": false
+    },
+    {
+      "id": "EQ-098",
+      "label": "Spike-Triggered Average (STA) Reverse Correlation",
+      "category": "EQUATION",
+      "x": 225.5,
+      "y": 357.2,
+      "isHub": false
+    },
+    {
+      "id": "EQ-099",
+      "label": "Normalized Spike-Train Cross-Correlogram (CCG)",
+      "category": "EQUATION",
+      "x": 244.7,
+      "y": 305.5,
+      "isHub": false
+    },
+    {
+      "id": "EQ-107",
+      "label": "Normalized Local Parameter Sensitivity Index",
+      "category": "EQUATION",
+      "x": 192.3,
+      "y": 288.3,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-013",
+      "label": "g_A_max (Connor-Stevens A-Current Conductance)",
+      "category": "PARAMETER",
+      "x": 232.0,
+      "y": 250.0,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-014",
+      "label": "E_A (A-Current Reversal Potential)",
+      "category": "PARAMETER",
+      "x": 192.3,
+      "y": 211.7,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-018",
+      "label": "tau_m_LIF (LIF Membrane Time Constant)",
+      "category": "PARAMETER",
+      "x": 244.7,
+      "y": 194.5,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-019",
+      "label": "R_m_LIF (LIF Membrane Input Resistance)",
+      "category": "PARAMETER",
+      "x": 225.5,
+      "y": 142.8,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-020",
+      "label": "V_th_LIF (LIF Spike Threshold Potential)",
+      "category": "PARAMETER",
+      "x": 280.2,
+      "y": 149.9,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-021",
+      "label": "V_reset_LIF (LIF Post-Spike Reset Potential)",
+      "category": "PARAMETER",
+      "x": 285.4,
+      "y": 95.0,
+      "isHub": false
+    },
+    {
+      "id": "PARAM-022",
+      "label": "tau_ref_LIF (LIF Absolute Refractory Period)",
+      "category": "PARAMETER",
+      "x": 331.5,
+      "y": 125.2,
+      "isHub": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "MECH-005",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "COG-LEARNING",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "DOM-THEORY",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-010",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-017",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-018",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-019",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-024",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-027",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-029",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-039",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-040",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-066",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-076",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-094",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-095",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-096",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-097",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-098",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-099",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "EQ-107",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-013",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-014",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-018",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-019",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-020",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-021",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    },
+    {
+      "source": "PARAM-022",
+      "target": "REF-DAYAN-2001",
+      "relationType": "DOCUMENTED_BY"
+    }
+  ],
+  "schemaVersion": "1.0.0"
+}

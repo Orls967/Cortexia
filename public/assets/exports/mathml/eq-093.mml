@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-093 Event-Related Potential (ERP) Trial Average and SEM: Extracts phase-locked evoked neural responses while suppressing background noise by 1/sqrt(M).">
+  <semantics>
+    <mrow><mrow><msub><mi>v</mi><mi>ERP</mi></msub><mo>(</mo><mi>τ</mi><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mi>M</mi><msub><mo>∑</mo><mi>m</mi></msub><mo>=</mo><msup><mn>1</mn><mi>M</mi></msup><mo>≤</mo><mi>ft</mi><mo>(</mo><msub><mi>v</mi><mi>m</mi></msub><mo>(</mo><msup><msub><mi>t</mi><mi>m</mi></msub><mi>trig</mi></msup><mo>+</mo><mi>τ</mi><mo>)</mo><mo>-</mo><msub><mi>μ</mi><mi>base</mi></msub><mo>,</mo><mi>m</mi><mo>)</mo><mo>,</mo><mi>qquad</mi><mi>SEM</mi><mo>(</mo><mi>τ</mi><mo>)</mo><mo>=</mo><mo>/</mo><mi>s</mi><mo>(</mo><mi>τ</mi><mo>)</mo><mo>√</mo><mi>M</mi></mrow></mrow>
+    <annotation encoding="application/x-tex">\bar{v}_{\mathrm{ERP}}(\tau) = \frac{1}{M}\sum_{m=1}^{M}\left(v_m(t_m^{\mathrm{trig}} + \tau) - \mu_{\mathrm{base}, m}\right), \qquad \mathrm{SEM}(\tau) = \frac{s(\tau)}{\sqrt{M}}</annotation>
+  </semantics>
+</math>

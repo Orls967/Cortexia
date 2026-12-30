@@ -1,0 +1,48 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-022-target10",
+  "modelId": "MODEL-022",
+  "modelName": "Vogels Inhibitory-Plasticity Balanced E/I Network",
+  "presetId": "target10",
+  "label": "Higher target rate (10 Hz)",
+  "description": "The set point moves with ρ₀.",
+  "sourceKernelFile": "src/kernels/models/networks.ts",
+  "experimentId": "EXP-031",
+  "numerical": {
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "maxSafeDtMs": 0.2,
+    "durationMs": 500,
+    "seed": 4253
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "V_mean": -65.0,
+    "w_IE_mean": 1.0
+  },
+  "parameters": {
+    "PARAM-066": {
+      "symbol": "rho0_Vogels",
+      "value": 5.0,
+      "unit": "Hz"
+    },
+    "PARAM-067": {
+      "symbol": "eta_Vogels",
+      "value": 0.001,
+      "unit": "dimensionless"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 2500,
+    "maxDurationMs": 10000,
+    "workerMemoryBudgetMb": 192
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

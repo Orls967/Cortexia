@@ -1,0 +1,123 @@
+{
+  "circuitId": "CIRC-024",
+  "name": "Anterolateral Spinothalamic Pain & Temperature Pathway",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "Substance P"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-DRG",
+      "mniMm": [
+        -29.2,
+        21.5,
+        -1.1
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-SPINAL-DORSAL-HORN",
+      "mniMm": [
+        -27.4,
+        -24.8,
+        12.4
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-SPINOTHALAMIC-TRACT",
+      "mniMm": [
+        7.8,
+        -40.9,
+        18.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-THALAMUS-VPL",
+      "mniMm": [
+        18.0,
+        -20.0,
+        6.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "mniMm": [
+        -42.0,
+        -28.0,
+        54.0
+      ]
+    },
+    {
+      "index": 5,
+      "entityId": "ANAT-INSULAR-LOBE",
+      "mniMm": [
+        38.0,
+        6.0,
+        2.0
+      ]
+    },
+    {
+      "index": 6,
+      "entityId": "ANAT-ACC",
+      "mniMm": [
+        0.0,
+        26.0,
+        24.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-DRG",
+      "target": "ANAT-SPINAL-DORSAL-HORN",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 8.04
+    },
+    {
+      "source": "ANAT-SPINAL-DORSAL-HORN",
+      "target": "ANAT-SPINOTHALAMIC-TRACT",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 6.52
+    },
+    {
+      "source": "ANAT-SPINOTHALAMIC-TRACT",
+      "target": "ANAT-THALAMUS-VPL",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.36
+    },
+    {
+      "source": "ANAT-THALAMUS-VPL",
+      "target": "ANAT-POSTCENTRAL-GYRUS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 12.88
+    },
+    {
+      "source": "ANAT-POSTCENTRAL-GYRUS",
+      "target": "ANAT-INSULAR-LOBE",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 16.88
+    },
+    {
+      "source": "ANAT-INSULAR-LOBE",
+      "target": "ANAT-ACC",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 8.04
+    }
+  ],
+  "references": [
+    "REF-BASBAUM-2009"
+  ],
+  "schemaVersion": "1.0.0"
+}

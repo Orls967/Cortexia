@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Myelination Architecture: CNS Oligodendrocyte vs PNS Schwann Cell">
+  <rect width="960" height="540" rx="16" fill="#0A0E17" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="44" fill="#F8FAFC" font-size="22" font-weight="700" font-family="Inter,system-ui,sans-serif">Myelination Architecture: CNS Oligodendrocyte vs PNS Schwann Cell</text>
+  <text x="36" y="66" fill="#38BDF8" font-size="12" font-family="ui-monospace,monospace">SALTATORY CONDUCTION BIOPHYSICS · INTERNODES, NODES OF RANVIER &amp;amp; LENGTH CONSTANT λ</text>
+  <line x1="36" y1="80" x2="924" y2="80" stroke="#1E293B" stroke-width="1"/>
+  
+        <rect x="40" y="106" width="424" height="364" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="1.4"/>
+        <text x="252" y="136" text-anchor="middle" fill="#38BDF8" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">CNS: Oligodendrocyte</text>
+        <text x="252" y="156" text-anchor="middle" fill="#94A3B8" font-size="11.5" font-family="Inter,system-ui,sans-serif">One cell myelinates up to 30–50 separate axon segments</text>
+        <!-- Soma -->
+        <circle cx="252" cy="214" r="22" fill="#38BDF8" fill-opacity="0.28" stroke="#38BDF8" stroke-width="2"/>
+        <text x="252" y="218" text-anchor="middle" fill="#E0F2FE" font-size="10" font-weight="700">OLIGO</text>
+        <!-- Processes to 2 axons -->
+        <path d="M236,232 L152,292 M268,232 L348,292 M242,235 L168,366 M262,235 L334,366" stroke="#38BDF8" stroke-width="2.2"/>
+        <!-- Axon 1 -->
+        <line x1="68" y1="298" x2="436" y2="298" stroke="#F59E0B" stroke-width="5"/>
+        <rect x="96" y="284" width="110" height="28" rx="10" fill="#0284C7" fill-opacity="0.7" stroke="#38BDF8"/>
+        <rect x="234" y="284" width="144" height="28" rx="10" fill="#0284C7" fill-opacity="0.7" stroke="#38BDF8"/>
+        <!-- Axon 2 -->
+        <line x1="68" y1="372" x2="436" y2="372" stroke="#F59E0B" stroke-width="5"/>
+        <rect x="112" y="358" width="124" height="28" rx="10" fill="#0284C7" fill-opacity="0.7" stroke="#38BDF8"/>
+        <rect x="264" y="358" width="124" height="28" rx="10" fill="#0284C7" fill-opacity="0.7" stroke="#38BDF8"/>
+        <text x="220" y="274" text-anchor="middle" fill="#FDE68A" font-size="10" font-family="ui-monospace,monospace">Node (Nav1.6)</text>
+        <text x="252" y="440" text-anchor="middle" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">No basal lamina · Limited axonal regeneration</text>
+
+        <rect x="496" y="106" width="424" height="364" rx="12" fill="#0F172A" stroke="#10B981" stroke-width="1.4"/>
+        <text x="708" y="136" text-anchor="middle" fill="#34D399" font-size="16" font-weight="700" font-family="Inter,system-ui,sans-serif">PNS: Schwann Cell</text>
+        <text x="708" y="156" text-anchor="middle" fill="#94A3B8" font-size="11.5" font-family="Inter,system-ui,sans-serif">1:1 ratio — each Schwann cell wraps one single internode</text>
+        <!-- Single PNS Axon with 2 Schwann wraps -->
+        <line x1="524" y1="312" x2="892" y2="312" stroke="#F59E0B" stroke-width="6"/>
+        <rect x="546" y="286" width="144" height="52" rx="18" fill="#059669" fill-opacity="0.55" stroke="#34D399" stroke-width="2"/>
+        <ellipse cx="618" cy="276" rx="18" ry="10" fill="#10B981"/>
+        <rect x="722" y="286" width="144" height="52" rx="18" fill="#059669" fill-opacity="0.55" stroke="#34D399" stroke-width="2"/>
+        <ellipse cx="794" cy="276" rx="18" ry="10" fill="#10B981"/>
+        <text x="706" y="266" text-anchor="middle" fill="#FDE68A" font-size="10" font-family="ui-monospace,monospace">Node of Ranvier</text>
+        <text x="618" y="317" text-anchor="middle" fill="#ECFDF5" font-size="11" font-weight="700">Internode 1</text>
+        <text x="794" y="317" text-anchor="middle" fill="#ECFDF5" font-size="11" font-weight="700">Internode 2</text>
+        <!-- Saltatory arc -->
+        <path d="M534,274 Q620,210 706,274 Q792,210 878,274" fill="none" stroke="#FBBF24" stroke-width="2.2" stroke-dasharray="5 3"/>
+        <text x="708" y="218" text-anchor="middle" fill="#FBBF24" font-size="11.5" font-weight="700" font-family="ui-monospace,monospace">Saltatory Jump (~50–120 m/s)</text>
+        <text x="708" y="440" text-anchor="middle" fill="#CBD5E1" font-size="12" font-family="Inter,system-ui,sans-serif">Surrounded by basal lamina · Supports peripheral regrowth</text>
+        
+  <line x1="36" y1="496" x2="924" y2="496" stroke="#1E293B" stroke-width="1"/>
+  <text x="36" y="520" fill="#64748B" font-size="11" font-family="ui-monospace,monospace">CORTEXIA ATLAS SPACE PLATE 09 · CELL-OLIGODENDROCYTE VS CELL-SCHWANN</text>
+</svg>

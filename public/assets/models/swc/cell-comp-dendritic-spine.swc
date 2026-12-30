@@ -1,0 +1,8 @@
+# CORTEXIA Curated Educational SWC Morphology (MIT_PROCEDURAL / Non-Experimental)
+# Entity ID: CELL-COMP-DENDRITIC-SPINE
+# Canonical Name: Dendritic Spine & Postsynaptic Density (PSD) Compartment
+# Category: SUBCELLULAR_COMPARTMENT
+# Columns: n T x y z R P (coordinates and radius in micrometers)
+1 1 0.0 0.0 0.0 2.0 -1
+2 3 0.0 1.2 0.0 0.25 1
+3 3 0.0 2.4 0.0 0.95 2

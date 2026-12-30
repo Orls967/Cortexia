@@ -1,0 +1,22 @@
+{
+  "_qaExpectedError": "ERR_DATASET_PARSE_INVALID",
+  "nodes": [
+    "A",
+    "B",
+    "C"
+  ],
+  "matrix": [
+    [
+      1.0,
+      0.5
+    ],
+    [
+      0.5,
+      1.0
+    ],
+    [
+      0.2,
+      0.3
+    ]
+  ]
+}

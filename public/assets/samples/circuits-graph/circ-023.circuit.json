@@ -1,0 +1,90 @@
+{
+  "circuitId": "CIRC-023",
+  "name": "Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Glutamate"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-DRG",
+      "mniMm": [
+        -33.8,
+        4.4,
+        15.3
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-SPINAL-CORD",
+      "mniMm": [
+        0.0,
+        -46.0,
+        -75.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-MEDULLA-OBLONGATA",
+      "mniMm": [
+        0.0,
+        -42.0,
+        -46.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-THALAMUS-VPL",
+      "mniMm": [
+        18.0,
+        -20.0,
+        6.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "mniMm": [
+        -42.0,
+        -28.0,
+        54.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-DRG",
+      "target": "ANAT-SPINAL-CORD",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 18.13
+    },
+    {
+      "source": "ANAT-SPINAL-CORD",
+      "target": "ANAT-MEDULLA-OBLONGATA",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 4.88
+    },
+    {
+      "source": "ANAT-MEDULLA-OBLONGATA",
+      "target": "ANAT-THALAMUS-VPL",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 9.88
+    },
+    {
+      "source": "ANAT-THALAMUS-VPL",
+      "target": "ANAT-POSTCENTRAL-GYRUS",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 12.88
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "REF-SCHULTZ-1997",
+  "type": "article-journal",
+  "title": "A neural substrate of prediction and reward",
+  "author": [
+    {
+      "family": "Schultz",
+      "given": "W., Dayan, P."
+    },
+    {
+      "family": "Montague",
+      "given": "P. R."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1997
+      ]
+    ]
+  },
+  "container-title": "Science",
+  "DOI": "10.1126/science.275.5306.1593",
+  "URL": "https://doi.org/10.1126/science.275.5306.1593",
+  "note": "Midbrain dopamine neurons encode temporal-difference reward prediction error",
+  "keyword": "Dopamine, Reward Prediction Error, Reinforcement Learning"
+}

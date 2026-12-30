@@ -1,0 +1,48 @@
+{
+  "format": "cortexia-workspace-preset",
+  "schemaVersion": "1.0.0",
+  "presetSlug": "preset-model-025-hyper",
+  "modelId": "MODEL-025",
+  "modelName": "Multiplicative Homeostatic Synaptic Scaling Model",
+  "presetId": "hyper",
+  "label": "Hyperdrive (×2)",
+  "description": "Doubling the afferent rate triggers downscaling.",
+  "sourceKernelFile": "src/kernels/models/plasticity.ts",
+  "experimentId": "EXP-035",
+  "numerical": {
+    "solver": "SOLVER-RK4",
+    "dtMs": 1.0,
+    "maxSafeDtMs": 5.0,
+    "durationMs": 500,
+    "seed": 4264
+  },
+  "stimulus": {
+    "kind": null,
+    "startMs": 20.0,
+    "durationMs": 200.0,
+    "amplitude": 10.0
+  },
+  "initialConditions": {
+    "r_bar": 5.0,
+    "w_mean": 0.5
+  },
+  "parameters": {
+    "PARAM-074": {
+      "symbol": "r_target_Homeo",
+      "value": 5.0,
+      "unit": "Hz"
+    },
+    "PARAM-075": {
+      "symbol": "tau_H_Homeo",
+      "value": 5000.0,
+      "unit": "ms"
+    }
+  },
+  "computeEnvelope": {
+    "maxUnitsInBrowser": 2000,
+    "maxDurationMs": 50000,
+    "workerMemoryBudgetMb": 64
+  },
+  "epistemicStatus": "SYNTHETIC_SIMULATION",
+  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+}

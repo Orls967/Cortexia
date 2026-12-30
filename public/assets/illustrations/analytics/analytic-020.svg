@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200" role="img" aria-label="Descriptive Statistics, Quantiles &amp; Parametric Distribution Fitting">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D16"/><stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <marker id="arrC" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#38BDF8"/></marker>
+    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#F59E0B"/></marker>
+    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9 z" fill="#10B981"/></marker>
+    <marker id="inhV" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><circle cx="5" cy="5" r="3.5" fill="#A855F7"/></marker>
+  </defs>
+  <rect width="360" height="200" rx="10" fill="url(#bg)" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="360" height="3" rx="1.5" fill="#A855F7"/>
+  <text x="16" y="24" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Descriptive Statistics, Quantiles &amp; Par…</text>
+  <text x="344" y="23" text-anchor="end" fill="#A855F7" font-family="JetBrains Mono, monospace" font-size="10">ANALYTIC-020</text>
+  <rect x="18" y="42" width="324" height="118" rx="6" fill="#090D16" stroke="#1E293B"/><polyline points="26.0,137.3 29.9,134.7 33.8,132.0 37.7,129.2 41.6,126.3 45.5,123.2 49.4,120.0 53.3,116.7 57.2,113.1 61.1,109.3 65.0,105.3 68.9,101.0 72.8,96.5 76.7,91.8 80.6,87.0 84.5,82.2 88.4,77.5 92.3,73.1 96.2,69.1 100.1,65.8 104.0,63.3 107.9,61.8 111.8,61.4 115.7,62.2 119.6,64.2 123.5,67.4 127.4,71.7 131.3,77.0 135.2,83.2 139.1,89.9 143.0,96.9 146.9,104.1 150.8,111.2 154.7,118.0 158.6,124.3 162.5,129.9 166.4,134.9 170.3,139.0 174.2,142.4 178.1,144.9 181.9,146.7 185.8,147.8 189.7,148.2 193.6,148.0 197.5,147.3 201.4,146.2 205.3,144.8 209.2,143.0 213.1,141.1 217.0,139.1 220.9,136.9 224.8,134.7 228.7,132.6 232.6,130.5 236.5,128.5 240.4,126.7 244.3,125.0 248.2,123.5 252.1,122.3 256.0,121.3 259.9,120.6 263.8,120.2 267.7,120.0 271.6,120.1 275.5,120.5 279.4,121.2 283.3,122.2 287.2,123.4 291.1,124.9 295.0,126.5 298.9,128.4 302.8,130.4 306.7,132.5 310.6,134.7 314.5,137.0 318.4,139.2 322.3,141.5 326.2,143.7 330.1,145.8 334.0,147.8" fill="none" stroke="#A855F7" stroke-width="2.4"/>
+  <text x="16" y="190" fill="#64748B" font-family="JetBrains Mono, monospace" font-size="9.5">STATISTICAL_INFERENCE · MOD-11</text>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_022" name="MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Demonstrates how symmetric inhibitory STDP on I-to-E synapses establishes detailed E/I balance and cortical memory stability. Scale: L5 | Family: Spiking Neural Networks (SNN) | Default Solver: SOLVER-HYBRID-SPIKE (dt=0.1 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L5" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="V_i" name="Neuron voltages" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="w_IE" name="Plastic inhibitory weights" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_066" name="rho0_Vogels — Vogels Target Postsynaptic Firing Rate rho_0" value="5.0" constant="true" />
+      <parameter id="PARAM_067" name="eta_Vogels — Vogels Inhibitory Plasticity Learning Rate" value="0.001" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="V_i">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>V_i</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="w_IE">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>w_IE</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

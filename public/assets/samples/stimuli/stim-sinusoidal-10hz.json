@@ -1,0 +1,14 @@
+{
+  "stimulusId": "STIM-SINUSOIDAL-10HZ",
+  "title": "10 Hz Alpha Sinusoidal Drive (Subthreshold Resonance)",
+  "kind": "sine",
+  "baseline": 0.0,
+  "amplitude": 10.0,
+  "startMs": 20.0,
+  "durationMs": 200.0,
+  "frequencyHz": 10.0,
+  "tauMs": null,
+  "sigma": null,
+  "seed": 1005,
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,58 @@
+{
+  "circuitId": "CIRC-017",
+  "name": "Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Dopamine"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-SUBSTANTIA-NIGRA",
+      "mniMm": [
+        10.0,
+        -18.0,
+        -11.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-PUTAMEN",
+      "mniMm": [
+        26.0,
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-CAUDATE-NUCLEUS",
+      "mniMm": [
+        14.0,
+        12.0,
+        12.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-SUBSTANTIA-NIGRA",
+      "target": "ANAT-PUTAMEN",
+      "sign": 0,
+      "neurotransmitter": "Dopamine",
+      "estimatedDelayMs": 4.79
+    },
+    {
+      "source": "ANAT-PUTAMEN",
+      "target": "ANAT-CAUDATE-NUCLEUS",
+      "sign": 0,
+      "neurotransmitter": "Dopamine",
+      "estimatedDelayMs": 3.09
+    }
+  ],
+  "references": [
+    "REF-ALEXANDER-1986"
+  ],
+  "schemaVersion": "1.0.0"
+}

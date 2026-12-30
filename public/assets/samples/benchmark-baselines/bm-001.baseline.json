@@ -1,0 +1,13 @@
+{
+  "benchmarkId": "BM-001",
+  "workload": "Cold Boot & Observatory Render",
+  "desktopBudgetSpec": "FCP \u2264 1.2 s, TTI \u2264 1.8 s",
+  "mobileBudgetSpec": "FCP \u2264 1.8 s, TTI \u2264 2.8 s",
+  "referenceDistributionMs": {
+    "p50": 12.0,
+    "p95": 17.4,
+    "p99": 21.8,
+    "ciFailThresholdMs": 27.2
+  },
+  "schemaVersion": "1.0.0"
+}

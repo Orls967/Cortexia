@@ -1,0 +1,93 @@
+{
+  "circuitId": "CIRC-025",
+  "name": "Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway",
+  "category": "LONG_RANGE_WHITE_MATTER_TRACT",
+  "primaryScale": "L7",
+  "dominantNeurotransmitters": [
+    "Endorphins",
+    "Serotonin",
+    "Norepinephrine",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-ACC",
+      "mniMm": [
+        0.0,
+        26.0,
+        24.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-PAG",
+      "mniMm": [
+        0.0,
+        -28.0,
+        -8.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-RAPHE-NUCLEI",
+      "mniMm": [
+        0.0,
+        -28.0,
+        -18.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-LOCUS-COERULEUS",
+      "mniMm": [
+        4.0,
+        -36.0,
+        -24.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-SPINAL-DORSAL-HORN",
+      "mniMm": [
+        28.7,
+        22.5,
+        15.4
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-ACC",
+      "target": "ANAT-PAG",
+      "sign": -1,
+      "neurotransmitter": "Endorphins",
+      "estimatedDelayMs": 10.46
+    },
+    {
+      "source": "ANAT-PAG",
+      "target": "ANAT-RAPHE-NUCLEI",
+      "sign": -1,
+      "neurotransmitter": "Endorphins",
+      "estimatedDelayMs": 1.67
+    },
+    {
+      "source": "ANAT-RAPHE-NUCLEI",
+      "target": "ANAT-LOCUS-COERULEUS",
+      "sign": -1,
+      "neurotransmitter": "Endorphins",
+      "estimatedDelayMs": 1.8
+    },
+    {
+      "source": "ANAT-LOCUS-COERULEUS",
+      "target": "ANAT-SPINAL-DORSAL-HORN",
+      "sign": -1,
+      "neurotransmitter": "Endorphins",
+      "estimatedDelayMs": 12.46
+    }
+  ],
+  "references": [
+    "REF-BASBAUM-2009"
+  ],
+  "schemaVersion": "1.0.0"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-054 2D Dynamical System Jacobian Trace-Determinant Stability: Classifies fixed points as stable/unstable nodes, spirals, saddles, or Hopf bifurcations.">
+  <semantics>
+    <mrow><mrow><msub><mi>λ</mi><mn>1</mn></msub><mo>,</mo><mn>2</mn></mrow><mo>=</mo><mrow><mo>/</mo><mi>Tr</mi><mo>(</mo><mi>J</mi><mo>)</mo><mi>pm</mi><mo>√</mo><mi>Tr</mi><mo>(</mo><mi>J</mi><msup><mo>)</mo><mn>2</mn></msup><mo>-</mo><mn>4</mn><mi>det</mi><mo>(</mo><mi>J</mi><mo>)</mo><mn>2</mn></mrow></mrow>
+    <annotation encoding="application/x-tex">\lambda_{1,2} = \frac{\mathrm{Tr}(\mathbf{J}) \pm \sqrt{\mathrm{Tr}(\mathbf{J})^2 - 4\det(\mathbf{J})}}{2}</annotation>
+  </semantics>
+</math>

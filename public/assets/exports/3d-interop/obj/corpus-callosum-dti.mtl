@@ -1,0 +1,7 @@
+# CORTEXIA v1.0.0 Wavefront Material — Corpus Callosum DTI Commissural Fiber Bundle
+newmtl mat_corpus-callosum-dti
+Ka 0.08 0.10 0.14
+Kd 0.9373 0.2667 0.2667
+Ks 0.25 0.25 0.25
+Ns 48.0
+d 1.0

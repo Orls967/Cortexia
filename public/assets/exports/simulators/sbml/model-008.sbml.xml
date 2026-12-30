@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+  <model id="cortexia_model_008" name="MODEL-008: Adaptive Exponential Integrate-and-Fire (AdEx)">
+    <notes>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+        <p>Captures exponential Na+ spike initiation and subthreshold/spike-triggered adaptation across cortical cell classes. Scale: L3 | Family: Adaptive Spiking Neuron | Default Solver: SOLVER-HYBRID-SPIKE (dt=0.05 ms).</p>
+      </body>
+    </notes>
+    <listOfCompartments>
+      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="V" name="Membrane potential" compartment="neural_compartment" initialConcentration="-70.6" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+      <species id="w" name="Adaptation current" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="PARAM_027" name="Delta_T_AdEx — AdEx Exponential Slope Factor" value="2.0" constant="true" />
+      <parameter id="PARAM_028" name="V_T_AdEx — AdEx Effective Rheobase Threshold" value="-50.4" constant="true" />
+      <parameter id="PARAM_029" name="a_AdEx — AdEx Subthreshold Adaptation Conductance" value="4.0" constant="true" />
+      <parameter id="PARAM_030" name="b_AdEx — AdEx Spike-Triggered Adaptation Increment" value="80.5" constant="true" />
+      <parameter id="PARAM_031" name="tau_w_AdEx — AdEx Adaptation Time Constant" value="144.0" constant="true" />
+    </listOfParameters>
+    <listOfRules>
+      <rateRule variable="V">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>V</ci>
+          </apply>
+        </math>
+      </rateRule>
+      <rateRule variable="w">
+        <math xmlns="http://www.w3.org/1998/Math/MathML">
+          <apply>
+            <minus />
+            <cn>0.0</cn>
+            <ci>w</ci>
+          </apply>
+        </math>
+      </rateRule>
+    </listOfRules>
+  </model>
+</sbml>

@@ -1,0 +1,23 @@
+{
+  "id": "REF-OJA-1982",
+  "type": "article-journal",
+  "title": "Simplified neuron model as a principal component analyzer",
+  "author": [
+    {
+      "family": "Oja",
+      "given": "E."
+    }
+  ],
+  "issued": {
+    "date-parts": [
+      [
+        1982
+      ]
+    ]
+  },
+  "container-title": "Journal of Mathematical Biology",
+  "DOI": "10.1007/BF00275687",
+  "URL": "https://doi.org/10.1007/BF00275687",
+  "note": "Multiplicatively normalized Hebbian learning rule converging to first principal eigenvector",
+  "keyword": "Hebbian Plasticity, PCA"
+}

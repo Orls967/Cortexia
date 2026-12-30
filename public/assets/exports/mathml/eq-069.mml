@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-069 Bi &amp; Poo Pair-Based STDP Exponential Timing Window: Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD.">
+  <semantics>
+    <mrow><mrow><mi>Δ</mi><mi>w</mi><mo>(</mo><mi>Δ</mi><mi>t</mi><mo>)</mo></mrow><mo>=</mo><mrow><mi>begin</mi><mi>cases</mi><mo>+</mo><msub><mi>A</mi><mi>+</mi></msub><mo>(</mo><mi>w</mi><mo>)</mo><mi>exp</mi><mo>(</mo><mo>-</mo><mi>Δ</mi><mi>t</mi><mo>/</mo><msub><mi>τ</mi><mi>+</mi></msub><mo>)</mo><mo>,</mo><mi>Δ</mi><mi>t</mi><mo>=</mo><msub><mi>t</mi><mi>post</mi></msub><mo>-</mo><msub><mi>t</mi><mi>pre</mi></msub><mn>0</mn><mo>-</mo><msub><mi>A</mi><mi>-</mi></msub><mo>(</mo><mi>w</mi><mo>)</mo><mi>exp</mi><mo>(</mo><mo>+</mo><mi>Δ</mi><mi>t</mi><mo>/</mo><msub><mi>τ</mi><mi>-</mi></msub><mo>)</mo><mo>,</mo><mi>Δ</mi><mi>t</mi><mn>0</mn><mi>end</mi><mi>cases</mi></mrow></mrow>
+    <annotation encoding="application/x-tex">\Delta w(\Delta t) = \begin{cases} +A_+(w)\exp(-\Delta t/\tau_+), &amp; \Delta t = t_{\mathrm{post}} - t_{\mathrm{pre}} &gt; 0 \\ -A_-(w)\exp(+\Delta t/\tau_-), &amp; \Delta t &lt; 0 \end{cases}</annotation>
+  </semantics>
+</math>

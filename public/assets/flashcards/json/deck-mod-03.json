@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-03",
+  "title": "MOD-03 · Membrane Biophysics, Ion Channels & Electrophysiology",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-03-01",
+      "front": "Biophysical role & ion specificity of Voltage-Gated Sodium Channel NaV1.1 (MOL-CH-NAV1-1)?",
+      "back": "Rapid voltage-activated Na+ channel enriched on fast-spiking PV+ GABAergic interneuron axons; sustains high-frequency inhibitory firing. [Ion: Na+ (Inward), Genes: SCN1A]",
+      "hint": "E_rev = 55.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-NAV1-1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-02",
+      "front": "Biophysical role & ion specificity of Voltage-Gated Sodium Channel NaV1.2 (MOL-CH-NAV1-2)?",
+      "back": "Somatodendritic and proximal AIS voltage-gated Na+ channel supporting action potential backpropagation into pyramidal dendrites. [Ion: Na+ (Inward), Genes: SCN2A]",
+      "hint": "E_rev = 55.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-NAV1-2",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-03",
+      "front": "Biophysical role & ion specificity of Voltage-Gated Sodium Channel NaV1.6 (MOL-CH-NAV1-6)?",
+      "back": "Low-threshold voltage-gated Na+ channel concentrated at the distal AIS and Nodes of Ranvier; primary initiator of action potentials and saltatory conduction. [Ion: Na+ (Inward), Genes: SCN8A]",
+      "hint": "E_rev = 55.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-NAV1-6",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-04",
+      "front": "Biophysical role & ion specificity of Peripheral Nociceptive Sodium Channel NaV1.7 (MOL-CH-NAV1-7)?",
+      "back": "Threshold-amplifying ramp Na+ channel expressed in DRG nociceptors and sympathetic ganglia. [Ion: Na+ (Inward), Genes: SCN9A]",
+      "hint": "E_rev = 55.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-NAV1-7",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-05",
+      "front": "Biophysical role & ion specificity of Low-Threshold Delayed-Rectifier Potassium Channel Kv1.1 (MOL-CH-KV1-1)?",
+      "back": "Juxtaparanodal and axonal low-threshold K+ channel dampening hyperexcitability and regulating spike timing precision. [Ion: K+ (Outward), Genes: KCNA1]",
+      "hint": "E_rev = -85.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-KV1-1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-06",
+      "front": "Biophysical role & ion specificity of Somatic Delayed-Rectifier Potassium Channel Kv2.1 (MOL-CH-KV2-1)?",
+      "back": "High-threshold somatodendritic delayed-rectifier K+ channel mediating action potential repolarization during repetitive firing. [Ion: K+ (Outward), Genes: KCNB1]",
+      "hint": "E_rev = -85.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-KV2-1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-07",
+      "front": "Biophysical role & ion specificity of Ultra-Fast Repolarizing Potassium Channel Kv3.1 (MOL-CH-KV3-1)?",
+      "back": "High-voltage-activating, rapidly deactivating K+ channel enabling sub-millisecond spike widths and >200 Hz firing in PV+ interneurons. [Ion: K+ (Outward), Genes: KCNC1]",
+      "hint": "E_rev = -85.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-KV3-1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-08",
+      "front": "Biophysical role & ion specificity of Transient A-Type Potassium Channel Kv4.2 (I_A) (MOL-CH-KV4-2)?",
+      "back": "Fast-inactivating somatodendritic K+ channel enabling continuous low-frequency Type I firing and attenuating backpropagating dendritic spikes. [Ion: K+ (Outward), Genes: KCND2]",
+      "hint": "E_rev = -85.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-KV4-2",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-09",
+      "front": "Biophysical role & ion specificity of Muscarinic-Sensitive M-Current Channel Kv7.2/7.3 (I_M) (MOL-CH-KV7-2)?",
+      "back": "Non-inactivating subthreshold K+ channel mediating spike-frequency adaptation; inhibited by muscarinic Gq/PIP2 depletion. [Ion: K+ (Outward), Genes: KCNQ2, KCNQ3]",
+      "hint": "E_rev = -85.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-KV7-2",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-10",
+      "front": "Biophysical role & ion specificity of L-Type Voltage-Gated Calcium Channel CaV1.2 (MOL-CH-CAV1-2)?",
+      "back": "High-voltage-activated somatodendritic Ca2+ channel coupling postsynaptic depolarization to CaMKII/CREB gene transcription and dendritic plateaus. [Ion: Ca2+ (Inward), Genes: CACNA1C]",
+      "hint": "E_rev = 120.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-CAV1-2",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-11",
+      "front": "Biophysical role & ion specificity of P/Q-Type Presynaptic Calcium Channel CaV2.1 (MOL-CH-CAV2-1)?",
+      "back": "Active-zone high-voltage Ca2+ channel tightly coupled to SNARE/synaptotagmin complexes to trigger fast synchronous vesicle exocytosis. [Ion: Ca2+ (Inward), Genes: CACNA1A]",
+      "hint": "E_rev = 120.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-CAV2-1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-12",
+      "front": "Biophysical role & ion specificity of N-Type Presynaptic Calcium Channel CaV2.2 (MOL-CH-CAV2-2)?",
+      "back": "Presynaptic Ca2+ channel mediating neurotransmitter release at central and primary nociceptive dorsal-horn synapses; inhibited by Gi/o GPCR beta-gamma subunits. [Ion: Ca2+ (Inward), Genes: CACNA1B]",
+      "hint": "E_rev = 120.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-CAV2-2",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-13",
+      "front": "Biophysical role & ion specificity of Low-Threshold T-Type Calcium Channel CaV3.1 (I_T) (MOL-CH-CAV3-1)?",
+      "back": "Transient low-voltage-activated Ca2+ channel de-inactivated by hyperpolarization, driving rebound burst firing in thalamocortical and TRN neurons. [Ion: Ca2+ (Inward), Genes: CACNA1G]",
+      "hint": "E_rev = 120.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-CAV3-1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-14",
+      "front": "Biophysical role & ion specificity of Hyperpolarization-Activated Cyclic-Nucleotide Channel HCN1/2 (I_h) (MOL-CH-HCN1)?",
+      "back": "Pacemaker channel activated by hyperpolarization and facilitated by cAMP; stabilizes resting potential, generates rhythmic bursting, and shapes dendritic resonance. [Ion: Mixed Na+/K+ (Inward at rest), Genes: HCN1, HCN2]",
+      "hint": "E_rev = -30.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-HCN1",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-15",
+      "front": "Biophysical role & ion specificity of Two-Pore-Domain Background Leak Potassium Channel (K2P / TREK / TASK) (MOL-CH-K2P-LEAK)?",
+      "back": "Voltage-independent background K+ channel establishing baseline membrane leak conductance g_L and negative resting membrane potential. [Ion: K+ (Outward Leak), Genes: KCNK2, KCNK3]",
+      "hint": "E_rev = -85.0 mV",
+      "scale": "L1",
+      "entityId": "MOL-CH-K2P-LEAK",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "channels"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-16",
+      "front": "State the biophysical meaning & units of EQ-001 (Nernst Equilibrium Potential).",
+      "back": "Reversal potential where net electrochemical flux of ion X is zero. | LaTeX: E_X = \\frac{RT}{zF} \\ln\\left(\\frac{[X]_{\\mathrm{out}}}{[X]_{\\mathrm{in}}}\\right) [Units: mV]",
+      "hint": "Domain: Thermodynamics",
+      "scale": "L3",
+      "entityId": "EQ-001",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-17",
+      "front": "State the biophysical meaning & units of EQ-002 (Goldman-Hodgkin-Katz (GHK) Voltage Equation).",
+      "back": "Steady-state membrane potential governed by multi-ion permeabilities and concentration gradients. | LaTeX: V_m = \\frac{RT}{F} \\ln\\left(\\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}\\right) [Units: mV]",
+      "hint": "Domain: Thermodynamics",
+      "scale": "L3",
+      "entityId": "EQ-002",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-18",
+      "front": "State the biophysical meaning & units of EQ-003 (GHK Constant-Field Ionic Current Equation).",
+      "back": "Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane. | LaTeX: I_X = P_X z^2 \\frac{V F^2}{RT} \\frac{[X]_i - [X]_o \\exp(-zVF/RT)}{1 - \\exp(-zVF/RT)} [Units: uA/cm^2]",
+      "hint": "Domain: Thermodynamics",
+      "scale": "L3",
+      "entityId": "EQ-003",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-19",
+      "front": "State the biophysical meaning & units of EQ-004 (Capacitive Transmembrane Current).",
+      "back": "Current required to charge the lipid bilayer membrane capacitance. | LaTeX: I_C = C_m \\frac{dV}{dt} [Units: uA/cm^2]",
+      "hint": "Domain: Membrane Biophysics",
+      "scale": "L3",
+      "entityId": "EQ-004",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-20",
+      "front": "State the biophysical meaning & units of EQ-005 (Ohmic Chord-Conductance Ionic Current).",
+      "back": "Ionic current driven by conductance and electrochemical driving force (V - E_ion). | LaTeX: I_{\\mathrm{ion}} = g_{\\mathrm{ion}}(V, t)\\,(V - E_{\\mathrm{ion}}) [Units: uA/cm^2]",
+      "hint": "Domain: Membrane Biophysics",
+      "scale": "L3",
+      "entityId": "EQ-005",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-21",
+      "front": "State the biophysical meaning & units of EQ-006 (Passive Membrane Time Constant).",
+      "back": "Characteristic exponential relaxation time of passive membrane voltage. | LaTeX: \\tau_m = R_m C_m = \\frac{C_m}{g_L} [Units: ms]",
+      "hint": "Domain: Membrane Biophysics",
+      "scale": "L3",
+      "entityId": "EQ-006",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-22",
+      "front": "State the biophysical meaning & units of EQ-007 (Passive Dendritic Electrotonic Space Constant).",
+      "back": "Characteristic distance over which steady-state subthreshold voltage decays by 1/e. | LaTeX: \\lambda = \\sqrt{\\frac{r_m}{r_i}} = \\sqrt{\\frac{d R_m}{4 R_i}} [Units: um]",
+      "hint": "Domain: Dendritic Cable",
+      "scale": "L3",
+      "entityId": "EQ-007",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-23",
+      "front": "State the biophysical meaning & units of EQ-008 (One-Dimensional Passive Cable PDE).",
+      "back": "Spatiotemporal diffusion and leak decay of subthreshold potential along a cylindrical neurite. | LaTeX: \\tau_m \\frac{\\partial V}{\\partial t} = \\lambda^2 \\frac{\\partial^2 V}{\\partial x^2} - (V - E_L) + r_m i_{\\mathrm{ext}}(x,t) [Units: mV]",
+      "hint": "Domain: Dendritic Cable",
+      "scale": "L3",
+      "entityId": "EQ-008",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-24",
+      "front": "State the biophysical meaning & units of EQ-009 (Rall 3/2 Power Law for Equivalent Dendritic Cylinder).",
+      "back": "Impedance-matching condition allowing a branched dendritic tree to collapse into an equivalent cylinder. | LaTeX: d_{\\mathrm{parent}}^{3/2} = \\sum_{k} d_{\\mathrm{daughter}, k}^{3/2} [Units: um^(3/2)]",
+      "hint": "Domain: Dendritic Cable",
+      "scale": "L3",
+      "entityId": "EQ-009",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-03-25",
+      "front": "State the biophysical meaning & units of EQ-010 (Multi-Compartment Coupled Membrane ODE).",
+      "back": "Discrete spatial compartmentalization of the cable equation for branched neuron morphologies. | LaTeX: C_k \\frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \\sum_{j \\in \\mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\\mathrm{syn},k}(t) [Units: pA]",
+      "hint": "Domain: Dendritic Cable",
+      "scale": "L3",
+      "entityId": "EQ-010",
+      "tags": [
+        "cortexia",
+        "mod-03",
+        "equations"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

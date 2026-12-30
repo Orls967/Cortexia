@@ -1,0 +1,460 @@
+{
+  "deckId": "DECK-MOD-11",
+  "title": "MOD-11 · Open Datasets, Provenance & Reproducibility",
+  "cardCount": 25,
+  "algorithm": "SM-2",
+  "schemaVersion": "1.0.0",
+  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "cards": [
+    {
+      "cardId": "FC-MOD-11-01",
+      "front": "Summarize dataset DSET-001 (DSET-001) and its licensing/scope.",
+      "back": "34 gyral cortical regions per hemisphere with MNI152 centroids, surface areas, and TNA mappings. [License: CC0-1.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-001",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-02",
+      "front": "Summarize dataset DSET-002 (DSET-002) and its licensing/scope.",
+      "back": "74 sulcal and gyral cortical subdivisions per hemisphere following standard anatomical nomenclature. [License: CC0-1.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-002",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-03",
+      "front": "Summarize dataset DSET-003 (DSET-003) and its licensing/scope.",
+      "back": "180 multimodal cortical areas per hemisphere defined by architecture, function, connectivity, and topography. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-003",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-04",
+      "front": "Summarize dataset DSET-004 (DSET-004) and its licensing/scope.",
+      "back": "Cytoarchitectonic laminar density profiles and probabilistic stereotaxic bounds across cortical and subcortical areas. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-004",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-05",
+      "front": "Summarize dataset DSET-005 (DSET-005) and its licensing/scope.",
+      "back": "Regionally aggregated transcriptomic expression profiles for major NaV, KV, CaV, AMPA, NMDA, and GABA receptor subunits. [License: ALLEN_NONCOMMERCIAL, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-005",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-06",
+      "front": "Summarize dataset DSET-006 (DSET-006) and its licensing/scope.",
+      "back": "3D 7-column SWC morphological tree of a mammalian hippocampal CA1 pyramidal cell (soma, basal skirt, apical trunk, tuft). [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-006",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-07",
+      "front": "Summarize dataset DSET-007 (DSET-007) and its licensing/scope.",
+      "back": "3D SWC morphology of a Layer 5 thick-tufted pyramidal neuron used in Studio B and multi-compartment cable simulations. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-007",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-08",
+      "front": "Summarize dataset DSET-008 (DSET-008) and its licensing/scope.",
+      "back": "Multipolar aspiny dendritic tree and dense local perisomatic axonal arbor of a cortical PV+ basket cell. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-008",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-09",
+      "front": "Summarize dataset DSET-009 (DSET-009) and its licensing/scope.",
+      "back": "Planar high-branching dendritic fan of a cerebellar Purkinje neuron demonstrating Rall branching geometry. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-009",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-10",
+      "front": "Summarize dataset DSET-010 (DSET-010) and its licensing/scope.",
+      "back": "3D morphological skeletons of a gray-matter protoplasmic astrocyte and a ramified parenchymal microglial cell. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-010",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-11",
+      "front": "Summarize dataset DSET-011 (DSET-011) and its licensing/scope.",
+      "back": "High-precision reference traces of V(t), m(t), h(t), n(t), I_Na(t), and I_K(t) at 6.3 C for solver verification. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-011",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-12",
+      "front": "Summarize dataset DSET-012 (DSET-012) and its licensing/scope.",
+      "back": "Subthreshold and suprathreshold current-clamp voltage traces illustrating human pyramidal spike-frequency adaptation and sag. [License: ALLEN_NONCOMMERCIAL, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-012",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-13",
+      "front": "Summarize dataset DSET-013 (DSET-013) and its licensing/scope.",
+      "back": "Simultaneous CA1 local field potential (theta 6–8 Hz) and sorted pyramidal/interneuron spike trains. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-013",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-14",
+      "front": "Summarize dataset DSET-014 (DSET-014) and its licensing/scope.",
+      "back": "Paired pre/post spike timing intervals Delta_t (-100 to +100 ms) and resulting percentage EPSC potentiation/depression. [License: CC-BY-4.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-014",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-15",
+      "front": "Summarize dataset DSET-015 (DSET-015) and its licensing/scope.",
+      "back": "16-channel 10-20 scalp EEG epoch showing strong posterior 8–12 Hz alpha rhythm during eyes-closed relaxation vs Berger suppression on eye opening. [License: CC0-1.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-015",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-16",
+      "front": "Summarize dataset DSET-016 (DSET-016) and its licensing/scope.",
+      "back": "40 stimulus-locked EEG trials (-200 to +600 ms) demonstrating single-trial noise reduction and P100/N170 ERP extraction. [License: CC0-1.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-016",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-17",
+      "front": "Summarize dataset DSET-017 (DSET-017) and its licensing/scope.",
+      "back": "68x68 symmetric structural connectivity weight matrix W_ij and fiber distance matrix d_ij (mm) for whole-brain modeling. [License: CC0-1.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-017",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-18",
+      "front": "Summarize dataset DSET-018 (DSET-018) and its licensing/scope.",
+      "back": "68x68 empirical functional connectivity matrix highlighting Default Mode, Frontoparietal, Visual, and Somatomotor modules. [License: CC0-1.0, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-018",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-19",
+      "front": "Summarize dataset DSET-019 (DSET-019) and its licensing/scope.",
+      "back": "Exact mathematical test signal containing 10 Hz alpha, 40 Hz gamma bursts, linear chirp, and 50 Hz artifact for validating filters, Welch PSD, and Morlet wavelets. [License: SYNTHETIC_INTERNAL, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-019",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-20",
+      "front": "Summarize dataset DSET-020 (DSET-020) and its licensing/scope.",
+      "back": "50 synthetic spike trains with known analytical firing rates, CV_ISI=1.0 vs 0.2, Fano factor, and 2.0 ms monosynaptic cross-correlation peaks. [License: SYNTHETIC_INTERNAL, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-020",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-21",
+      "front": "Summarize dataset DSET-021 (DSET-021) and its licensing/scope.",
+      "back": "Gaussian white-noise current trace and resulting LIF spike times with known exponential integration kernel for STA validation. [License: SYNTHETIC_INTERNAL, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-021",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-22",
+      "front": "Summarize dataset DSET-022 (DSET-022) and its licensing/scope.",
+      "back": "Four reference adjacency matrices with exact analytical clustering C, path length L, modularity Q, and hub centrality for verifying MOD-06/MOD-11 graph algorithms. [License: SYNTHETIC_INTERNAL, Modality: Multi]",
+      "hint": "ADR-012 Provenance",
+      "scale": "L9",
+      "entityId": "DSET-022",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "datasets"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-23",
+      "front": "Define analytical formula EQ-081 (Node Degree and Weighted Node Strength).",
+      "back": "Fundamental local connectivity centrality of brain network node i. | k_i = \\sum_{j=1}^N A_{ij}, \\qquad s_i^{\\mathrm{out}} = \\sum_{j=1}^N W_{ij}, \\qquad s_i^{\\mathrm{in}} = \\sum_{j=1}^N W_{ji}",
+      "hint": "Network Science",
+      "scale": "L9",
+      "entityId": "EQ-081",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "analytics-eq"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-24",
+      "front": "Define analytical formula EQ-082 (Watts-Strogatz Local and Global Clustering Coefficient).",
+      "back": "Fraction of a node's neighbors that are also directly connected to each other (cliquishness). | C_i = \\frac{2t_i}{k_i(k_i - 1)}, \\qquad t_i = \\frac{1}{2}\\sum_{j,h} A_{ij}A_{ih}A_{jh}, \\qquad C = \\frac{1}{N}\\sum_{i=1}^N C_i",
+      "hint": "Network Science",
+      "scale": "L9",
+      "entityId": "EQ-082",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "analytics-eq"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-MOD-11-25",
+      "front": "Define analytical formula EQ-083 (Characteristic Path Length and Global Efficiency).",
+      "back": "Quantifies global functional integration capacity across connected and disconnected graphs. | L = \\frac{1}{N(N-1)}\\sum_{i \\neq j} d_{ij}, \\qquad E_{\\mathrm{glob}} = \\frac{1}{N(N-1)}\\sum_{i \\neq j} \\frac{1}{d_{ij}}",
+      "hint": "Network Science",
+      "scale": "L9",
+      "entityId": "EQ-083",
+      "tags": [
+        "cortexia",
+        "mod-11",
+        "analytics-eq"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    }
+  ]
+}

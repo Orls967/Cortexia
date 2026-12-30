@@ -1,0 +1,91 @@
+{
+  "circuitId": "CIRC-015",
+  "name": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+  "category": "REGIONAL_CANONICAL_CIRCUIT",
+  "primaryScale": "L6",
+  "dominantNeurotransmitters": [
+    "Glutamate",
+    "GABA"
+  ],
+  "nodes": [
+    {
+      "index": 0,
+      "entityId": "ANAT-THALAMUS",
+      "mniMm": [
+        12.0,
+        -18.0,
+        8.0
+      ]
+    },
+    {
+      "index": 1,
+      "entityId": "ANAT-AMYGDALA-BLA",
+      "mniMm": [
+        25.0,
+        -4.0,
+        -20.0
+      ]
+    },
+    {
+      "index": 2,
+      "entityId": "ANAT-OFC-VMPFC",
+      "mniMm": [
+        12.0,
+        42.0,
+        -14.0
+      ]
+    },
+    {
+      "index": 3,
+      "entityId": "ANAT-AMYGDALA-CEA",
+      "mniMm": [
+        20.0,
+        -3.0,
+        -15.0
+      ]
+    },
+    {
+      "index": 4,
+      "entityId": "ANAT-PAG",
+      "mniMm": [
+        0.0,
+        -28.0,
+        -8.0
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "ANAT-THALAMUS",
+      "target": "ANAT-AMYGDALA-BLA",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.65
+    },
+    {
+      "source": "ANAT-AMYGDALA-BLA",
+      "target": "ANAT-OFC-VMPFC",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 8.03
+    },
+    {
+      "source": "ANAT-OFC-VMPFC",
+      "target": "ANAT-AMYGDALA-CEA",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 7.62
+    },
+    {
+      "source": "ANAT-AMYGDALA-CEA",
+      "target": "ANAT-PAG",
+      "sign": -1,
+      "neurotransmitter": "Glutamate",
+      "estimatedDelayMs": 5.46
+    }
+  ],
+  "references": [
+    "REF-KANDEL-2021"
+  ],
+  "schemaVersion": "1.0.0"
+}

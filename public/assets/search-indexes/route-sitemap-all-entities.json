@@ -1,0 +1,3086 @@
+{
+  "baseUrl": "https://orls967.github.io/Cortexia",
+  "entityRouteCount": 616,
+  "routes": [
+    {
+      "id": "ANAT-NERVOUS-SYSTEM",
+      "route": "/knowledge/ANAT-NERVOUS-SYSTEM",
+      "domain": "Neuroanatomy (ROOT)"
+    },
+    {
+      "id": "ANAT-CNS",
+      "route": "/knowledge/ANAT-CNS",
+      "domain": "Neuroanatomy (ROOT)"
+    },
+    {
+      "id": "ANAT-PNS",
+      "route": "/knowledge/ANAT-PNS",
+      "domain": "Neuroanatomy (PERIPHERAL_NERVOUS_SYSTEM)"
+    },
+    {
+      "id": "ANAT-ENCEPHALON",
+      "route": "/knowledge/ANAT-ENCEPHALON",
+      "domain": "Neuroanatomy (ROOT)"
+    },
+    {
+      "id": "ANAT-FOREBRAIN",
+      "route": "/knowledge/ANAT-FOREBRAIN",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-TELENCEPHALON",
+      "route": "/knowledge/ANAT-TELENCEPHALON",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-DIENCEPHALON",
+      "route": "/knowledge/ANAT-DIENCEPHALON",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-LEFT-HEMISPHERE",
+      "route": "/knowledge/ANAT-LEFT-HEMISPHERE",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-RIGHT-HEMISPHERE",
+      "route": "/knowledge/ANAT-RIGHT-HEMISPHERE",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-CORPUS-CALLOSUM",
+      "route": "/knowledge/ANAT-CORPUS-CALLOSUM",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-ANTERIOR-COMMISSURE",
+      "route": "/knowledge/ANAT-ANTERIOR-COMMISSURE",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-POSTERIOR-COMMISSURE",
+      "route": "/knowledge/ANAT-POSTERIOR-COMMISSURE",
+      "domain": "Neuroanatomy (HEMISPHERES_COMMISSURES)"
+    },
+    {
+      "id": "ANAT-FRONTAL-LOBE",
+      "route": "/knowledge/ANAT-FRONTAL-LOBE",
+      "domain": "Neuroanatomy (CEREBRAL_LOBES)"
+    },
+    {
+      "id": "ANAT-PARIETAL-LOBE",
+      "route": "/knowledge/ANAT-PARIETAL-LOBE",
+      "domain": "Neuroanatomy (CEREBRAL_LOBES)"
+    },
+    {
+      "id": "ANAT-TEMPORAL-LOBE",
+      "route": "/knowledge/ANAT-TEMPORAL-LOBE",
+      "domain": "Neuroanatomy (CEREBRAL_LOBES)"
+    },
+    {
+      "id": "ANAT-OCCIPITAL-LOBE",
+      "route": "/knowledge/ANAT-OCCIPITAL-LOBE",
+      "domain": "Neuroanatomy (CEREBRAL_LOBES)"
+    },
+    {
+      "id": "ANAT-INSULAR-LOBE",
+      "route": "/knowledge/ANAT-INSULAR-LOBE",
+      "domain": "Neuroanatomy (CEREBRAL_LOBES)"
+    },
+    {
+      "id": "ANAT-LIMBIC-LOBE",
+      "route": "/knowledge/ANAT-LIMBIC-LOBE",
+      "domain": "Neuroanatomy (CEREBRAL_LOBES)"
+    },
+    {
+      "id": "ANAT-PRECENTRAL-GYRUS",
+      "route": "/knowledge/ANAT-PRECENTRAL-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-POSTCENTRAL-GYRUS",
+      "route": "/knowledge/ANAT-POSTCENTRAL-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "route": "/knowledge/ANAT-SUPERIOR-FRONTAL-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-DLPFC",
+      "route": "/knowledge/ANAT-DLPFC",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-IFG-BROCA",
+      "route": "/knowledge/ANAT-IFG-BROCA",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-OFC-VMPFC",
+      "route": "/knowledge/ANAT-OFC-VMPFC",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "route": "/knowledge/ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-FUSIFORM-GYRUS",
+      "route": "/knowledge/ANAT-FUSIFORM-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "route": "/knowledge/ANAT-ANGULAR-SUPRAMARGINAL",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-CINGULATE-GYRUS",
+      "route": "/knowledge/ANAT-CINGULATE-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-ACC",
+      "route": "/knowledge/ANAT-ACC",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-PCC",
+      "route": "/knowledge/ANAT-PCC",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "route": "/knowledge/ANAT-PARAHIPPOCAMPAL-GYRUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-CENTRAL-SULCUS",
+      "route": "/knowledge/ANAT-CENTRAL-SULCUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-LATERAL-SULCUS",
+      "route": "/knowledge/ANAT-LATERAL-SULCUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-CALCARINE-SULCUS",
+      "route": "/knowledge/ANAT-CALCARINE-SULCUS",
+      "domain": "Neuroanatomy (GYRI_AND_SULCI)"
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L23",
+      "route": "/knowledge/ANAT-NEOCORTEX-L23",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-NEOCORTEX-L456",
+      "route": "/knowledge/ANAT-NEOCORTEX-L456",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-HIPPOCAMPAL-FORMATION",
+      "route": "/knowledge/ANAT-HIPPOCAMPAL-FORMATION",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS",
+      "route": "/knowledge/ANAT-HIPPOCAMPUS",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-DENTATE-GYRUS",
+      "route": "/knowledge/ANAT-DENTATE-GYRUS",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA3",
+      "route": "/knowledge/ANAT-HIPPOCAMPUS-CA3",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA2",
+      "route": "/knowledge/ANAT-HIPPOCAMPUS-CA2",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-HIPPOCAMPUS-CA1",
+      "route": "/knowledge/ANAT-HIPPOCAMPUS-CA1",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-SUBICULUM",
+      "route": "/knowledge/ANAT-SUBICULUM",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-ENTORHINAL-CORTEX",
+      "route": "/knowledge/ANAT-ENTORHINAL-CORTEX",
+      "domain": "Neuroanatomy (HIPPOCAMPAL_FORMATION)"
+    },
+    {
+      "id": "ANAT-AMYGDALA",
+      "route": "/knowledge/ANAT-AMYGDALA",
+      "domain": "Neuroanatomy (AMYGDALA_LIMBIC)"
+    },
+    {
+      "id": "ANAT-AMYGDALA-BLA",
+      "route": "/knowledge/ANAT-AMYGDALA-BLA",
+      "domain": "Neuroanatomy (AMYGDALA_LIMBIC)"
+    },
+    {
+      "id": "ANAT-AMYGDALA-CEA",
+      "route": "/knowledge/ANAT-AMYGDALA-CEA",
+      "domain": "Neuroanatomy (AMYGDALA_LIMBIC)"
+    },
+    {
+      "id": "ANAT-SEPTAL-NUCLEI",
+      "route": "/knowledge/ANAT-SEPTAL-NUCLEI",
+      "domain": "Neuroanatomy (AMYGDALA_LIMBIC)"
+    },
+    {
+      "id": "ANAT-BASAL-GANGLIA",
+      "route": "/knowledge/ANAT-BASAL-GANGLIA",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-STRIATUM",
+      "route": "/knowledge/ANAT-STRIATUM",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-CAUDATE-NUCLEUS",
+      "route": "/knowledge/ANAT-CAUDATE-NUCLEUS",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-PUTAMEN",
+      "route": "/knowledge/ANAT-PUTAMEN",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-NUCLEUS-ACCUMBENS",
+      "route": "/knowledge/ANAT-NUCLEUS-ACCUMBENS",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-GPE",
+      "route": "/knowledge/ANAT-GPE",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-GPI",
+      "route": "/knowledge/ANAT-GPI",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-STN",
+      "route": "/knowledge/ANAT-STN",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-SUBSTANTIA-NIGRA",
+      "route": "/knowledge/ANAT-SUBSTANTIA-NIGRA",
+      "domain": "Neuroanatomy (BASAL_GANGLIA)"
+    },
+    {
+      "id": "ANAT-THALAMUS",
+      "route": "/knowledge/ANAT-THALAMUS",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-THALAMUS-VPL",
+      "route": "/knowledge/ANAT-THALAMUS-VPL",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-THALAMUS-VPM",
+      "route": "/knowledge/ANAT-THALAMUS-VPM",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-THALAMUS-VL",
+      "route": "/knowledge/ANAT-THALAMUS-VL",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-LGN",
+      "route": "/knowledge/ANAT-LGN",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-MGN",
+      "route": "/knowledge/ANAT-MGN",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-THALAMUS-MD",
+      "route": "/knowledge/ANAT-THALAMUS-MD",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-PULVINAR",
+      "route": "/knowledge/ANAT-PULVINAR",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-TRN",
+      "route": "/knowledge/ANAT-TRN",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-HYPOTHALAMUS",
+      "route": "/knowledge/ANAT-HYPOTHALAMUS",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-SCN",
+      "route": "/knowledge/ANAT-SCN",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-PVN-HYPO",
+      "route": "/knowledge/ANAT-PVN-HYPO",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-PITUITARY-GLAND",
+      "route": "/knowledge/ANAT-PITUITARY-GLAND",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-CEREBELLUM",
+      "route": "/knowledge/ANAT-CEREBELLUM",
+      "domain": "Neuroanatomy (CEREBELLUM)"
+    },
+    {
+      "id": "ANAT-CEREBELLAR-CORTEX",
+      "route": "/knowledge/ANAT-CEREBELLAR-CORTEX",
+      "domain": "Neuroanatomy (CEREBELLUM)"
+    },
+    {
+      "id": "ANAT-CEREBELLAR-VERMIS",
+      "route": "/knowledge/ANAT-CEREBELLAR-VERMIS",
+      "domain": "Neuroanatomy (CEREBELLUM)"
+    },
+    {
+      "id": "ANAT-FLOCCULONODULAR-LOBE",
+      "route": "/knowledge/ANAT-FLOCCULONODULAR-LOBE",
+      "domain": "Neuroanatomy (CEREBELLUM)"
+    },
+    {
+      "id": "ANAT-DENTATE-NUCLEUS",
+      "route": "/knowledge/ANAT-DENTATE-NUCLEUS",
+      "domain": "Neuroanatomy (CEREBELLUM)"
+    },
+    {
+      "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "route": "/knowledge/ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+      "domain": "Neuroanatomy (CEREBELLUM)"
+    },
+    {
+      "id": "ANAT-HINDBRAIN",
+      "route": "/knowledge/ANAT-HINDBRAIN",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-MIDBRAIN",
+      "route": "/knowledge/ANAT-MIDBRAIN",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-SUPERIOR-COLLICULUS",
+      "route": "/knowledge/ANAT-SUPERIOR-COLLICULUS",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-INFERIOR-COLLICULUS",
+      "route": "/knowledge/ANAT-INFERIOR-COLLICULUS",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-VTA",
+      "route": "/knowledge/ANAT-VTA",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-PAG",
+      "route": "/knowledge/ANAT-PAG",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-PONS",
+      "route": "/knowledge/ANAT-PONS",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-LOCUS-COERULEUS",
+      "route": "/knowledge/ANAT-LOCUS-COERULEUS",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-RAPHE-NUCLEI",
+      "route": "/knowledge/ANAT-RAPHE-NUCLEI",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-MEDULLA-OBLONGATA",
+      "route": "/knowledge/ANAT-MEDULLA-OBLONGATA",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-NTS",
+      "route": "/knowledge/ANAT-NTS",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-VESTIBULAR-NUCLEI",
+      "route": "/knowledge/ANAT-VESTIBULAR-NUCLEI",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-VENTRICULAR-SYSTEM",
+      "route": "/knowledge/ANAT-VENTRICULAR-SYSTEM",
+      "domain": "Neuroanatomy (VENTRICULAR_MENINGEAL)"
+    },
+    {
+      "id": "ANAT-LATERAL-VENTRICLES",
+      "route": "/knowledge/ANAT-LATERAL-VENTRICLES",
+      "domain": "Neuroanatomy (VENTRICULAR_MENINGEAL)"
+    },
+    {
+      "id": "ANAT-THIRD-VENTRICLE",
+      "route": "/knowledge/ANAT-THIRD-VENTRICLE",
+      "domain": "Neuroanatomy (VENTRICULAR_MENINGEAL)"
+    },
+    {
+      "id": "ANAT-FOURTH-VENTRICLE",
+      "route": "/knowledge/ANAT-FOURTH-VENTRICLE",
+      "domain": "Neuroanatomy (VENTRICULAR_MENINGEAL)"
+    },
+    {
+      "id": "ANAT-MENINGES-BBB",
+      "route": "/knowledge/ANAT-MENINGES-BBB",
+      "domain": "Neuroanatomy (VENTRICULAR_MENINGEAL)"
+    },
+    {
+      "id": "ANAT-SPINAL-CORD",
+      "route": "/knowledge/ANAT-SPINAL-CORD",
+      "domain": "Neuroanatomy (SPINAL_CORD)"
+    },
+    {
+      "id": "ANAT-SPINAL-DORSAL-HORN",
+      "route": "/knowledge/ANAT-SPINAL-DORSAL-HORN",
+      "domain": "Neuroanatomy (SPINAL_CORD)"
+    },
+    {
+      "id": "ANAT-SPINAL-VENTRAL-HORN",
+      "route": "/knowledge/ANAT-SPINAL-VENTRAL-HORN",
+      "domain": "Neuroanatomy (SPINAL_CORD)"
+    },
+    {
+      "id": "ANAT-CORTICOSPINAL-TRACT",
+      "route": "/knowledge/ANAT-CORTICOSPINAL-TRACT",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-SPINOTHALAMIC-TRACT",
+      "route": "/knowledge/ANAT-SPINOTHALAMIC-TRACT",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-DRG",
+      "route": "/knowledge/ANAT-DRG",
+      "domain": "Neuroanatomy (PERIPHERAL_NERVOUS_SYSTEM)"
+    },
+    {
+      "id": "ANAT-SYMPATHETIC-CHAIN",
+      "route": "/knowledge/ANAT-SYMPATHETIC-CHAIN",
+      "domain": "Neuroanatomy (PERIPHERAL_NERVOUS_SYSTEM)"
+    },
+    {
+      "id": "ANAT-PARASYMPATHETIC-ENTERIC",
+      "route": "/knowledge/ANAT-PARASYMPATHETIC-ENTERIC",
+      "domain": "Neuroanatomy (PERIPHERAL_NERVOUS_SYSTEM)"
+    },
+    {
+      "id": "ANAT-CN-I",
+      "route": "/knowledge/ANAT-CN-I",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-II",
+      "route": "/knowledge/ANAT-CN-II",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-III",
+      "route": "/knowledge/ANAT-CN-III",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-IV",
+      "route": "/knowledge/ANAT-CN-IV",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-V",
+      "route": "/knowledge/ANAT-CN-V",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-VI",
+      "route": "/knowledge/ANAT-CN-VI",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-VII",
+      "route": "/knowledge/ANAT-CN-VII",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-VIII",
+      "route": "/knowledge/ANAT-CN-VIII",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-IX",
+      "route": "/knowledge/ANAT-CN-IX",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-X",
+      "route": "/knowledge/ANAT-CN-X",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-XI",
+      "route": "/knowledge/ANAT-CN-XI",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-CN-XII",
+      "route": "/knowledge/ANAT-CN-XII",
+      "domain": "Neuroanatomy (CRANIAL_NERVES)"
+    },
+    {
+      "id": "ANAT-INTERNAL-CAPSULE",
+      "route": "/knowledge/ANAT-INTERNAL-CAPSULE",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-ARCUATE-FASCICULUS",
+      "route": "/knowledge/ANAT-ARCUATE-FASCICULUS",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-UNCINATE-FASCICULUS",
+      "route": "/knowledge/ANAT-UNCINATE-FASCICULUS",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-CINGULUM-BUNDLE",
+      "route": "/knowledge/ANAT-CINGULUM-BUNDLE",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-FORNIX",
+      "route": "/knowledge/ANAT-FORNIX",
+      "domain": "Neuroanatomy (WHITE_MATTER_TRACTS)"
+    },
+    {
+      "id": "ANAT-MAMMILLARY-BODIES",
+      "route": "/knowledge/ANAT-MAMMILLARY-BODIES",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-EPITHALAMUS-HABENULA",
+      "route": "/knowledge/ANAT-EPITHALAMUS-HABENULA",
+      "domain": "Neuroanatomy (THALAMUS_HYPOTHALAMUS)"
+    },
+    {
+      "id": "ANAT-NUCLEUS-BASALIS",
+      "route": "/knowledge/ANAT-NUCLEUS-BASALIS",
+      "domain": "Neuroanatomy (AMYGDALA_LIMBIC)"
+    },
+    {
+      "id": "ANAT-RED-NUCLEUS",
+      "route": "/knowledge/ANAT-RED-NUCLEUS",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-INFERIOR-OLIVE",
+      "route": "/knowledge/ANAT-INFERIOR-OLIVE",
+      "domain": "Neuroanatomy (BRAINSTEM)"
+    },
+    {
+      "id": "ANAT-RETINA",
+      "route": "/knowledge/ANAT-RETINA",
+      "domain": "Neuroanatomy (PERIPHERAL_NERVOUS_SYSTEM)"
+    },
+    {
+      "id": "ANAT-COCHLEA-ORGAN-CORTI",
+      "route": "/knowledge/ANAT-COCHLEA-ORGAN-CORTI",
+      "domain": "Neuroanatomy (PERIPHERAL_NERVOUS_SYSTEM)"
+    },
+    {
+      "id": "ANAT-VISUAL-MT-V5",
+      "route": "/knowledge/ANAT-VISUAL-MT-V5",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "ANAT-FEF-IPS",
+      "route": "/knowledge/ANAT-FEF-IPS",
+      "domain": "Neuroanatomy (CEREBRAL_CORTEX)"
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L23",
+      "route": "/knowledge/CELL-PYRAMIDAL-L23",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L5",
+      "route": "/knowledge/CELL-PYRAMIDAL-L5",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-STELLATE-L4",
+      "route": "/knowledge/CELL-STELLATE-L4",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-PYRAMIDAL-L6",
+      "route": "/knowledge/CELL-PYRAMIDAL-L6",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA1",
+      "route": "/knowledge/CELL-PYRAMIDAL-CA1",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-PYRAMIDAL-CA3",
+      "route": "/knowledge/CELL-PYRAMIDAL-CA3",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-GRANULE-DG",
+      "route": "/knowledge/CELL-GRANULE-DG",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-INTERNEURON-PV-BASKET",
+      "route": "/knowledge/CELL-INTERNEURON-PV-BASKET",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-INTERNEURON-PV-CHANDELIER",
+      "route": "/knowledge/CELL-INTERNEURON-PV-CHANDELIER",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-INTERNEURON-SST",
+      "route": "/knowledge/CELL-INTERNEURON-SST",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-INTERNEURON-VIP",
+      "route": "/knowledge/CELL-INTERNEURON-VIP",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-PURKINJE",
+      "route": "/knowledge/CELL-PURKINJE",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-GRANULE-CEREB",
+      "route": "/knowledge/CELL-GRANULE-CEREB",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-GOLGI-CEREB",
+      "route": "/knowledge/CELL-GOLGI-CEREB",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-MSN-D1",
+      "route": "/knowledge/CELL-MSN-D1",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-MSN-D2",
+      "route": "/knowledge/CELL-MSN-D2",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-MOTOR-ALPHA",
+      "route": "/knowledge/CELL-MOTOR-ALPHA",
+      "domain": "Cellular Neuroscience (SENSORY_MOTOR_NEURON)"
+    },
+    {
+      "id": "CELL-SENSORY-DRG",
+      "route": "/knowledge/CELL-SENSORY-DRG",
+      "domain": "Cellular Neuroscience (SENSORY_MOTOR_NEURON)"
+    },
+    {
+      "id": "CELL-RETINAL-GANGLION",
+      "route": "/knowledge/CELL-RETINAL-GANGLION",
+      "domain": "Cellular Neuroscience (SENSORY_MOTOR_NEURON)"
+    },
+    {
+      "id": "CELL-THALAMOCORTICAL-RELAY",
+      "route": "/knowledge/CELL-THALAMOCORTICAL-RELAY",
+      "domain": "Cellular Neuroscience (EXCITATORY_NEURON)"
+    },
+    {
+      "id": "CELL-TRN-GABA",
+      "route": "/knowledge/CELL-TRN-GABA",
+      "domain": "Cellular Neuroscience (INHIBITORY_INTERNEURON)"
+    },
+    {
+      "id": "CELL-DOPAMINE-VTA-SNC",
+      "route": "/knowledge/CELL-DOPAMINE-VTA-SNC",
+      "domain": "Cellular Neuroscience (MODULATORY_NEURON)"
+    },
+    {
+      "id": "CELL-ASTROCYTE-PROTOPLASMIC",
+      "route": "/knowledge/CELL-ASTROCYTE-PROTOPLASMIC",
+      "domain": "Cellular Neuroscience (CNS_GLIA)"
+    },
+    {
+      "id": "CELL-ASTROCYTE-FIBROUS",
+      "route": "/knowledge/CELL-ASTROCYTE-FIBROUS",
+      "domain": "Cellular Neuroscience (CNS_GLIA)"
+    },
+    {
+      "id": "CELL-OLIGODENDROCYTE",
+      "route": "/knowledge/CELL-OLIGODENDROCYTE",
+      "domain": "Cellular Neuroscience (CNS_GLIA)"
+    },
+    {
+      "id": "CELL-SCHWANN",
+      "route": "/knowledge/CELL-SCHWANN",
+      "domain": "Cellular Neuroscience (PNS_GLIA)"
+    },
+    {
+      "id": "CELL-MICROGLIA",
+      "route": "/knowledge/CELL-MICROGLIA",
+      "domain": "Cellular Neuroscience (CNS_GLIA)"
+    },
+    {
+      "id": "CELL-EPENDYMAL",
+      "route": "/knowledge/CELL-EPENDYMAL",
+      "domain": "Cellular Neuroscience (CNS_GLIA)"
+    },
+    {
+      "id": "CELL-COMP-DENDRITIC-SPINE",
+      "route": "/knowledge/CELL-COMP-DENDRITIC-SPINE",
+      "domain": "Cellular Neuroscience (SUBCELLULAR_COMPARTMENT)"
+    },
+    {
+      "id": "CELL-COMP-AIS",
+      "route": "/knowledge/CELL-COMP-AIS",
+      "domain": "Cellular Neuroscience (SUBCELLULAR_COMPARTMENT)"
+    },
+    {
+      "id": "MOL-CH-NAV1-1",
+      "route": "/knowledge/MOL-CH-NAV1-1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-NAV1-2",
+      "route": "/knowledge/MOL-CH-NAV1-2",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-NAV1-6",
+      "route": "/knowledge/MOL-CH-NAV1-6",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-NAV1-7",
+      "route": "/knowledge/MOL-CH-NAV1-7",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-KV1-1",
+      "route": "/knowledge/MOL-CH-KV1-1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-KV2-1",
+      "route": "/knowledge/MOL-CH-KV2-1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-KV3-1",
+      "route": "/knowledge/MOL-CH-KV3-1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-KV4-2",
+      "route": "/knowledge/MOL-CH-KV4-2",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-KV7-2",
+      "route": "/knowledge/MOL-CH-KV7-2",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-CAV1-2",
+      "route": "/knowledge/MOL-CH-CAV1-2",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-CAV2-1",
+      "route": "/knowledge/MOL-CH-CAV2-1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-CAV2-2",
+      "route": "/knowledge/MOL-CH-CAV2-2",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-CAV3-1",
+      "route": "/knowledge/MOL-CH-CAV3-1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-HCN1",
+      "route": "/knowledge/MOL-CH-HCN1",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-CH-K2P-LEAK",
+      "route": "/knowledge/MOL-CH-K2P-LEAK",
+      "domain": "Molecular & Neurochemical Systems (VOLTAGE_GATED_CHANNEL)"
+    },
+    {
+      "id": "MOL-REC-AMPAR",
+      "route": "/knowledge/MOL-REC-AMPAR",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-NMDAR",
+      "route": "/knowledge/MOL-REC-NMDAR",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-KAINATE",
+      "route": "/knowledge/MOL-REC-KAINATE",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-GABAA",
+      "route": "/knowledge/MOL-REC-GABAA",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-NACHR-A7",
+      "route": "/knowledge/MOL-REC-NACHR-A7",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-5HT3",
+      "route": "/knowledge/MOL-REC-5HT3",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-GLYCINE",
+      "route": "/knowledge/MOL-REC-GLYCINE",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-P2X7",
+      "route": "/knowledge/MOL-REC-P2X7",
+      "domain": "Molecular & Neurochemical Systems (LIGAND_GATED_RECEPTOR)"
+    },
+    {
+      "id": "MOL-REC-MGLUR1-5",
+      "route": "/knowledge/MOL-REC-MGLUR1-5",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-MGLUR2-3",
+      "route": "/knowledge/MOL-REC-MGLUR2-3",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-GABAB",
+      "route": "/knowledge/MOL-REC-GABAB",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-DRD1",
+      "route": "/knowledge/MOL-REC-DRD1",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-DRD2",
+      "route": "/knowledge/MOL-REC-DRD2",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-ADRENERGIC-B1",
+      "route": "/knowledge/MOL-REC-ADRENERGIC-B1",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-MUSCARINIC-M1",
+      "route": "/knowledge/MOL-REC-MUSCARINIC-M1",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-5HT1A-2A",
+      "route": "/knowledge/MOL-REC-5HT1A-2A",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-CB1",
+      "route": "/knowledge/MOL-REC-CB1",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-REC-MOR-OREXIN",
+      "route": "/knowledge/MOL-REC-MOR-OREXIN",
+      "domain": "Molecular & Neurochemical Systems (METABOTROPIC_GPCR)"
+    },
+    {
+      "id": "MOL-NT-GLUTAMATE",
+      "route": "/knowledge/MOL-NT-GLUTAMATE",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-GABA",
+      "route": "/knowledge/MOL-NT-GABA",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-DOPAMINE",
+      "route": "/knowledge/MOL-NT-DOPAMINE",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-SEROTONIN",
+      "route": "/knowledge/MOL-NT-SEROTONIN",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-ACETYLCHOLINE",
+      "route": "/knowledge/MOL-NT-ACETYLCHOLINE",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-NOREPINEPHRINE",
+      "route": "/knowledge/MOL-NT-NOREPINEPHRINE",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-HISTAMINE",
+      "route": "/knowledge/MOL-NT-HISTAMINE",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-NT-GLYCINE-ATP",
+      "route": "/knowledge/MOL-NT-GLYCINE-ATP",
+      "domain": "Molecular & Neurochemical Systems (NEUROTRANSMITTER)"
+    },
+    {
+      "id": "MOL-PEP-OREXIN",
+      "route": "/knowledge/MOL-PEP-OREXIN",
+      "domain": "Molecular & Neurochemical Systems (NEUROPEPTIDE)"
+    },
+    {
+      "id": "MOL-PEP-ENDORPHIN-ENK",
+      "route": "/knowledge/MOL-PEP-ENDORPHIN-ENK",
+      "domain": "Molecular & Neurochemical Systems (NEUROPEPTIDE)"
+    },
+    {
+      "id": "MOL-PEP-SUBSTANCE-P",
+      "route": "/knowledge/MOL-PEP-SUBSTANCE-P",
+      "domain": "Molecular & Neurochemical Systems (NEUROPEPTIDE)"
+    },
+    {
+      "id": "MOL-PEP-OXYTOCIN-AVP",
+      "route": "/knowledge/MOL-PEP-OXYTOCIN-AVP",
+      "domain": "Molecular & Neurochemical Systems (NEUROPEPTIDE)"
+    },
+    {
+      "id": "MOL-PEP-NPY-VIP",
+      "route": "/knowledge/MOL-PEP-NPY-VIP",
+      "domain": "Molecular & Neurochemical Systems (NEUROPEPTIDE)"
+    },
+    {
+      "id": "MOL-PEP-BDNF",
+      "route": "/knowledge/MOL-PEP-BDNF",
+      "domain": "Molecular & Neurochemical Systems (NEUROPEPTIDE)"
+    },
+    {
+      "id": "MOL-PUMP-NAK-ATPASE",
+      "route": "/knowledge/MOL-PUMP-NAK-ATPASE",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-PUMP-PMCA-NCX",
+      "route": "/knowledge/MOL-PUMP-PMCA-NCX",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-TRANS-KCC2-NKCC1",
+      "route": "/knowledge/MOL-TRANS-KCC2-NKCC1",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-TRANS-EAAT2",
+      "route": "/knowledge/MOL-TRANS-EAAT2",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-TRANS-GAT1",
+      "route": "/knowledge/MOL-TRANS-GAT1",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-TRANS-MONOAMINE",
+      "route": "/knowledge/MOL-TRANS-MONOAMINE",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-TRANS-VESICULAR",
+      "route": "/knowledge/MOL-TRANS-VESICULAR",
+      "domain": "Molecular & Neurochemical Systems (TRANSPORTER_OR_PUMP)"
+    },
+    {
+      "id": "MOL-VES-SNARE",
+      "route": "/knowledge/MOL-VES-SNARE",
+      "domain": "Molecular & Neurochemical Systems (VESICLE_TRAFFICKING_PROTEIN)"
+    },
+    {
+      "id": "MOL-VES-SYT1",
+      "route": "/knowledge/MOL-VES-SYT1",
+      "domain": "Molecular & Neurochemical Systems (VESICLE_TRAFFICKING_PROTEIN)"
+    },
+    {
+      "id": "MOL-VES-ACHE",
+      "route": "/knowledge/MOL-VES-ACHE",
+      "domain": "Molecular & Neurochemical Systems (VESICLE_TRAFFICKING_PROTEIN)"
+    },
+    {
+      "id": "MOL-SIG-CALMODULIN",
+      "route": "/knowledge/MOL-SIG-CALMODULIN",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-CAMKII",
+      "route": "/knowledge/MOL-SIG-CAMKII",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-CALCINEURIN",
+      "route": "/knowledge/MOL-SIG-CALCINEURIN",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-CAMP-PKA",
+      "route": "/knowledge/MOL-SIG-CAMP-PKA",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-PLC-IP3-PKC",
+      "route": "/knowledge/MOL-SIG-PLC-IP3-PKC",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-CREB",
+      "route": "/knowledge/MOL-SIG-CREB",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-PSD95",
+      "route": "/knowledge/MOL-SIG-PSD95",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MOL-SIG-CLOCK-BMAL1",
+      "route": "/knowledge/MOL-SIG-CLOCK-BMAL1",
+      "domain": "Molecular & Neurochemical Systems (INTRACELLULAR_SIGNALING)"
+    },
+    {
+      "id": "MECH-001",
+      "route": "/knowledge/MECH-001",
+      "domain": "Neurophysiology & Plasticity (MEMBRANE_BIOPHYSICS)"
+    },
+    {
+      "id": "MECH-002",
+      "route": "/knowledge/MECH-002",
+      "domain": "Neurophysiology & Plasticity (MEMBRANE_BIOPHYSICS)"
+    },
+    {
+      "id": "MECH-003",
+      "route": "/knowledge/MECH-003",
+      "domain": "Neurophysiology & Plasticity (MEMBRANE_BIOPHYSICS)"
+    },
+    {
+      "id": "MECH-004",
+      "route": "/knowledge/MECH-004",
+      "domain": "Neurophysiology & Plasticity (MEMBRANE_BIOPHYSICS)"
+    },
+    {
+      "id": "MECH-005",
+      "route": "/knowledge/MECH-005",
+      "domain": "Neurophysiology & Plasticity (MEMBRANE_BIOPHYSICS)"
+    },
+    {
+      "id": "MECH-006",
+      "route": "/knowledge/MECH-006",
+      "domain": "Neurophysiology & Plasticity (MEMBRANE_BIOPHYSICS)"
+    },
+    {
+      "id": "MECH-007",
+      "route": "/knowledge/MECH-007",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-008",
+      "route": "/knowledge/MECH-008",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-009",
+      "route": "/knowledge/MECH-009",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-010",
+      "route": "/knowledge/MECH-010",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-011",
+      "route": "/knowledge/MECH-011",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-012",
+      "route": "/knowledge/MECH-012",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-013",
+      "route": "/knowledge/MECH-013",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-014",
+      "route": "/knowledge/MECH-014",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-015",
+      "route": "/knowledge/MECH-015",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-016",
+      "route": "/knowledge/MECH-016",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-017",
+      "route": "/knowledge/MECH-017",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-018",
+      "route": "/knowledge/MECH-018",
+      "domain": "Neurophysiology & Plasticity (ACTION_POTENTIAL_CONDUCTION)"
+    },
+    {
+      "id": "MECH-019",
+      "route": "/knowledge/MECH-019",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-020",
+      "route": "/knowledge/MECH-020",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-021",
+      "route": "/knowledge/MECH-021",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-022",
+      "route": "/knowledge/MECH-022",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-023",
+      "route": "/knowledge/MECH-023",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-024",
+      "route": "/knowledge/MECH-024",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-025",
+      "route": "/knowledge/MECH-025",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-026",
+      "route": "/knowledge/MECH-026",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-027",
+      "route": "/knowledge/MECH-027",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-028",
+      "route": "/knowledge/MECH-028",
+      "domain": "Neurophysiology & Plasticity (SYNAPTIC_TRANSMISSION)"
+    },
+    {
+      "id": "MECH-029",
+      "route": "/knowledge/MECH-029",
+      "domain": "Neurophysiology & Plasticity (SHORT_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-030",
+      "route": "/knowledge/MECH-030",
+      "domain": "Neurophysiology & Plasticity (SHORT_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-031",
+      "route": "/knowledge/MECH-031",
+      "domain": "Neurophysiology & Plasticity (SHORT_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-032",
+      "route": "/knowledge/MECH-032",
+      "domain": "Neurophysiology & Plasticity (LONG_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-033",
+      "route": "/knowledge/MECH-033",
+      "domain": "Neurophysiology & Plasticity (LONG_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-034",
+      "route": "/knowledge/MECH-034",
+      "domain": "Neurophysiology & Plasticity (LONG_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-035",
+      "route": "/knowledge/MECH-035",
+      "domain": "Neurophysiology & Plasticity (LONG_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-036",
+      "route": "/knowledge/MECH-036",
+      "domain": "Neurophysiology & Plasticity (LONG_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-037",
+      "route": "/knowledge/MECH-037",
+      "domain": "Neurophysiology & Plasticity (LONG_TERM_PLASTICITY)"
+    },
+    {
+      "id": "MECH-038",
+      "route": "/knowledge/MECH-038",
+      "domain": "Neurophysiology & Plasticity (HOMEOSTATIC_STRUCTURAL_PLASTICITY)"
+    },
+    {
+      "id": "MECH-039",
+      "route": "/knowledge/MECH-039",
+      "domain": "Neurophysiology & Plasticity (HOMEOSTATIC_STRUCTURAL_PLASTICITY)"
+    },
+    {
+      "id": "MECH-040",
+      "route": "/knowledge/MECH-040",
+      "domain": "Neurophysiology & Plasticity (HOMEOSTATIC_STRUCTURAL_PLASTICITY)"
+    },
+    {
+      "id": "MECH-041",
+      "route": "/knowledge/MECH-041",
+      "domain": "Neurophysiology & Plasticity (HOMEOSTATIC_STRUCTURAL_PLASTICITY)"
+    },
+    {
+      "id": "MECH-042",
+      "route": "/knowledge/MECH-042",
+      "domain": "Neurophysiology & Plasticity (OSCILLATIONS_AND_SYNCHRONY)"
+    },
+    {
+      "id": "MECH-043",
+      "route": "/knowledge/MECH-043",
+      "domain": "Neurophysiology & Plasticity (OSCILLATIONS_AND_SYNCHRONY)"
+    },
+    {
+      "id": "MECH-044",
+      "route": "/knowledge/MECH-044",
+      "domain": "Neurophysiology & Plasticity (OSCILLATIONS_AND_SYNCHRONY)"
+    },
+    {
+      "id": "MECH-045",
+      "route": "/knowledge/MECH-045",
+      "domain": "Neurophysiology & Plasticity (OSCILLATIONS_AND_SYNCHRONY)"
+    },
+    {
+      "id": "MECH-046",
+      "route": "/knowledge/MECH-046",
+      "domain": "Neurophysiology & Plasticity (OSCILLATIONS_AND_SYNCHRONY)"
+    },
+    {
+      "id": "MECH-047",
+      "route": "/knowledge/MECH-047",
+      "domain": "Neurophysiology & Plasticity (GLIAL_METABOLIC_VASCULAR)"
+    },
+    {
+      "id": "MECH-048",
+      "route": "/knowledge/MECH-048",
+      "domain": "Neurophysiology & Plasticity (GLIAL_METABOLIC_VASCULAR)"
+    },
+    {
+      "id": "MECH-049",
+      "route": "/knowledge/MECH-049",
+      "domain": "Neurophysiology & Plasticity (GLIAL_METABOLIC_VASCULAR)"
+    },
+    {
+      "id": "MECH-050",
+      "route": "/knowledge/MECH-050",
+      "domain": "Neurophysiology & Plasticity (NEUROMODULATION_SIGNALING)"
+    },
+    {
+      "id": "MECH-051",
+      "route": "/knowledge/MECH-051",
+      "domain": "Neurophysiology & Plasticity (NEUROMODULATION_SIGNALING)"
+    },
+    {
+      "id": "MECH-052",
+      "route": "/knowledge/MECH-052",
+      "domain": "Neurophysiology & Plasticity (OSCILLATIONS_AND_SYNCHRONY)"
+    },
+    {
+      "id": "CIRC-001",
+      "route": "/knowledge/CIRC-001",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-002",
+      "route": "/knowledge/CIRC-002",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-003",
+      "route": "/knowledge/CIRC-003",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-004",
+      "route": "/knowledge/CIRC-004",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-005",
+      "route": "/knowledge/CIRC-005",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-006",
+      "route": "/knowledge/CIRC-006",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-007",
+      "route": "/knowledge/CIRC-007",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-008",
+      "route": "/knowledge/CIRC-008",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-009",
+      "route": "/knowledge/CIRC-009",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-010",
+      "route": "/knowledge/CIRC-010",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-011",
+      "route": "/knowledge/CIRC-011",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-012",
+      "route": "/knowledge/CIRC-012",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-013",
+      "route": "/knowledge/CIRC-013",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-014",
+      "route": "/knowledge/CIRC-014",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-015",
+      "route": "/knowledge/CIRC-015",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-016",
+      "route": "/knowledge/CIRC-016",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-017",
+      "route": "/knowledge/CIRC-017",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-018",
+      "route": "/knowledge/CIRC-018",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-019",
+      "route": "/knowledge/CIRC-019",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-020",
+      "route": "/knowledge/CIRC-020",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-021",
+      "route": "/knowledge/CIRC-021",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-022",
+      "route": "/knowledge/CIRC-022",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-023",
+      "route": "/knowledge/CIRC-023",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-024",
+      "route": "/knowledge/CIRC-024",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-025",
+      "route": "/knowledge/CIRC-025",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-026",
+      "route": "/knowledge/CIRC-026",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-027",
+      "route": "/knowledge/CIRC-027",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-028",
+      "route": "/knowledge/CIRC-028",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-029",
+      "route": "/knowledge/CIRC-029",
+      "domain": "Circuits & Connectomics (ESTIMATED_FUNCTIONAL)"
+    },
+    {
+      "id": "CIRC-030",
+      "route": "/knowledge/CIRC-030",
+      "domain": "Circuits & Connectomics (ESTIMATED_FUNCTIONAL)"
+    },
+    {
+      "id": "CIRC-031",
+      "route": "/knowledge/CIRC-031",
+      "domain": "Circuits & Connectomics (ESTIMATED_FUNCTIONAL)"
+    },
+    {
+      "id": "CIRC-032",
+      "route": "/knowledge/CIRC-032",
+      "domain": "Circuits & Connectomics (ESTIMATED_FUNCTIONAL)"
+    },
+    {
+      "id": "CIRC-033",
+      "route": "/knowledge/CIRC-033",
+      "domain": "Circuits & Connectomics (EMPIRICAL_STRUCTURAL)"
+    },
+    {
+      "id": "CIRC-034",
+      "route": "/knowledge/CIRC-034",
+      "domain": "Circuits & Connectomics (SYNTHETIC_SIMULATION)"
+    },
+    {
+      "id": "SYS-NEUROENDOCRINE",
+      "route": "/knowledge/SYS-NEUROENDOCRINE",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-VISUAL",
+      "route": "/knowledge/SYS-VISUAL",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-AUDITORY",
+      "route": "/knowledge/SYS-AUDITORY",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-SOMATOSENSORY",
+      "route": "/knowledge/SYS-SOMATOSENSORY",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-VESTIBULAR",
+      "route": "/knowledge/SYS-VESTIBULAR",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-OLFACTORY",
+      "route": "/knowledge/SYS-OLFACTORY",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-GUSTATORY",
+      "route": "/knowledge/SYS-GUSTATORY",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-MOTOR",
+      "route": "/knowledge/SYS-MOTOR",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-AUTONOMIC",
+      "route": "/knowledge/SYS-AUTONOMIC",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-PAIN",
+      "route": "/knowledge/SYS-PAIN",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-SLEEP",
+      "route": "/knowledge/SYS-SLEEP",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-EMOTION",
+      "route": "/knowledge/SYS-EMOTION",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-REWARD",
+      "route": "/knowledge/SYS-REWARD",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-MEMORY-CONSOLIDATION",
+      "route": "/knowledge/SYS-MEMORY-CONSOLIDATION",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-LANGUAGE",
+      "route": "/knowledge/SYS-LANGUAGE",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-EXECUTIVE-CONTROL",
+      "route": "/knowledge/SYS-EXECUTIVE-CONTROL",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "SYS-DEFAULT-MODE",
+      "route": "/knowledge/SYS-DEFAULT-MODE",
+      "domain": "Systems Neuroscience"
+    },
+    {
+      "id": "COG-MEMORY-ENC-RET",
+      "route": "/knowledge/COG-MEMORY-ENC-RET",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-MEMORY-LT",
+      "route": "/knowledge/COG-MEMORY-LT",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-WORKING-MEMORY",
+      "route": "/knowledge/COG-WORKING-MEMORY",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-ATTENTION",
+      "route": "/knowledge/COG-ATTENTION",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-PERCEPTION",
+      "route": "/knowledge/COG-PERCEPTION",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-DECISION",
+      "route": "/knowledge/COG-DECISION",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-LEARNING",
+      "route": "/knowledge/COG-LEARNING",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-LANGUAGE",
+      "route": "/knowledge/COG-LANGUAGE",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-EMOTION-REG",
+      "route": "/knowledge/COG-EMOTION-REG",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-CONTROL",
+      "route": "/knowledge/COG-CONTROL",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "COG-CONSCIOUSNESS",
+      "route": "/knowledge/COG-CONSCIOUSNESS",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-DEV",
+      "route": "/knowledge/DOM-DEV",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-NEUROGEN",
+      "route": "/knowledge/DOM-NEUROGEN",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-PLAST",
+      "route": "/knowledge/DOM-PLAST",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-IMMUNO",
+      "route": "/knowledge/DOM-IMMUNO",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-VASC",
+      "route": "/knowledge/DOM-VASC",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-CP",
+      "route": "/knowledge/DOM-CP",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-MOD",
+      "route": "/knowledge/DOM-MOD",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-CIRC",
+      "route": "/knowledge/DOM-CIRC",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-COMP",
+      "route": "/knowledge/DOM-COMP",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-TECH",
+      "route": "/knowledge/DOM-TECH",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-LEARN",
+      "route": "/knowledge/DOM-LEARN",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "DOM-THEORY",
+      "route": "/knowledge/DOM-THEORY",
+      "domain": "Cognitive & Specialized Neuroscience"
+    },
+    {
+      "id": "EQ-001",
+      "route": "/knowledge/equations/EQ-001",
+      "domain": "Mathematical Formulation (Thermodynamics)"
+    },
+    {
+      "id": "EQ-002",
+      "route": "/knowledge/equations/EQ-002",
+      "domain": "Mathematical Formulation (Thermodynamics)"
+    },
+    {
+      "id": "EQ-003",
+      "route": "/knowledge/equations/EQ-003",
+      "domain": "Mathematical Formulation (Thermodynamics)"
+    },
+    {
+      "id": "EQ-004",
+      "route": "/knowledge/equations/EQ-004",
+      "domain": "Mathematical Formulation (Membrane Biophysics)"
+    },
+    {
+      "id": "EQ-005",
+      "route": "/knowledge/equations/EQ-005",
+      "domain": "Mathematical Formulation (Membrane Biophysics)"
+    },
+    {
+      "id": "EQ-006",
+      "route": "/knowledge/equations/EQ-006",
+      "domain": "Mathematical Formulation (Membrane Biophysics)"
+    },
+    {
+      "id": "EQ-007",
+      "route": "/knowledge/equations/EQ-007",
+      "domain": "Mathematical Formulation (Dendritic Cable)"
+    },
+    {
+      "id": "EQ-008",
+      "route": "/knowledge/equations/EQ-008",
+      "domain": "Mathematical Formulation (Dendritic Cable)"
+    },
+    {
+      "id": "EQ-009",
+      "route": "/knowledge/equations/EQ-009",
+      "domain": "Mathematical Formulation (Dendritic Cable)"
+    },
+    {
+      "id": "EQ-010",
+      "route": "/knowledge/equations/EQ-010",
+      "domain": "Mathematical Formulation (Dendritic Cable)"
+    },
+    {
+      "id": "EQ-011",
+      "route": "/knowledge/equations/EQ-011",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-012",
+      "route": "/knowledge/equations/EQ-012",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-013",
+      "route": "/knowledge/equations/EQ-013",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-014",
+      "route": "/knowledge/equations/EQ-014",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-015",
+      "route": "/knowledge/equations/EQ-015",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-016",
+      "route": "/knowledge/equations/EQ-016",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-017",
+      "route": "/knowledge/equations/EQ-017",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-018",
+      "route": "/knowledge/equations/EQ-018",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-019",
+      "route": "/knowledge/equations/EQ-019",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-020",
+      "route": "/knowledge/equations/EQ-020",
+      "domain": "Mathematical Formulation (Hodgkin-Huxley)"
+    },
+    {
+      "id": "EQ-021",
+      "route": "/knowledge/equations/EQ-021",
+      "domain": "Mathematical Formulation (Conductance Models)"
+    },
+    {
+      "id": "EQ-022",
+      "route": "/knowledge/equations/EQ-022",
+      "domain": "Mathematical Formulation (Conductance Models)"
+    },
+    {
+      "id": "EQ-023",
+      "route": "/knowledge/equations/EQ-023",
+      "domain": "Mathematical Formulation (Conductance Models)"
+    },
+    {
+      "id": "EQ-024",
+      "route": "/knowledge/equations/EQ-024",
+      "domain": "Mathematical Formulation (Conductance Models)"
+    },
+    {
+      "id": "EQ-025",
+      "route": "/knowledge/equations/EQ-025",
+      "domain": "Mathematical Formulation (Reduced Excitable)"
+    },
+    {
+      "id": "EQ-026",
+      "route": "/knowledge/equations/EQ-026",
+      "domain": "Mathematical Formulation (Reduced Excitable)"
+    },
+    {
+      "id": "EQ-027",
+      "route": "/knowledge/equations/EQ-027",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-028",
+      "route": "/knowledge/equations/EQ-028",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-029",
+      "route": "/knowledge/equations/EQ-029",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-030",
+      "route": "/knowledge/equations/EQ-030",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-031",
+      "route": "/knowledge/equations/EQ-031",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-032",
+      "route": "/knowledge/equations/EQ-032",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-033",
+      "route": "/knowledge/equations/EQ-033",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-034",
+      "route": "/knowledge/equations/EQ-034",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-035",
+      "route": "/knowledge/equations/EQ-035",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-036",
+      "route": "/knowledge/equations/EQ-036",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-037",
+      "route": "/knowledge/equations/EQ-037",
+      "domain": "Mathematical Formulation (Spiking Neurons)"
+    },
+    {
+      "id": "EQ-038",
+      "route": "/knowledge/equations/EQ-038",
+      "domain": "Mathematical Formulation (Numerical Solvers)"
+    },
+    {
+      "id": "EQ-039",
+      "route": "/knowledge/equations/EQ-039",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-040",
+      "route": "/knowledge/equations/EQ-040",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-041",
+      "route": "/knowledge/equations/EQ-041",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-042",
+      "route": "/knowledge/equations/EQ-042",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-043",
+      "route": "/knowledge/equations/EQ-043",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-044",
+      "route": "/knowledge/equations/EQ-044",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-045",
+      "route": "/knowledge/equations/EQ-045",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-046",
+      "route": "/knowledge/equations/EQ-046",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-047",
+      "route": "/knowledge/equations/EQ-047",
+      "domain": "Mathematical Formulation (Short-Term Plasticity)"
+    },
+    {
+      "id": "EQ-048",
+      "route": "/knowledge/equations/EQ-048",
+      "domain": "Mathematical Formulation (Short-Term Plasticity)"
+    },
+    {
+      "id": "EQ-049",
+      "route": "/knowledge/equations/EQ-049",
+      "domain": "Mathematical Formulation (Short-Term Plasticity)"
+    },
+    {
+      "id": "EQ-050",
+      "route": "/knowledge/equations/EQ-050",
+      "domain": "Mathematical Formulation (Synaptic Models)"
+    },
+    {
+      "id": "EQ-051",
+      "route": "/knowledge/equations/EQ-051",
+      "domain": "Mathematical Formulation (Population Models)"
+    },
+    {
+      "id": "EQ-052",
+      "route": "/knowledge/equations/EQ-052",
+      "domain": "Mathematical Formulation (Population Models)"
+    },
+    {
+      "id": "EQ-053",
+      "route": "/knowledge/equations/EQ-053",
+      "domain": "Mathematical Formulation (Population Models)"
+    },
+    {
+      "id": "EQ-054",
+      "route": "/knowledge/equations/EQ-054",
+      "domain": "Mathematical Formulation (Population Models)"
+    },
+    {
+      "id": "EQ-055",
+      "route": "/knowledge/equations/EQ-055",
+      "domain": "Mathematical Formulation (Neural Mass)"
+    },
+    {
+      "id": "EQ-056",
+      "route": "/knowledge/equations/EQ-056",
+      "domain": "Mathematical Formulation (Neural Mass)"
+    },
+    {
+      "id": "EQ-057",
+      "route": "/knowledge/equations/EQ-057",
+      "domain": "Mathematical Formulation (Neural Mass)"
+    },
+    {
+      "id": "EQ-058",
+      "route": "/knowledge/equations/EQ-058",
+      "domain": "Mathematical Formulation (Population Models)"
+    },
+    {
+      "id": "EQ-059",
+      "route": "/knowledge/equations/EQ-059",
+      "domain": "Mathematical Formulation (Population Models)"
+    },
+    {
+      "id": "EQ-060",
+      "route": "/knowledge/equations/EQ-060",
+      "domain": "Mathematical Formulation (Oscillators)"
+    },
+    {
+      "id": "EQ-061",
+      "route": "/knowledge/equations/EQ-061",
+      "domain": "Mathematical Formulation (Oscillators)"
+    },
+    {
+      "id": "EQ-062",
+      "route": "/knowledge/equations/EQ-062",
+      "domain": "Mathematical Formulation (Oscillators)"
+    },
+    {
+      "id": "EQ-063",
+      "route": "/knowledge/equations/EQ-063",
+      "domain": "Mathematical Formulation (Spiking Networks)"
+    },
+    {
+      "id": "EQ-064",
+      "route": "/knowledge/equations/EQ-064",
+      "domain": "Mathematical Formulation (Spiking Networks)"
+    },
+    {
+      "id": "EQ-065",
+      "route": "/knowledge/equations/EQ-065",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-066",
+      "route": "/knowledge/equations/EQ-066",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-067",
+      "route": "/knowledge/equations/EQ-067",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-068",
+      "route": "/knowledge/equations/EQ-068",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-069",
+      "route": "/knowledge/equations/EQ-069",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-070",
+      "route": "/knowledge/equations/EQ-070",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-071",
+      "route": "/knowledge/equations/EQ-071",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-072",
+      "route": "/knowledge/equations/EQ-072",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-073",
+      "route": "/knowledge/equations/EQ-073",
+      "domain": "Mathematical Formulation (Plasticity)"
+    },
+    {
+      "id": "EQ-074",
+      "route": "/knowledge/equations/EQ-074",
+      "domain": "Mathematical Formulation (Reinforcement Learning)"
+    },
+    {
+      "id": "EQ-075",
+      "route": "/knowledge/equations/EQ-075",
+      "domain": "Mathematical Formulation (Reinforcement Learning)"
+    },
+    {
+      "id": "EQ-076",
+      "route": "/knowledge/equations/EQ-076",
+      "domain": "Mathematical Formulation (Numerical Solvers)"
+    },
+    {
+      "id": "EQ-077",
+      "route": "/knowledge/equations/EQ-077",
+      "domain": "Mathematical Formulation (Numerical Solvers)"
+    },
+    {
+      "id": "EQ-078",
+      "route": "/knowledge/equations/EQ-078",
+      "domain": "Mathematical Formulation (Numerical Solvers)"
+    },
+    {
+      "id": "EQ-079",
+      "route": "/knowledge/equations/EQ-079",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-080",
+      "route": "/knowledge/equations/EQ-080",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-081",
+      "route": "/knowledge/equations/EQ-081",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-082",
+      "route": "/knowledge/equations/EQ-082",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-083",
+      "route": "/knowledge/equations/EQ-083",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-084",
+      "route": "/knowledge/equations/EQ-084",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-085",
+      "route": "/knowledge/equations/EQ-085",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-086",
+      "route": "/knowledge/equations/EQ-086",
+      "domain": "Mathematical Formulation (Network Science)"
+    },
+    {
+      "id": "EQ-087",
+      "route": "/knowledge/equations/EQ-087",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-088",
+      "route": "/knowledge/equations/EQ-088",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-089",
+      "route": "/knowledge/equations/EQ-089",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-090",
+      "route": "/knowledge/equations/EQ-090",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-091",
+      "route": "/knowledge/equations/EQ-091",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-092",
+      "route": "/knowledge/equations/EQ-092",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-093",
+      "route": "/knowledge/equations/EQ-093",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-094",
+      "route": "/knowledge/equations/EQ-094",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-095",
+      "route": "/knowledge/equations/EQ-095",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-096",
+      "route": "/knowledge/equations/EQ-096",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-097",
+      "route": "/knowledge/equations/EQ-097",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-098",
+      "route": "/knowledge/equations/EQ-098",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-099",
+      "route": "/knowledge/equations/EQ-099",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-100",
+      "route": "/knowledge/equations/EQ-100",
+      "domain": "Mathematical Formulation (Spike Analytics)"
+    },
+    {
+      "id": "EQ-101",
+      "route": "/knowledge/equations/EQ-101",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-102",
+      "route": "/knowledge/equations/EQ-102",
+      "domain": "Mathematical Formulation (Signal Processing)"
+    },
+    {
+      "id": "EQ-103",
+      "route": "/knowledge/equations/EQ-103",
+      "domain": "Mathematical Formulation (Statistics)"
+    },
+    {
+      "id": "EQ-104",
+      "route": "/knowledge/equations/EQ-104",
+      "domain": "Mathematical Formulation (Statistics)"
+    },
+    {
+      "id": "EQ-105",
+      "route": "/knowledge/equations/EQ-105",
+      "domain": "Mathematical Formulation (Statistics)"
+    },
+    {
+      "id": "EQ-106",
+      "route": "/knowledge/equations/EQ-106",
+      "domain": "Mathematical Formulation (Statistics)"
+    },
+    {
+      "id": "EQ-107",
+      "route": "/knowledge/equations/EQ-107",
+      "domain": "Mathematical Formulation (Statistics)"
+    },
+    {
+      "id": "EQ-108",
+      "route": "/knowledge/equations/EQ-108",
+      "domain": "Mathematical Formulation (Statistics)"
+    },
+    {
+      "id": "PARAM-001",
+      "route": "/knowledge/PARAM-001",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-002",
+      "route": "/knowledge/PARAM-002",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-003",
+      "route": "/knowledge/PARAM-003",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-004",
+      "route": "/knowledge/PARAM-004",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-005",
+      "route": "/knowledge/PARAM-005",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-006",
+      "route": "/knowledge/PARAM-006",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-007",
+      "route": "/knowledge/PARAM-007",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-008",
+      "route": "/knowledge/PARAM-008",
+      "domain": "Model Parameter (MODEL-001)"
+    },
+    {
+      "id": "PARAM-009",
+      "route": "/knowledge/PARAM-009",
+      "domain": "Model Parameter (MODEL-002)"
+    },
+    {
+      "id": "PARAM-010",
+      "route": "/knowledge/PARAM-010",
+      "domain": "Model Parameter (MODEL-002)"
+    },
+    {
+      "id": "PARAM-011",
+      "route": "/knowledge/PARAM-011",
+      "domain": "Model Parameter (MODEL-002)"
+    },
+    {
+      "id": "PARAM-012",
+      "route": "/knowledge/PARAM-012",
+      "domain": "Model Parameter (MODEL-002)"
+    },
+    {
+      "id": "PARAM-013",
+      "route": "/knowledge/PARAM-013",
+      "domain": "Model Parameter (MODEL-003)"
+    },
+    {
+      "id": "PARAM-014",
+      "route": "/knowledge/PARAM-014",
+      "domain": "Model Parameter (MODEL-003)"
+    },
+    {
+      "id": "PARAM-015",
+      "route": "/knowledge/PARAM-015",
+      "domain": "Model Parameter (MODEL-004)"
+    },
+    {
+      "id": "PARAM-016",
+      "route": "/knowledge/PARAM-016",
+      "domain": "Model Parameter (MODEL-004)"
+    },
+    {
+      "id": "PARAM-017",
+      "route": "/knowledge/PARAM-017",
+      "domain": "Model Parameter (MODEL-004)"
+    },
+    {
+      "id": "PARAM-018",
+      "route": "/knowledge/PARAM-018",
+      "domain": "Model Parameter (MODEL-005)"
+    },
+    {
+      "id": "PARAM-019",
+      "route": "/knowledge/PARAM-019",
+      "domain": "Model Parameter (MODEL-005)"
+    },
+    {
+      "id": "PARAM-020",
+      "route": "/knowledge/PARAM-020",
+      "domain": "Model Parameter (MODEL-005)"
+    },
+    {
+      "id": "PARAM-021",
+      "route": "/knowledge/PARAM-021",
+      "domain": "Model Parameter (MODEL-005)"
+    },
+    {
+      "id": "PARAM-022",
+      "route": "/knowledge/PARAM-022",
+      "domain": "Model Parameter (MODEL-005)"
+    },
+    {
+      "id": "PARAM-023",
+      "route": "/knowledge/PARAM-023",
+      "domain": "Model Parameter (MODEL-006)"
+    },
+    {
+      "id": "PARAM-024",
+      "route": "/knowledge/PARAM-024",
+      "domain": "Model Parameter (MODEL-006)"
+    },
+    {
+      "id": "PARAM-025",
+      "route": "/knowledge/PARAM-025",
+      "domain": "Model Parameter (MODEL-007)"
+    },
+    {
+      "id": "PARAM-026",
+      "route": "/knowledge/PARAM-026",
+      "domain": "Model Parameter (MODEL-007)"
+    },
+    {
+      "id": "PARAM-027",
+      "route": "/knowledge/PARAM-027",
+      "domain": "Model Parameter (MODEL-008)"
+    },
+    {
+      "id": "PARAM-028",
+      "route": "/knowledge/PARAM-028",
+      "domain": "Model Parameter (MODEL-008)"
+    },
+    {
+      "id": "PARAM-029",
+      "route": "/knowledge/PARAM-029",
+      "domain": "Model Parameter (MODEL-008)"
+    },
+    {
+      "id": "PARAM-030",
+      "route": "/knowledge/PARAM-030",
+      "domain": "Model Parameter (MODEL-008)"
+    },
+    {
+      "id": "PARAM-031",
+      "route": "/knowledge/PARAM-031",
+      "domain": "Model Parameter (MODEL-008)"
+    },
+    {
+      "id": "PARAM-032",
+      "route": "/knowledge/PARAM-032",
+      "domain": "Model Parameter (MODEL-009)"
+    },
+    {
+      "id": "PARAM-033",
+      "route": "/knowledge/PARAM-033",
+      "domain": "Model Parameter (MODEL-009)"
+    },
+    {
+      "id": "PARAM-034",
+      "route": "/knowledge/PARAM-034",
+      "domain": "Model Parameter (MODEL-009)"
+    },
+    {
+      "id": "PARAM-035",
+      "route": "/knowledge/PARAM-035",
+      "domain": "Model Parameter (MODEL-009)"
+    },
+    {
+      "id": "PARAM-036",
+      "route": "/knowledge/PARAM-036",
+      "domain": "Model Parameter (MODEL-010)"
+    },
+    {
+      "id": "PARAM-037",
+      "route": "/knowledge/PARAM-037",
+      "domain": "Model Parameter (MODEL-010)"
+    },
+    {
+      "id": "PARAM-038",
+      "route": "/knowledge/PARAM-038",
+      "domain": "Model Parameter (MODEL-011)"
+    },
+    {
+      "id": "PARAM-039",
+      "route": "/knowledge/PARAM-039",
+      "domain": "Model Parameter (MODEL-011)"
+    },
+    {
+      "id": "PARAM-040",
+      "route": "/knowledge/PARAM-040",
+      "domain": "Model Parameter (MODEL-012)"
+    },
+    {
+      "id": "PARAM-041",
+      "route": "/knowledge/PARAM-041",
+      "domain": "Model Parameter (MODEL-012)"
+    },
+    {
+      "id": "PARAM-042",
+      "route": "/knowledge/PARAM-042",
+      "domain": "Model Parameter (MODEL-013)"
+    },
+    {
+      "id": "PARAM-043",
+      "route": "/knowledge/PARAM-043",
+      "domain": "Model Parameter (MODEL-013)"
+    },
+    {
+      "id": "PARAM-044",
+      "route": "/knowledge/PARAM-044",
+      "domain": "Model Parameter (MODEL-013)"
+    },
+    {
+      "id": "PARAM-045",
+      "route": "/knowledge/PARAM-045",
+      "domain": "Model Parameter (MODEL-013)"
+    },
+    {
+      "id": "PARAM-046",
+      "route": "/knowledge/PARAM-046",
+      "domain": "Model Parameter (MODEL-014)"
+    },
+    {
+      "id": "PARAM-047",
+      "route": "/knowledge/PARAM-047",
+      "domain": "Model Parameter (MODEL-014)"
+    },
+    {
+      "id": "PARAM-048",
+      "route": "/knowledge/PARAM-048",
+      "domain": "Model Parameter (MODEL-015)"
+    },
+    {
+      "id": "PARAM-049",
+      "route": "/knowledge/PARAM-049",
+      "domain": "Model Parameter (MODEL-016)"
+    },
+    {
+      "id": "PARAM-050",
+      "route": "/knowledge/PARAM-050",
+      "domain": "Model Parameter (MODEL-016)"
+    },
+    {
+      "id": "PARAM-051",
+      "route": "/knowledge/PARAM-051",
+      "domain": "Model Parameter (MODEL-016)"
+    },
+    {
+      "id": "PARAM-052",
+      "route": "/knowledge/PARAM-052",
+      "domain": "Model Parameter (MODEL-017)"
+    },
+    {
+      "id": "PARAM-053",
+      "route": "/knowledge/PARAM-053",
+      "domain": "Model Parameter (MODEL-017)"
+    },
+    {
+      "id": "PARAM-054",
+      "route": "/knowledge/PARAM-054",
+      "domain": "Model Parameter (MODEL-017)"
+    },
+    {
+      "id": "PARAM-055",
+      "route": "/knowledge/PARAM-055",
+      "domain": "Model Parameter (MODEL-017)"
+    },
+    {
+      "id": "PARAM-056",
+      "route": "/knowledge/PARAM-056",
+      "domain": "Model Parameter (MODEL-018)"
+    },
+    {
+      "id": "PARAM-057",
+      "route": "/knowledge/PARAM-057",
+      "domain": "Model Parameter (MODEL-018)"
+    },
+    {
+      "id": "PARAM-058",
+      "route": "/knowledge/PARAM-058",
+      "domain": "Model Parameter (MODEL-018)"
+    },
+    {
+      "id": "PARAM-059",
+      "route": "/knowledge/PARAM-059",
+      "domain": "Model Parameter (MODEL-019)"
+    },
+    {
+      "id": "PARAM-060",
+      "route": "/knowledge/PARAM-060",
+      "domain": "Model Parameter (MODEL-019)"
+    },
+    {
+      "id": "PARAM-061",
+      "route": "/knowledge/PARAM-061",
+      "domain": "Model Parameter (MODEL-020)"
+    },
+    {
+      "id": "PARAM-062",
+      "route": "/knowledge/PARAM-062",
+      "domain": "Model Parameter (MODEL-020)"
+    },
+    {
+      "id": "PARAM-063",
+      "route": "/knowledge/PARAM-063",
+      "domain": "Model Parameter (MODEL-021)"
+    },
+    {
+      "id": "PARAM-064",
+      "route": "/knowledge/PARAM-064",
+      "domain": "Model Parameter (MODEL-021)"
+    },
+    {
+      "id": "PARAM-065",
+      "route": "/knowledge/PARAM-065",
+      "domain": "Model Parameter (MODEL-021)"
+    },
+    {
+      "id": "PARAM-066",
+      "route": "/knowledge/PARAM-066",
+      "domain": "Model Parameter (MODEL-022)"
+    },
+    {
+      "id": "PARAM-067",
+      "route": "/knowledge/PARAM-067",
+      "domain": "Model Parameter (MODEL-022)"
+    },
+    {
+      "id": "PARAM-068",
+      "route": "/knowledge/PARAM-068",
+      "domain": "Model Parameter (MODEL-023)"
+    },
+    {
+      "id": "PARAM-069",
+      "route": "/knowledge/PARAM-069",
+      "domain": "Model Parameter (MODEL-023)"
+    },
+    {
+      "id": "PARAM-070",
+      "route": "/knowledge/PARAM-070",
+      "domain": "Model Parameter (MODEL-024)"
+    },
+    {
+      "id": "PARAM-071",
+      "route": "/knowledge/PARAM-071",
+      "domain": "Model Parameter (MODEL-024)"
+    },
+    {
+      "id": "PARAM-072",
+      "route": "/knowledge/PARAM-072",
+      "domain": "Model Parameter (MODEL-024)"
+    },
+    {
+      "id": "PARAM-073",
+      "route": "/knowledge/PARAM-073",
+      "domain": "Model Parameter (MODEL-024)"
+    },
+    {
+      "id": "PARAM-074",
+      "route": "/knowledge/PARAM-074",
+      "domain": "Model Parameter (MODEL-025)"
+    },
+    {
+      "id": "PARAM-075",
+      "route": "/knowledge/PARAM-075",
+      "domain": "Model Parameter (MODEL-025)"
+    },
+    {
+      "id": "PARAM-076",
+      "route": "/knowledge/PARAM-076",
+      "domain": "Model Parameter (MODEL-026)"
+    },
+    {
+      "id": "PARAM-077",
+      "route": "/knowledge/PARAM-077",
+      "domain": "Model Parameter (MODEL-026)"
+    },
+    {
+      "id": "PARAM-078",
+      "route": "/knowledge/PARAM-078",
+      "domain": "Model Parameter (MODEL-026)"
+    },
+    {
+      "id": "PARAM-079",
+      "route": "/knowledge/PARAM-079",
+      "domain": "Model Parameter (MODEL-027)"
+    },
+    {
+      "id": "PARAM-080",
+      "route": "/knowledge/PARAM-080",
+      "domain": "Model Parameter (MODEL-027)"
+    },
+    {
+      "id": "PARAM-081",
+      "route": "/knowledge/PARAM-081",
+      "domain": "Model Parameter (MODEL-027)"
+    },
+    {
+      "id": "PARAM-082",
+      "route": "/knowledge/PARAM-082",
+      "domain": "Model Parameter (MODEL-028)"
+    },
+    {
+      "id": "PARAM-083",
+      "route": "/knowledge/PARAM-083",
+      "domain": "Model Parameter (MODEL-028)"
+    },
+    {
+      "id": "PARAM-084",
+      "route": "/knowledge/PARAM-084",
+      "domain": "Model Parameter (MODEL-028)"
+    },
+    {
+      "id": "MODEL-001",
+      "route": "/knowledge/MODEL-001",
+      "domain": "Computational Neuroscience (Biophysical Conductance Membrane)"
+    },
+    {
+      "id": "MODEL-002",
+      "route": "/knowledge/MODEL-002",
+      "domain": "Computational Neuroscience (Reduced Conductance-Based)"
+    },
+    {
+      "id": "MODEL-003",
+      "route": "/knowledge/MODEL-003",
+      "domain": "Computational Neuroscience (Biophysical Conductance Membrane)"
+    },
+    {
+      "id": "MODEL-004",
+      "route": "/knowledge/MODEL-004",
+      "domain": "Computational Neuroscience (Phase-Plane Reduced Excitable)"
+    },
+    {
+      "id": "MODEL-005",
+      "route": "/knowledge/MODEL-005",
+      "domain": "Computational Neuroscience (Integrate-and-Fire (LIF))"
+    },
+    {
+      "id": "MODEL-006",
+      "route": "/knowledge/MODEL-006",
+      "domain": "Computational Neuroscience (Integrate-and-Fire (LIF))"
+    },
+    {
+      "id": "MODEL-007",
+      "route": "/knowledge/MODEL-007",
+      "domain": "Computational Neuroscience (Integrate-and-Fire (LIF))"
+    },
+    {
+      "id": "MODEL-008",
+      "route": "/knowledge/MODEL-008",
+      "domain": "Computational Neuroscience (Adaptive Spiking Neuron)"
+    },
+    {
+      "id": "MODEL-009",
+      "route": "/knowledge/MODEL-009",
+      "domain": "Computational Neuroscience (Adaptive Spiking Neuron)"
+    },
+    {
+      "id": "MODEL-010",
+      "route": "/knowledge/MODEL-010",
+      "domain": "Computational Neuroscience (Dendritic & Cable Compartmental)"
+    },
+    {
+      "id": "MODEL-011",
+      "route": "/knowledge/MODEL-011",
+      "domain": "Computational Neuroscience (Current-Based Synaptic Kernels)"
+    },
+    {
+      "id": "MODEL-012",
+      "route": "/knowledge/MODEL-012",
+      "domain": "Computational Neuroscience (Conductance-Based Synapses)"
+    },
+    {
+      "id": "MODEL-013",
+      "route": "/knowledge/MODEL-013",
+      "domain": "Computational Neuroscience (Conductance-Based Synapses)"
+    },
+    {
+      "id": "MODEL-014",
+      "route": "/knowledge/MODEL-014",
+      "domain": "Computational Neuroscience (Conductance-Based Synapses)"
+    },
+    {
+      "id": "MODEL-015",
+      "route": "/knowledge/MODEL-015",
+      "domain": "Computational Neuroscience (Conductance-Based Synapses)"
+    },
+    {
+      "id": "MODEL-016",
+      "route": "/knowledge/MODEL-016",
+      "domain": "Computational Neuroscience (Short-Term Synaptic Dynamics)"
+    },
+    {
+      "id": "MODEL-017",
+      "route": "/knowledge/MODEL-017",
+      "domain": "Computational Neuroscience (Neural Population Rate Models)"
+    },
+    {
+      "id": "MODEL-018",
+      "route": "/knowledge/MODEL-018",
+      "domain": "Computational Neuroscience (Neural Mass & Macroscopic Rhythm)"
+    },
+    {
+      "id": "MODEL-019",
+      "route": "/knowledge/MODEL-019",
+      "domain": "Computational Neuroscience (Neural Population Rate Models)"
+    },
+    {
+      "id": "MODEL-020",
+      "route": "/knowledge/MODEL-020",
+      "domain": "Computational Neuroscience (Spiking Neural Networks (SNN))"
+    },
+    {
+      "id": "MODEL-021",
+      "route": "/knowledge/MODEL-021",
+      "domain": "Computational Neuroscience (Spiking Neural Networks (SNN))"
+    },
+    {
+      "id": "MODEL-022",
+      "route": "/knowledge/MODEL-022",
+      "domain": "Computational Neuroscience (Spiking Neural Networks (SNN))"
+    },
+    {
+      "id": "MODEL-023",
+      "route": "/knowledge/MODEL-023",
+      "domain": "Computational Neuroscience (Rate & Homeostatic Plasticity)"
+    },
+    {
+      "id": "MODEL-024",
+      "route": "/knowledge/MODEL-024",
+      "domain": "Computational Neuroscience (Spike-Timing Plasticity)"
+    },
+    {
+      "id": "MODEL-025",
+      "route": "/knowledge/MODEL-025",
+      "domain": "Computational Neuroscience (Rate & Homeostatic Plasticity)"
+    },
+    {
+      "id": "MODEL-026",
+      "route": "/knowledge/MODEL-026",
+      "domain": "Computational Neuroscience (Reinforcement & Predictive Learning)"
+    },
+    {
+      "id": "MODEL-027",
+      "route": "/knowledge/MODEL-027",
+      "domain": "Computational Neuroscience (Coupled Neural Oscillators & Graphs)"
+    },
+    {
+      "id": "MODEL-028",
+      "route": "/knowledge/MODEL-028",
+      "domain": "Computational Neuroscience (Coupled Neural Oscillators & Graphs)"
+    },
+    {
+      "id": "ANALYTIC-001",
+      "route": "/knowledge/ANALYTIC-001",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-002",
+      "route": "/knowledge/ANALYTIC-002",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-003",
+      "route": "/knowledge/ANALYTIC-003",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-004",
+      "route": "/knowledge/ANALYTIC-004",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-005",
+      "route": "/knowledge/ANALYTIC-005",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-006",
+      "route": "/knowledge/ANALYTIC-006",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-007",
+      "route": "/knowledge/ANALYTIC-007",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-008",
+      "route": "/knowledge/ANALYTIC-008",
+      "domain": "Neural Data & Signal Analytics (SIGNAL_PROCESSING)"
+    },
+    {
+      "id": "ANALYTIC-009",
+      "route": "/knowledge/ANALYTIC-009",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-010",
+      "route": "/knowledge/ANALYTIC-010",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-011",
+      "route": "/knowledge/ANALYTIC-011",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-012",
+      "route": "/knowledge/ANALYTIC-012",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-013",
+      "route": "/knowledge/ANALYTIC-013",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-014",
+      "route": "/knowledge/ANALYTIC-014",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-015",
+      "route": "/knowledge/ANALYTIC-015",
+      "domain": "Neural Data & Signal Analytics (SPIKE_TRAIN_ANALYTICS)"
+    },
+    {
+      "id": "ANALYTIC-016",
+      "route": "/knowledge/ANALYTIC-016",
+      "domain": "Neural Data & Signal Analytics (NETWORK_SCIENCE)"
+    },
+    {
+      "id": "ANALYTIC-017",
+      "route": "/knowledge/ANALYTIC-017",
+      "domain": "Neural Data & Signal Analytics (NETWORK_SCIENCE)"
+    },
+    {
+      "id": "ANALYTIC-018",
+      "route": "/knowledge/ANALYTIC-018",
+      "domain": "Neural Data & Signal Analytics (NETWORK_SCIENCE)"
+    },
+    {
+      "id": "ANALYTIC-019",
+      "route": "/knowledge/ANALYTIC-019",
+      "domain": "Neural Data & Signal Analytics (NETWORK_SCIENCE)"
+    },
+    {
+      "id": "ANALYTIC-020",
+      "route": "/knowledge/ANALYTIC-020",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "ANALYTIC-021",
+      "route": "/knowledge/ANALYTIC-021",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "ANALYTIC-022",
+      "route": "/knowledge/ANALYTIC-022",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "ANALYTIC-023",
+      "route": "/knowledge/ANALYTIC-023",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "ANALYTIC-024",
+      "route": "/knowledge/ANALYTIC-024",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "ANALYTIC-025",
+      "route": "/knowledge/ANALYTIC-025",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "ANALYTIC-026",
+      "route": "/knowledge/ANALYTIC-026",
+      "domain": "Neural Data & Signal Analytics (STATISTICAL_INFERENCE)"
+    },
+    {
+      "id": "DSET-001",
+      "route": "/knowledge/datasets/DSET-001",
+      "domain": "Neuroinformatics Dataset (ANATOMICAL_ATLAS)"
+    },
+    {
+      "id": "DSET-002",
+      "route": "/knowledge/datasets/DSET-002",
+      "domain": "Neuroinformatics Dataset (ANATOMICAL_ATLAS)"
+    },
+    {
+      "id": "DSET-003",
+      "route": "/knowledge/datasets/DSET-003",
+      "domain": "Neuroinformatics Dataset (ANATOMICAL_ATLAS)"
+    },
+    {
+      "id": "DSET-004",
+      "route": "/knowledge/datasets/DSET-004",
+      "domain": "Neuroinformatics Dataset (ANATOMICAL_ATLAS)"
+    },
+    {
+      "id": "DSET-005",
+      "route": "/knowledge/datasets/DSET-005",
+      "domain": "Neuroinformatics Dataset (ANATOMICAL_ATLAS)"
+    },
+    {
+      "id": "DSET-006",
+      "route": "/knowledge/datasets/DSET-006",
+      "domain": "Neuroinformatics Dataset (MICROSCOPIC_MORPHOLOGY)"
+    },
+    {
+      "id": "DSET-007",
+      "route": "/knowledge/datasets/DSET-007",
+      "domain": "Neuroinformatics Dataset (MICROSCOPIC_MORPHOLOGY)"
+    },
+    {
+      "id": "DSET-008",
+      "route": "/knowledge/datasets/DSET-008",
+      "domain": "Neuroinformatics Dataset (MICROSCOPIC_MORPHOLOGY)"
+    },
+    {
+      "id": "DSET-009",
+      "route": "/knowledge/datasets/DSET-009",
+      "domain": "Neuroinformatics Dataset (MICROSCOPIC_MORPHOLOGY)"
+    },
+    {
+      "id": "DSET-010",
+      "route": "/knowledge/datasets/DSET-010",
+      "domain": "Neuroinformatics Dataset (MICROSCOPIC_MORPHOLOGY)"
+    },
+    {
+      "id": "DSET-011",
+      "route": "/knowledge/datasets/DSET-011",
+      "domain": "Neuroinformatics Dataset (ELECTROPHYSIOLOGY_TRACE)"
+    },
+    {
+      "id": "DSET-012",
+      "route": "/knowledge/datasets/DSET-012",
+      "domain": "Neuroinformatics Dataset (ELECTROPHYSIOLOGY_TRACE)"
+    },
+    {
+      "id": "DSET-013",
+      "route": "/knowledge/datasets/DSET-013",
+      "domain": "Neuroinformatics Dataset (ELECTROPHYSIOLOGY_TRACE)"
+    },
+    {
+      "id": "DSET-014",
+      "route": "/knowledge/datasets/DSET-014",
+      "domain": "Neuroinformatics Dataset (ELECTROPHYSIOLOGY_TRACE)"
+    },
+    {
+      "id": "DSET-015",
+      "route": "/knowledge/datasets/DSET-015",
+      "domain": "Neuroinformatics Dataset (FUNCTIONAL_AND_NETWORK)"
+    },
+    {
+      "id": "DSET-016",
+      "route": "/knowledge/datasets/DSET-016",
+      "domain": "Neuroinformatics Dataset (FUNCTIONAL_AND_NETWORK)"
+    },
+    {
+      "id": "DSET-017",
+      "route": "/knowledge/datasets/DSET-017",
+      "domain": "Neuroinformatics Dataset (FUNCTIONAL_AND_NETWORK)"
+    },
+    {
+      "id": "DSET-018",
+      "route": "/knowledge/datasets/DSET-018",
+      "domain": "Neuroinformatics Dataset (FUNCTIONAL_AND_NETWORK)"
+    },
+    {
+      "id": "DSET-019",
+      "route": "/knowledge/datasets/DSET-019",
+      "domain": "Neuroinformatics Dataset (FUNCTIONAL_AND_NETWORK)"
+    },
+    {
+      "id": "DSET-020",
+      "route": "/knowledge/datasets/DSET-020",
+      "domain": "Neuroinformatics Dataset (ELECTROPHYSIOLOGY_TRACE)"
+    },
+    {
+      "id": "DSET-021",
+      "route": "/knowledge/datasets/DSET-021",
+      "domain": "Neuroinformatics Dataset (ELECTROPHYSIOLOGY_TRACE)"
+    },
+    {
+      "id": "DSET-022",
+      "route": "/knowledge/datasets/DSET-022",
+      "domain": "Neuroinformatics Dataset (FUNCTIONAL_AND_NETWORK)"
+    }
+  ]
+}

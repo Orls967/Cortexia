@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-046 Electrical Gap-Junction Ohmic Coupling Current: Bidirectional symmetric current across connexin-36 hemichannel gap junctions.">
+  <semantics>
+    <mrow><mrow><msub><mi>I</mi><mi>gap</mi></msub><mo>,</mo><mi>i</mi></mrow><mo>=</mo><mrow><msub><mo>∑</mo><mi>j</mi></msub><msub><mi>g</mi><mi>gap</mi></msub><mo>,</mo><mi>ij</mi><mo>(</mo><msub><mi>V</mi><mi>j</mi></msub><mo>-</mo><msub><mi>V</mi><mi>i</mi></msub><mo>)</mo></mrow></mrow>
+    <annotation encoding="application/x-tex">I_{\mathrm{gap}, i} = \sum_{j} g_{\mathrm{gap}, ij}(V_j - V_i)</annotation>
+  </semantics>
+</math>

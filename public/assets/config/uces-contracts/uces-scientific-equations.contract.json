@@ -1,0 +1,21 @@
+{
+  "uiEntityClass": "Scientific equations",
+  "slug": "scientific-equations",
+  "targetRegistryPrefix": "EQ-",
+  "tiers": {
+    "hover": false,
+    "inspector": true,
+    "dedicatedPage": true
+  },
+  "touchAdaptationRule": "Tap equation card opens symbol breakdown Inspector & /knowledge/equations/:id",
+  "requiredFields": [
+    "id",
+    "canonicalName",
+    "primaryScale",
+    "epistemicStatus",
+    "shortDefinition",
+    "references"
+  ],
+  "fallbackErrorCode": "ERR_EXPLANATION_INCOMPLETE",
+  "schemaVersion": "1.0.0"
+}

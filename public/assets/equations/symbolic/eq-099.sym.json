@@ -1,0 +1,32 @@
+{
+  "equationId": "EQ-099",
+  "name": "Normalized Spike-Train Cross-Correlogram (CCG)",
+  "domain": "Spike Analytics",
+  "latex": "C_{ij}(\\tau) = \\frac{1}{T\\sqrt{r_i r_j}}\\sum_{f,g} \\mathbb{I}\\!\\left(\\tau - \\frac{\\Delta}{2} \\le t_i^{(f)} - t_j^{(g)} < \\tau + \\frac{\\Delta}{2}\\right)",
+  "mathmlPath": "exports/mathml/eq-099.mml",
+  "dimensionalCheck": {
+    "lhsUnit": "dimensionless",
+    "rhsUnit": "dimensionless",
+    "consistent": true
+  },
+  "variables": [
+    {
+      "symbol": "C_ij(tau)",
+      "meaning": "Normalized coincidence density at lag tau",
+      "unit": "dimensionless"
+    },
+    {
+      "symbol": "Delta",
+      "meaning": "Coincidence bin width",
+      "unit": "ms"
+    }
+  ],
+  "variableCount": 2,
+  "relatedModelIds": [
+    "MODEL-021"
+  ],
+  "references": [
+    "REF-DAYAN-2001"
+  ],
+  "schemaVersion": "1.0.0"
+}

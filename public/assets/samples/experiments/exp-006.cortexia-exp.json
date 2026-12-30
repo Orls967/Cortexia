@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0.0",
+  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
+  "provenance": "SYNTHETIC_BENCHMARK",
+  "license": "CC0-1.0",
+  "experimentId": "EXP-006",
+  "title": "Q10 Thermal Acceleration of Action Potential Kinetics",
+  "experimentType": "EXP_PARAM_SWEEP",
+  "modelId": "MODEL-001",
+  "primaryScale": "L3",
+  "hypothesis": "Increasing temperature from 6.3 C to 25 C accelerates gating rates via Q10=3, narrowing spike width and increasing firing frequency.",
+  "executionConfig": {
+    "solverId": "SOLVER-RUSH-LARSEN",
+    "dtMs": 0.01,
+    "durationMs": 50.0,
+    "randomSeed": 42,
+    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+  },
+  "independentVariables": [
+    "T_celsius (6.3..30 C)"
+  ],
+  "dependentMetrics": [
+    "Spike duration (ms)",
+    "Firing rate (Hz)"
+  ],
+  "validationCaseId": "VAL-HH-002",
+  "references": [
+    "REF-HH-1952"
+  ]
+}
