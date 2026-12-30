@@ -15,7 +15,7 @@ const base = () => `${import.meta.env.BASE_URL}data/`;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 /** Fetch with 2 retries and exponential backoff (ERROR_HANDLING: ERR_ASSET_LOAD_FAILED). */
-async function fetchJson(path: string): Promise<unknown> {
+export async function fetchData(path: string): Promise<unknown> {
   let lastError: unknown;
   for (const delay of [0, 300, 900]) {
     if (delay) await sleep(delay);
@@ -40,7 +40,7 @@ function validate<T>(schema: z.ZodType<T>, data: unknown, label: string): T {
 }
 
 const cache = new Map<string, Promise<unknown>>();
-function once<T>(key: string, load: () => Promise<T>): Promise<T> {
+export function once<T>(key: string, load: () => Promise<T>): Promise<T> {
   let p = cache.get(key) as Promise<T> | undefined;
   if (!p) {
     p = load().catch((e: unknown) => {
@@ -59,7 +59,7 @@ export interface EntityIndex {
 
 export function loadIndex(): Promise<EntityIndex> {
   return once('index', async () => {
-    const file = validate(indexFile, await fetchJson('index.json'), 'index.json');
+    const file = validate(indexFile, await fetchData('index.json'), 'index.json');
     const list: IndexEntity[] = file.entities.map(([id, name, type, scale, shortDefinition, epistemic, aliases]) => ({
       id, name, type, scale, shortDefinition, epistemic, aliases,
     }));
@@ -70,7 +70,7 @@ export function loadIndex(): Promise<EntityIndex> {
 export function loadRegistry<N extends RegistryName>(name: N): Promise<RegistryItem<N>[]> {
   return once(`reg:${name}`, async () => {
     const schema = z.array(REGISTRY_SCHEMAS[name]) as unknown as z.ZodType<RegistryItem<N>[]>;
-    return validate(schema, await fetchJson(`reg/${name}.json`), `reg/${name}.json`);
+    return validate(schema, await fetchData(`reg/${name}.json`), `reg/${name}.json`);
   });
 }
 
@@ -82,7 +82,7 @@ const EXPLANATION_PREFIXES = new Set(['ANALYTIC', 'ANAT', 'CELL', 'CIRC', 'COG',
 export const prefixOf = (id: string) => id.split('-')[0] ?? '';
 
 function loadExplanationChunk(prefix: string): Promise<Record<string, ExplanationRecord>> {
-  return once(`expl:${prefix}`, async () => validate(explanationChunk, await fetchJson(`expl/${prefix}.json`), `expl/${prefix}.json`));
+  return once(`expl:${prefix}`, async () => validate(explanationChunk, await fetchData(`expl/${prefix}.json`), `expl/${prefix}.json`));
 }
 
 /** Returns the UCES documentation record for an entity, or null when the registry has none (never fabricated). */
@@ -102,7 +102,7 @@ export interface KnowledgeGraph {
 
 export function loadKnowledgeGraph(): Promise<KnowledgeGraph> {
   return once('kg', async () => {
-    const raw = validate(kgFile, await fetchJson('kg.json'), 'kg.json');
+    const raw = validate(kgFile, await fetchData('kg.json'), 'kg.json');
     const indexOf = new Map(raw.nodes.map((n, i) => [n[0], i] as const));
     const out: number[][] = raw.nodes.map(() => []);
     const inc: number[][] = raw.nodes.map(() => []);
@@ -119,5 +119,5 @@ export interface Manifest {
   explanationChunks: string[];
 }
 export function loadManifest(): Promise<Manifest> {
-  return once('manifest', async () => (await fetchJson('manifest.json')) as Manifest);
+  return once('manifest', async () => (await fetchData('manifest.json')) as Manifest);
 }

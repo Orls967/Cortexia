@@ -3,6 +3,7 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildAssetIndex, loadAltText } from './asset-index.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const reg = (p) => JSON.parse(readFileSync(join(root, 'registries', p), 'utf8'));
@@ -86,9 +87,20 @@ write('kg.json', {
   edges: kg.edges.map((e) => [nodeIdx.get(e.sourceId), nodeIdx.get(e.targetId), relTypes.indexOf(e.relationType)]),
 });
 
+// Visual library index: one file per page, one per entity prefix, and the text alternatives.
+const assetRoot = join(root, 'public', 'assets');
+const assetIndex = buildAssetIndex(assetRoot, index.map((e) => e[0]));
+if (assetIndex.unplaced.length) throw new Error(`[build-data] ${assetIndex.unplaced.length} asset files have no row in scripts/asset-placements.mjs, e.g. ${assetIndex.unplaced[0]}`);
+mkdirSync(join(out, 'assets'), { recursive: true });
+for (const [page, list] of Object.entries(assetIndex.pages)) write(`assets/page-${page}.json`, list);
+const entityChunks = {};
+for (const [id, list] of Object.entries(assetIndex.entities)) (entityChunks[id.split('-')[0]] ??= {})[id] = list;
+for (const [prefix, items] of Object.entries(entityChunks)) write(`assets/ent-${prefix}.json`, items);
+write('assets/alt.json', loadAltText(assetRoot));
+
 const counts = Object.fromEntries(Object.entries(registries).map(([k, v]) => [k, v.length]));
 write('manifest.json', {
-  counts: { ...counts, explanations: coverage.items.length, kgNodes: kg.nodes.length, kgEdges: kg.edges.length, validationCases: trace.validationCases.length, indexEntities: index.length },
+  counts: { ...counts, explanations: coverage.items.length, kgNodes: kg.nodes.length, kgEdges: kg.edges.length, validationCases: trace.validationCases.length, indexEntities: index.length, assetFiles: assetIndex.files.length },
   explanationChunks: Object.keys(chunks).sort(),
 });
 console.log(`[build-data] ${index.length} index entities, ${coverage.items.length} explanations, ${kg.nodes.length} KG nodes, ${kg.edges.length} KG edges`);
