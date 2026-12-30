@@ -2,12 +2,25 @@ import { lazy, Suspense, useMemo, useState } from 'react';
 import { useNavigate, useParams } from 'react-router-dom';
 import { ModelOutputViews } from '../../components/charts/ModelOutputViews';
 import { formatNum } from '../../components/charts/palette';
+import { AssetImage } from '../../components/media/AssetImage';
+import { EntityMedia } from '../../components/media/EntityMedia';
+import { SoundButton } from '../../components/media/SoundButton';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { ScientificParameterControl } from '../../components/ui/ScientificParameterControl';
+import { assetUrl } from '../../data/assets';
 import { getTwin, TWINS } from '../../kernels/twin/pipelines';
 import { useLabStore } from '../../stores/labStore';
 
+const LottiePlayer = lazy(() => import('../../components/media/LottiePlayer'));
+const PIPELINE: Record<string, string> = { 'EXP-040': 'twin-exp040-excitability-ping', 'EXP-041': 'twin-exp041-stdp-recall', 'EXP-042': 'twin-exp042-connectome-plv' };
+const STAGES: Record<string, string[]> = {
+  'EXP-040': ['cellular-excitability', 'synaptic-kernels', 'ei-microcircuit', 'signal-analytics', 'functional-context'],
+  'EXP-041': ['stdp-rule', 'recurrent-training', 'recall-probe-analytics', 'functional-context'],
+  'EXP-042': ['connectome-68-scaffold', 'delay-kuramoto-oscillators', 'spectral-plv-analytics', 'systems-oscillation-context'],
+};
+const TIERS: Record<string, [file: string, name: string]> = { 'Tier 1': ['1-anatomical-scaffold', 'Anatomical scaffold'], 'Tier 2': ['2-cellular-synaptic', 'Cellular and synaptic'], 'Tier 3': ['3-microcircuit-snn', 'Microcircuit'], 'Tier 4': ['4-whole-brain-oscillator', 'Whole brain'], 'Tier 5': ['5-signal-analytics', 'Signal analytics'] };
 const StudioDNetwork = lazy(() => import('../../studios/StudioDNetwork').then((m) => ({ default: m.StudioDNetwork })));
 
 export function DigitalTwinPage() {
@@ -16,6 +29,7 @@ export function DigitalTwinPage() {
   const activeExpId = experimentId && TWINS.some((t) => t.id === experimentId) ? experimentId : 'EXP-040';
   const [paramState, setParamState] = useState<Record<string, Record<string, number>>>({});
   const [seed, setSeed] = useState(42);
+  const [stage, setStage] = useState(1);
   const [viewCondition, setViewCondition] = useState<'baseline' | 'intervention'>('intervention');
 
   const twinResults = useLabStore((s) => s.twinResults);
@@ -80,7 +94,7 @@ export function DigitalTwinPage() {
       {/* Experiment Selector Tabs */}
       <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
         {TWINS.map((t) => (
-          <button key={t.id} type="button" className={`cx-btn${t.id === twin.id ? ' cx-btn-primary' : ''}`} onClick={() => navigate(`/lab/digital-twin/${t.id}`)}>
+          <button key={t.id} type="button" className={`cx-btn${t.id === twin.id ? ' cx-btn-primary' : ''}`} onClick={() => { setStage(1); navigate(`/lab/digital-twin/${t.id}`); }}>
             {t.id}: {t.title.split('→')[0]}
           </button>
         ))}
@@ -90,17 +104,18 @@ export function DigitalTwinPage() {
       <div className="cx-card">
         <div className="cx-card-title">
           <span>Cross-Scale Coupling Stages (Mechanistic vs Conceptual Bridges)</span>
-          {jobStatus === 'RUNNING' && <span className="tabular" style={{ fontSize: 11, color: 'var(--accent-ice-blue)' }}>{progressLabel}</span>}
+          {jobStatus === 'RUNNING' && <span className="tabular cx-late" style={{ fontSize: 11, color: 'var(--accent-ice-blue)' }}><Suspense fallback={null}><LottiePlayer path="lottie/anim-digital-twin-flow.json" label="Calculating" size={30} /></Suspense>{progressLabel}</span>}
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 10 }}>
           {(result?.stages ?? twin.stages.map((s) => ({ ...s, summary: '' }))).map((st) => (
             <div key={st.index} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10, display: 'flex', flexDirection: 'column', gap: 5 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 4 }}>
-                <span className="cx-badge tabular" style={{ fontSize: 10 }}>Stage {st.index} · {st.tier}</span>
+                <span className="cx-badge tabular" style={{ fontSize: 10 }}>Stage {st.index}</span>
                 <span className="cx-badge" style={{ fontSize: 10, borderColor: st.coupling === 'MECHANISTIC' ? 'var(--status-valid-emerald)' : 'var(--accent-indicator-amber)', color: st.coupling === 'MECHANISTIC' ? 'var(--tint-emerald)' : 'var(--tint-amber)' }}>
                   {st.coupling}
                 </span>
               </div>
+              <img src={assetUrl(`badges/twin-tiers/tier-${TIERS[st.tier]![0]}.svg`)} alt={`${st.tier}: ${TIERS[st.tier]![1]}`} width={150} height={30} />
               <strong style={{ fontSize: 13 }}>{st.title}</strong>
               <div style={{ fontSize: 11, color: 'var(--text-secondary)' }}>
                 <div><strong>In:</strong> {st.input}</div>
@@ -192,6 +207,7 @@ export function DigitalTwinPage() {
       {result && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+            <SoundButton path="audio/wave4-acoustic/cue-digital-twin-complete" label="Pipeline finished" />
             <strong>Inspect Output Traces & Matrices for:</strong>
             <button type="button" className={`cx-btn${viewCondition === 'baseline' ? ' cx-btn-primary' : ''}`} onClick={() => setViewCondition('baseline')}>
               Baseline Condition
@@ -208,6 +224,18 @@ export function DigitalTwinPage() {
           <ModelOutputViews views={twin.views} output={result.conditions[viewCondition]} />
         </div>
       )}
+      <section className="cx-card cx-atlas" aria-label="The pipeline in pictures">
+        <h2>The pipeline in pictures</h2>
+        <AssetImage key={twin.id} path={`illustrations/digital-twin/${PIPELINE[twin.id]}.svg`} alt={`Stages of ${twin.id}: ${twin.stages.map((s) => s.title).join(', then ')}`} className="cx-plate wide" />
+        <div className="cx-library-groups" role="group" aria-label="Stage">
+          {twin.stages.map((s) => <button key={s.index} type="button" aria-pressed={s.index === stage} className={`cx-btn cx-btn-sm${s.index === stage ? ' cx-btn-primary' : ''}`} onClick={() => setStage(s.index)}>{s.index}. {s.title}</button>)}
+        </div>
+        <AssetImage key={`${twin.id}${stage}`} path={`illustrations/digital-twin/stages/exp${twin.id.slice(-3)}-s${stage}-${STAGES[twin.id]![stage - 1]}.svg`} alt={`Stage ${stage}: ${twin.stages[stage - 1]?.title ?? ''}, before and after the change`} className="cx-plate" />
+        <p className="cx-note">Drawn from a run with the default settings and seed 42. Press Execute to calculate your own.</p>
+        <EntityMedia key={`m${twin.id}`} id={twin.id} slots={['Comparison', 'Protocol', 'Notebook', 'Configuration']} bare title="Comparison, protocol and notebook" />
+      </section>
+
+      <VisualLibrary page="twin" title="Digital Twin library" intro="Pipelines, stages, comparisons and tier badges, for viewing and download." />
     </div>
   );
 }

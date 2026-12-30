@@ -119,7 +119,7 @@ export function AppShell() {
   const progressLabel = useJobStatusStore((s) => s.progressLabel);
   const cancelActiveJob = useJobStatusStore((s) => s.cancel);
 
-  useEffect(() => { if (jobStatus === 'COMPLETED') playEvent('sim-job-complete'); }, [jobStatus]);
+  useEffect(() => { if (jobStatus === 'COMPLETED') playEvent(useJobStatusStore.getState().progressLabel.startsWith('EXP-') ? 'twin-complete' : 'sim-job-complete'); }, [jobStatus]);
 
   const env = currentEnv(location.pathname);
   const railLinks = SUB_RAILS[env] ?? SUB_RAILS.explore!;

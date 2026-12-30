@@ -1,23 +1,35 @@
-import { useEffect, useMemo, useState } from 'react';
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { MODEL_TRACKS } from '../../data/learningPath';
 import { Link, useParams } from 'react-router-dom';
 import { CurvePlot } from '../../components/charts/CurvePlot';
 import { HeatmapCanvas } from '../../components/charts/HeatmapCanvas';
 import { ModelOutputViews } from '../../components/charts/ModelOutputViews';
 import { formatNum } from '../../components/charts/palette';
+import { AssetIcon } from '../../components/media/AssetIcon';
+import { AssetImage } from '../../components/media/AssetImage';
+import { Calculators } from '../../components/media/Calculators';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { MathFormula } from '../../components/ui/MathFormula';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { ScientificParameterControl } from '../../components/ui/ScientificParameterControl';
+import { assetUrl } from '../../data/assets';
+import { presetThumb, saveFile, toPresetFile, type LabRun } from '../../data/labFiles';
 import { loadRegistryMap } from '../../data/registry';
 import type { ModelEntity } from '../../data/types';
 import { defaultConfig, hasBlockingIssue, validateConfig } from '../../kernels/core/config';
-import { SOLVER_INFO, type SolverId, type StimulusKind } from '../../kernels/core/types';
+import { SOLVER_INFO, type SolverId } from '../../kernels/core/types';
 import { linspaceValues, sweepableFields } from '../../kernels/experiments/run';
 import { getModel, MODELS } from '../../kernels/models';
 import { VALIDATION_CASES } from '../../kernels/validation/cases';
 import { useLabStore } from '../../stores/labStore';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { ExperimentShelf } from './ExperimentShelf';
+import { ModelGuide } from './ModelGuide';
+import { ResultTools } from './ResultTools';
+import { StimulusPanel } from './StimulusPanel';
+
+const LottiePlayer = lazy(() => import('../../components/media/LottiePlayer'));
 
 export function ComputationalLabPage() {
   const { modelId: routeModelId } = useParams();
@@ -49,11 +61,13 @@ export function ComputationalLabPage() {
   const runSensitivityJob = useLabStore((s) => s.runSensitivityJob);
   const runEnsembleJob = useLabStore((s) => s.runEnsembleJob);
   const runValidationCase = useLabStore((s) => s.runValidationCase);
+  const loadRunConfig = useLabStore((s) => s.loadRunConfig);
   const cancelActiveJob = useLabStore((s) => s.cancelActiveJob);
 
   const selectEntity = useSelectionStore((s) => s.selectEntity);
 
   const [modelRegistry, setModelRegistry] = useState<Map<string, ModelEntity> | null>(null);
+  const [setupName, setSetupName] = useState<string | null>(null);
   const [catalogFilter, setCatalogFilter] = useState('');
   const [expTab, setExpTab] = useState<'single' | 'sweep' | 'sweep2d' | 'sensitivity' | 'ensemble'>('single');
   const [sweepDrafts, setSweepDrafts] = useState<Record<string, { paramKey?: string; from?: number; to?: number; steps?: number; metricKey?: string; yKey?: string }>>({});
@@ -94,12 +108,10 @@ export function ComputationalLabPage() {
   const setDraft = (patch: Partial<typeof draft>) =>
     setSweepDrafts((prev) => ({ ...prev, [model.id]: { ...(prev[model.id] ?? {}), ...patch } }));
 
-  // Auto-run default configuration on first visit to a model if no output exists yet
+  // First visit to a model: run its default setup. The store is read here because the address may just have changed the active model.
   useEffect(() => {
-    if (!outputs[model.id] && jobStatus === 'IDLE') {
-      void runActiveModel(model.id);
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    const lab = useLabStore.getState();
+    if (!lab.outputs[lab.activeModelId] && lab.jobStatus !== 'RUNNING') void lab.runActiveModel(lab.activeModelId);
   }, [model.id]);
 
   const filteredCatalog = useMemo(() => {
@@ -114,27 +126,20 @@ export function ComputationalLabPage() {
     if (!output) return;
     const keys = Object.keys(output.series);
     if (output.t.length > 0 && keys.length > 0) {
-      const header = [`time_${model.timeUnit ?? 'ms'}`, ...keys].join(',');
-      const lines = [header];
-      for (let i = 0; i < output.t.length; i++) {
-        lines.push([output.t[i], ...keys.map((k) => output.series[k]![i])].join(','));
-      }
-      const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${model.id}-simulation.csv`;
-      a.click();
-      URL.revokeObjectURL(url);
+      const lines = [[`time_${model.timeUnit ?? 'ms'}`, ...keys].join(',')];
+      for (let i = 0; i < output.t.length; i++) lines.push([output.t[i], ...keys.map((k) => output.series[k]![i])].join(','));
+      saveFile(`${model.id}-simulation.csv`, lines.join('\n'), 'text/csv;charset=utf-8');
     } else {
-      const jsonBlob = new Blob([JSON.stringify({ modelId: model.id, config, metrics: output.metrics, notes: output.notes }, null, 2)], { type: 'application/json' });
-      const url = URL.createObjectURL(jsonBlob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `${model.id}-results.json`;
-      a.click();
-      URL.revokeObjectURL(url);
+      saveFile(`${model.id}-results.json`, JSON.stringify({ modelId: model.id, config, metrics: output.metrics, notes: output.notes }, null, 2));
     }
+  };
+
+  const loadAndRun = (r: LabRun) => {
+    loadRunConfig(r.modelId, r.config);
+    setSetupName(r.label);
+    void runActiveModel(r.modelId);
+    // The result is above the shelf, so bring the reader back to it.
+    document.getElementById('lab-results')?.scrollIntoView({ block: 'start', behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   };
 
   const paramGroups = useMemo(() => {
@@ -174,8 +179,9 @@ export function ComputationalLabPage() {
           {jobStatus === 'RUNNING' && (
             <button type="button" className="cx-btn cx-btn-danger" onClick={cancelActiveJob}>Cancel</button>
           )}
-          <button type="button" className="cx-btn" onClick={() => resetModel(model.id)}>Reset Defaults</button>
-          <button type="button" className="cx-btn" disabled={!output} onClick={exportCsv}>Export Results</button>
+          <button type="button" className="cx-btn" onClick={() => { resetModel(model.id); setSetupName(null); }}><AssetIcon path="icons/lab-toolbar/tb-reset-seed.svg" /> Reset Defaults</button>
+          <button type="button" className="cx-btn" disabled={!output} onClick={exportCsv}><AssetIcon path="icons/lab-toolbar/tb-export-csv.svg" /> Export Results</button>
+          <button type="button" className="cx-btn" title="Save the settings as a file. Open it again under “Ready-made experiments”, “Your file”." onClick={() => saveFile(`${model.id}-setup.cortexia.json`, toPresetFile(model.id, config))}><AssetIcon path="icons/lab-toolbar/tb-export-json.svg" /> Save Setup</button>
           <EntityRef id={model.id} label="Inspect Model" />
           <Link to="/lab/digital-twin/EXP-040" className="cx-btn">5-Tier Digital Twin →</Link>
         </div>
@@ -222,10 +228,10 @@ export function ComputationalLabPage() {
                   <div style={{ fontSize: 11, color: 'var(--text-secondary)', padding: '2px 2px 6px' }}>
                     New here? Begin with <strong>Hodgkin–Huxley</strong>, the main model, then follow the groups in order. Each group's first model is marked START.
                   </div>
-                  {MODEL_TRACKS.map((t) => (
+                  {MODEL_TRACKS.map((t, ti) => (
                     <details key={t.id} open={t.models.includes(model.id) || t.id === 'neuron'} style={{ marginBottom: 4 }}>
                       <summary style={{ cursor: 'pointer', fontSize: 12, fontWeight: 600, padding: '4px 2px' }}>
-                        {t.title} <span style={{ color: 'var(--text-muted)', fontWeight: 400 }}>({t.models.length})</span>
+                        <img src={assetUrl(`illustrations/models/track-0${ti + 1}-${t.id}.svg`)} alt="" width={22} height={22} style={{ verticalAlign: 'middle' }} /> {t.title} <span style={{ color: 'var(--text-muted)', fontWeight: 400 }}>({t.models.length})</span>
                         <div style={{ fontSize: 10, fontWeight: 400, color: 'var(--text-secondary)' }}>{t.blurb}</div>
                       </summary>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: 4, marginTop: 4 }}>
@@ -277,28 +283,23 @@ export function ComputationalLabPage() {
                 <div style={{ fontSize: 11, fontWeight: 700, color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: 4 }}>
                   Documented Presets ({model.presets.length})
                 </div>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: 5 }}>
+                <div className="cx-presets">
                   {model.presets.map((pr) => {
                     const isAct = activePresetByModel[model.id] === pr.id;
                     return (
-                      <button
-                        key={pr.id}
-                        type="button"
-                        className={`cx-btn${isAct ? ' cx-btn-primary' : ''}`}
-                        style={{ fontSize: 11, padding: '4px 8px' }}
-                        title={pr.description}
-                        onClick={() => applyPreset(model.id, pr.id)}
-                      >
-                        {pr.label}
+                      <button key={pr.id} type="button" className={`cx-thumb${isAct ? ' on' : ''}`} aria-pressed={isAct} title={pr.description} onClick={() => { applyPreset(model.id, pr.id); setSetupName(null); }}>
+                        <AssetImage path={presetThumb(model.id, pr.id)} alt="" />
+                        <span className="cx-thumb-label">{pr.label}</span>
                       </button>
                     );
                   })}
                 </div>
+                {setupName && <p className="cx-note" style={{ marginTop: 6 }}>Loaded setup: <strong>{setupName}</strong></p>}
               </div>
             </div>
 
             {/* Panel 2: Experiment Setup */}
-            <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 8, maxHeight: 540, overflowY: 'auto' }}>
+            <div className="cx-card cx-fill">
               <div className="cx-card-title">
                 <span>Panel 2 · Parameters, Stimulus & Solver</span>
                 <span className="tabular" style={{ fontSize: 11, color: 'var(--text-secondary)', fontWeight: 400 }}>
@@ -331,29 +332,7 @@ export function ComputationalLabPage() {
               </div>
 
               {/* Stimulus Builder */}
-              {model.stimulus && (
-                <div style={{ background: 'var(--bg-surface-sub)', padding: 8, borderRadius: 6, display: 'flex', flexDirection: 'column', gap: 6 }}>
-                  <div style={{ fontSize: 11, fontWeight: 700, color: 'var(--accent-ice-blue)' }}>
-                    Stimulus: {model.stimulus.label} ({model.stimulus.unit})
-                  </div>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: 6 }}>
-                    <label style={{ fontSize: 11, display: 'flex', flexDirection: 'column', gap: 2 }}>
-                      Waveform
-                      <select className="cx-select" value={config.stimulus.kind} onChange={(e) => updateStimulus(model.id, { kind: e.target.value as StimulusKind })}>
-                        {model.stimulus.kinds.map((k) => <option key={k} value={k}>{k}</option>)}
-                      </select>
-                    </label>
-                    <label style={{ fontSize: 11, display: 'flex', flexDirection: 'column', gap: 2 }}>
-                      Amplitude ({model.stimulus.unit})
-                      <input type="number" className="cx-input tabular" value={config.stimulus.amplitude} onChange={(e) => updateStimulus(model.id, { amplitude: Number(e.target.value) })} />
-                    </label>
-                    <label style={{ fontSize: 11, display: 'flex', flexDirection: 'column', gap: 2 }}>
-                      Start ({model.timeUnit ?? 'ms'})
-                      <input type="number" className="cx-input tabular" value={config.stimulus.startMs} onChange={(e) => updateStimulus(model.id, { startMs: Number(e.target.value) })} />
-                    </label>
-                  </div>
-                </div>
-              )}
+              {model.stimulus && <StimulusPanel spec={model.stimulus} config={config} time={model.timeUnit ?? 'ms'} onChange={(p) => updateStimulus(model.id, p)} />}
 
               {/* Grouped Model Parameters */}
               {paramGroups.map(([grp, specs]) => (
@@ -399,7 +378,7 @@ export function ComputationalLabPage() {
           <div className="cx-card">
             <div className="cx-card-title">
               <span>Panel 3 · Experiment Mode & Multi-Run Workflows</span>
-              {jobStatus === 'RUNNING' && <span className="tabular" style={{ fontSize: 12, color: 'var(--accent-ice-blue)' }}>{progressLabel} ({Math.round(progress * 100)}%)</span>}
+              {jobStatus === 'RUNNING' && <span className="tabular cx-late" style={{ fontSize: 12, color: 'var(--accent-ice-blue)' }}><Suspense fallback={null}><LottiePlayer path="lottie/anim-worker-multithread.json" label="Calculating" size={26} /></Suspense>{progressLabel} ({Math.round(progress * 100)}%)</span>}
             </div>
             <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 10 }}>
               {([
@@ -582,7 +561,7 @@ export function ComputationalLabPage() {
           </div>
 
           {/* Panel 4: Results & Metrics */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <div id="lab-results" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
             {output && (
               <>
                 {output.notes.length > 0 && (
@@ -612,6 +591,8 @@ export function ComputationalLabPage() {
                   </div>
                 </div>
 
+                <ResultTools model={model} output={output} preset={activePresetByModel[model.id] ?? null} />
+
                 <ModelOutputViews
                   views={model.views}
                   output={output}
@@ -621,6 +602,9 @@ export function ComputationalLabPage() {
               </>
             )}
           </div>
+
+          <ModelGuide model={model} solver={config.solver} reg={regMeta} />
+          <ExperimentShelf modelId={model.id} busy={jobStatus === 'RUNNING'} onRun={loadAndRun} />
 
           {/* Panel 5: Validation & Limitations */}
           <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
@@ -674,6 +658,8 @@ export function ComputationalLabPage() {
               </ul>
             </div>
           </div>
+          <Calculators />
+          <VisualLibrary page="lab" title="Lab library" intro="All pictures, setups, code and data of the Lab, for viewing and download." />
         </div>
       </div>
     </div>

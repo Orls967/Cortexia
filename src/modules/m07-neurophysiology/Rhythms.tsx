@@ -31,7 +31,7 @@ export function Rhythms() {
   return (
     <section className="cx-card cx-atlas" aria-label="Rhythms of the brain">
       <h2>Rhythms of the brain</h2>
-      <p className="cx-note">Each strip shows one second. The sound plays the same rhythm as a tone that gets louder and softer.</p>
+      <p className="cx-note">Each strip shows half a second. The sound plays the same rhythm as a tone that gets louder and softer.</p>
       <div className="cx-bands">
         {BANDS.map(([name, hz, pic, snd, text, mech]) => (
           <div key={name} className="cx-band">
@@ -62,7 +62,7 @@ export function EegPanel() {
   const [name, setName] = useState('Cz');
   const path = `montages/eeg/montage-${id}.json`;
   const { data: m } = useLoaded(path, () => loadAssetJson<Montage>(path));
-  const R = 100, at = (e: Electrode) => [e.x2d * R, -e.y2d * R] as const, find = (n: string) => m?.electrodes.find((e) => e.name === n), now = find(name) ?? m?.electrodes[0];
+  const R = 100, low = Math.max(108, ...(m?.electrodes ?? []).map((e) => -e.y2d * R + 14)), at = (e: Electrode) => [e.x2d * R, -e.y2d * R] as const, find = (n: string) => m?.electrodes.find((e) => e.name === n), now = find(name) ?? m?.electrodes[0];
   const pairs = m?.bipolarChains?.flat() ?? m?.derivations ?? [], many = (m?.electrodes.length ?? 0) > 40;
   return (
     <section className="cx-card cx-atlas" aria-label="EEG electrodes and maps">
@@ -70,7 +70,7 @@ export function EegPanel() {
       <div className="cx-pair both">
         <div className="cx-atlas">
           <label className="cx-chooser">Layout<select className="cx-select" value={id} onChange={(e) => setId(e.target.value)}>{MONTAGES.map(([i, n]) => <option key={i} value={i}>{n}</option>)}</select></label>
-          <svg viewBox="-150 -132 300 296" className="cx-scalp" role="group" aria-label="Head seen from above, nose up">
+          <svg viewBox={`-150 -122 300 ${122 + low}`} className="cx-scalp" role="group" aria-label="Head seen from above, nose up">
             <path d="M-12 -98 L0 -114 L12 -98" /><circle r={R} /><ellipse cx={-106} rx={6} ry={18} /><ellipse cx={106} rx={6} ry={18} />
             {pairs.map((p) => { const [a, b] = p.split('-').map(find); return a && b ? <line key={p} x1={at(a)[0]} y1={at(a)[1]} x2={at(b)[0]} y2={at(b)[1]} /> : null; })}
             {m?.electrodes.map((e) => { const [x, y] = at(e), r = many ? 6.4 : 9.5; return (

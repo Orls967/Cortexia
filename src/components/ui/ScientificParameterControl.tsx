@@ -1,6 +1,9 @@
+import { lazy, Suspense, useState } from 'react';
 import type { ParamSpec } from '../../kernels/core/types';
 import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../../stores/selectionStore';
 import { MathFormula } from './MathFormula';
+
+const EntityMedia = lazy(() => import('../media/EntityMedia').then((m) => ({ default: m.EntityMedia })));
 
 interface ScientificParameterControlProps {
   spec: ParamSpec;
@@ -10,6 +13,7 @@ interface ScientificParameterControlProps {
 }
 
 export function ScientificParameterControl({ spec, modelId, value, onChange }: ScientificParameterControlProps) {
+  const [range, setRange] = useState(false);
   const selectEntity = useSelectionStore((s) => s.selectEntity);
   const entityTargetId = spec.registryId ?? modelId;
   const step = spec.step ?? (spec.integer ? 1 : Number(((spec.max - spec.min) / 100).toPrecision(2)) || 0.01);
@@ -82,6 +86,7 @@ export function ScientificParameterControl({ spec, modelId, value, onChange }: S
               {spec.unit}
             </span>
           )}
+          {spec.registryId?.startsWith('PARAM-') && <button type="button" className="cx-btn" style={{ padding: '1px 6px', fontSize: 10 }} aria-expanded={range} aria-label={`Range and effect of ${spec.label}`} onClick={() => setRange((v) => !v)}>Range</button>}
           {modified && (
             <button
               type="button"
@@ -126,6 +131,7 @@ export function ScientificParameterControl({ spec, modelId, value, onChange }: S
           style={{ width: 82, padding: '3px 6px', fontSize: 12, textAlign: 'right' }}
         />
       </div>
+      {range && spec.registryId && <Suspense fallback={null}><EntityMedia id={spec.registryId} slots={['Range', 'Sensitivity']} bare title={spec.label} /></Suspense>}
     </div>
   );
 }

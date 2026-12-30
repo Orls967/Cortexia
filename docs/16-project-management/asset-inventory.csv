@@ -4697,8 +4697,8 @@ samples/benchmark-baselines/bm-008.baseline.json,13,Ambang regresi `run-benchmar
 samples/benchmark-baselines/bm-009.baseline.json,13,Ambang regresi `run-benchmarks.mjs`,R
 samples/benchmark-baselines/bm-010.baseline.json,13,Ambang regresi `run-benchmarks.mjs`,R
 samples/benchmarks/bi-poo-1998-stdp-curve.csv,8,Kurva acuan STDP/AP di Lab & Analytics,L
-samples/benchmarks/dk68-empirical-prior-sc.csv,8,Kurva acuan STDP/AP di Lab & Analytics,L
-samples/benchmarks/dk68-tract-length-mm.csv,8,Kurva acuan STDP/AP di Lab & Analytics,L
+samples/benchmarks/dk68-synthetic-connectome-weights.csv,8,Kurva acuan STDP/AP di Lab & Analytics,L
+samples/benchmarks/dk68-synthetic-distances-mm.csv,8,Kurva acuan STDP/AP di Lab & Analytics,L
 samples/benchmarks/hh-1952-ap-reference-trace.csv,8,Kurva acuan STDP/AP di Lab & Analytics,L
 samples/bids/dataset_description.json,10,Contoh paket BIDS importer,P
 samples/bids/participants.tsv,10,Contoh paket BIDS importer,P

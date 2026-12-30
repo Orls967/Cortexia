@@ -128,11 +128,11 @@ export function NeurophysiologyPage() {
 
         {/* Live HH Action Potential Response */}
         <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
-          <div className="cx-card-title">
+          <div className="cx-card-title" style={{ flexWrap: 'wrap' }}>
             <span>Live Hodgkin–Huxley Conductance & Voltage Dynamics</span>
-            <label style={{ fontSize: 12, fontWeight: 400, display: 'inline-flex', alignItems: 'center', gap: 6 }}>
+            <label style={{ fontSize: 12, fontWeight: 400, display: 'inline-flex', alignItems: 'center', gap: 6, flexWrap: 'wrap', whiteSpace: 'nowrap', minWidth: 0 }}>
               I_stim:
-              <input type="range" min={0} max={25} step={1} value={stimAmp} onChange={(e) => setStimAmp(Number(e.target.value))} />
+              <input type="range" style={{ width: 110 }} min={0} max={25} step={1} value={stimAmp} onChange={(e) => setStimAmp(Number(e.target.value))} />
               <span className="tabular">{stimAmp} µA/cm²</span>
             </label>
           </div>
