@@ -51,7 +51,7 @@ export function thin(xs, ys, x0, x1, cols) {
   for (let i = 0; i < xs.length; i++) {
     if (!Number.isFinite(xs[i]) || !Number.isFinite(ys[i])) { flush(); b = null; bin = -1; if (pts.length && pts[pts.length - 1]) pts.push(null); continue; }
     const k = Math.floor(((xs[i] - x0) / (x1 - x0 || 1)) * cols);
-    if (k !== bin) { flush(); bin = k; b = { f: i, l: i, lo: i, hi: i }; } else { b.l = i; if (ys[i] < ys[b.lo]) b.lo = i; if (ys[i] > ys[b.hi]) b.hi = i; }
+    if (!b || k !== bin) { flush(); bin = k; b = { f: i, l: i, lo: i, hi: i }; } else { b.l = i; if (ys[i] < ys[b.lo]) b.lo = i; if (ys[i] > ys[b.hi]) b.hi = i; }
   }
   flush(); return pts;
 }

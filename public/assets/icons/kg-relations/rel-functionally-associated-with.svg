@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 28" width="140" height="28" role="img" aria-label="KG relation FUNCTIONALLY_ASSOCIATED_WITH">
-  <rect x="0.5" y="0.5" width="139" height="27" rx="5" fill="#0D1422" stroke="#1E293B"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 28" width="215" height="28" role="img" aria-label="KG relation FUNCTIONALLY_ASSOCIATED_WITH">
+  <rect x="0.5" y="0.5" width="214" height="27" rx="5" fill="#0D1422" stroke="#1E293B"/>
   <line x1="10" y1="14" x2="38" y2="14" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 3"/>
   <polyline points="36,9.5 43,14 36,18.5" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
-  <text x="50" y="17.5" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">FUNCTIONALLY AS</text>
+  <text x="50" y="17.5" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">FUNCTIONALLY ASSOCIATED WITH</text>
 </svg>

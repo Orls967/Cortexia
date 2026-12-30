@@ -46,7 +46,7 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-23 | Phase 1a: figures, analysis tests, simulator exports, dataset previews rebuilt from kernels and registries | DONE | `scripts/assets/gen-*.mjs` |
 | CP-24 | Phase 1b: 290 3D models rebuilt (anatomy, sections, vessels, cells, organelles, molecules) with matching light versions | DONE | `scripts/assets/gen-3d-{anatomy,cells,molecules}.mjs`; view with `scripts/assets/sheet3d.mjs` |
 | CP-25 | Phase 1c: EXP-041/042 swap, quiz links, synonyms and twin decks aligned with the registries | DONE | `registries/`, `scripts/assets/gen-worksheet-pdf.mjs` |
-| CP-26 | Phase 1d: Digital Twin stage figures, engineering diagrams, mask icons | IN PROGRESS | |
+| CP-26 | Phase 1d: Digital Twin stage figures, engineering diagrams, mask icons | DONE | `gen-twins.mjs`, `gen-engineering.mjs` |
 | CP-27 | Phases 2–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
