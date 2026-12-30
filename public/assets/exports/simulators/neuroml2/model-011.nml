@@ -1,22 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_011">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-011: Single-Exponential Current-Based Synapse (Current-Based Synaptic Kernels, scale L4). Instantaneous post-spike jump followed by single-exponential current decay independent of postsynaptic voltage. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_011" description="1D linear exponential synaptic filter">
-    <Parameter name="tau_syn_cuba" dimension="ms" description="PARAM-038: Current-Synapse Exponential Decay Constant (default=5.0 ms)" />
-    <Parameter name="w_syn_cuba" dimension="pA" description="PARAM-039: Current-Synapse Postsynaptic Amplitude (default=50.0 pA)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_011">
+  <notes>MODEL-011: Single-Exponential Current-Based Synapse
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-DAYAN-2001. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel011. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel011" description="MODEL-011: Single-Exponential Current-Based Synapse">
+    <Parameter name="tau_syn_cuba" dimension="none"/>
+    <Parameter name="w_syn_cuba" dimension="none"/>
+    <Parameter name="C_post" dimension="none"/>
+    <Parameter name="gL_post" dimension="none"/>
+    <Parameter name="EL_post" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="s_syn" dimension="none"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="t_next" dimension="none"/>
+    <Exposure name="n_left" dimension="none"/>
     <Dynamics>
-      <StateVariable name="s" dimension="dimensionless" exposure="s" />
+      <StateVariable name="s_syn" dimension="none" exposure="s_syn"/>
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="t_next" dimension="none" exposure="t_next"/>
+      <StateVariable name="n_left" dimension="none" exposure="n_left"/>
+      <TimeDerivative variable="s_syn" value="(-s_syn / tau_syn_cuba) / MSEC"/>
+      <TimeDerivative variable="V" value="((-gL_post * (V - EL_post) + w_syn_cuba * s_syn) / C_post) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="s" value="0.0" />
+        <StateAssignment variable="s_syn" value="0"/>
+        <StateAssignment variable="V" value="-70"/>
+        <StateAssignment variable="t_next" value="11.5"/>
+        <StateAssignment variable="n_left" value="1"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_next .and. n_left .gt. 0">
+        <StateAssignment variable="s_syn" value="s_syn + 1"/>
+        <StateAssignment variable="t_next" value="t_next + t_interval"/>
+        <StateAssignment variable="n_left" value="n_left - 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-011" solver="SOLVER-EXACT-LIF" defaultDtMs="0.1">
-      <equation id="EQ-039" name="Single-Exponential Current-Based Synaptic Filter" lhsUnit="1/ms" rhsUnit="1/ms">\frac{ds}{dt} = -\frac{s}{\tau_{\mathrm{syn}}} + \sum_f \delta(t - t^{(f)} - \tau_d), \qquad I_{\mathrm{syn}}(t) = w s(t)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-DAYAN-2001" />
-    </references>
-  </annotation>
+  <CortexiaModel011 id="CortexiaModel011_default" tau_syn_cuba="5" w_syn_cuba="50" C_post="200" gL_post="10" EL_post="-70" t_interval="20"/>
 </neuroml>

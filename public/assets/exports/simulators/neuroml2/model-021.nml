@@ -1,26 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_021">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-021: Brunel Sparse Balanced Recurrent E/I Spiking Network (Spiking Neural Networks (SNN), scale L5). Reproduces Asynchronous Irregular (AI), Synchronous Regular (SR), and Synchronous Irregular (SI) cortical microcircuit states. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_021" description="Sparse recurrent 80% E / 20% I LIF network with axonal delays">
-    <Parameter name="g_Brunel" dimension="dimensionless" description="PARAM-063: Brunel Relative Inhibitory Synaptic Strength g = J_I/J_E (default=5.0 dimensionless)" />
-    <Parameter name="eta_Brunel" dimension="dimensionless" description="PARAM-064: Brunel External Poisson Drive Ratio nu_ext/nu_thr (default=2.0 dimensionless)" />
-    <Parameter name="D_Brunel" dimension="ms" description="PARAM-065: Brunel Recurrent Axonal Transmission Delay D (default=1.5 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_021">
+  <notes>MODEL-021: Brunel Sparse Balanced Recurrent E/I Spiking Network
+Equations and default parameters of the CORTEXIA browser model. One neuron of the network with the mean external drive and no recurrent input. The full random network is in the Brian2 export.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-BRUNEL-2000, REF-VANVREESWIJK-1996. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel021. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel021" description="MODEL-021: Brunel Sparse Balanced Recurrent E/I Spiking Network">
+    <Parameter name="eta_Brunel" dimension="none"/>
+    <Parameter name="tau_m" dimension="none"/>
+    <Parameter name="V_th" dimension="none"/>
+    <Parameter name="V_reset" dimension="none"/>
+    <Parameter name="tau_ref" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="t_ref_end" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V_i" dimension="mV" exposure="V_i" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="t_ref_end" dimension="none" exposure="t_ref_end"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="rate_V" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref_end" value="0"/>
+        <Case value="(eta_Brunel * V_th - V) / tau_m"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="(rate_V) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V_mean" value="0.0" />
+        <StateAssignment variable="V" value="10"/>
+        <StateAssignment variable="t_ref_end" value="0"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V .gt. V_th">
+        <StateAssignment variable="V" value="V_reset"/>
+        <StateAssignment variable="t_ref_end" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-021" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-063" name="Brunel Balanced Recurrent E/I Network Synaptic Drive" lhsUnit="mV*ms" rhsUnit="mV*ms">R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)</equation>
-      <equation id="EQ-064" name="Balanced Network Mean and Variance of Synaptic Input" lhsUnit="mV" rhsUnit="mV">\mu_V = \tau_m J_E (C_E \nu_E - g C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}}), \qquad \sigma_V^2 = \tau_m J_E^2 (C_E \nu_E + g^2 C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}})</equation>
-      <equation id="EQ-100" name="Golomb-Rinzel Population Voltage Synchrony Index (chi)" lhsUnit="dimensionless" rhsUnit="dimensionless">\chi = \sqrt{\frac{\sigma_{V_{\mathrm{pop}}}^2}{\frac{1}{N}\sum_{i=1}^{N}\sigma_{V_i}^2}} \in [0, 1]</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-BRUNEL-2000" />
-      <reference id="REF-VANVREESWIJK-1996" />
-    </references>
-  </annotation>
+  <CortexiaModel021 id="CortexiaModel021_default" eta_Brunel="2" tau_m="20" V_th="20" V_reset="10" tau_ref="2"/>
 </neuroml>

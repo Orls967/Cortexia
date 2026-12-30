@@ -1,42 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_016" name="MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP)">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Models short-term synaptic depression (vesicle depletion x) and facilitation (residual Ca2+ utilization u). Scale: L4 | Family: Short-Term Synaptic Dynamics | Default Solver: SOLVER-HYBRID-SPIKE (dt=0.1 ms).</p>
+        <p>MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP)</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-TSODYKS-1997. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 800 ms with steps of 0.1 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="u" name="Release utilization fraction" compartment="neural_compartment" initialConcentration="0.5" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="x" name="Available vesicle pool fraction" compartment="neural_compartment" initialConcentration="1.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_049" name="U0_STP — Tsodyks-Markram Baseline Release Probability U0" value="0.5" constant="true" />
-      <parameter id="PARAM_050" name="tau_rec_STP — Tsodyks-Markram Vesicle Recovery Time Constant" value="800.0" constant="true" />
-      <parameter id="PARAM_051" name="tau_facil_STP — Tsodyks-Markram Facilitation Time Constant" value="20.0" constant="true" />
+      <parameter id="U0_STP" value="0.5" constant="true"/>
+      <parameter id="tau_rec_STP" value="800" constant="true"/>
+      <parameter id="tau_facil_STP" value="20" constant="true"/>
+      <parameter id="g_max" value="5" constant="true"/>
+      <parameter id="tau_syn" value="3" constant="true"/>
+      <parameter id="t_interval" value="50" constant="true"/>
+      <parameter id="u" value="0.5" constant="false"/>
+      <parameter id="x" value="1" constant="false"/>
+      <parameter id="g_syn" value="0" constant="false"/>
+      <parameter id="t_next" value="50" constant="false"/>
+      <parameter id="n_left" value="10" constant="false"/>
+
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="u">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>u</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="x">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>x</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <rateRule variable="u"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>U0_STP</ci><ci>u</ci></apply><ci>tau_facil_STP</ci></apply></math></rateRule>
+      <rateRule variable="x"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><cn>1</cn><ci>x</ci></apply><ci>tau_rec_STP</ci></apply></math></rateRule>
+      <rateRule variable="g_syn"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>g_syn</ci></apply><ci>tau_syn</ci></apply></math></rateRule>
     </listOfRules>
+    <listOfEvents>
+      <event id="event_1" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><and/><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_next</ci></apply><apply><gt/><ci>n_left</ci><cn>0</cn></apply></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="g_syn"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>g_syn</ci><apply><times/><apply><times/><ci>g_max</ci><apply><plus/><ci>u</ci><apply><times/><ci>U0_STP</ci><apply><minus/><cn>1</cn><ci>u</ci></apply></apply></apply></apply><ci>x</ci></apply></apply></math></eventAssignment>
+          <eventAssignment variable="x"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><ci>x</ci><apply><times/><apply><plus/><ci>u</ci><apply><times/><ci>U0_STP</ci><apply><minus/><cn>1</cn><ci>u</ci></apply></apply></apply><ci>x</ci></apply></apply></math></eventAssignment>
+          <eventAssignment variable="u"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>u</ci><apply><times/><ci>U0_STP</ci><apply><minus/><cn>1</cn><ci>u</ci></apply></apply></apply></math></eventAssignment>
+          <eventAssignment variable="t_next"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>t_next</ci><ci>t_interval</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_left"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><ci>n_left</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
   </model>
 </sbml>

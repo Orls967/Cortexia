@@ -1,29 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_023">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-023: Rate-Based Hebbian, Oja PCA &amp; BCM Plasticity Model (Rate &amp; Homeostatic Plasticity, scale L4). Compares unstable correlation Hebbian learning against Oja multiplicative normalization (PCA) and BCM sliding-threshold selectivity. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_023" description="Continuous firing-rate synaptic weight ODEs">
-    <Parameter name="alpha_Oja" dimension="dimensionless" description="PARAM-068: Oja Weight Normalization Decay Factor (default=1.0 dimensionless)" />
-    <Parameter name="tau_theta_BCM" dimension="ms" description="PARAM-069: BCM Modification Threshold Sliding Time Constant (default=1000.0 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_023">
+  <notes>MODEL-023: Rate-Based Hebbian, Oja PCA &amp; BCM Plasticity Model
+Equations and default parameters of the CORTEXIA browser model. Oja's rule averaged over the input distribution: the random inputs enter through their covariance matrix.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-OJA-1982, REF-BCM-1982, REF-DAYAN-2001. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel023. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 1 ms.</notes>
+  <ComponentType name="CortexiaModel023" description="MODEL-023: Rate-Based Hebbian, Oja PCA &amp; BCM Plasticity Model">
+    <Parameter name="alpha_Oja" dimension="none"/>
+    <Parameter name="tau_w" dimension="none"/>
+    <Parameter name="rho_in" dimension="none"/>
+    <Parameter name="sigma_1" dimension="none"/>
+    <Parameter name="sigma_2" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="w1" dimension="none"/>
+    <Exposure name="w2" dimension="none"/>
     <Dynamics>
-      <StateVariable name="w_i" dimension="dimensionless" exposure="w_i" />
-      <StateVariable name="theta_M" dimension="Hz^2" exposure="theta_M" />
+      <StateVariable name="w1" dimension="none" exposure="w1"/>
+      <StateVariable name="w2" dimension="none" exposure="w2"/>
+      <DerivedVariable name="C12" dimension="none" value="rho_in * sigma_1 * sigma_2"/>
+      <DerivedVariable name="Cw1" dimension="none" value="sigma_1^2 * w1 + C12 * w2"/>
+      <DerivedVariable name="Cw2" dimension="none" value="C12 * w1 + sigma_2^2 * w2"/>
+      <DerivedVariable name="y2_mean" dimension="none" value="w1 * Cw1 + w2 * Cw2"/>
+      <TimeDerivative variable="w1" value="((Cw1 - alpha_Oja * y2_mean * w1) / tau_w) / MSEC"/>
+      <TimeDerivative variable="w2" value="((Cw2 - alpha_Oja * y2_mean * w2) / tau_w) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="w_1" value="0.5" />
-        <StateAssignment variable="w_2" value="0.2" />
-        <StateAssignment variable="theta_M" value="1.0" />
+        <StateAssignment variable="w1" value="0.5"/>
+        <StateAssignment variable="w2" value="0.2"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-023" solver="SOLVER-RK4" defaultDtMs="1.0">
-      <equation id="EQ-066" name="Basic Rate-Based Correlation Hebbian Learning Rule" lhsUnit="1/ms" rhsUnit="1/ms">\tau_w \frac{dw_{ij}}{dt} = x_j y_i</equation>
-      <equation id="EQ-067" name="Oja Multiplicatively Normalized Hebbian PCA Rule" lhsUnit="1/ms" rhsUnit="1/ms">\tau_w \frac{d\mathbf{w}}{dt} = y\,\mathbf{x} - \alpha y^2 \mathbf{w}</equation>
-      <equation id="EQ-068" name="Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule" lhsUnit="1/ms" rhsUnit="1/ms">\tau_w \frac{d\mathbf{w}}{dt} = y(y - \theta_M)\mathbf{x}, \qquad \tau_\theta \frac{d\theta_M}{dt} = y^2 - \theta_M</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-OJA-1982" />
-      <reference id="REF-BCM-1982" />
-      <reference id="REF-DAYAN-2001" />
-    </references>
-  </annotation>
+  <CortexiaModel023 id="CortexiaModel023_default" alpha_Oja="1" tau_w="500" rho_in="0.8" sigma_1="1" sigma_2="0.7"/>
 </neuroml>

@@ -1,24 +1,136 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_020">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-020: Feedforward Spiking Cascade / Synfire Network (Spiking Neural Networks (SNN), scale L5). Investigates synchronous pulse-packet propagation vs asynchronous rate transmission across layered cortical stages. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_020" description="Multi-layer feedforward spiking population network">
-    <Parameter name="p_ff_SNN" dimension="dimensionless" description="PARAM-061: Feedforward SNN Inter-Layer Connection Probability (default=0.25 dimensionless)" />
-    <Parameter name="J_ff_SNN" dimension="mV" description="PARAM-062: Feedforward Synaptic Weight J_ff (default=0.4 mV)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_020">
+  <notes>MODEL-020: Feedforward Spiking Cascade / Synfire Network
+Equations and default parameters of the CORTEXIA browser model. Reduced chain: one representative neuron per layer (4 layers) that receives the mean synchronous volley of the previous layer.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-DAYAN-2001, REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel020. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel020" description="MODEL-020: Feedforward Spiking Cascade / Synfire Network">
+    <Parameter name="p_ff_SNN" dimension="none"/>
+    <Parameter name="J_ff_SNN" dimension="none"/>
+    <Parameter name="M_layer" dimension="none"/>
+    <Parameter name="bg_mean" dimension="none"/>
+    <Parameter name="delay_ff" dimension="none"/>
+    <Parameter name="E_L" dimension="none"/>
+    <Parameter name="V_th" dimension="none"/>
+    <Parameter name="V_reset" dimension="none"/>
+    <Parameter name="tau_m" dimension="none"/>
+    <Parameter name="tau_ref" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V1" dimension="none"/>
+    <Exposure name="t_ref1" dimension="none"/>
+    <Exposure name="t_arr1" dimension="none"/>
+    <Exposure name="t_fire1" dimension="none"/>
+    <Exposure name="V2" dimension="none"/>
+    <Exposure name="t_ref2" dimension="none"/>
+    <Exposure name="t_arr2" dimension="none"/>
+    <Exposure name="t_fire2" dimension="none"/>
+    <Exposure name="V3" dimension="none"/>
+    <Exposure name="t_ref3" dimension="none"/>
+    <Exposure name="t_arr3" dimension="none"/>
+    <Exposure name="t_fire3" dimension="none"/>
+    <Exposure name="V4" dimension="none"/>
+    <Exposure name="t_ref4" dimension="none"/>
+    <Exposure name="t_arr4" dimension="none"/>
+    <Exposure name="t_fire4" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V_i" dimension="mV" exposure="V_i" />
+      <StateVariable name="V1" dimension="none" exposure="V1"/>
+      <StateVariable name="t_ref1" dimension="none" exposure="t_ref1"/>
+      <StateVariable name="t_arr1" dimension="none" exposure="t_arr1"/>
+      <StateVariable name="t_fire1" dimension="none" exposure="t_fire1"/>
+      <StateVariable name="V2" dimension="none" exposure="V2"/>
+      <StateVariable name="t_ref2" dimension="none" exposure="t_ref2"/>
+      <StateVariable name="t_arr2" dimension="none" exposure="t_arr2"/>
+      <StateVariable name="t_fire2" dimension="none" exposure="t_fire2"/>
+      <StateVariable name="V3" dimension="none" exposure="V3"/>
+      <StateVariable name="t_ref3" dimension="none" exposure="t_ref3"/>
+      <StateVariable name="t_arr3" dimension="none" exposure="t_arr3"/>
+      <StateVariable name="t_fire3" dimension="none" exposure="t_fire3"/>
+      <StateVariable name="V4" dimension="none" exposure="V4"/>
+      <StateVariable name="t_ref4" dimension="none" exposure="t_ref4"/>
+      <StateVariable name="t_arr4" dimension="none" exposure="t_arr4"/>
+      <StateVariable name="t_fire4" dimension="none" exposure="t_fire4"/>
+      <DerivedVariable name="volley" dimension="none" value="p_ff_SNN * M_layer * J_ff_SNN"/>
+      <ConditionalDerivedVariable name="rate_V1" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref1" value="0"/>
+        <Case value="(E_L + bg_mean - V1) / tau_m"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V2" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref2" value="0"/>
+        <Case value="(E_L + bg_mean - V2) / tau_m"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V3" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref3" value="0"/>
+        <Case value="(E_L + bg_mean - V3) / tau_m"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V4" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref4" value="0"/>
+        <Case value="(E_L + bg_mean - V4) / tau_m"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V1" value="(rate_V1) / MSEC"/>
+      <TimeDerivative variable="V2" value="(rate_V2) / MSEC"/>
+      <TimeDerivative variable="V3" value="(rate_V3) / MSEC"/>
+      <TimeDerivative variable="V4" value="(rate_V4) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V_mean" value="-70.0" />
+        <StateAssignment variable="V1" value="-62"/>
+        <StateAssignment variable="t_ref1" value="0"/>
+        <StateAssignment variable="t_arr1" value="50"/>
+        <StateAssignment variable="t_fire1" value="-1"/>
+        <StateAssignment variable="V2" value="-62"/>
+        <StateAssignment variable="t_ref2" value="0"/>
+        <StateAssignment variable="t_arr2" value="1000000"/>
+        <StateAssignment variable="t_fire2" value="-1"/>
+        <StateAssignment variable="V3" value="-62"/>
+        <StateAssignment variable="t_ref3" value="0"/>
+        <StateAssignment variable="t_arr3" value="1000000"/>
+        <StateAssignment variable="t_fire3" value="-1"/>
+        <StateAssignment variable="V4" value="-62"/>
+        <StateAssignment variable="t_ref4" value="0"/>
+        <StateAssignment variable="t_arr4" value="1000000"/>
+        <StateAssignment variable="t_fire4" value="-1"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_arr1">
+        <StateAssignment variable="V1" value="V1 + volley"/>
+        <StateAssignment variable="t_arr1" value="1000000"/>
+      </OnCondition>
+      <OnCondition test="V1 .gt. V_th">
+        <StateAssignment variable="V1" value="V_reset"/>
+        <StateAssignment variable="t_ref1" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="t_fire1" value="(t / MSEC)"/>
+        <StateAssignment variable="t_arr2" value="(t / MSEC) + delay_ff"/>
+      </OnCondition>
+      <OnCondition test="(t / MSEC) .geq. t_arr2">
+        <StateAssignment variable="V2" value="V2 + volley"/>
+        <StateAssignment variable="t_arr2" value="1000000"/>
+      </OnCondition>
+      <OnCondition test="V2 .gt. V_th">
+        <StateAssignment variable="V2" value="V_reset"/>
+        <StateAssignment variable="t_ref2" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="t_fire2" value="(t / MSEC)"/>
+        <StateAssignment variable="t_arr3" value="(t / MSEC) + delay_ff"/>
+      </OnCondition>
+      <OnCondition test="(t / MSEC) .geq. t_arr3">
+        <StateAssignment variable="V3" value="V3 + volley"/>
+        <StateAssignment variable="t_arr3" value="1000000"/>
+      </OnCondition>
+      <OnCondition test="V3 .gt. V_th">
+        <StateAssignment variable="V3" value="V_reset"/>
+        <StateAssignment variable="t_ref3" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="t_fire3" value="(t / MSEC)"/>
+        <StateAssignment variable="t_arr4" value="(t / MSEC) + delay_ff"/>
+      </OnCondition>
+      <OnCondition test="(t / MSEC) .geq. t_arr4">
+        <StateAssignment variable="V4" value="V4 + volley"/>
+        <StateAssignment variable="t_arr4" value="1000000"/>
+      </OnCondition>
+      <OnCondition test="V4 .gt. V_th">
+        <StateAssignment variable="V4" value="V_reset"/>
+        <StateAssignment variable="t_ref4" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="t_fire4" value="(t / MSEC)"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-020" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-027" name="Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{dV}{dt} = -(V - E_L) + R_m I_{\mathrm{ext}}(t)</equation>
-      <equation id="EQ-039" name="Single-Exponential Current-Based Synaptic Filter" lhsUnit="1/ms" rhsUnit="1/ms">\frac{ds}{dt} = -\frac{s}{\tau_{\mathrm{syn}}} + \sum_f \delta(t - t^{(f)} - \tau_d), \qquad I_{\mathrm{syn}}(t) = w s(t)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-DAYAN-2001" />
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel020 id="CortexiaModel020_default" p_ff_SNN="0.25" J_ff_SNN="0.4" M_layer="150" bg_mean="8" delay_ff="1.5" E_L="-70" V_th="-55" V_reset="-70" tau_m="20" tau_ref="2"/>
 </neuroml>

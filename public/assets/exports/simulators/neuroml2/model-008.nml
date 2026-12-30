@@ -1,30 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_008">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-008: Adaptive Exponential Integrate-and-Fire (AdEx) (Adaptive Spiking Neuron, scale L3). Captures exponential Na+ spike initiation and subthreshold/spike-triggered adaptation across cortical cell classes. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_008" description="2D conductance-calibrated spiking neuron model">
-    <Parameter name="Delta_T_AdEx" dimension="mV" description="PARAM-027: AdEx Exponential Slope Factor (default=2.0 mV)" />
-    <Parameter name="V_T_AdEx" dimension="mV" description="PARAM-028: AdEx Effective Rheobase Threshold (default=-50.4 mV)" />
-    <Parameter name="a_AdEx" dimension="nS" description="PARAM-029: AdEx Subthreshold Adaptation Conductance (default=4.0 nS)" />
-    <Parameter name="b_AdEx" dimension="pA" description="PARAM-030: AdEx Spike-Triggered Adaptation Increment (default=80.5 pA)" />
-    <Parameter name="tau_w_AdEx" dimension="ms" description="PARAM-031: AdEx Adaptation Time Constant (default=144.0 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_008">
+  <notes>MODEL-008: Adaptive Exponential Integrate-and-Fire (AdEx)
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-BRETTE-GERSTNER-2005, REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel008. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.01 ms.</notes>
+  <ComponentType name="CortexiaModel008" description="MODEL-008: Adaptive Exponential Integrate-and-Fire (AdEx)">
+    <Parameter name="Delta_T_AdEx" dimension="none"/>
+    <Parameter name="V_T_AdEx" dimension="none"/>
+    <Parameter name="a_AdEx" dimension="none"/>
+    <Parameter name="b_AdEx" dimension="none"/>
+    <Parameter name="tau_w_AdEx" dimension="none"/>
+    <Parameter name="C_m" dimension="none"/>
+    <Parameter name="g_L" dimension="none"/>
+    <Parameter name="E_L" dimension="none"/>
+    <Parameter name="V_reset" dimension="none"/>
+    <Parameter name="V_peak" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="w" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V" dimension="mV" exposure="V" />
-      <StateVariable name="w" dimension="pA" exposure="w" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="w" dimension="none" exposure="w"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="x_raw" dimension="none" value="(V - V_T_AdEx) / Delta_T_AdEx"/>
+      <ConditionalDerivedVariable name="x_cap" dimension="none">
+        <Case condition="x_raw .gt. 20" value="20"/>
+        <Case value="x_raw"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="V_cap" dimension="none">
+        <Case condition="V .gt. V_peak" value="V_peak"/>
+        <Case value="V"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="((-g_L * (V - E_L) + g_L * Delta_T_AdEx * exp(x_cap) - w + I_ext) / C_m) / MSEC"/>
+      <TimeDerivative variable="w" value="((a_AdEx * (V_cap - E_L) - w) / tau_w_AdEx) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V" value="-70.6" />
-        <StateAssignment variable="w" value="0.0" />
+        <StateAssignment variable="V" value="-70.6"/>
+        <StateAssignment variable="w" value="0"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V .gt. V_peak">
+        <StateAssignment variable="V" value="V_reset"/>
+        <StateAssignment variable="w" value="w + b_AdEx"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-008" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.05">
-      <equation id="EQ-034" name="Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE" lhsUnit="pA" rhsUnit="pA">C_m \frac{dV}{dt} = -g_L(V - E_L) + g_L \Delta_T \exp\left(\frac{V - V_T}{\Delta_T}\right) - w + I_{\mathrm{ext}}(t)</equation>
-      <equation id="EQ-035" name="AdEx Adaptation Current ODE and Spike Jump" lhsUnit="pA/ms" rhsUnit="pA/ms">\tau_w \frac{dw}{dt} = a(V - E_L) - w, \qquad V \ge V_{\mathrm{peak}} \implies V \leftarrow V_{\mathrm{reset}}, \ w \leftarrow w + b</equation>
-      <equation id="EQ-038" name="Sub-Step Linear Threshold Crossing Time Interpolation" lhsUnit="ms" rhsUnit="ms">t_{\mathrm{sp}} = t_n + h \frac{V_{\mathrm{th}} - V_n}{V_{n+1} - V_n}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-BRETTE-GERSTNER-2005" />
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel008 id="CortexiaModel008_default" Delta_T_AdEx="2" V_T_AdEx="-50.4" a_AdEx="4" b_AdEx="80.5" tau_w_AdEx="144" C_m="281" g_L="30" E_L="-70.6" V_reset="-70.6" V_peak="0" I_amp="1000" t_on="20"/>
 </neuroml>

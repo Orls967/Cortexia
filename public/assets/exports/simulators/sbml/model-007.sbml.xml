@@ -1,31 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_007" name="MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron)">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Canonical quadratic normal form of Type I excitability with true action potential upswing. Scale: L3 | Family: Integrate-and-Fire (LIF) | Default Solver: SOLVER-HYBRID-SPIKE (dt=0.05 ms).</p>
+        <p>MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron)</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-GERSTNER-2014. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 1000 ms with steps of 0.05 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="V" name="Membrane potential" compartment="neural_compartment" initialConcentration="-65.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_025" name="a0_QIF — QIF Quadratic Curvature Coefficient" value="0.08" constant="true" />
-      <parameter id="PARAM_026" name="V_c_QIF — QIF Critical Unstable Threshold" value="-55.0" constant="true" />
+      <parameter id="a0_QIF" value="0.08" constant="true"/>
+      <parameter id="V_c_QIF" value="-55" constant="true"/>
+      <parameter id="V_rest_QIF" value="-65" constant="true"/>
+      <parameter id="tau_m_QIF" value="20" constant="true"/>
+      <parameter id="R_m_QIF" value="100" constant="true"/>
+      <parameter id="V_peak_QIF" value="30" constant="true"/>
+      <parameter id="V_reset_QIF" value="-65" constant="true"/>
+      <parameter id="I_amp" value="40" constant="true"/>
+      <parameter id="t_on" value="20" constant="true"/>
+      <parameter id="V" value="-65" constant="false"/>
+      <parameter id="n_spikes" value="0" constant="false"/>
+      <parameter id="I_ext" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="V">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>V</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="I_ext"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>I_amp</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_on</ci></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><times/><apply><times/><ci>a0_QIF</ci><apply><minus/><ci>V</ci><ci>V_rest_QIF</ci></apply></apply><apply><minus/><ci>V</ci><ci>V_c_QIF</ci></apply></apply><apply><times/><apply><times/><ci>R_m_QIF</ci><ci>I_ext</ci></apply><cn>0.001</cn></apply></apply><ci>tau_m_QIF</ci></apply></math></rateRule>
     </listOfRules>
+    <listOfEvents>
+      <event id="event_1" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><gt/><ci>V</ci><ci>V_peak_QIF</ci></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>V_reset_QIF</ci></math></eventAssignment>
+          <eventAssignment variable="n_spikes"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>n_spikes</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
   </model>
 </sbml>

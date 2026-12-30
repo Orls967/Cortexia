@@ -1,29 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_005">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-005: Current-Based Leaky Integrate-and-Fire (CUBA-LIF) (Integrate-and-Fire (LIF), scale L3). Passive RC membrane integrating current inputs up to a fixed threshold followed by reset and refractory period. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_005" description="1D linear leaky integrator with threshold reset">
-    <Parameter name="tau_m_LIF" dimension="ms" description="PARAM-018: LIF Membrane Time Constant (default=20.0 ms)" />
-    <Parameter name="R_m_LIF" dimension="MOhm" description="PARAM-019: LIF Membrane Input Resistance (default=100.0 MOhm)" />
-    <Parameter name="V_th_LIF" dimension="mV" description="PARAM-020: LIF Spike Threshold Potential (default=-50.0 mV)" />
-    <Parameter name="V_reset_LIF" dimension="mV" description="PARAM-021: LIF Post-Spike Reset Potential (default=-65.0 mV)" />
-    <Parameter name="tau_ref_LIF" dimension="ms" description="PARAM-022: LIF Absolute Refractory Period (default=2.0 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_005">
+  <notes>MODEL-005: Current-Based Leaky Integrate-and-Fire (CUBA-LIF)
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-ABBOTT-1999, REF-DAYAN-2001. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel005. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel005" description="MODEL-005: Current-Based Leaky Integrate-and-Fire (CUBA-LIF)">
+    <Parameter name="tau_m_LIF" dimension="none"/>
+    <Parameter name="R_m_LIF" dimension="none"/>
+    <Parameter name="V_th_LIF" dimension="none"/>
+    <Parameter name="V_reset_LIF" dimension="none"/>
+    <Parameter name="tau_ref_LIF" dimension="none"/>
+    <Parameter name="E_L_LIF" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="t_ref_end" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V" dimension="mV" exposure="V" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="t_ref_end" dimension="none" exposure="t_ref_end"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref_end" value="0"/>
+        <Case value="(E_L_LIF - V + R_m_LIF * I_ext * 0.001) / tau_m_LIF"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="(rate_V) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V" value="-70.0" />
+        <StateAssignment variable="V" value="-70"/>
+        <StateAssignment variable="t_ref_end" value="0"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V .gt. V_th_LIF">
+        <StateAssignment variable="V" value="V_reset_LIF"/>
+        <StateAssignment variable="t_ref_end" value="(t / MSEC) + tau_ref_LIF"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-005" solver="SOLVER-EXACT-LIF" defaultDtMs="0.1">
-      <equation id="EQ-027" name="Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{dV}{dt} = -(V - E_L) + R_m I_{\mathrm{ext}}(t)</equation>
-      <equation id="EQ-028" name="Integrate-and-Fire Threshold Reset and Refractory Rule" lhsUnit="mV" rhsUnit="mV">V(t^-) \ge V_{\mathrm{th}} \implies t_{\mathrm{sp}} = t, \quad V(t^+) \leftarrow V_{\mathrm{reset}}, \quad V(t) = V_{\mathrm{reset}} \ \forall t \in (t_{\mathrm{sp}}, t_{\mathrm{sp}}+\tau_{\mathrm{ref}}]</equation>
-      <equation id="EQ-029" name="Analytical CUBA-LIF Steady-State f-I Curve" lhsUnit="Hz" rhsUnit="Hz">f(I_0) = \left[\tau_{\mathrm{ref}} + \tau_m \ln\left(\frac{R_m I_0 + E_L - V_{\mathrm{reset}}}{R_m I_0 + E_L - V_{\mathrm{th}}}\right)\right]^{-1} \Theta(I_0 - I_{\mathrm{rh}})</equation>
-      <equation id="EQ-038" name="Sub-Step Linear Threshold Crossing Time Interpolation" lhsUnit="ms" rhsUnit="ms">t_{\mathrm{sp}} = t_n + h \frac{V_{\mathrm{th}} - V_n}{V_{n+1} - V_n}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-ABBOTT-1999" />
-      <reference id="REF-DAYAN-2001" />
-    </references>
-  </annotation>
+  <CortexiaModel005 id="CortexiaModel005_default" tau_m_LIF="20" R_m_LIF="100" V_th_LIF="-50" V_reset_LIF="-65" tau_ref_LIF="2" E_L_LIF="-70" I_amp="300" t_on="20"/>
 </neuroml>

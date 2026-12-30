@@ -1,56 +1,73 @@
-TITLE CORTEXIA MODEL-007 — Quadratic Integrate-and-Fire (QIF / Theta-Neuron)
+TITLE MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron)
 COMMENT
-  CORTEXIA v1.0.0 NEURON NMODL Mechanism Export
-  Model Family: FAM-04 (Integrate-and-Fire (LIF)) | Scale: L3
-  Default Solver: SOLVER-HYBRID-SPIKE (dt = 0.05 ms)
-  Educational computational neuroscience mechanism; non-clinical.
+  MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron)
+  Equations and default parameters of the CORTEXIA browser model.
+  Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+  References: REF-GERSTNER-2014. For education and research, not for clinical use.
+
+  Point process with its own state variables (it does not use the section's voltage v).
+  Compile with nrnivmodl, insert as CortexiaModel007, and use a fixed step of 0.05 ms (cvode off).
 ENDCOMMENT
 
 NEURON {
-    SUFFIX cortexia_model_007
-    NONSPECIFIC_CURRENT i
-    RANGE gbar, e_rev, tau_w, i
+    POINT_PROCESS CortexiaModel007
+    RANGE V, n_spikes, a0_QIF, V_c_QIF, V_rest_QIF, tau_m_QIF, R_m_QIF, V_peak_QIF, V_reset_QIF, I_amp, t_on, I_ext
 }
 
-UNITS {
-    (mA) = (milliamp)
-    (mV) = (millivolt)
-    (S)  = (siemens)
-}
+UNITSOFF
 
 PARAMETER {
-    gbar = 0.036 (S/cm2)
-    e_rev = -65.0 (mV)
-    tau_w = 12.5 (ms)
-    vhalf = -40.0 (mV)
-    kslope = 6.5 (mV)
-}
-
-ASSIGNED {
-    v (mV)
-    i (mA/cm2)
-    w_inf
+    a0_QIF = 0.08
+    V_c_QIF = -55
+    V_rest_QIF = -65
+    tau_m_QIF = 20
+    R_m_QIF = 100
+    V_peak_QIF = 30
+    V_reset_QIF = -65
+    I_amp = 40
+    t_on = 20
 }
 
 STATE {
-    w
+    V
+    n_spikes
+}
+
+ASSIGNED {
+    dt
+    I_ext
 }
 
 INITIAL {
-    rates(v)
-    w = w_inf
+    V = -65
+    n_spikes = 0
+    rates()
 }
 
 BREAKPOINT {
-    SOLVE states METHOD cnexp
-    i = gbar * w * (v - e_rev)
+    SOLVE states METHOD derivimplicit
 }
 
 DERIVATIVE states {
-    rates(v)
-    w' = (w_inf - w) / tau_w
+    rates()
+    V' = (a0_QIF * (V - V_rest_QIF) * (V - V_c_QIF) + R_m_QIF * I_ext * 0.001) / tau_m_QIF
+    n_spikes' = 0
 }
 
-PROCEDURE rates(v (mV)) {
-    w_inf = 1.0 / (1.0 + exp(-(v - vhalf) / kslope))
+BEFORE STEP {
+    rates()
+    if (V > V_peak_QIF) {
+        V = V_reset_QIF
+        n_spikes = n_spikes + 1
+    }
 }
+
+PROCEDURE rates() {
+    if (t >= t_on) {
+        I_ext = I_amp
+    } else {
+        I_ext = 0
+    }
+}
+
+UNITSON

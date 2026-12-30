@@ -1,31 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_010" name="MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Models electrotonic distance attenuation, temporal low-pass filtering, and dendritic branch impedance matching. Scale: L2 | Family: Dendritic &amp; Cable Compartmental | Default Solver: SOLVER-CRANK-NICOLSON (dt=0.05 ms).</p>
+        <p>MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model. Unbranched cable with 10 compartments; current enters at V1.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-RALL-1962, REF-DAYAN-2001. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 200 ms with steps of 0.02 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L2" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="V_k" name="Compartment voltages (k=1..N)" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_036" name="lambda_cable — Dendritic Electrotonic Length Constant" value="250.0" constant="true" />
-      <parameter id="PARAM_037" name="N_comp_cable — Number of Dendritic Cable Compartments" value="20.0" constant="true" />
+      <parameter id="lambda_cable" value="250" constant="true"/>
+      <parameter id="length_um" value="500" constant="true"/>
+      <parameter id="tau_m" value="20" constant="true"/>
+      <parameter id="R_inf" value="100" constant="true"/>
+      <parameter id="E_L" value="-70" constant="true"/>
+      <parameter id="I_amp" value="100" constant="true"/>
+      <parameter id="t_on" value="5" constant="true"/>
+      <parameter id="V1" value="-70" constant="false"/>
+      <parameter id="V2" value="-70" constant="false"/>
+      <parameter id="V3" value="-70" constant="false"/>
+      <parameter id="V4" value="-70" constant="false"/>
+      <parameter id="V5" value="-70" constant="false"/>
+      <parameter id="V6" value="-70" constant="false"/>
+      <parameter id="V7" value="-70" constant="false"/>
+      <parameter id="V8" value="-70" constant="false"/>
+      <parameter id="V9" value="-70" constant="false"/>
+      <parameter id="V10" value="-70" constant="false"/>
+      <parameter id="I_ext" constant="false"/>
+      <parameter id="G_inf" constant="false"/>
+      <parameter id="x_step" constant="false"/>
+      <parameter id="g_leak" constant="false"/>
+      <parameter id="g_axial" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="V_k">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>V_k</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="I_ext"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>I_amp</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_on</ci></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="G_inf"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><cn>1000</cn><ci>R_inf</ci></apply></math></assignmentRule>
+      <assignmentRule variable="x_step"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><ci>length_um</ci><cn>9</cn></apply></math></assignmentRule>
+      <assignmentRule variable="g_leak"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><times/><ci>G_inf</ci><ci>x_step</ci></apply><ci>lambda_cable</ci></apply></math></assignmentRule>
+      <assignmentRule variable="g_axial"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><times/><ci>G_inf</ci><ci>lambda_cable</ci></apply><ci>x_step</ci></apply></math></assignmentRule>
+      <rateRule variable="V1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><apply><times/><cn>0.5</cn><ci>g_leak</ci></apply></apply><apply><minus/><ci>V1</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V2</ci><ci>V1</ci></apply></apply></apply><ci>I_ext</ci></apply><apply><times/><ci>tau_m</ci><apply><times/><cn>0.5</cn><ci>g_leak</ci></apply></apply></apply></math></rateRule>
+      <rateRule variable="V2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V2</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V1</ci><ci>V2</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V3</ci><ci>V2</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V3"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V3</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V2</ci><ci>V3</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V4</ci><ci>V3</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V4"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V4</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V3</ci><ci>V4</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V5</ci><ci>V4</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V5"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V5</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V4</ci><ci>V5</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V6</ci><ci>V5</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V6"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V6</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V5</ci><ci>V6</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V7</ci><ci>V6</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V7"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V7</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V6</ci><ci>V7</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V8</ci><ci>V7</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V8"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V8</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V7</ci><ci>V8</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V9</ci><ci>V8</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V9"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_leak</ci></apply><apply><minus/><ci>V9</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V8</ci><ci>V9</ci></apply></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V10</ci><ci>V9</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><ci>g_leak</ci></apply></apply></math></rateRule>
+      <rateRule variable="V10"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><times/><apply><minus/><apply><times/><cn>0.5</cn><ci>g_leak</ci></apply></apply><apply><minus/><ci>V10</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_axial</ci><apply><minus/><ci>V9</ci><ci>V10</ci></apply></apply></apply><apply><times/><ci>tau_m</ci><apply><times/><cn>0.5</cn><ci>g_leak</ci></apply></apply></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

@@ -1,30 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_015" name="MODEL-015: Electrical Gap-Junction Ohmic Coupling Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Direct bidirectional current flow across connexin-36 gap junctions synchronizing interneuron and olivary networks. Scale: L4 | Family: Conductance-Based Synapses | Default Solver: SOLVER-RK4 (dt=0.05 ms).</p>
+        <p>MODEL-015: Electrical Gap-Junction Ohmic Coupling Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-KANDEL-2021. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 400 ms with steps of 0.05 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="I_gap" name="Intercellular coupling current" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_048" name="g_gap — Electrical Gap-Junction Conductance" value="1.5" constant="true" />
+      <parameter id="g_gap" value="1.5" constant="true"/>
+      <parameter id="I_cell2" value="0" constant="true"/>
+      <parameter id="C_m" value="200" constant="true"/>
+      <parameter id="g_L" value="10" constant="true"/>
+      <parameter id="E_L" value="-65" constant="true"/>
+      <parameter id="Delta_T" value="2" constant="true"/>
+      <parameter id="V_T" value="-50" constant="true"/>
+      <parameter id="V_reset" value="-62" constant="true"/>
+      <parameter id="tau_ref" value="1" constant="true"/>
+      <parameter id="I_amp" value="60" constant="true"/>
+      <parameter id="t_on" value="20" constant="true"/>
+      <parameter id="V1" value="-65" constant="false"/>
+      <parameter id="V2" value="-65" constant="false"/>
+      <parameter id="t_ref1" value="0" constant="false"/>
+      <parameter id="t_ref2" value="0" constant="false"/>
+      <parameter id="n_spikes" value="0" constant="false"/>
+      <parameter id="I_ext" constant="false"/>
+      <parameter id="x_raw1" constant="false"/>
+      <parameter id="x_cap1" constant="false"/>
+      <parameter id="rate_V1" constant="false"/>
+      <parameter id="x_raw2" constant="false"/>
+      <parameter id="x_cap2" constant="false"/>
+      <parameter id="rate_V2" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="I_gap">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>I_gap</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="I_ext"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>I_amp</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_on</ci></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="x_raw1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>V1</ci><ci>V_T</ci></apply><ci>Delta_T</ci></apply></math></assignmentRule>
+      <assignmentRule variable="x_cap1"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>20</cn><apply><gt/><ci>x_raw1</ci><cn>20</cn></apply></piece><otherwise><ci>x_raw1</ci></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="rate_V1"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>0</cn><apply><lt/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_ref1</ci></apply></piece><otherwise><apply><divide/><apply><plus/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_L</ci></apply><apply><minus/><ci>V1</ci><ci>E_L</ci></apply></apply><apply><times/><apply><times/><ci>g_L</ci><ci>Delta_T</ci></apply><apply><exp/><ci>x_cap1</ci></apply></apply></apply><apply><times/><ci>g_gap</ci><apply><minus/><ci>V2</ci><ci>V1</ci></apply></apply></apply><ci>I_ext</ci></apply><ci>C_m</ci></apply></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="x_raw2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>V2</ci><ci>V_T</ci></apply><ci>Delta_T</ci></apply></math></assignmentRule>
+      <assignmentRule variable="x_cap2"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>20</cn><apply><gt/><ci>x_raw2</ci><cn>20</cn></apply></piece><otherwise><ci>x_raw2</ci></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="rate_V2"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>0</cn><apply><lt/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_ref2</ci></apply></piece><otherwise><apply><divide/><apply><plus/><apply><plus/><apply><plus/><apply><times/><apply><minus/><ci>g_L</ci></apply><apply><minus/><ci>V2</ci><ci>E_L</ci></apply></apply><apply><times/><apply><times/><ci>g_L</ci><ci>Delta_T</ci></apply><apply><exp/><ci>x_cap2</ci></apply></apply></apply><apply><times/><ci>g_gap</ci><apply><minus/><ci>V1</ci><ci>V2</ci></apply></apply></apply><ci>I_cell2</ci></apply><ci>C_m</ci></apply></otherwise></piecewise></math></assignmentRule>
+      <rateRule variable="V1"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>rate_V1</ci></math></rateRule>
+      <rateRule variable="V2"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>rate_V2</ci></math></rateRule>
     </listOfRules>
+    <listOfEvents>
+      <event id="event_1" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><gt/><ci>V1</ci><cn>0</cn></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="V1"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>V_reset</ci></math></eventAssignment>
+          <eventAssignment variable="t_ref1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>tau_ref</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_spikes"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>n_spikes</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+      <event id="event_2" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><gt/><ci>V2</ci><cn>0</cn></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="V2"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>V_reset</ci></math></eventAssignment>
+          <eventAssignment variable="t_ref2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>tau_ref</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_spikes"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>n_spikes</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
   </model>
 </sbml>

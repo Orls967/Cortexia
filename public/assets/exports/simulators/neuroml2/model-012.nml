@@ -1,26 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_012">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-012: Alpha-Function Postsynaptic Conductance Model (Conductance-Based Synapses, scale L4). Models finite synaptic rise time peaking at t = tau_alpha and voltage-dependent driving force. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_012" description="2-state linear ODE cascade conductance">
-    <Parameter name="g_max_alpha" dimension="nS" description="PARAM-040: Alpha-Synapse Peak Conductance (default=2.0 nS)" />
-    <Parameter name="tau_alpha" dimension="ms" description="PARAM-041: Alpha-Synapse Time-to-Peak Constant (default=2.0 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_012">
+  <notes>MODEL-012: Alpha-Function Postsynaptic Conductance Model
+Equations and default parameters of the CORTEXIA browser model. Current clamp: the postsynaptic membrane is free to depolarize.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-DAYAN-2001, REF-DESTEXHE-1994. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel012. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel012" description="MODEL-012: Alpha-Function Postsynaptic Conductance Model">
+    <Parameter name="g_max_alpha" dimension="none"/>
+    <Parameter name="tau_alpha" dimension="none"/>
+    <Parameter name="E_rev" dimension="none"/>
+    <Parameter name="C_post" dimension="none"/>
+    <Parameter name="gL_post" dimension="none"/>
+    <Parameter name="EL_post" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="z" dimension="none"/>
+    <Exposure name="g_syn" dimension="none"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="t_next" dimension="none"/>
+    <Exposure name="n_left" dimension="none"/>
     <Dynamics>
-      <StateVariable name="z" dimension="dimensionless" exposure="z" />
-      <StateVariable name="g_syn" dimension="nS" exposure="g_syn" />
+      <StateVariable name="z" dimension="none" exposure="z"/>
+      <StateVariable name="g_syn" dimension="none" exposure="g_syn"/>
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="t_next" dimension="none" exposure="t_next"/>
+      <StateVariable name="n_left" dimension="none" exposure="n_left"/>
+      <TimeDerivative variable="z" value="(-z / tau_alpha) / MSEC"/>
+      <TimeDerivative variable="g_syn" value="((g_max_alpha * z - g_syn) / tau_alpha) / MSEC"/>
+      <TimeDerivative variable="V" value="((-gL_post * (V - EL_post) - g_syn * (V - E_rev)) / C_post) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="z" value="0.0" />
-        <StateAssignment variable="g_syn" value="0.0" />
+        <StateAssignment variable="z" value="0"/>
+        <StateAssignment variable="g_syn" value="0"/>
+        <StateAssignment variable="V" value="-70"/>
+        <StateAssignment variable="t_next" value="10"/>
+        <StateAssignment variable="n_left" value="1"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_next .and. n_left .gt. 0">
+        <StateAssignment variable="z" value="z + exp(1)"/>
+        <StateAssignment variable="t_next" value="t_next + t_interval"/>
+        <StateAssignment variable="n_left" value="n_left - 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-012" solver="SOLVER-RK4" defaultDtMs="0.1">
-      <equation id="EQ-040" name="Alpha-Function Postsynaptic Conductance Kernel" lhsUnit="nS" rhsUnit="nS">g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \frac{t - t_0}{\tau_\alpha} \exp\left(1 - \frac{t - t_0}{\tau_\alpha}\right) \Theta(t - t_0)</equation>
-      <equation id="EQ-041" name="Second-Order ODE Cascade for Alpha-Function Synapse" lhsUnit="nS/ms" rhsUnit="nS/ms">\frac{dz}{dt} = -\frac{z}{\tau_\alpha} + e \sum_f \delta(t - t^{(f)}), \qquad \frac{dg_{\mathrm{syn}}}{dt} = \frac{\bar{g}_{\mathrm{syn}}z - g_{\mathrm{syn}}}{\tau_\alpha}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-DAYAN-2001" />
-      <reference id="REF-DESTEXHE-1994" />
-    </references>
-  </annotation>
+  <CortexiaModel012 id="CortexiaModel012_default" g_max_alpha="2" tau_alpha="2" E_rev="0" C_post="200" gL_post="10" EL_post="-70" t_interval="20"/>
 </neuroml>

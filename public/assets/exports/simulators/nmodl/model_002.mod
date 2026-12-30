@@ -1,56 +1,76 @@
-TITLE CORTEXIA MODEL-002 — Morris-Lecar Ca2+/K+ Conductance Model
+TITLE MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model
 COMMENT
-  CORTEXIA v1.0.0 NEURON NMODL Mechanism Export
-  Model Family: FAM-02 (Reduced Conductance-Based) | Scale: L3
-  Default Solver: SOLVER-RK4 (dt = 0.05 ms)
-  Educational computational neuroscience mechanism; non-clinical.
+  MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model
+  Equations and default parameters of the CORTEXIA browser model.
+  Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+  References: REF-MORRIS-LECAR-1981, REF-GERSTNER-2014. For education and research, not for clinical use.
+
+  Point process with its own state variables (it does not use the section's voltage v).
+  Compile with nrnivmodl, insert as CortexiaModel002, and use a fixed step of 0.05 ms (cvode off).
 ENDCOMMENT
 
 NEURON {
-    SUFFIX cortexia_model_002
-    NONSPECIFIC_CURRENT i
-    RANGE gbar, e_rev, tau_w, i
+    POINT_PROCESS CortexiaModel002
+    RANGE V, W, C_m_ML, g_Ca_ML, g_K_ML, g_L_ML, E_Ca, E_K_ML, E_L_ML, V_1, V_2, V_3, V_4, phi_ML, I_amp, t_on, I_ext, m_ss, w_ss, w_speed
 }
 
-UNITS {
-    (mA) = (milliamp)
-    (mV) = (millivolt)
-    (S)  = (siemens)
-}
+UNITSOFF
 
 PARAMETER {
-    gbar = 0.036 (S/cm2)
-    e_rev = -65.0 (mV)
-    tau_w = 12.5 (ms)
-    vhalf = -40.0 (mV)
-    kslope = 6.5 (mV)
-}
-
-ASSIGNED {
-    v (mV)
-    i (mA/cm2)
-    w_inf
+    C_m_ML = 20
+    g_Ca_ML = 4.4
+    g_K_ML = 8
+    g_L_ML = 2
+    E_Ca = 120
+    E_K_ML = -84
+    E_L_ML = -60
+    V_1 = -1.2
+    V_2 = 18
+    V_3 = 2
+    V_4 = 30
+    phi_ML = 0.04
+    I_amp = 100
+    t_on = 20
 }
 
 STATE {
-    w
+    V
+    W
+}
+
+ASSIGNED {
+    dt
+    I_ext
+    m_ss
+    w_ss
+    w_speed
 }
 
 INITIAL {
-    rates(v)
-    w = w_inf
+    V = -60
+    W = 0.0149
+    rates()
 }
 
 BREAKPOINT {
-    SOLVE states METHOD cnexp
-    i = gbar * w * (v - e_rev)
+    SOLVE states METHOD derivimplicit
 }
 
 DERIVATIVE states {
-    rates(v)
-    w' = (w_inf - w) / tau_w
+    rates()
+    V' = (I_ext - g_Ca_ML * m_ss * (V - E_Ca) - g_K_ML * W * (V - E_K_ML) - g_L_ML * (V - E_L_ML)) / C_m_ML
+    W' = phi_ML * (w_ss - W) * w_speed
 }
 
-PROCEDURE rates(v (mV)) {
-    w_inf = 1.0 / (1.0 + exp(-(v - vhalf) / kslope))
+PROCEDURE rates() {
+    if (t >= t_on) {
+        I_ext = I_amp
+    } else {
+        I_ext = 0
+    }
+    m_ss = 0.5 * (1 + tanh((V - V_1) / V_2))
+    w_ss = 0.5 * (1 + tanh((V - V_3) / V_4))
+    w_speed = cosh((V - V_3) / (2 * V_4))
 }
+
+UNITSON

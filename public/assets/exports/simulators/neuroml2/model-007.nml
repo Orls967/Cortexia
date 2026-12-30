@@ -1,23 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_007">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron) (Integrate-and-Fire (LIF), scale L3). Canonical quadratic normal form of Type I excitability with true action potential upswing. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_007" description="1D nonlinear normal-form spiking model">
-    <Parameter name="a0_QIF" dimension="1/mV" description="PARAM-025: QIF Quadratic Curvature Coefficient (default=0.08 1/mV)" />
-    <Parameter name="V_c_QIF" dimension="mV" description="PARAM-026: QIF Critical Unstable Threshold (default=-55.0 mV)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_007">
+  <notes>MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron)
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel007. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.05 ms.</notes>
+  <ComponentType name="CortexiaModel007" description="MODEL-007: Quadratic Integrate-and-Fire (QIF / Theta-Neuron)">
+    <Parameter name="a0_QIF" dimension="none"/>
+    <Parameter name="V_c_QIF" dimension="none"/>
+    <Parameter name="V_rest_QIF" dimension="none"/>
+    <Parameter name="tau_m_QIF" dimension="none"/>
+    <Parameter name="R_m_QIF" dimension="none"/>
+    <Parameter name="V_peak_QIF" dimension="none"/>
+    <Parameter name="V_reset_QIF" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V" dimension="mV" exposure="V" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="((a0_QIF * (V - V_rest_QIF) * (V - V_c_QIF) + R_m_QIF * I_ext * 0.001) / tau_m_QIF) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V" value="-65.0" />
+        <StateAssignment variable="V" value="-65"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V .gt. V_peak_QIF">
+        <StateAssignment variable="V" value="V_reset_QIF"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-007" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.05">
-      <equation id="EQ-032" name="Quadratic Integrate-and-Fire (QIF) Normal Form ODE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{dV}{dt} = a_0(V - V_{\mathrm{rest}})(V - V_c) + R_m I_{\mathrm{ext}}(t)</equation>
-      <equation id="EQ-033" name="Ermentrout-Kopell Theta-Neuron Phase Transformation" lhsUnit="rad/ms" rhsUnit="rad/ms">\frac{d\theta}{dt} = (1 - \cos\theta) + (1 + \cos\theta)\,\beta I_{\mathrm{ext}}(t)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel007 id="CortexiaModel007_default" a0_QIF="0.08" V_c_QIF="-55" V_rest_QIF="-65" tau_m_QIF="20" R_m_QIF="100" V_peak_QIF="30" V_reset_QIF="-65" I_amp="40" t_on="20"/>
 </neuroml>

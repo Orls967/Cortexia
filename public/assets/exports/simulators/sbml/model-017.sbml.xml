@@ -1,43 +1,40 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_017" name="MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Coarse-grained firing rates of interacting excitatory and inhibitory populations exhibiting bistability and limit cycles. Scale: L6 | Family: Neural Population Rate Models | Default Solver: SOLVER-RK4 (dt=0.1 ms).</p>
+        <p>MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-WILSON-COWAN-1972. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 500 ms with steps of 0.1 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L6" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="E" name="Excitatory active fraction" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="I" name="Inhibitory active fraction" compartment="neural_compartment" initialConcentration="0.05" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_052" name="w_EE_WC — Wilson-Cowan Recurrent Excitatory Weight w_EE" value="16.0" constant="true" />
-      <parameter id="PARAM_053" name="w_EI_WC — Wilson-Cowan Inhibitory-to-Excitatory Weight w_EI" value="12.0" constant="true" />
-      <parameter id="PARAM_054" name="w_IE_WC — Wilson-Cowan Excitatory-to-Inhibitory Weight w_IE" value="15.0" constant="true" />
-      <parameter id="PARAM_055" name="P_ext_WC — Wilson-Cowan External Excitatory Drive P_ext" value="1.25" constant="true" />
+      <parameter id="w_EE_WC" value="16" constant="true"/>
+      <parameter id="w_EI_WC" value="12" constant="true"/>
+      <parameter id="w_IE_WC" value="15" constant="true"/>
+      <parameter id="w_II" value="3" constant="true"/>
+      <parameter id="P_ext_WC" value="1.25" constant="true"/>
+      <parameter id="Q_ext" value="0" constant="true"/>
+      <parameter id="tau_E" value="10" constant="true"/>
+      <parameter id="tau_I" value="20" constant="true"/>
+      <parameter id="a_E" value="1.3" constant="true"/>
+      <parameter id="theta_E" value="4" constant="true"/>
+      <parameter id="a_I" value="2" constant="true"/>
+      <parameter id="theta_I" value="3.7" constant="true"/>
+      <parameter id="r_E" value="1" constant="true"/>
+      <parameter id="r_I" value="1" constant="true"/>
+      <parameter id="rE" value="0.1" constant="false"/>
+      <parameter id="rI" value="0.05" constant="false"/>
+      <parameter id="S_E" constant="false"/>
+      <parameter id="S_I" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="E">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>E</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="I">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>I</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="S_E"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><apply><divide/><cn>1</cn><apply><plus/><cn>1</cn><apply><exp/><apply><times/><apply><minus/><ci>a_E</ci></apply><apply><minus/><apply><plus/><apply><minus/><apply><times/><ci>w_EE_WC</ci><ci>rE</ci></apply><apply><times/><ci>w_EI_WC</ci><ci>rI</ci></apply></apply><ci>P_ext_WC</ci></apply><ci>theta_E</ci></apply></apply></apply></apply></apply><apply><divide/><cn>1</cn><apply><plus/><cn>1</cn><apply><exp/><apply><times/><ci>a_E</ci><ci>theta_E</ci></apply></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="S_I"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><apply><divide/><cn>1</cn><apply><plus/><cn>1</cn><apply><exp/><apply><times/><apply><minus/><ci>a_I</ci></apply><apply><minus/><apply><plus/><apply><minus/><apply><times/><ci>w_IE_WC</ci><ci>rE</ci></apply><apply><times/><ci>w_II</ci><ci>rI</ci></apply></apply><ci>Q_ext</ci></apply><ci>theta_I</ci></apply></apply></apply></apply></apply><apply><divide/><cn>1</cn><apply><plus/><cn>1</cn><apply><exp/><apply><times/><ci>a_I</ci><ci>theta_I</ci></apply></apply></apply></apply></apply></math></assignmentRule>
+      <rateRule variable="rE"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><minus/><ci>rE</ci></apply><apply><times/><apply><minus/><cn>1</cn><apply><times/><ci>r_E</ci><ci>rE</ci></apply></apply><ci>S_E</ci></apply></apply><ci>tau_E</ci></apply></math></rateRule>
+      <rateRule variable="rI"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><apply><minus/><ci>rI</ci></apply><apply><times/><apply><minus/><cn>1</cn><apply><times/><ci>r_I</ci><ci>rI</ci></apply></apply><ci>S_I</ci></apply></apply><ci>tau_I</ci></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

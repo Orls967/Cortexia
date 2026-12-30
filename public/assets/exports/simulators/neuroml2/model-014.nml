@@ -1,27 +1,55 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_014">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-014: Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse (Conductance-Based Synapses, scale L4). Requires simultaneous presynaptic glutamate release and postsynaptic depolarization to expel Mg2+ and pass Ca2+/Na+. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_014" description="Bi-exponential conductance with Jahr-Stevens Mg2+ block">
-    <Parameter name="tau_d_NMDA" dimension="ms" description="PARAM-046: NMDA Receptor Slow Decay Time Constant (default=100.0 ms)" />
-    <Parameter name="Mg_out_NMDA" dimension="mM" description="PARAM-047: Extracellular Magnesium Concentration [Mg2+]_o (default=1.0 mM)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_014">
+  <notes>MODEL-014: Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse
+Equations and default parameters of the CORTEXIA browser model. Current clamp: the magnesium block changes with the postsynaptic voltage.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-TRAYNELIS-2010, REF-DESTEXHE-1994. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel014. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel014" description="MODEL-014: Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse">
+    <Parameter name="tau_d_NMDA" dimension="none"/>
+    <Parameter name="Mg_out_NMDA" dimension="none"/>
+    <Parameter name="tau_r_NMDA" dimension="none"/>
+    <Parameter name="g_NMDA" dimension="none"/>
+    <Parameter name="E_NMDA" dimension="none"/>
+    <Parameter name="C_post" dimension="none"/>
+    <Parameter name="gL_post" dimension="none"/>
+    <Parameter name="EL_post" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="A_NMDA" dimension="none"/>
+    <Exposure name="B_NMDA" dimension="none"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="t_next" dimension="none"/>
+    <Exposure name="n_left" dimension="none"/>
     <Dynamics>
-      <StateVariable name="A_NMDA" dimension="dimensionless" exposure="A_NMDA" />
-      <StateVariable name="B_NMDA" dimension="dimensionless" exposure="B_NMDA" />
+      <StateVariable name="A_NMDA" dimension="none" exposure="A_NMDA"/>
+      <StateVariable name="B_NMDA" dimension="none" exposure="B_NMDA"/>
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="t_next" dimension="none" exposure="t_next"/>
+      <StateVariable name="n_left" dimension="none" exposure="n_left"/>
+      <DerivedVariable name="q_N" dimension="none" value="tau_r_NMDA / tau_d_NMDA"/>
+      <DerivedVariable name="norm_N" dimension="none" value="1 / (q_N^(tau_r_NMDA / (tau_d_NMDA - tau_r_NMDA)) - q_N^(tau_d_NMDA / (tau_d_NMDA - tau_r_NMDA)))"/>
+      <DerivedVariable name="unblock" dimension="none" value="1 / (1 + Mg_out_NMDA / 3.57 * exp(-0.062 * V))"/>
+      <DerivedVariable name="g_open" dimension="none" value="g_NMDA * norm_N * (B_NMDA - A_NMDA) * unblock"/>
+      <TimeDerivative variable="A_NMDA" value="(-A_NMDA / tau_r_NMDA) / MSEC"/>
+      <TimeDerivative variable="B_NMDA" value="(-B_NMDA / tau_d_NMDA) / MSEC"/>
+      <TimeDerivative variable="V" value="((-gL_post * (V - EL_post) - g_open * (V - E_NMDA)) / C_post) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="A_NMDA" value="0.0" />
-        <StateAssignment variable="B_NMDA" value="0.0" />
+        <StateAssignment variable="A_NMDA" value="0"/>
+        <StateAssignment variable="B_NMDA" value="0"/>
+        <StateAssignment variable="V" value="-70"/>
+        <StateAssignment variable="t_next" value="10"/>
+        <StateAssignment variable="n_left" value="1"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_next .and. n_left .gt. 0">
+        <StateAssignment variable="A_NMDA" value="A_NMDA + 1"/>
+        <StateAssignment variable="B_NMDA" value="B_NMDA + 1"/>
+        <StateAssignment variable="t_next" value="t_next + t_interval"/>
+        <StateAssignment variable="n_left" value="n_left - 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-014" solver="SOLVER-RK4" defaultDtMs="0.1">
-      <equation id="EQ-042" name="Bi-Exponential Difference-of-Exponentials Synaptic Conductance" lhsUnit="nS" rhsUnit="nS">g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \mathcal{N} \left[\exp\left(-\frac{\Delta t}{\tau_d}\right) - \exp\left(-\frac{\Delta t}{\tau_r}\right)\right] \Theta(\Delta t)</equation>
-      <equation id="EQ-044" name="Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors" lhsUnit="dimensionless" rhsUnit="dimensionless">B(V) = \frac{1}{1 + \frac{[\mathrm{Mg}^{2+}]_{\mathrm{out}}}{3.57\,\mathrm{mM}} \exp(-0.062\,\mathrm{mV}^{-1}\,V)}</equation>
-      <equation id="EQ-045" name="NMDA Voltage- and Ligand-Gated Synaptic Current" lhsUnit="pA" rhsUnit="pA">I_{\mathrm{NMDA}}(V, t) = g_{\mathrm{NMDA}}(t)\,B(V)\,(V - E_{\mathrm{NMDA}})</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-TRAYNELIS-2010" />
-      <reference id="REF-DESTEXHE-1994" />
-    </references>
-  </annotation>
+  <CortexiaModel014 id="CortexiaModel014_default" tau_d_NMDA="100" Mg_out_NMDA="1" tau_r_NMDA="2" g_NMDA="1" E_NMDA="0" C_post="200" gL_post="10" EL_post="-70" t_interval="20"/>
 </neuroml>

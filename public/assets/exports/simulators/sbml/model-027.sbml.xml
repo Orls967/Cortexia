@@ -1,42 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_027" name="MODEL-027: Kuramoto Coupled Phase Oscillator Network">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph. Scale: L8 | Family: Coupled Neural Oscillators &amp; Graphs | Default Solver: SOLVER-RK4 (dt=0.5 ms).</p>
+        <p>MODEL-027: Kuramoto Coupled Phase Oscillator Network</p>
+        <p>Equations and default parameters of the CORTEXIA browser model. Eight oscillators coupled all-to-all; natural frequencies are Lorentzian quantiles around f0.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-KURAMOTO-1984, REF-BREAKSPEAR-2017. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 2000 ms with steps of 0.5 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L8" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="theta_i" name="Node phase angles (i=1..N)" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="R" name="Global order parameter" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_079" name="K_Kuramoto — Kuramoto Global Coupling Strength K" value="4.0" constant="true" />
-      <parameter id="PARAM_080" name="f0_Kuramoto — Mean Intrinsic Oscillator Frequency f_0" value="10.0" constant="true" />
-      <parameter id="PARAM_081" name="gamma_Kuramoto — Lorentzian Frequency Dispersion Half-Width gamma" value="1.0" constant="true" />
+      <parameter id="K_Kuramoto" value="4" constant="true"/>
+      <parameter id="f0_Kuramoto" value="10" constant="true"/>
+      <parameter id="gamma_Kuramoto" value="1" constant="true"/>
+      <parameter id="th1" value="0.3" constant="false"/>
+      <parameter id="th2" value="2.1" constant="false"/>
+      <parameter id="th3" value="4.4" constant="false"/>
+      <parameter id="th4" value="5.9" constant="false"/>
+      <parameter id="th5" value="1.2" constant="false"/>
+      <parameter id="th6" value="3.3" constant="false"/>
+      <parameter id="th7" value="0.8" constant="false"/>
+      <parameter id="th8" value="2.7" constant="false"/>
+      <parameter id="sum_c" constant="false"/>
+      <parameter id="sum_s" constant="false"/>
+      <parameter id="R_order" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="theta_i">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>theta_i</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="R">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>R</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="sum_c"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><cos/><ci>th1</ci></apply><apply><cos/><ci>th2</ci></apply></apply><apply><cos/><ci>th3</ci></apply></apply><apply><cos/><ci>th4</ci></apply></apply><apply><cos/><ci>th5</ci></apply></apply><apply><cos/><ci>th6</ci></apply></apply><apply><cos/><ci>th7</ci></apply></apply><apply><cos/><ci>th8</ci></apply></apply></math></assignmentRule>
+      <assignmentRule variable="sum_s"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><sin/><ci>th1</ci></apply><apply><sin/><ci>th2</ci></apply></apply><apply><sin/><ci>th3</ci></apply></apply><apply><sin/><ci>th4</ci></apply></apply><apply><sin/><ci>th5</ci></apply></apply><apply><sin/><ci>th6</ci></apply></apply><apply><sin/><ci>th7</ci></apply></apply><apply><sin/><ci>th8</ci></apply></apply></math></assignmentRule>
+      <assignmentRule variable="R_order"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><root/><apply><plus/><apply><power/><ci>sum_c</ci><cn>2</cn></apply><apply><power/><ci>sum_s</ci><cn>2</cn></apply></apply></apply><cn>8</cn></apply></math></assignmentRule>
+      <rateRule variable="th1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><apply><minus/><cn>5.027339492</cn></apply></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th1</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th1</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><apply><minus/><cn>1.496605763</cn></apply></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th2</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th2</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th3"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><apply><minus/><cn>0.6681786379</cn></apply></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th3</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th3</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th4"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><apply><minus/><cn>0.1989123674</cn></apply></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th4</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th4</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th5"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><cn>0.1989123674</cn></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th5</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th5</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th6"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><cn>0.6681786379</cn></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th6</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th6</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th7"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><cn>1.496605763</cn></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th7</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th7</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
+      <rateRule variable="th8"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.001</cn><apply><plus/><apply><plus/><apply><times/><cn>6.283185307179586</cn><ci>f0_Kuramoto</ci></apply><apply><times/><ci>gamma_Kuramoto</ci><cn>5.027339492</cn></apply></apply><apply><times/><apply><divide/><ci>K_Kuramoto</ci><cn>8</cn></apply><apply><minus/><apply><times/><ci>sum_s</ci><apply><cos/><ci>th8</ci></apply></apply><apply><times/><ci>sum_c</ci><apply><sin/><ci>th8</ci></apply></apply></apply></apply></apply></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

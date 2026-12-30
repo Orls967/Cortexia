@@ -1,32 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_024">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-024: Pair-Based &amp; Triplet Spike-Timing-Dependent Plasticity (STDP) (Spike-Timing Plasticity, scale L4). Modifies synaptic weights based on millisecond pre- and postsynaptic spike timing differences with additive, multiplicative, or triplet rules. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_024" description="Event-driven eligibility-trace synaptic plasticity">
-    <Parameter name="tau_plus_STDP" dimension="ms" description="PARAM-070: STDP Potentiation Time Constant tau_+ (default=16.8 ms)" />
-    <Parameter name="tau_minus_STDP" dimension="ms" description="PARAM-071: STDP Depression Time Constant tau_- (default=33.7 ms)" />
-    <Parameter name="A_plus_STDP" dimension="dimensionless" description="PARAM-072: STDP Maximum LTP Amplitude A_+ (default=0.01 dimensionless)" />
-    <Parameter name="A_minus_STDP" dimension="dimensionless" description="PARAM-073: STDP Maximum LTD Amplitude A_- (default=0.0105 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_024">
+  <notes>MODEL-024: Pair-Based &amp; Triplet Spike-Timing-Dependent Plasticity (STDP)
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-BI-POO-1998, REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel024. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel024" description="MODEL-024: Pair-Based &amp; Triplet Spike-Timing-Dependent Plasticity (STDP)">
+    <Parameter name="tau_plus_STDP" dimension="none"/>
+    <Parameter name="tau_minus_STDP" dimension="none"/>
+    <Parameter name="A_plus_STDP" dimension="none"/>
+    <Parameter name="A_minus_STDP" dimension="none"/>
+    <Parameter name="w_min" dimension="none"/>
+    <Parameter name="w_max" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="w" dimension="none"/>
+    <Exposure name="x_pre" dimension="none"/>
+    <Exposure name="y_post" dimension="none"/>
+    <Exposure name="t_pre" dimension="none"/>
+    <Exposure name="n_pre" dimension="none"/>
+    <Exposure name="t_post" dimension="none"/>
+    <Exposure name="n_post" dimension="none"/>
     <Dynamics>
-      <StateVariable name="w" dimension="dimensionless" exposure="w" />
-      <StateVariable name="x_pre" dimension="dimensionless" exposure="x_pre" />
-      <StateVariable name="y_post" dimension="dimensionless" exposure="y_post" />
+      <StateVariable name="w" dimension="none" exposure="w"/>
+      <StateVariable name="x_pre" dimension="none" exposure="x_pre"/>
+      <StateVariable name="y_post" dimension="none" exposure="y_post"/>
+      <StateVariable name="t_pre" dimension="none" exposure="t_pre"/>
+      <StateVariable name="n_pre" dimension="none" exposure="n_pre"/>
+      <StateVariable name="t_post" dimension="none" exposure="t_post"/>
+      <StateVariable name="n_post" dimension="none" exposure="n_post"/>
+      <ConditionalDerivedVariable name="w_dep" dimension="none">
+        <Case condition="w - A_minus_STDP * y_post .lt. w_min" value="w_min"/>
+        <Case value="w - A_minus_STDP * y_post"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="w_pot" dimension="none">
+        <Case condition="w + A_plus_STDP * x_pre .gt. w_max" value="w_max"/>
+        <Case value="w + A_plus_STDP * x_pre"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="x_pre" value="(-x_pre / tau_plus_STDP) / MSEC"/>
+      <TimeDerivative variable="y_post" value="(-y_post / tau_minus_STDP) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="w" value="0.5" />
-        <StateAssignment variable="x_pre" value="0.0" />
-        <StateAssignment variable="y_post" value="0.0" />
+        <StateAssignment variable="w" value="0.5"/>
+        <StateAssignment variable="x_pre" value="0"/>
+        <StateAssignment variable="y_post" value="0"/>
+        <StateAssignment variable="t_pre" value="150"/>
+        <StateAssignment variable="n_pre" value="60"/>
+        <StateAssignment variable="t_post" value="160"/>
+        <StateAssignment variable="n_post" value="60"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_pre .and. n_pre .gt. 0">
+        <StateAssignment variable="w" value="w_dep"/>
+        <StateAssignment variable="x_pre" value="x_pre + 1"/>
+        <StateAssignment variable="t_pre" value="t_pre + t_interval"/>
+        <StateAssignment variable="n_pre" value="n_pre - 1"/>
+      </OnCondition>
+      <OnCondition test="(t / MSEC) .geq. t_post .and. n_post .gt. 0">
+        <StateAssignment variable="w" value="w_pot"/>
+        <StateAssignment variable="y_post" value="y_post + 1"/>
+        <StateAssignment variable="t_post" value="t_post + t_interval"/>
+        <StateAssignment variable="n_post" value="n_post - 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-024" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-069" name="Bi &amp; Poo Pair-Based STDP Exponential Timing Window" lhsUnit="dimensionless" rhsUnit="dimensionless">\Delta w(\Delta t) = \begin{cases} +A_+(w)\exp(-\Delta t/\tau_+), &amp; \Delta t = t_{\mathrm{post}} - t_{\mathrm{pre}} &gt; 0 \\ -A_-(w)\exp(+\Delta t/\tau_-), &amp; \Delta t &lt; 0 \end{cases}</equation>
-      <equation id="EQ-070" name="Online Local Eligibility Trace ODEs for Pair STDP" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dx_{\mathrm{pre}}}{dt} = -\frac{x_{\mathrm{pre}}}{\tau_+} + \sum_f \delta(t - t_{\mathrm{pre}}^{(f)}), \qquad \frac{dy_{\mathrm{post}}}{dt} = -\frac{y_{\mathrm{post}}}{\tau_-} + \sum_f \delta(t - t_{\mathrm{post}}^{(f)})</equation>
-      <equation id="EQ-071" name="Multiplicative Soft-Bound STDP Weight Dependence" lhsUnit="dimensionless" rhsUnit="dimensionless">A_+(w) = \eta_+(w_{\max} - w), \qquad A_-(w) = \eta_-(w - w_{\min})</equation>
-      <equation id="EQ-072" name="Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule" lhsUnit="dimensionless" rhsUnit="dimensionless">\Delta w_+^{\mathrm{triplet}} = x_{\mathrm{pre}}(t)\left(A_2^+ + A_3^+ y_{\mathrm{slow}}(t^-)\right)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-BI-POO-1998" />
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel024 id="CortexiaModel024_default" tau_plus_STDP="16.8" tau_minus_STDP="33.7" A_plus_STDP="0.01" A_minus_STDP="0.0105" w_min="0" w_max="1" t_interval="200"/>
 </neuroml>

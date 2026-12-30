@@ -1,56 +1,88 @@
-TITLE CORTEXIA MODEL-025 — Multiplicative Homeostatic Synaptic Scaling Model
+TITLE MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model
 COMMENT
-  CORTEXIA v1.0.0 NEURON NMODL Mechanism Export
-  Model Family: FAM-13 (Rate & Homeostatic Plasticity) | Scale: L4
-  Default Solver: SOLVER-RK4 (dt = 1.0 ms)
-  Educational computational neuroscience mechanism; non-clinical.
+  MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model
+  Equations and default parameters of the CORTEXIA browser model.
+  Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+  References: REF-TURRIGIANO-2008. For education and research, not for clinical use.
+
+  Point process with its own state variables (it does not use the section's voltage v).
+  Compile with nrnivmodl, insert as CortexiaModel025, and use a fixed step of 10 ms (cvode off).
 ENDCOMMENT
 
 NEURON {
-    SUFFIX cortexia_model_025
-    NONSPECIFIC_CURRENT i
-    RANGE gbar, e_rev, tau_w, i
+    POINT_PROCESS CortexiaModel025
+    RANGE r_bar, w1, w2, w3, w4, w5, w6, w7, w8, r_target_Homeo, tau_H_Homeo, tau_r, gamma_H, x_in, input_scale, t_perturb, gain, rate, err
 }
 
-UNITS {
-    (mA) = (milliamp)
-    (mV) = (millivolt)
-    (S)  = (siemens)
-}
+UNITSOFF
 
 PARAMETER {
-    gbar = 0.036 (S/cm2)
-    e_rev = -65.0 (mV)
-    tau_w = 12.5 (ms)
-    vhalf = -40.0 (mV)
-    kslope = 6.5 (mV)
-}
-
-ASSIGNED {
-    v (mV)
-    i (mA/cm2)
-    w_inf
+    r_target_Homeo = 5
+    tau_H_Homeo = 5000
+    tau_r = 1000
+    gamma_H = 0.25
+    x_in = 1.25
+    input_scale = 0.5
+    t_perturb = 5000
 }
 
 STATE {
-    w
+    r_bar
+    w1
+    w2
+    w3
+    w4
+    w5
+    w6
+    w7
+    w8
+}
+
+ASSIGNED {
+    dt
+    gain
+    rate
+    err
 }
 
 INITIAL {
-    rates(v)
-    w = w_inf
+    r_bar = 5
+    w1 = 0.2
+    w2 = 0.285714286
+    w3 = 0.371428571
+    w4 = 0.457142857
+    w5 = 0.542857143
+    w6 = 0.628571429
+    w7 = 0.714285714
+    w8 = 0.8
+    rates()
 }
 
 BREAKPOINT {
-    SOLVE states METHOD cnexp
-    i = gbar * w * (v - e_rev)
+    SOLVE states METHOD derivimplicit
 }
 
 DERIVATIVE states {
-    rates(v)
-    w' = (w_inf - w) / tau_w
+    rates()
+    r_bar' = (rate - r_bar) / tau_r
+    w1' = err * w1
+    w2' = err * w2
+    w3' = err * w3
+    w4' = err * w4
+    w5' = err * w5
+    w6' = err * w6
+    w7' = err * w7
+    w8' = err * w8
 }
 
-PROCEDURE rates(v (mV)) {
-    w_inf = 1.0 / (1.0 + exp(-(v - vhalf) / kslope))
+PROCEDURE rates() {
+    if (t >= t_perturb) {
+        gain = input_scale
+    } else {
+        gain = 1
+    }
+    rate = x_in * gain * (w1 + w2 + w3 + w4 + w5 + w6 + w7 + w8)
+    err = gamma_H * (r_target_Homeo - r_bar) / tau_H_Homeo
 }
+
+UNITSON

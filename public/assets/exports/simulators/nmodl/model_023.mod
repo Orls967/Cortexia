@@ -1,56 +1,63 @@
-TITLE CORTEXIA MODEL-023 — Rate-Based Hebbian, Oja PCA & BCM Plasticity Model
+TITLE MODEL-023: Rate-Based Hebbian, Oja PCA & BCM Plasticity Model
 COMMENT
-  CORTEXIA v1.0.0 NEURON NMODL Mechanism Export
-  Model Family: FAM-13 (Rate & Homeostatic Plasticity) | Scale: L4
-  Default Solver: SOLVER-RK4 (dt = 1.0 ms)
-  Educational computational neuroscience mechanism; non-clinical.
+  MODEL-023: Rate-Based Hebbian, Oja PCA & BCM Plasticity Model
+  Equations and default parameters of the CORTEXIA browser model. Oja's rule averaged over the input distribution: the random inputs enter through their covariance matrix.
+  Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+  References: REF-OJA-1982, REF-BCM-1982, REF-DAYAN-2001. For education and research, not for clinical use.
+
+  Point process with its own state variables (it does not use the section's voltage v).
+  Compile with nrnivmodl, insert as CortexiaModel023, and use a fixed step of 1 ms (cvode off).
 ENDCOMMENT
 
 NEURON {
-    SUFFIX cortexia_model_023
-    NONSPECIFIC_CURRENT i
-    RANGE gbar, e_rev, tau_w, i
+    POINT_PROCESS CortexiaModel023
+    RANGE w1, w2, alpha_Oja, tau_w, rho_in, sigma_1, sigma_2, C12, Cw1, Cw2, y2_mean
 }
 
-UNITS {
-    (mA) = (milliamp)
-    (mV) = (millivolt)
-    (S)  = (siemens)
-}
+UNITSOFF
 
 PARAMETER {
-    gbar = 0.036 (S/cm2)
-    e_rev = -65.0 (mV)
-    tau_w = 12.5 (ms)
-    vhalf = -40.0 (mV)
-    kslope = 6.5 (mV)
-}
-
-ASSIGNED {
-    v (mV)
-    i (mA/cm2)
-    w_inf
+    alpha_Oja = 1
+    tau_w = 500
+    rho_in = 0.8
+    sigma_1 = 1
+    sigma_2 = 0.7
 }
 
 STATE {
-    w
+    w1
+    w2
+}
+
+ASSIGNED {
+    dt
+    C12
+    Cw1
+    Cw2
+    y2_mean
 }
 
 INITIAL {
-    rates(v)
-    w = w_inf
+    w1 = 0.5
+    w2 = 0.2
+    rates()
 }
 
 BREAKPOINT {
-    SOLVE states METHOD cnexp
-    i = gbar * w * (v - e_rev)
+    SOLVE states METHOD derivimplicit
 }
 
 DERIVATIVE states {
-    rates(v)
-    w' = (w_inf - w) / tau_w
+    rates()
+    w1' = (Cw1 - alpha_Oja * y2_mean * w1) / tau_w
+    w2' = (Cw2 - alpha_Oja * y2_mean * w2) / tau_w
 }
 
-PROCEDURE rates(v (mV)) {
-    w_inf = 1.0 / (1.0 + exp(-(v - vhalf) / kslope))
+PROCEDURE rates() {
+    C12 = rho_in * sigma_1 * sigma_2
+    Cw1 = sigma_1^2 * w1 + C12 * w2
+    Cw2 = C12 * w1 + sigma_2^2 * w2
+    y2_mean = w1 * Cw1 + w2 * Cw2
 }
+
+UNITSON

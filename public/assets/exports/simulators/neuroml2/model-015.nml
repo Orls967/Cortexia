@@ -1,21 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_015">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-015: Electrical Gap-Junction Ohmic Coupling Model (Conductance-Based Synapses, scale L4). Direct bidirectional current flow across connexin-36 gap junctions synchronizing interneuron and olivary networks. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_015" description="Symmetric diffusive electrotonic coupling">
-    <Parameter name="g_gap" dimension="nS" description="PARAM-048: Electrical Gap-Junction Conductance (default=1.5 nS)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_015">
+  <notes>MODEL-015: Electrical Gap-Junction Ohmic Coupling Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-KANDEL-2021. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel015. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.05 ms.</notes>
+  <ComponentType name="CortexiaModel015" description="MODEL-015: Electrical Gap-Junction Ohmic Coupling Model">
+    <Parameter name="g_gap" dimension="none"/>
+    <Parameter name="I_cell2" dimension="none"/>
+    <Parameter name="C_m" dimension="none"/>
+    <Parameter name="g_L" dimension="none"/>
+    <Parameter name="E_L" dimension="none"/>
+    <Parameter name="Delta_T" dimension="none"/>
+    <Parameter name="V_T" dimension="none"/>
+    <Parameter name="V_reset" dimension="none"/>
+    <Parameter name="tau_ref" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V1" dimension="none"/>
+    <Exposure name="V2" dimension="none"/>
+    <Exposure name="t_ref1" dimension="none"/>
+    <Exposure name="t_ref2" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="I_gap" dimension="pA" exposure="I_gap" />
+      <StateVariable name="V1" dimension="none" exposure="V1"/>
+      <StateVariable name="V2" dimension="none" exposure="V2"/>
+      <StateVariable name="t_ref1" dimension="none" exposure="t_ref1"/>
+      <StateVariable name="t_ref2" dimension="none" exposure="t_ref2"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="x_raw1" dimension="none" value="(V1 - V_T) / Delta_T"/>
+      <ConditionalDerivedVariable name="x_cap1" dimension="none">
+        <Case condition="x_raw1 .gt. 20" value="20"/>
+        <Case value="x_raw1"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V1" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref1" value="0"/>
+        <Case value="(-g_L * (V1 - E_L) + g_L * Delta_T * exp(x_cap1) + g_gap * (V2 - V1) + I_ext) / C_m"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="x_raw2" dimension="none" value="(V2 - V_T) / Delta_T"/>
+      <ConditionalDerivedVariable name="x_cap2" dimension="none">
+        <Case condition="x_raw2 .gt. 20" value="20"/>
+        <Case value="x_raw2"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V2" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref2" value="0"/>
+        <Case value="(-g_L * (V2 - E_L) + g_L * Delta_T * exp(x_cap2) + g_gap * (V1 - V2) + I_cell2) / C_m"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V1" value="(rate_V1) / MSEC"/>
+      <TimeDerivative variable="V2" value="(rate_V2) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="I_gap" value="0.0" />
+        <StateAssignment variable="V1" value="-65"/>
+        <StateAssignment variable="V2" value="-65"/>
+        <StateAssignment variable="t_ref1" value="0"/>
+        <StateAssignment variable="t_ref2" value="0"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V1 .gt. 0">
+        <StateAssignment variable="V1" value="V_reset"/>
+        <StateAssignment variable="t_ref1" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
+      <OnCondition test="V2 .gt. 0">
+        <StateAssignment variable="V2" value="V_reset"/>
+        <StateAssignment variable="t_ref2" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-015" solver="SOLVER-RK4" defaultDtMs="0.05">
-      <equation id="EQ-046" name="Electrical Gap-Junction Ohmic Coupling Current" lhsUnit="pA" rhsUnit="pA">I_{\mathrm{gap}, i} = \sum_{j} g_{\mathrm{gap}, ij}(V_j - V_i)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-KANDEL-2021" />
-    </references>
-  </annotation>
+  <CortexiaModel015 id="CortexiaModel015_default" g_gap="1.5" I_cell2="0" C_m="200" g_L="10" E_L="-65" Delta_T="2" V_T="-50" V_reset="-62" tau_ref="1" I_amp="60" t_on="20"/>
 </neuroml>

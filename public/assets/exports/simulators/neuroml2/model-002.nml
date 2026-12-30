@@ -1,30 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_002">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model (Reduced Conductance-Based, scale L3). Excitable membrane driven by instantaneous voltage-gated Ca2+ activation and slow K+ recovery. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_002" description="2D planar conductance-based ODE system">
-    <Parameter name="C_m_ML" dimension="uF/cm^2" description="PARAM-009: Morris-Lecar Membrane Capacitance (default=20.0 uF/cm^2)" />
-    <Parameter name="g_Ca_ML" dimension="mS/cm^2" description="PARAM-010: Morris-Lecar Calcium Conductance (default=4.4 mS/cm^2)" />
-    <Parameter name="g_K_ML" dimension="mS/cm^2" description="PARAM-011: Morris-Lecar Potassium Conductance (default=8.0 mS/cm^2)" />
-    <Parameter name="phi_ML" dimension="1/ms" description="PARAM-012: Morris-Lecar Recovery Rate Scale (default=0.04 1/ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_002">
+  <notes>MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-MORRIS-LECAR-1981, REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel002. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.05 ms.</notes>
+  <ComponentType name="CortexiaModel002" description="MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model">
+    <Parameter name="C_m_ML" dimension="none"/>
+    <Parameter name="g_Ca_ML" dimension="none"/>
+    <Parameter name="g_K_ML" dimension="none"/>
+    <Parameter name="g_L_ML" dimension="none"/>
+    <Parameter name="E_Ca" dimension="none"/>
+    <Parameter name="E_K_ML" dimension="none"/>
+    <Parameter name="E_L_ML" dimension="none"/>
+    <Parameter name="V_1" dimension="none"/>
+    <Parameter name="V_2" dimension="none"/>
+    <Parameter name="V_3" dimension="none"/>
+    <Parameter name="V_4" dimension="none"/>
+    <Parameter name="phi_ML" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="W" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V" dimension="mV" exposure="V" />
-      <StateVariable name="W" dimension="dimensionless" exposure="W" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="W" dimension="none" exposure="W"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="m_ss" dimension="none" value="0.5 * (1 + tanh((V - V_1) / V_2))"/>
+      <DerivedVariable name="w_ss" dimension="none" value="0.5 * (1 + tanh((V - V_3) / V_4))"/>
+      <DerivedVariable name="w_speed" dimension="none" value="cosh((V - V_3) / (2 * V_4))"/>
+      <TimeDerivative variable="V" value="((I_ext - g_Ca_ML * m_ss * (V - E_Ca) - g_K_ML * W * (V - E_K_ML) - g_L_ML * (V - E_L_ML)) / C_m_ML) / MSEC"/>
+      <TimeDerivative variable="W" value="(phi_ML * (w_ss - W) * w_speed) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V" value="-60.0" />
-        <StateAssignment variable="W" value="0.0149" />
+        <StateAssignment variable="V" value="-60"/>
+        <StateAssignment variable="W" value="0.0149"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-002" solver="SOLVER-RK4" defaultDtMs="0.05">
-      <equation id="EQ-021" name="Morris-Lecar Membrane Voltage ODE" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">C_m \frac{dV}{dt} = I_{\mathrm{ext}} - \bar{g}_{Ca} M_\infty(V)(V - E_{Ca}) - \bar{g}_K W(V - E_K) - \bar{g}_L(V - E_L)</equation>
-      <equation id="EQ-022" name="Morris-Lecar Slow Potassium Recovery ODE" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dW}{dt} = \phi \frac{W_\infty(V) - W}{\tau_W(V)}, \qquad \tau_W(V) = \left[\cosh\left(\frac{V - V_3}{2V_4}\right)\right]^{-1}</equation>
-      <equation id="EQ-023" name="Morris-Lecar Hyperbolic Tangent Steady-State Curves" lhsUnit="dimensionless" rhsUnit="dimensionless">M_\infty(V) = \frac{1}{2}\left[1 + \tanh\left(\frac{V - V_1}{V_2}\right)\right], \qquad W_\infty(V) = \frac{1}{2}\left[1 + \tanh\left(\frac{V - V_3}{V_4}\right)\right]</equation>
-      <equation id="EQ-054" name="2D Dynamical System Jacobian Trace-Determinant Stability" lhsUnit="1/ms" rhsUnit="1/ms">\lambda_{1,2} = \frac{\mathrm{Tr}(\mathbf{J}) \pm \sqrt{\mathrm{Tr}(\mathbf{J})^2 - 4\det(\mathbf{J})}}{2}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-MORRIS-LECAR-1981" />
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel002 id="CortexiaModel002_default" C_m_ML="20" g_Ca_ML="4.4" g_K_ML="8" g_L_ML="2" E_Ca="120" E_K_ML="-84" E_L_ML="-60" V_1="-1.2" V_2="18" V_3="2" V_4="30" phi_ML="0.04" I_amp="100" t_on="20"/>
 </neuroml>

@@ -1,28 +1,70 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_013">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-013: Bi-Exponential AMPA &amp; GABA_A Conductance Synapse (Conductance-Based Synapses, scale L4). Captures distinct transmitter binding rise time (tau_r) and unbinding/desensitization decay time (tau_d) for AMPA and GABA_A. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_013" description="Dual-exponential receptor kinetic model">
-    <Parameter name="tau_r_AMPA" dimension="ms" description="PARAM-042: AMPA Receptor Conductance Rise Time (default=0.4 ms)" />
-    <Parameter name="tau_d_AMPA" dimension="ms" description="PARAM-043: AMPA Receptor Conductance Decay Time (default=2.0 ms)" />
-    <Parameter name="tau_d_GABAA" dimension="ms" description="PARAM-044: GABA_A Receptor Conductance Decay Time (default=8.0 ms)" />
-    <Parameter name="E_GABAA" dimension="mV" description="PARAM-045: GABA_A Chloride Reversal Potential (default=-75.0 mV)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_013">
+  <notes>MODEL-013: Bi-Exponential AMPA &amp; GABA_A Conductance Synapse
+Equations and default parameters of the CORTEXIA browser model. Current clamp: the postsynaptic membrane is free to move.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-DESTEXHE-1994, REF-SIGEL-2012. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel013. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.05 ms.</notes>
+  <ComponentType name="CortexiaModel013" description="MODEL-013: Bi-Exponential AMPA &amp; GABA_A Conductance Synapse">
+    <Parameter name="tau_r_AMPA" dimension="none"/>
+    <Parameter name="tau_d_AMPA" dimension="none"/>
+    <Parameter name="g_AMPA" dimension="none"/>
+    <Parameter name="E_AMPA" dimension="none"/>
+    <Parameter name="tau_r_GABAA" dimension="none"/>
+    <Parameter name="tau_d_GABAA" dimension="none"/>
+    <Parameter name="g_GABA" dimension="none"/>
+    <Parameter name="E_GABAA" dimension="none"/>
+    <Parameter name="C_post" dimension="none"/>
+    <Parameter name="gL_post" dimension="none"/>
+    <Parameter name="EL_post" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="r_A" dimension="none"/>
+    <Exposure name="d_A" dimension="none"/>
+    <Exposure name="r_G" dimension="none"/>
+    <Exposure name="d_G" dimension="none"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="t_next" dimension="none"/>
+    <Exposure name="n_left" dimension="none"/>
     <Dynamics>
-      <StateVariable name="A" dimension="dimensionless" exposure="A" />
-      <StateVariable name="B" dimension="dimensionless" exposure="B" />
+      <StateVariable name="r_A" dimension="none" exposure="r_A"/>
+      <StateVariable name="d_A" dimension="none" exposure="d_A"/>
+      <StateVariable name="r_G" dimension="none" exposure="r_G"/>
+      <StateVariable name="d_G" dimension="none" exposure="d_G"/>
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="t_next" dimension="none" exposure="t_next"/>
+      <StateVariable name="n_left" dimension="none" exposure="n_left"/>
+      <DerivedVariable name="q_A" dimension="none" value="tau_r_AMPA / tau_d_AMPA"/>
+      <DerivedVariable name="norm_A" dimension="none" value="1 / (q_A^(tau_r_AMPA / (tau_d_AMPA - tau_r_AMPA)) - q_A^(tau_d_AMPA / (tau_d_AMPA - tau_r_AMPA)))"/>
+      <DerivedVariable name="q_G" dimension="none" value="tau_r_GABAA / tau_d_GABAA"/>
+      <DerivedVariable name="norm_G" dimension="none" value="1 / (q_G^(tau_r_GABAA / (tau_d_GABAA - tau_r_GABAA)) - q_G^(tau_d_GABAA / (tau_d_GABAA - tau_r_GABAA)))"/>
+      <DerivedVariable name="gA" dimension="none" value="g_AMPA * norm_A * (d_A - r_A)"/>
+      <DerivedVariable name="gG" dimension="none" value="g_GABA * norm_G * (d_G - r_G)"/>
+      <TimeDerivative variable="r_A" value="(-r_A / tau_r_AMPA) / MSEC"/>
+      <TimeDerivative variable="d_A" value="(-d_A / tau_d_AMPA) / MSEC"/>
+      <TimeDerivative variable="r_G" value="(-r_G / tau_r_GABAA) / MSEC"/>
+      <TimeDerivative variable="d_G" value="(-d_G / tau_d_GABAA) / MSEC"/>
+      <TimeDerivative variable="V" value="((-gL_post * (V - EL_post) - gA * (V - E_AMPA) - gG * (V - E_GABAA)) / C_post) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="A" value="0.0" />
-        <StateAssignment variable="B" value="0.0" />
+        <StateAssignment variable="r_A" value="0"/>
+        <StateAssignment variable="d_A" value="0"/>
+        <StateAssignment variable="r_G" value="0"/>
+        <StateAssignment variable="d_G" value="0"/>
+        <StateAssignment variable="V" value="-70"/>
+        <StateAssignment variable="t_next" value="10"/>
+        <StateAssignment variable="n_left" value="1"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_next .and. n_left .gt. 0">
+        <StateAssignment variable="r_A" value="r_A + 1"/>
+        <StateAssignment variable="d_A" value="d_A + 1"/>
+        <StateAssignment variable="r_G" value="r_G + 1"/>
+        <StateAssignment variable="d_G" value="d_G + 1"/>
+        <StateAssignment variable="t_next" value="t_next + t_interval"/>
+        <StateAssignment variable="n_left" value="n_left - 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-013" solver="SOLVER-EXACT-LIF" defaultDtMs="0.1">
-      <equation id="EQ-042" name="Bi-Exponential Difference-of-Exponentials Synaptic Conductance" lhsUnit="nS" rhsUnit="nS">g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \mathcal{N} \left[\exp\left(-\frac{\Delta t}{\tau_d}\right) - \exp\left(-\frac{\Delta t}{\tau_r}\right)\right] \Theta(\Delta t)</equation>
-      <equation id="EQ-043" name="Bi-Exponential Peak Normalization Factor" lhsUnit="dimensionless" rhsUnit="dimensionless">\mathcal{N} = \left[\left(\frac{\tau_r}{\tau_d}\right)^{\frac{\tau_r}{\tau_d - \tau_r}} - \left(\frac{\tau_r}{\tau_d}\right)^{\frac{\tau_d}{\tau_d - \tau_r}}\right]^{-1}, \qquad t_{\mathrm{peak}} = \frac{\tau_r \tau_d}{\tau_d - \tau_r}\ln\left(\frac{\tau_d}{\tau_r}\right)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-DESTEXHE-1994" />
-      <reference id="REF-SIGEL-2012" />
-    </references>
-  </annotation>
+  <CortexiaModel013 id="CortexiaModel013_default" tau_r_AMPA="0.4" tau_d_AMPA="2" g_AMPA="1" E_AMPA="0" tau_r_GABAA="0.5" tau_d_GABAA="8" g_GABA="1" E_GABAA="-75" C_post="200" gL_post="10" EL_post="-70" t_interval="20"/>
 </neuroml>

@@ -1,28 +1,35 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_004">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model (Phase-Plane Reduced Excitable, scale L3). Minimal phase-plane reduction capturing cubic fast excitation and linear slow recovery. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_004" description="2D polynomial dynamical system">
-    <Parameter name="a_FHN" dimension="dimensionless" description="PARAM-015: FitzHugh-Nagumo Offset Parameter a (default=0.7 dimensionless)" />
-    <Parameter name="b_FHN" dimension="dimensionless" description="PARAM-016: FitzHugh-Nagumo Slope Parameter b (default=0.8 dimensionless)" />
-    <Parameter name="eps_FHN" dimension="dimensionless" description="PARAM-017: FitzHugh-Nagumo Timescale Ratio epsilon (default=0.08 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_004">
+  <notes>MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-FITZHUGH-1961, REF-NAGUMO-1962. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel004. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.05 ms.</notes>
+  <ComponentType name="CortexiaModel004" description="MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model">
+    <Parameter name="a_FHN" dimension="none"/>
+    <Parameter name="b_FHN" dimension="none"/>
+    <Parameter name="eps_FHN" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="W" dimension="none"/>
     <Dynamics>
-      <StateVariable name="v" dimension="dimensionless" exposure="v" />
-      <StateVariable name="w" dimension="dimensionless" exposure="w" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="W" dimension="none" exposure="W"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="(V - V^3 / 3 - W + I_ext) / MSEC"/>
+      <TimeDerivative variable="W" value="(eps_FHN * (V + a_FHN - b_FHN * W)) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="v" value="-1.2" />
-        <StateAssignment variable="w" value="-0.625" />
+        <StateAssignment variable="V" value="-1.2"/>
+        <StateAssignment variable="W" value="-0.625"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-004" solver="SOLVER-RK4" defaultDtMs="0.05">
-      <equation id="EQ-025" name="FitzHugh-Nagumo Fast Activator-Slow Recovery System" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dv}{dt} = v - \frac{v^3}{3} - w + I_{\mathrm{ext}}, \qquad \frac{dw}{dt} = \epsilon(v + a - bw)</equation>
-      <equation id="EQ-026" name="FitzHugh-Nagumo Cubic and Linear Nullclines" lhsUnit="dimensionless" rhsUnit="dimensionless">w = v - \frac{v^3}{3} + I_{\mathrm{ext}} \quad (\dot{v}=0), \qquad w = \frac{v + a}{b} \quad (\dot{w}=0)</equation>
-      <equation id="EQ-054" name="2D Dynamical System Jacobian Trace-Determinant Stability" lhsUnit="1/ms" rhsUnit="1/ms">\lambda_{1,2} = \frac{\mathrm{Tr}(\mathbf{J}) \pm \sqrt{\mathrm{Tr}(\mathbf{J})^2 - 4\det(\mathbf{J})}}{2}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-FITZHUGH-1961" />
-      <reference id="REF-NAGUMO-1962" />
-    </references>
-  </annotation>
+  <CortexiaModel004 id="CortexiaModel004_default" a_FHN="0.7" b_FHN="0.8" eps_FHN="0.08" I_amp="0.5" t_on="0"/>
 </neuroml>

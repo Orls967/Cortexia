@@ -1,41 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_025" name="MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Stabilizes mean neuronal firing rate around a biological set-point while preserving relative Hebbian weight differences. Scale: L4 | Family: Rate &amp; Homeostatic Plasticity | Default Solver: SOLVER-RK4 (dt=1.0 ms).</p>
+        <p>MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-TURRIGIANO-2008. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 60000 ms with steps of 10 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="r_bar" name="Filtered firing rate sensor" compartment="neural_compartment" initialConcentration="5.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="w_i" name="Excitatory synaptic weights" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_074" name="r_target_Homeo — Homeostatic Scaling Target Firing Rate" value="5.0" constant="true" />
-      <parameter id="PARAM_075" name="tau_H_Homeo — Homeostatic Scaling Time Constant (Accelerated)" value="5000.0" constant="true" />
+      <parameter id="r_target_Homeo" value="5" constant="true"/>
+      <parameter id="tau_H_Homeo" value="5000" constant="true"/>
+      <parameter id="tau_r" value="1000" constant="true"/>
+      <parameter id="gamma_H" value="0.25" constant="true"/>
+      <parameter id="x_in" value="1.25" constant="true"/>
+      <parameter id="input_scale" value="0.5" constant="true"/>
+      <parameter id="t_perturb" value="5000" constant="true"/>
+      <parameter id="r_bar" value="5" constant="false"/>
+      <parameter id="w1" value="0.2" constant="false"/>
+      <parameter id="w2" value="0.285714286" constant="false"/>
+      <parameter id="w3" value="0.371428571" constant="false"/>
+      <parameter id="w4" value="0.457142857" constant="false"/>
+      <parameter id="w5" value="0.542857143" constant="false"/>
+      <parameter id="w6" value="0.628571429" constant="false"/>
+      <parameter id="w7" value="0.714285714" constant="false"/>
+      <parameter id="w8" value="0.8" constant="false"/>
+      <parameter id="gain" constant="false"/>
+      <parameter id="rate" constant="false"/>
+      <parameter id="err" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="r_bar">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>r_bar</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="w_i">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>w_i</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="gain"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>input_scale</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_perturb</ci></apply></piece><otherwise><cn>1</cn></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="rate"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><apply><times/><ci>x_in</ci><ci>gain</ci></apply><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><apply><plus/><ci>w1</ci><ci>w2</ci></apply><ci>w3</ci></apply><ci>w4</ci></apply><ci>w5</ci></apply><ci>w6</ci></apply><ci>w7</ci></apply><ci>w8</ci></apply></apply></math></assignmentRule>
+      <assignmentRule variable="err"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><times/><ci>gamma_H</ci><apply><minus/><ci>r_target_Homeo</ci><ci>r_bar</ci></apply></apply><ci>tau_H_Homeo</ci></apply></math></assignmentRule>
+      <rateRule variable="r_bar"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>rate</ci><ci>r_bar</ci></apply><ci>tau_r</ci></apply></math></rateRule>
+      <rateRule variable="w1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w1</ci></apply></math></rateRule>
+      <rateRule variable="w2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w2</ci></apply></math></rateRule>
+      <rateRule variable="w3"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w3</ci></apply></math></rateRule>
+      <rateRule variable="w4"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w4</ci></apply></math></rateRule>
+      <rateRule variable="w5"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w5</ci></apply></math></rateRule>
+      <rateRule variable="w6"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w6</ci></apply></math></rateRule>
+      <rateRule variable="w7"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w7</ci></apply></math></rateRule>
+      <rateRule variable="w8"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>err</ci><ci>w8</ci></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

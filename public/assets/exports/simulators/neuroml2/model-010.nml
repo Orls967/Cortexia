@@ -1,27 +1,73 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_010">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model (Dendritic &amp; Cable Compartmental, scale L2). Models electrotonic distance attenuation, temporal low-pass filtering, and dendritic branch impedance matching. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_010" description="1D spatial PDE / N-compartment coupled ODE system">
-    <Parameter name="lambda_cable" dimension="um" description="PARAM-036: Dendritic Electrotonic Length Constant (default=250.0 um)" />
-    <Parameter name="N_comp_cable" dimension="dimensionless" description="PARAM-037: Number of Dendritic Cable Compartments (default=20.0 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_010">
+  <notes>MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model
+Equations and default parameters of the CORTEXIA browser model. Unbranched cable with 10 compartments; current enters at V1.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-RALL-1962, REF-DAYAN-2001. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel010. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.02 ms.</notes>
+  <ComponentType name="CortexiaModel010" description="MODEL-010: Passive Cable &amp; Multi-Compartment Rall Dendritic Model">
+    <Parameter name="lambda_cable" dimension="none"/>
+    <Parameter name="length_um" dimension="none"/>
+    <Parameter name="tau_m" dimension="none"/>
+    <Parameter name="R_inf" dimension="none"/>
+    <Parameter name="E_L" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V1" dimension="none"/>
+    <Exposure name="V2" dimension="none"/>
+    <Exposure name="V3" dimension="none"/>
+    <Exposure name="V4" dimension="none"/>
+    <Exposure name="V5" dimension="none"/>
+    <Exposure name="V6" dimension="none"/>
+    <Exposure name="V7" dimension="none"/>
+    <Exposure name="V8" dimension="none"/>
+    <Exposure name="V9" dimension="none"/>
+    <Exposure name="V10" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V_k" dimension="mV" exposure="V_k" />
+      <StateVariable name="V1" dimension="none" exposure="V1"/>
+      <StateVariable name="V2" dimension="none" exposure="V2"/>
+      <StateVariable name="V3" dimension="none" exposure="V3"/>
+      <StateVariable name="V4" dimension="none" exposure="V4"/>
+      <StateVariable name="V5" dimension="none" exposure="V5"/>
+      <StateVariable name="V6" dimension="none" exposure="V6"/>
+      <StateVariable name="V7" dimension="none" exposure="V7"/>
+      <StateVariable name="V8" dimension="none" exposure="V8"/>
+      <StateVariable name="V9" dimension="none" exposure="V9"/>
+      <StateVariable name="V10" dimension="none" exposure="V10"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="G_inf" dimension="none" value="1000 / R_inf"/>
+      <DerivedVariable name="x_step" dimension="none" value="length_um / 9"/>
+      <DerivedVariable name="g_leak" dimension="none" value="G_inf * x_step / lambda_cable"/>
+      <DerivedVariable name="g_axial" dimension="none" value="G_inf * lambda_cable / x_step"/>
+      <TimeDerivative variable="V1" value="((-(0.5 * g_leak) * (V1 - E_L) + g_axial * (V2 - V1) + I_ext) / (tau_m * (0.5 * g_leak))) / MSEC"/>
+      <TimeDerivative variable="V2" value="((-g_leak * (V2 - E_L) + g_axial * (V1 - V2) + g_axial * (V3 - V2)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V3" value="((-g_leak * (V3 - E_L) + g_axial * (V2 - V3) + g_axial * (V4 - V3)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V4" value="((-g_leak * (V4 - E_L) + g_axial * (V3 - V4) + g_axial * (V5 - V4)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V5" value="((-g_leak * (V5 - E_L) + g_axial * (V4 - V5) + g_axial * (V6 - V5)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V6" value="((-g_leak * (V6 - E_L) + g_axial * (V5 - V6) + g_axial * (V7 - V6)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V7" value="((-g_leak * (V7 - E_L) + g_axial * (V6 - V7) + g_axial * (V8 - V7)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V8" value="((-g_leak * (V8 - E_L) + g_axial * (V7 - V8) + g_axial * (V9 - V8)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V9" value="((-g_leak * (V9 - E_L) + g_axial * (V8 - V9) + g_axial * (V10 - V9)) / (tau_m * g_leak)) / MSEC"/>
+      <TimeDerivative variable="V10" value="((-(0.5 * g_leak) * (V10 - E_L) + g_axial * (V9 - V10)) / (tau_m * (0.5 * g_leak))) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V_1" value="-70.0" />
-        <StateAssignment variable="V_N" value="-70.0" />
+        <StateAssignment variable="V1" value="-70"/>
+        <StateAssignment variable="V2" value="-70"/>
+        <StateAssignment variable="V3" value="-70"/>
+        <StateAssignment variable="V4" value="-70"/>
+        <StateAssignment variable="V5" value="-70"/>
+        <StateAssignment variable="V6" value="-70"/>
+        <StateAssignment variable="V7" value="-70"/>
+        <StateAssignment variable="V8" value="-70"/>
+        <StateAssignment variable="V9" value="-70"/>
+        <StateAssignment variable="V10" value="-70"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-010" solver="SOLVER-CRANK-NICOLSON" defaultDtMs="0.05">
-      <equation id="EQ-007" name="Passive Dendritic Electrotonic Space Constant" lhsUnit="um" rhsUnit="um">\lambda = \sqrt{\frac{r_m}{r_i}} = \sqrt{\frac{d R_m}{4 R_i}}</equation>
-      <equation id="EQ-008" name="One-Dimensional Passive Cable PDE" lhsUnit="mV" rhsUnit="mV">\tau_m \frac{\partial V}{\partial t} = \lambda^2 \frac{\partial^2 V}{\partial x^2} - (V - E_L) + r_m i_{\mathrm{ext}}(x,t)</equation>
-      <equation id="EQ-009" name="Rall 3/2 Power Law for Equivalent Dendritic Cylinder" lhsUnit="um^(3/2)" rhsUnit="um^(3/2)">d_{\mathrm{parent}}^{3/2} = \sum_{k} d_{\mathrm{daughter}, k}^{3/2}</equation>
-      <equation id="EQ-010" name="Multi-Compartment Coupled Membrane ODE" lhsUnit="pA" rhsUnit="pA">C_k \frac{dV_k}{dt} = -g_{L,k}(V_k - E_L) + \sum_{j \in \mathcal{N}(k)} g_{k,j}(V_j - V_k) + I_{\mathrm{syn},k}(t)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-RALL-1962" />
-      <reference id="REF-DAYAN-2001" />
-    </references>
-  </annotation>
+  <CortexiaModel010 id="CortexiaModel010_default" lambda_cable="250" length_um="500" tau_m="20" R_inf="100" E_L="-70" I_amp="100" t_on="5"/>
 </neuroml>

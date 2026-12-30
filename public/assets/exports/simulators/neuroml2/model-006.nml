@@ -1,29 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_006">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-006: Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) (Integrate-and-Fire (LIF), scale L3). Integrates excitatory and inhibitory conductances that dynamically modulate effective membrane resistance and time constant. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_006" description="Point-neuron LIF with reversal-potential synaptic conductances">
-    <Parameter name="C_m_COBA" dimension="pF" description="PARAM-023: COBA-LIF Total Membrane Capacitance (default=200.0 pF)" />
-    <Parameter name="g_L_COBA" dimension="nS" description="PARAM-024: COBA-LIF Leak Conductance (default=10.0 nS)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_006">
+  <notes>MODEL-006: Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)
+Equations and default parameters of the CORTEXIA browser model. The random spike trains of the app are replaced by their mean input, so the result is deterministic.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-DESTEXHE-1994, REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel006. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel006" description="MODEL-006: Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)">
+    <Parameter name="C_m_COBA" dimension="none"/>
+    <Parameter name="g_L_COBA" dimension="none"/>
+    <Parameter name="E_L" dimension="none"/>
+    <Parameter name="V_th" dimension="none"/>
+    <Parameter name="V_reset" dimension="none"/>
+    <Parameter name="tau_ref" dimension="none"/>
+    <Parameter name="E_E" dimension="none"/>
+    <Parameter name="E_I" dimension="none"/>
+    <Parameter name="tau_E" dimension="none"/>
+    <Parameter name="tau_I" dimension="none"/>
+    <Parameter name="w_E" dimension="none"/>
+    <Parameter name="w_I" dimension="none"/>
+    <Parameter name="rate_E" dimension="none"/>
+    <Parameter name="rate_I" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="gE" dimension="none"/>
+    <Exposure name="gI" dimension="none"/>
+    <Exposure name="t_ref_end" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V" dimension="mV" exposure="V" />
-      <StateVariable name="g_E" dimension="nS" exposure="g_E" />
-      <StateVariable name="g_I" dimension="nS" exposure="g_I" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="gE" dimension="none" exposure="gE"/>
+      <StateVariable name="gI" dimension="none" exposure="gI"/>
+      <StateVariable name="t_ref_end" dimension="none" exposure="t_ref_end"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="rate_V" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref_end" value="0"/>
+        <Case value="(-g_L_COBA * (V - E_L) - gE * (V - E_E) - gI * (V - E_I)) / C_m_COBA"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="(rate_V) / MSEC"/>
+      <TimeDerivative variable="gE" value="(-gE / tau_E + w_E * rate_E * 0.001) / MSEC"/>
+      <TimeDerivative variable="gI" value="(-gI / tau_I + w_I * rate_I * 0.001) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V" value="-70.0" />
-        <StateAssignment variable="g_E" value="0.0" />
-        <StateAssignment variable="g_I" value="0.0" />
+        <StateAssignment variable="V" value="-70"/>
+        <StateAssignment variable="gE" value="0"/>
+        <StateAssignment variable="gI" value="0"/>
+        <StateAssignment variable="t_ref_end" value="0"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V .gt. V_th">
+        <StateAssignment variable="V" value="V_reset"/>
+        <StateAssignment variable="t_ref_end" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-006" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-030" name="Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE" lhsUnit="pA" rhsUnit="pA">C_m \frac{dV}{dt} = -g_L(V - E_L) - g_E(t)(V - E_E) - g_I(t)(V - E_I) + I_{\mathrm{ext}}(t)</equation>
-      <equation id="EQ-031" name="Effective Time Constant of Conductance-Driven Membrane" lhsUnit="ms" rhsUnit="ms">\tau_{\mathrm{eff}}(t) = \frac{C_m}{g_L + g_E(t) + g_I(t)}</equation>
-      <equation id="EQ-028" name="Integrate-and-Fire Threshold Reset and Refractory Rule" lhsUnit="mV" rhsUnit="mV">V(t^-) \ge V_{\mathrm{th}} \implies t_{\mathrm{sp}} = t, \quad V(t^+) \leftarrow V_{\mathrm{reset}}, \quad V(t) = V_{\mathrm{reset}} \ \forall t \in (t_{\mathrm{sp}}, t_{\mathrm{sp}}+\tau_{\mathrm{ref}}]</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-DESTEXHE-1994" />
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel006 id="CortexiaModel006_default" C_m_COBA="200" g_L_COBA="10" E_L="-70" V_th="-50" V_reset="-65" tau_ref="2" E_E="0" E_I="-75" tau_E="5" tau_I="10" w_E="0.6" w_I="2" rate_E="3000" rate_I="600"/>
 </neuroml>

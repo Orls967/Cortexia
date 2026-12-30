@@ -1,25 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_022">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network (Spiking Neural Networks (SNN), scale L5). Demonstrates how symmetric inhibitory STDP on I-to-E synapses establishes detailed E/I balance and cortical memory stability. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_022" description="Recurrent spiking network with self-organizing iSTDP">
-    <Parameter name="rho0_Vogels" dimension="Hz" description="PARAM-066: Vogels Target Postsynaptic Firing Rate rho_0 (default=5.0 Hz)" />
-    <Parameter name="eta_Vogels" dimension="dimensionless" description="PARAM-067: Vogels Inhibitory Plasticity Learning Rate (default=0.001 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_022">
+  <notes>MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network
+Equations and default parameters of the CORTEXIA browser model. One excitatory neuron with a plastic inhibitory pathway that fires regularly at 100 Hz; it settles at the target rate rho0_Vogels. The full network is in the Brian2 export.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-VOGELS-2011. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel022. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel022" description="MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network">
+    <Parameter name="rho0_Vogels" dimension="none"/>
+    <Parameter name="eta_Vogels" dimension="none"/>
+    <Parameter name="tau_STDP" dimension="none"/>
+    <Parameter name="g_I_total" dimension="none"/>
+    <Parameter name="g_E_mean" dimension="none"/>
+    <Parameter name="I_bg" dimension="none"/>
+    <Parameter name="C_m" dimension="none"/>
+    <Parameter name="g_L" dimension="none"/>
+    <Parameter name="E_L" dimension="none"/>
+    <Parameter name="V_th" dimension="none"/>
+    <Parameter name="V_reset" dimension="none"/>
+    <Parameter name="tau_ref" dimension="none"/>
+    <Parameter name="E_I" dimension="none"/>
+    <Parameter name="tau_I" dimension="none"/>
+    <Parameter name="w_max" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="gI" dimension="none"/>
+    <Exposure name="x_pre" dimension="none"/>
+    <Exposure name="x_post" dimension="none"/>
+    <Exposure name="w" dimension="none"/>
+    <Exposure name="t_ref_end" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
+    <Exposure name="t_next" dimension="none"/>
+    <Exposure name="n_left" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V_i" dimension="mV" exposure="V_i" />
-      <StateVariable name="w_IE" dimension="nS" exposure="w_IE" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="gI" dimension="none" exposure="gI"/>
+      <StateVariable name="x_pre" dimension="none" exposure="x_pre"/>
+      <StateVariable name="x_post" dimension="none" exposure="x_post"/>
+      <StateVariable name="w" dimension="none" exposure="w"/>
+      <StateVariable name="t_ref_end" dimension="none" exposure="t_ref_end"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <StateVariable name="t_next" dimension="none" exposure="t_next"/>
+      <StateVariable name="n_left" dimension="none" exposure="n_left"/>
+      <DerivedVariable name="alpha" dimension="none" value="2 * rho0_Vogels * 0.001 * tau_STDP"/>
+      <ConditionalDerivedVariable name="w_pre" dimension="none">
+        <Case condition="w + eta_Vogels * (x_post - alpha) .lt. 0" value="0"/>
+        <Case value="w + eta_Vogels * (x_post - alpha)"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="w_post" dimension="none">
+        <Case condition="w + eta_Vogels * x_pre .gt. w_max" value="w_max"/>
+        <Case value="w + eta_Vogels * x_pre"/>
+      </ConditionalDerivedVariable>
+      <ConditionalDerivedVariable name="rate_V" dimension="none">
+        <Case condition="(t / MSEC) .lt. t_ref_end" value="0"/>
+        <Case value="(-g_L * (V - E_L) - g_E_mean * V - gI * (V - E_I) + I_bg) / C_m"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="(rate_V) / MSEC"/>
+      <TimeDerivative variable="gI" value="(-gI / tau_I) / MSEC"/>
+      <TimeDerivative variable="x_pre" value="(-x_pre / tau_STDP) / MSEC"/>
+      <TimeDerivative variable="x_post" value="(-x_post / tau_STDP) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V_mean" value="-65.0" />
-        <StateAssignment variable="w_IE_mean" value="1.0" />
+        <StateAssignment variable="V" value="-60"/>
+        <StateAssignment variable="gI" value="0"/>
+        <StateAssignment variable="x_pre" value="0"/>
+        <StateAssignment variable="x_post" value="0"/>
+        <StateAssignment variable="w" value="0.02"/>
+        <StateAssignment variable="t_ref_end" value="0"/>
+        <StateAssignment variable="n_spikes" value="0"/>
+        <StateAssignment variable="t_next" value="20"/>
+        <StateAssignment variable="n_left" value="1000000"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_next .and. n_left .gt. 0">
+        <StateAssignment variable="gI" value="gI + g_I_total * w"/>
+        <StateAssignment variable="w" value="w_pre"/>
+        <StateAssignment variable="x_pre" value="x_pre + 1"/>
+        <StateAssignment variable="t_next" value="t_next + t_interval"/>
+        <StateAssignment variable="n_left" value="n_left - 1"/>
+      </OnCondition>
+      <OnCondition test="V .gt. V_th">
+        <StateAssignment variable="V" value="V_reset"/>
+        <StateAssignment variable="w" value="w_post"/>
+        <StateAssignment variable="x_post" value="x_post + 1"/>
+        <StateAssignment variable="t_ref_end" value="(t / MSEC) + tau_ref"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-022" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-065" name="Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update" lhsUnit="dimensionless" rhsUnit="dimensionless">\Delta w_{ij}^{IE}(\Delta t) = \eta_{\mathrm{iSTDP}}\left(\exp\left(-\frac{|\Delta t|}{\tau_{\mathrm{STDP}}}\right) - \alpha\right), \qquad \alpha = 2\rho_0 \tau_{\mathrm{STDP}}</equation>
-      <equation id="EQ-063" name="Brunel Balanced Recurrent E/I Network Synaptic Drive" lhsUnit="mV*ms" rhsUnit="mV*ms">R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-VOGELS-2011" />
-    </references>
-  </annotation>
+  <CortexiaModel022 id="CortexiaModel022_default" rho0_Vogels="5" eta_Vogels="0.005" tau_STDP="20" g_I_total="20" g_E_mean="2" I_bg="200" C_m="200" g_L="10" E_L="-60" V_th="-50" V_reset="-60" tau_ref="5" E_I="-80" tau_I="10" w_max="3" t_interval="10"/>
 </neuroml>

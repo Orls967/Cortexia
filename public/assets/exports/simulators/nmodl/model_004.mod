@@ -1,56 +1,61 @@
-TITLE CORTEXIA MODEL-004 — FitzHugh-Nagumo Phase-Plane Excitable Model
+TITLE MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model
 COMMENT
-  CORTEXIA v1.0.0 NEURON NMODL Mechanism Export
-  Model Family: FAM-03 (Phase-Plane Reduced Excitable) | Scale: L3
-  Default Solver: SOLVER-RK4 (dt = 0.05 ms)
-  Educational computational neuroscience mechanism; non-clinical.
+  MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model
+  Equations and default parameters of the CORTEXIA browser model.
+  Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+  References: REF-FITZHUGH-1961, REF-NAGUMO-1962. For education and research, not for clinical use.
+
+  Point process with its own state variables (it does not use the section's voltage v).
+  Compile with nrnivmodl, insert as CortexiaModel004, and use a fixed step of 0.05 ms (cvode off).
 ENDCOMMENT
 
 NEURON {
-    SUFFIX cortexia_model_004
-    NONSPECIFIC_CURRENT i
-    RANGE gbar, e_rev, tau_w, i
+    POINT_PROCESS CortexiaModel004
+    RANGE V, W, a_FHN, b_FHN, eps_FHN, I_amp, t_on, I_ext
 }
 
-UNITS {
-    (mA) = (milliamp)
-    (mV) = (millivolt)
-    (S)  = (siemens)
-}
+UNITSOFF
 
 PARAMETER {
-    gbar = 0.036 (S/cm2)
-    e_rev = -65.0 (mV)
-    tau_w = 12.5 (ms)
-    vhalf = -40.0 (mV)
-    kslope = 6.5 (mV)
-}
-
-ASSIGNED {
-    v (mV)
-    i (mA/cm2)
-    w_inf
+    a_FHN = 0.7
+    b_FHN = 0.8
+    eps_FHN = 0.08
+    I_amp = 0.5
+    t_on = 0
 }
 
 STATE {
-    w
+    V
+    W
+}
+
+ASSIGNED {
+    dt
+    I_ext
 }
 
 INITIAL {
-    rates(v)
-    w = w_inf
+    V = -1.2
+    W = -0.625
+    rates()
 }
 
 BREAKPOINT {
-    SOLVE states METHOD cnexp
-    i = gbar * w * (v - e_rev)
+    SOLVE states METHOD derivimplicit
 }
 
 DERIVATIVE states {
-    rates(v)
-    w' = (w_inf - w) / tau_w
+    rates()
+    V' = V - V^3 / 3 - W + I_ext
+    W' = eps_FHN * (V + a_FHN - b_FHN * W)
 }
 
-PROCEDURE rates(v (mV)) {
-    w_inf = 1.0 / (1.0 + exp(-(v - vhalf) / kslope))
+PROCEDURE rates() {
+    if (t >= t_on) {
+        I_ext = I_amp
+    } else {
+        I_ext = 0
+    }
 }
+
+UNITSON

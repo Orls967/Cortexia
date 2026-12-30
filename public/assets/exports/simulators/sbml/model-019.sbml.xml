@@ -1,41 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_019" name="MODEL-019: Wong-Wang Two-Population Decision Attractor Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Models perceptual evidence accumulation and working memory persistence via slow NMDA recurrent excitation and mutual inhibition. Scale: L6 | Family: Neural Population Rate Models | Default Solver: SOLVER-EULER-MARUYAMA (dt=0.5 ms).</p>
+        <p>MODEL-019: Wong-Wang Two-Population Decision Attractor Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model. Without the synaptic noise of the app, so the stronger input always wins.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-GERSTNER-2014. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 3500 ms with steps of 0.5 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L6" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="S_1" name="Pool 1 NMDA gating" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="S_2" name="Pool 2 NMDA gating" compartment="neural_compartment" initialConcentration="0.1" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_059" name="J_self_WW — Wong-Wang Recurrent NMDA Self-Excitation J_11" value="0.2609" constant="true" />
-      <parameter id="PARAM_060" name="J_cross_WW — Wong-Wang Mutual Cross-Inhibition J_12" value="0.0497" constant="true" />
+      <parameter id="J_self_WW" value="0.2609" constant="true"/>
+      <parameter id="J_cross_WW" value="0.0497" constant="true"/>
+      <parameter id="coherence" value="6.4" constant="true"/>
+      <parameter id="mu0" value="30" constant="true"/>
+      <parameter id="stim_on" value="500" constant="true"/>
+      <parameter id="stim_dur" value="2000" constant="true"/>
+      <parameter id="I0" value="0.3255" constant="true"/>
+      <parameter id="tau_S" value="100" constant="true"/>
+      <parameter id="gamma_WW" value="0.641" constant="true"/>
+      <parameter id="S1" value="0.1" constant="false"/>
+      <parameter id="S2" value="0.1" constant="false"/>
+      <parameter id="gate" constant="false"/>
+      <parameter id="x_in1" constant="false"/>
+      <parameter id="x_in2" constant="false"/>
+      <parameter id="u1" constant="false"/>
+      <parameter id="r1" constant="false"/>
+      <parameter id="u2" constant="false"/>
+      <parameter id="r2" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="S_1">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>S_1</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="S_2">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>S_2</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="gate"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>1</cn><apply><and/><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>stim_on</ci></apply><apply><lt/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><apply><plus/><ci>stim_on</ci><ci>stim_dur</ci></apply></apply></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="x_in1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><plus/><apply><minus/><apply><times/><ci>J_self_WW</ci><ci>S1</ci></apply><apply><times/><ci>J_cross_WW</ci><ci>S2</ci></apply></apply><ci>I0</ci></apply><apply><times/><apply><times/><apply><times/><ci>gate</ci><cn>0.00052</cn></apply><ci>mu0</ci></apply><apply><plus/><cn>1</cn><apply><divide/><ci>coherence</ci><cn>100</cn></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="x_in2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><plus/><apply><minus/><apply><times/><ci>J_self_WW</ci><ci>S2</ci></apply><apply><times/><ci>J_cross_WW</ci><ci>S1</ci></apply></apply><ci>I0</ci></apply><apply><times/><apply><times/><apply><times/><ci>gate</ci><cn>0.00052</cn></apply><ci>mu0</ci></apply><apply><minus/><cn>1</cn><apply><divide/><ci>coherence</ci><cn>100</cn></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="u1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><apply><times/><cn>270</cn><ci>x_in1</ci></apply><cn>108</cn></apply></math></assignmentRule>
+      <assignmentRule variable="r1"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><apply><divide/><cn>1</cn><cn>0.154</cn></apply><apply><lt/><apply><abs/><ci>u1</ci></apply><cn>0.000001</cn></apply></piece><otherwise><apply><divide/><ci>u1</ci><apply><minus/><cn>1</cn><apply><exp/><apply><times/><apply><minus/><cn>0.154</cn></apply><ci>u1</ci></apply></apply></apply></apply></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="u2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><apply><times/><cn>270</cn><ci>x_in2</ci></apply><cn>108</cn></apply></math></assignmentRule>
+      <assignmentRule variable="r2"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><apply><divide/><cn>1</cn><cn>0.154</cn></apply><apply><lt/><apply><abs/><ci>u2</ci></apply><cn>0.000001</cn></apply></piece><otherwise><apply><divide/><ci>u2</ci><apply><minus/><cn>1</cn><apply><exp/><apply><times/><apply><minus/><cn>0.154</cn></apply><ci>u2</ci></apply></apply></apply></apply></otherwise></piecewise></math></assignmentRule>
+      <rateRule variable="S1"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><divide/><apply><minus/><ci>S1</ci></apply><ci>tau_S</ci></apply><apply><times/><apply><times/><apply><times/><apply><minus/><cn>1</cn><ci>S1</ci></apply><ci>gamma_WW</ci></apply><ci>r1</ci></apply><cn>0.001</cn></apply></apply></math></rateRule>
+      <rateRule variable="S2"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><divide/><apply><minus/><ci>S2</ci></apply><ci>tau_S</ci></apply><apply><times/><apply><times/><apply><times/><apply><minus/><cn>1</cn><ci>S2</ci></apply><ci>gamma_WW</ci></apply><ci>r2</ci></apply><cn>0.001</cn></apply></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

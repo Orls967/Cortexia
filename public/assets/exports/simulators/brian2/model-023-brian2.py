@@ -1,49 +1,43 @@
-"""CORTEXIA v1.0.0 — Brian2 Simulator Export
-Model: MODEL-023 — Rate-Based Hebbian, Oja PCA & BCM Plasticity Model
-Family: FAM-13 (Rate & Homeostatic Plasticity) | Scale: L4
-References: REF-OJA-1982, REF-BCM-1982, REF-DAYAN-2001
-Disclaimer: Educational computational neuroscience script; non-clinical.
+"""MODEL-023: Rate-Based Hebbian, Oja PCA & BCM Plasticity Model
+Equations and default parameters of the CORTEXIA browser model. Oja's rule averaged over the input distribution: the random inputs enter through their covariance matrix.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-OJA-1982, REF-BCM-1982, REF-DAYAN-2001. For education and research, not for clinical use.
+
+All quantities are plain numbers in the units above; time enters as t/ms.
+Usage: python model-023-brian2.py
 """
+from brian2 import NeuronGroup, StateMonitor, defaultclock, ms, run
 
-from brian2 import (
-    NeuronGroup,
-    StateMonitor,
-    SpikeMonitor,
-    defaultclock,
-    run,
-    ms,
-    mV,
-    uF,
-    mS,
-    cm,
-    uA,
-    nS,
-    pA,
-    Hz,
-)
+PARAMETERS = {
+    "alpha_Oja": 1.0,
+    "tau_w": 500.0,
+    "rho_in": 0.8,
+    "sigma_1": 1.0,
+    "sigma_2": 0.7,
+}
 
-defaultclock.dt = 1.0 * ms
-
-tau_plus = 18.0 * ms
-tau_minus = 22.0 * ms
-
-eqs = """
-dA_pre/dt = -A_pre / tau_plus : 1
-dA_post/dt = -A_post / tau_minus : 1
-dw/dt = (0.012 * A_pre - 0.0105 * A_post) / (100 * ms) : 1
+EQUATIONS = """
+dw1/dt = ((Cw1 - alpha_Oja * y2_mean * w1) / tau_w)/ms : 1
+dw2/dt = ((Cw2 - alpha_Oja * y2_mean * w2) / tau_w)/ms : 1
+C12 = rho_in * sigma_1 * sigma_2 : 1
+Cw1 = sigma_1**2 * w1 + C12 * w2 : 1
+Cw2 = C12 * w1 + sigma_2**2 * w2 : 1
+y2_mean = w1 * Cw1 + w2 * Cw2 : 1
 """
 
 
-def run_simulation(duration_ms: float = 250.0):
-    G = NeuronGroup(1, eqs, method="exact")
-    G.A_pre = 1.0
-    G.A_post = 0.65
-    G.w = 0.5
-    mon = StateMonitor(G, ["w", "A_pre", "A_post"], record=True)
-    run(duration_ms * ms)
-    return mon
+def simulate(duration=20000):
+    defaultclock.dt = 1 * ms
+    group = NeuronGroup(1, EQUATIONS, method="rk4", namespace=PARAMETERS)
+    group.w1 = 0.5
+    group.w2 = 0.2
+    monitor = StateMonitor(group, ["w1","w2"], record=0)
+    run(duration * ms)
+    return monitor
 
 
 if __name__ == "__main__":
-    mon = run_simulation()
-    print(f"MODEL-023: final synaptic weight w={float(mon.w[0][-1]):.4f}")
+    result = simulate()
+    for name in ["w1","w2"]:
+        values = getattr(result, name)[0]
+        print(f"{name}: start {values[0]:.4g}, end {values[-1]:.4g}, range {values.min():.4g} to {values.max():.4g}")

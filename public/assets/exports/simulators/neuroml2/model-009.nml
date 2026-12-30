@@ -1,27 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_009">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-009: Izhikevich 2D Phenomenological Spiking Model (Adaptive Spiking Neuron, scale L3). Computationally efficient two-variable model reproducing cortical regular, bursting, chattering, and fast-spiking regimes. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_009" description="2D quadratic-linear hybrid spiking system">
-    <Parameter name="a_Izh" dimension="1/ms" description="PARAM-032: Izhikevich Recovery Rate Parameter a (default=0.02 1/ms)" />
-    <Parameter name="b_Izh" dimension="dimensionless" description="PARAM-033: Izhikevich Subthreshold Sensitivity b (default=0.2 dimensionless)" />
-    <Parameter name="c_Izh" dimension="mV" description="PARAM-034: Izhikevich Post-Spike Voltage Reset c (default=-65.0 mV)" />
-    <Parameter name="d_Izh" dimension="dimensionless" description="PARAM-035: Izhikevich Post-Spike Recovery Jump d (default=8.0 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_009">
+  <notes>MODEL-009: Izhikevich 2D Phenomenological Spiking Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-IZHIKEVICH-2003. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel009. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.05 ms.</notes>
+  <ComponentType name="CortexiaModel009" description="MODEL-009: Izhikevich 2D Phenomenological Spiking Model">
+    <Parameter name="a_Izh" dimension="none"/>
+    <Parameter name="b_Izh" dimension="none"/>
+    <Parameter name="c_Izh" dimension="none"/>
+    <Parameter name="d_Izh" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="u" dimension="none"/>
+    <Exposure name="n_spikes" dimension="none"/>
     <Dynamics>
-      <StateVariable name="v" dimension="mV" exposure="v" />
-      <StateVariable name="u" dimension="dimensionless" exposure="u" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="u" dimension="none" exposure="u"/>
+      <StateVariable name="n_spikes" dimension="none" exposure="n_spikes"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="V" value="(0.04 * V^2 + 5 * V + 140 - u + I_ext) / MSEC"/>
+      <TimeDerivative variable="u" value="(a_Izh * (b_Izh * V - u)) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="v" value="-65.0" />
-        <StateAssignment variable="u" value="-13.0" />
+        <StateAssignment variable="V" value="-65"/>
+        <StateAssignment variable="u" value="-13"/>
+        <StateAssignment variable="n_spikes" value="0"/>
       </OnStart>
+      <OnCondition test="V .gt. 30">
+        <StateAssignment variable="V" value="c_Izh"/>
+        <StateAssignment variable="u" value="u + d_Izh"/>
+        <StateAssignment variable="n_spikes" value="n_spikes + 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-009" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-036" name="Izhikevich 2D Phenomenological Spiking Voltage ODE" lhsUnit="mV/ms" rhsUnit="mV/ms">\frac{dv}{dt} = 0.04v^2 + 5v + 140 - u + I_{\mathrm{ext}}(t)</equation>
-      <equation id="EQ-037" name="Izhikevich Recovery Variable ODE and After-Spike Reset" lhsUnit="1/ms" rhsUnit="1/ms">\frac{du}{dt} = a(bv - u), \qquad v \ge 30\,\mathrm{mV} \implies v \leftarrow c, \ u \leftarrow u + d</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-IZHIKEVICH-2003" />
-    </references>
-  </annotation>
+  <CortexiaModel009 id="CortexiaModel009_default" a_Izh="0.02" b_Izh="0.2" c_Izh="-65" d_Izh="8" I_amp="10" t_on="20"/>
 </neuroml>

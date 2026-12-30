@@ -1,27 +1,49 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_016">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP) (Short-Term Synaptic Dynamics, scale L4). Models short-term synaptic depression (vesicle depletion x) and facilitation (residual Ca2+ utilization u). Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_016" description="2D continuous-discrete vesicle depletion &amp; facilitation model">
-    <Parameter name="U0_STP" dimension="dimensionless" description="PARAM-049: Tsodyks-Markram Baseline Release Probability U0 (default=0.5 dimensionless)" />
-    <Parameter name="tau_rec_STP" dimension="ms" description="PARAM-050: Tsodyks-Markram Vesicle Recovery Time Constant (default=800.0 ms)" />
-    <Parameter name="tau_facil_STP" dimension="ms" description="PARAM-051: Tsodyks-Markram Facilitation Time Constant (default=20.0 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_016">
+  <notes>MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP)
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-TSODYKS-1997. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel016. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel016" description="MODEL-016: Tsodyks-Markram Short-Term Synaptic Plasticity (STP)">
+    <Parameter name="U0_STP" dimension="none"/>
+    <Parameter name="tau_rec_STP" dimension="none"/>
+    <Parameter name="tau_facil_STP" dimension="none"/>
+    <Parameter name="g_max" dimension="none"/>
+    <Parameter name="tau_syn" dimension="none"/>
+    <Parameter name="t_interval" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="u" dimension="none"/>
+    <Exposure name="x" dimension="none"/>
+    <Exposure name="g_syn" dimension="none"/>
+    <Exposure name="t_next" dimension="none"/>
+    <Exposure name="n_left" dimension="none"/>
     <Dynamics>
-      <StateVariable name="u" dimension="dimensionless" exposure="u" />
-      <StateVariable name="x" dimension="dimensionless" exposure="x" />
+      <StateVariable name="u" dimension="none" exposure="u"/>
+      <StateVariable name="x" dimension="none" exposure="x"/>
+      <StateVariable name="g_syn" dimension="none" exposure="g_syn"/>
+      <StateVariable name="t_next" dimension="none" exposure="t_next"/>
+      <StateVariable name="n_left" dimension="none" exposure="n_left"/>
+      <TimeDerivative variable="u" value="((U0_STP - u) / tau_facil_STP) / MSEC"/>
+      <TimeDerivative variable="x" value="((1 - x) / tau_rec_STP) / MSEC"/>
+      <TimeDerivative variable="g_syn" value="(-g_syn / tau_syn) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="u" value="0.5" />
-        <StateAssignment variable="x" value="1.0" />
+        <StateAssignment variable="u" value="0.5"/>
+        <StateAssignment variable="x" value="1"/>
+        <StateAssignment variable="g_syn" value="0"/>
+        <StateAssignment variable="t_next" value="50"/>
+        <StateAssignment variable="n_left" value="10"/>
       </OnStart>
+      <OnCondition test="(t / MSEC) .geq. t_next .and. n_left .gt. 0">
+        <StateAssignment variable="g_syn" value="g_syn + g_max * (u + U0_STP * (1 - u)) * x"/>
+        <StateAssignment variable="x" value="x - (u + U0_STP * (1 - u)) * x"/>
+        <StateAssignment variable="u" value="u + U0_STP * (1 - u)"/>
+        <StateAssignment variable="t_next" value="t_next + t_interval"/>
+        <StateAssignment variable="n_left" value="n_left - 1"/>
+      </OnCondition>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-016" solver="SOLVER-HYBRID-SPIKE" defaultDtMs="0.1">
-      <equation id="EQ-047" name="Tsodyks-Markram Inter-Spike Recovery ODEs" lhsUnit="1/ms" rhsUnit="1/ms">\frac{du}{dt} = \frac{U_0 - u}{\tau_{\mathrm{facil}}}, \qquad \frac{dx}{dt} = \frac{1 - x}{\tau_{\mathrm{rec}}}</equation>
-      <equation id="EQ-048" name="Tsodyks-Markram Spike-Arrival Jump Update" lhsUnit="dimensionless" rhsUnit="dimensionless">u^+ = u^- + U_0(1 - u^-), \qquad \Delta r = u^+ x^-, \qquad x^+ = x^- - \Delta r</equation>
-      <equation id="EQ-049" name="Steady-State Periodic Tsodyks-Markram Release Fraction" lhsUnit="dimensionless" rhsUnit="dimensionless">u_{\infty}(f) = \frac{U_0}{1 - (1 - U_0)\exp(-1/(f\tau_{\mathrm{facil}}))}, \qquad x_{\infty}(f) = \frac{1 - \exp(-1/(f\tau_{\mathrm{rec}}))}{1 - (1 - u_{\infty})\exp(-1/(f\tau_{\mathrm{rec}}))}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-TSODYKS-1997" />
-    </references>
-  </annotation>
+  <CortexiaModel016 id="CortexiaModel016_default" U0_STP="0.5" tau_rec_STP="800" tau_facil_STP="20" g_max="5" tau_syn="3" t_interval="50"/>
 </neuroml>

@@ -1,34 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_003">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-003: Connor-Stevens Transient A-Current Conductance Model (Biophysical Conductance Membrane, scale L3). Extends Hodgkin-Huxley with fast-inactivating A-type K+ conductance enabling Type I continuous firing onset. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_003" description="6-ODE biophysical conductance model with I_A">
-    <Parameter name="g_A_max" dimension="mS/cm^2" description="PARAM-013: Connor-Stevens A-Current Conductance (default=47.7 mS/cm^2)" />
-    <Parameter name="E_A" dimension="mV" description="PARAM-014: A-Current Reversal Potential (default=-75.0 mV)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_003">
+  <notes>MODEL-003: Connor-Stevens Transient A-Current Conductance Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-DAYAN-2001. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel003. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.01 ms.</notes>
+  <ComponentType name="CortexiaModel003" description="MODEL-003: Connor-Stevens Transient A-Current Conductance Model">
+    <Parameter name="g_A_max" dimension="none"/>
+    <Parameter name="E_A" dimension="none"/>
+    <Parameter name="g_Na_CS" dimension="none"/>
+    <Parameter name="g_K_CS" dimension="none"/>
+    <Parameter name="g_L_CS" dimension="none"/>
+    <Parameter name="C_m_CS" dimension="none"/>
+    <Parameter name="E_Na_CS" dimension="none"/>
+    <Parameter name="E_K_CS" dimension="none"/>
+    <Parameter name="E_L_CS" dimension="none"/>
+    <Parameter name="I_amp" dimension="none"/>
+    <Parameter name="t_on" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="V" dimension="none"/>
+    <Exposure name="m" dimension="none"/>
+    <Exposure name="h" dimension="none"/>
+    <Exposure name="n" dimension="none"/>
+    <Exposure name="a" dimension="none"/>
+    <Exposure name="b" dimension="none"/>
     <Dynamics>
-      <StateVariable name="V" dimension="mV" exposure="V" />
-      <StateVariable name="m" dimension="dimensionless" exposure="m" />
-      <StateVariable name="h" dimension="dimensionless" exposure="h" />
-      <StateVariable name="n" dimension="dimensionless" exposure="n" />
-      <StateVariable name="a" dimension="dimensionless" exposure="a" />
-      <StateVariable name="b" dimension="dimensionless" exposure="b" />
+      <StateVariable name="V" dimension="none" exposure="V"/>
+      <StateVariable name="m" dimension="none" exposure="m"/>
+      <StateVariable name="h" dimension="none" exposure="h"/>
+      <StateVariable name="n" dimension="none" exposure="n"/>
+      <StateVariable name="a" dimension="none" exposure="a"/>
+      <StateVariable name="b" dimension="none" exposure="b"/>
+      <ConditionalDerivedVariable name="I_ext" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_on" value="I_amp"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="x_lm" dimension="none" value="0.1 * (V + 29.7)"/>
+      <ConditionalDerivedVariable name="lm" dimension="none">
+        <Case condition="abs(x_lm) .lt. 0.000001" value="1 + x_lm / 2"/>
+        <Case value="x_lm / (1 - exp(-x_lm))"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="am" dimension="none" value="3.8 * lm"/>
+      <DerivedVariable name="bm" dimension="none" value="15.2 * exp(-0.0556 * (V + 54.7))"/>
+      <DerivedVariable name="ah" dimension="none" value="0.266 * exp(-0.05 * (V + 48))"/>
+      <DerivedVariable name="bh" dimension="none" value="3.8 / (1 + exp(-0.1 * (V + 18)))"/>
+      <DerivedVariable name="x_ln" dimension="none" value="0.1 * (V + 45.7)"/>
+      <ConditionalDerivedVariable name="ln" dimension="none">
+        <Case condition="abs(x_ln) .lt. 0.000001" value="1 + x_ln / 2"/>
+        <Case value="x_ln / (1 - exp(-x_ln))"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="an" dimension="none" value="0.2 * ln"/>
+      <DerivedVariable name="bn" dimension="none" value="0.25 * exp(-0.0125 * (V + 55.7))"/>
+      <DerivedVariable name="a_ss" dimension="none" value="(0.0761 * exp(0.0314 * (V + 94.22)) / (1 + exp(0.0346 * (V + 1.17))))^(1 / 3)"/>
+      <DerivedVariable name="tau_a" dimension="none" value="0.3632 + 1.158 / (1 + exp(0.0497 * (V + 55.96)))"/>
+      <DerivedVariable name="b_ss" dimension="none" value="(1 / (1 + exp(0.0688 * (V + 53.3))))^4"/>
+      <DerivedVariable name="tau_b" dimension="none" value="1.24 + 2.678 / (1 + exp(0.0624 * (V + 50)))"/>
+      <TimeDerivative variable="V" value="((I_ext - g_Na_CS * m^3 * h * (V - E_Na_CS) - g_K_CS * n^4 * (V - E_K_CS) - g_A_max * a^3 * b * (V - E_A) - g_L_CS * (V - E_L_CS)) / C_m_CS) / MSEC"/>
+      <TimeDerivative variable="m" value="(am * (1 - m) - bm * m) / MSEC"/>
+      <TimeDerivative variable="h" value="(ah * (1 - h) - bh * h) / MSEC"/>
+      <TimeDerivative variable="n" value="(an * (1 - n) - bn * n) / MSEC"/>
+      <TimeDerivative variable="a" value="((a_ss - a) / tau_a) / MSEC"/>
+      <TimeDerivative variable="b" value="((b_ss - b) / tau_b) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="V" value="-68.0" />
-        <StateAssignment variable="m" value="0.01" />
-        <StateAssignment variable="h" value="0.96" />
-        <StateAssignment variable="n" value="0.15" />
-        <StateAssignment variable="a" value="0.54" />
-        <StateAssignment variable="b" value="0.29" />
+        <StateAssignment variable="V" value="-68"/>
+        <StateAssignment variable="m" value="0.010041258"/>
+        <StateAssignment variable="h" value="0.96602141"/>
+        <StateAssignment variable="n" value="0.15562712"/>
+        <StateAssignment variable="a" value="0.54031151"/>
+        <StateAssignment variable="b" value="0.28913062"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-003" solver="SOLVER-RK4" defaultDtMs="0.01">
-      <equation id="EQ-011" name="Hodgkin-Huxley Master Membrane Balance Equation" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">C_m \frac{dV}{dt} = I_{\mathrm{ext}}(t) - \bar{g}_{Na} m^3 h (V - E_{Na}) - \bar{g}_K n^4 (V - E_K) - \bar{g}_L (V - E_L)</equation>
-      <equation id="EQ-015" name="First-Order Hodgkin-Huxley Gating Kinetic ODE" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dx}{dt} = \phi_T \left[\alpha_x(V)(1 - x) - \beta_x(V)x\right] = \phi_T \frac{x_\infty(V) - x}{\tau_x(V)}</equation>
-      <equation id="EQ-024" name="Connor-Stevens Transient A-Type Potassium Current (I_A)" lhsUnit="uA/cm^2" rhsUnit="uA/cm^2">I_A = \bar{g}_A a^3 b (V - E_A)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-DAYAN-2001" />
-    </references>
-  </annotation>
+  <CortexiaModel003 id="CortexiaModel003_default" g_A_max="47.7" E_A="-75" g_Na_CS="120" g_K_CS="20" g_L_CS="0.3" C_m_CS="1" E_Na_CS="55" E_K_CS="-72" E_L_CS="-17" I_amp="12" t_on="20"/>
 </neuroml>

@@ -1,24 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_025">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model (Rate &amp; Homeostatic Plasticity, scale L4). Stabilizes mean neuronal firing rate around a biological set-point while preserving relative Hebbian weight differences. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_025" description="Slow negative-feedback firing-rate sensor and weight scaling ODE">
-    <Parameter name="r_target_Homeo" dimension="Hz" description="PARAM-074: Homeostatic Scaling Target Firing Rate (default=5.0 Hz)" />
-    <Parameter name="tau_H_Homeo" dimension="ms" description="PARAM-075: Homeostatic Scaling Time Constant (Accelerated) (default=5000.0 ms)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_025">
+  <notes>MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-TURRIGIANO-2008. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel025. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 10 ms.</notes>
+  <ComponentType name="CortexiaModel025" description="MODEL-025: Multiplicative Homeostatic Synaptic Scaling Model">
+    <Parameter name="r_target_Homeo" dimension="none"/>
+    <Parameter name="tau_H_Homeo" dimension="none"/>
+    <Parameter name="tau_r" dimension="none"/>
+    <Parameter name="gamma_H" dimension="none"/>
+    <Parameter name="x_in" dimension="none"/>
+    <Parameter name="input_scale" dimension="none"/>
+    <Parameter name="t_perturb" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="r_bar" dimension="none"/>
+    <Exposure name="w1" dimension="none"/>
+    <Exposure name="w2" dimension="none"/>
+    <Exposure name="w3" dimension="none"/>
+    <Exposure name="w4" dimension="none"/>
+    <Exposure name="w5" dimension="none"/>
+    <Exposure name="w6" dimension="none"/>
+    <Exposure name="w7" dimension="none"/>
+    <Exposure name="w8" dimension="none"/>
     <Dynamics>
-      <StateVariable name="r_bar" dimension="Hz" exposure="r_bar" />
-      <StateVariable name="w_i" dimension="dimensionless" exposure="w_i" />
+      <StateVariable name="r_bar" dimension="none" exposure="r_bar"/>
+      <StateVariable name="w1" dimension="none" exposure="w1"/>
+      <StateVariable name="w2" dimension="none" exposure="w2"/>
+      <StateVariable name="w3" dimension="none" exposure="w3"/>
+      <StateVariable name="w4" dimension="none" exposure="w4"/>
+      <StateVariable name="w5" dimension="none" exposure="w5"/>
+      <StateVariable name="w6" dimension="none" exposure="w6"/>
+      <StateVariable name="w7" dimension="none" exposure="w7"/>
+      <StateVariable name="w8" dimension="none" exposure="w8"/>
+      <ConditionalDerivedVariable name="gain" dimension="none">
+        <Case condition="(t / MSEC) .geq. t_perturb" value="input_scale"/>
+        <Case value="1"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="rate" dimension="none" value="x_in * gain * (w1 + w2 + w3 + w4 + w5 + w6 + w7 + w8)"/>
+      <DerivedVariable name="err" dimension="none" value="gamma_H * (r_target_Homeo - r_bar) / tau_H_Homeo"/>
+      <TimeDerivative variable="r_bar" value="((rate - r_bar) / tau_r) / MSEC"/>
+      <TimeDerivative variable="w1" value="(err * w1) / MSEC"/>
+      <TimeDerivative variable="w2" value="(err * w2) / MSEC"/>
+      <TimeDerivative variable="w3" value="(err * w3) / MSEC"/>
+      <TimeDerivative variable="w4" value="(err * w4) / MSEC"/>
+      <TimeDerivative variable="w5" value="(err * w5) / MSEC"/>
+      <TimeDerivative variable="w6" value="(err * w6) / MSEC"/>
+      <TimeDerivative variable="w7" value="(err * w7) / MSEC"/>
+      <TimeDerivative variable="w8" value="(err * w8) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="r_bar" value="5.0" />
-        <StateAssignment variable="w_mean" value="0.5" />
+        <StateAssignment variable="r_bar" value="5"/>
+        <StateAssignment variable="w1" value="0.2"/>
+        <StateAssignment variable="w2" value="0.285714286"/>
+        <StateAssignment variable="w3" value="0.371428571"/>
+        <StateAssignment variable="w4" value="0.457142857"/>
+        <StateAssignment variable="w5" value="0.542857143"/>
+        <StateAssignment variable="w6" value="0.628571429"/>
+        <StateAssignment variable="w7" value="0.714285714"/>
+        <StateAssignment variable="w8" value="0.8"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-025" solver="SOLVER-RK4" defaultDtMs="1.0">
-      <equation id="EQ-073" name="Turrigiano Multiplicative Homeostatic Synaptic Scaling" lhsUnit="1/ms" rhsUnit="1/ms">\tau_r \frac{d\bar{r}_i}{dt} = -\bar{r}_i + S_i(t), \qquad \tau_H \frac{dw_{ij}}{dt} = \gamma_H(r_{\mathrm{target}} - \bar{r}_i)w_{ij}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-TURRIGIANO-2008" />
-    </references>
-  </annotation>
+  <CortexiaModel025 id="CortexiaModel025_default" r_target_Homeo="5" tau_H_Homeo="5000" tau_r="1000" gamma_H="0.25" x_in="1.25" input_scale="0.5" t_perturb="5000"/>
 </neuroml>

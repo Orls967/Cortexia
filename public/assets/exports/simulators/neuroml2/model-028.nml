@@ -1,33 +1,60 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_028">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-028: Connectome Graph Diffusion &amp; Structural-to-Functional Model (Coupled Neural Oscillators &amp; Graphs, scale L8). Propagates activity over a parcellated structural connectome W, predicting functional connectivity FC and lesion robustness. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_028" description="Connectome Laplacian diffusion &amp; spatial autoregressive network model">
-    <Parameter name="G_Connectome" dimension="dimensionless" description="PARAM-082: Connectome Global Structural Coupling Gain G (default=0.65 dimensionless)" />
-    <Parameter name="v_cond_Connectome" dimension="m/s" description="PARAM-083: Axonal Tract Conduction Velocity v (default=6.0 m/s)" />
-    <Parameter name="sigma_Connectome" dimension="dimensionless" description="PARAM-084: Regional Background Noise Amplitude sigma (default=0.1 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_028">
+  <notes>MODEL-028: Connectome Graph Diffusion &amp; Structural-to-Functional Model
+Equations and default parameters of the CORTEXIA browser model. Ring lattice of 10 regions (4 neighbours each) without noise: decay of a pulse given to region 1.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-SANZ-LEON-2013, REF-RUBINOV-2010, REF-BREAKSPEAR-2017. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel028. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.5 ms.</notes>
+  <ComponentType name="CortexiaModel028" description="MODEL-028: Connectome Graph Diffusion &amp; Structural-to-Functional Model">
+    <Parameter name="G_Connectome" dimension="none"/>
+    <Parameter name="tau_x" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="x1" dimension="none"/>
+    <Exposure name="x2" dimension="none"/>
+    <Exposure name="x3" dimension="none"/>
+    <Exposure name="x4" dimension="none"/>
+    <Exposure name="x5" dimension="none"/>
+    <Exposure name="x6" dimension="none"/>
+    <Exposure name="x7" dimension="none"/>
+    <Exposure name="x8" dimension="none"/>
+    <Exposure name="x9" dimension="none"/>
+    <Exposure name="x10" dimension="none"/>
     <Dynamics>
-      <StateVariable name="x_i" dimension="dimensionless" exposure="x_i" />
-      <StateVariable name="FC_ij" dimension="dimensionless" exposure="FC_ij" />
+      <StateVariable name="x1" dimension="none" exposure="x1"/>
+      <StateVariable name="x2" dimension="none" exposure="x2"/>
+      <StateVariable name="x3" dimension="none" exposure="x3"/>
+      <StateVariable name="x4" dimension="none" exposure="x4"/>
+      <StateVariable name="x5" dimension="none" exposure="x5"/>
+      <StateVariable name="x6" dimension="none" exposure="x6"/>
+      <StateVariable name="x7" dimension="none" exposure="x7"/>
+      <StateVariable name="x8" dimension="none" exposure="x8"/>
+      <StateVariable name="x9" dimension="none" exposure="x9"/>
+      <StateVariable name="x10" dimension="none" exposure="x10"/>
+      <TimeDerivative variable="x1" value="((-x1 + G_Connectome * 0.25 * (x2 + x3 + x9 + x10)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x2" value="((-x2 + G_Connectome * 0.25 * (x3 + x4 + x10 + x1)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x3" value="((-x3 + G_Connectome * 0.25 * (x4 + x5 + x1 + x2)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x4" value="((-x4 + G_Connectome * 0.25 * (x5 + x6 + x2 + x3)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x5" value="((-x5 + G_Connectome * 0.25 * (x6 + x7 + x3 + x4)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x6" value="((-x6 + G_Connectome * 0.25 * (x7 + x8 + x4 + x5)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x7" value="((-x7 + G_Connectome * 0.25 * (x8 + x9 + x5 + x6)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x8" value="((-x8 + G_Connectome * 0.25 * (x9 + x10 + x6 + x7)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x9" value="((-x9 + G_Connectome * 0.25 * (x10 + x1 + x7 + x8)) / tau_x) / MSEC"/>
+      <TimeDerivative variable="x10" value="((-x10 + G_Connectome * 0.25 * (x1 + x2 + x8 + x9)) / tau_x) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="x_mean" value="0.0" />
+        <StateAssignment variable="x1" value="1"/>
+        <StateAssignment variable="x2" value="0"/>
+        <StateAssignment variable="x3" value="0"/>
+        <StateAssignment variable="x4" value="0"/>
+        <StateAssignment variable="x5" value="0"/>
+        <StateAssignment variable="x6" value="0"/>
+        <StateAssignment variable="x7" value="0"/>
+        <StateAssignment variable="x8" value="0"/>
+        <StateAssignment variable="x9" value="0"/>
+        <StateAssignment variable="x10" value="0"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-028" solver="SOLVER-RK4" defaultDtMs="0.5">
-      <equation id="EQ-079" name="Normalized Symmetric Graph Laplacian Matrix" lhsUnit="dimensionless" rhsUnit="dimensionless">\mathbf{L}_{\mathrm{sym}} = \mathbf{I} - \mathbf{D}^{-1/2}\mathbf{W}\mathbf{D}^{-1/2}, \qquad D_{ii} = \sum_{j=1}^N W_{ij}</equation>
-      <equation id="EQ-080" name="Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance" lhsUnit="activity^2" rhsUnit="activity^2">\mathbf{C} = \frac{\sigma^2 \tau_x}{2}(\mathbf{I} - G\tilde{\mathbf{W}})^{-1}(\mathbf{I} - G\tilde{\mathbf{W}}^\top)^{-1}</equation>
-      <equation id="EQ-081" name="Node Degree and Weighted Node Strength" lhsUnit="dimensionless" rhsUnit="dimensionless">k_i = \sum_{j=1}^N A_{ij}, \qquad s_i^{\mathrm{out}} = \sum_{j=1}^N W_{ij}, \qquad s_i^{\mathrm{in}} = \sum_{j=1}^N W_{ji}</equation>
-      <equation id="EQ-082" name="Watts-Strogatz Local and Global Clustering Coefficient" lhsUnit="dimensionless" rhsUnit="dimensionless">C_i = \frac{2t_i}{k_i(k_i - 1)}, \qquad t_i = \frac{1}{2}\sum_{j,h} A_{ij}A_{ih}A_{jh}, \qquad C = \frac{1}{N}\sum_{i=1}^N C_i</equation>
-      <equation id="EQ-083" name="Characteristic Path Length and Global Efficiency" lhsUnit="steps" rhsUnit="steps">L = \frac{1}{N(N-1)}\sum_{i \neq j} d_{ij}, \qquad E_{\mathrm{glob}} = \frac{1}{N(N-1)}\sum_{i \neq j} \frac{1}{d_{ij}}</equation>
-      <equation id="EQ-084" name="Node Betweenness Centrality" lhsUnit="dimensionless" rhsUnit="dimensionless">b_i = \frac{1}{(N-1)(N-2)}\sum_{\substack{s \neq i \neq t \\ s \neq t}} \frac{\sigma_{st}(i)}{\sigma_{st}}</equation>
-      <equation id="EQ-085" name="Newman-Girvan Network Modularity Q" lhsUnit="dimensionless" rhsUnit="dimensionless">Q = \frac{1}{2m}\sum_{i,j}\left[W_{ij} - \gamma_{\mathrm{res}}\frac{s_i s_j}{2m}\right]\delta(c_i, c_j)</equation>
-      <equation id="EQ-086" name="Humphries-Gurney Small-Worldness Index (sigma_SW)" lhsUnit="dimensionless" rhsUnit="dimensionless">\sigma_{\mathrm{SW}} = \frac{C / C_{\mathrm{rand}}}{L / L_{\mathrm{rand}}}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-SANZ-LEON-2013" />
-      <reference id="REF-RUBINOV-2010" />
-      <reference id="REF-BREAKSPEAR-2017" />
-    </references>
-  </annotation>
+  <CortexiaModel028 id="CortexiaModel028_default" G_Connectome="0.65" tau_x="20"/>
 </neuroml>

@@ -1,42 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_004" name="MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Minimal phase-plane reduction capturing cubic fast excitation and linear slow recovery. Scale: L3 | Family: Phase-Plane Reduced Excitable | Default Solver: SOLVER-RK4 (dt=0.05 ms).</p>
+        <p>MODEL-004: FitzHugh-Nagumo Phase-Plane Excitable Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-FITZHUGH-1961, REF-NAGUMO-1962. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 200 ms with steps of 0.05 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="v" name="Fast activator voltage proxy" compartment="neural_compartment" initialConcentration="-1.2" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="w" name="Slow recovery variable" compartment="neural_compartment" initialConcentration="-0.625" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_015" name="a_FHN — FitzHugh-Nagumo Offset Parameter a" value="0.7" constant="true" />
-      <parameter id="PARAM_016" name="b_FHN — FitzHugh-Nagumo Slope Parameter b" value="0.8" constant="true" />
-      <parameter id="PARAM_017" name="eps_FHN — FitzHugh-Nagumo Timescale Ratio epsilon" value="0.08" constant="true" />
+      <parameter id="a_FHN" value="0.7" constant="true"/>
+      <parameter id="b_FHN" value="0.8" constant="true"/>
+      <parameter id="eps_FHN" value="0.08" constant="true"/>
+      <parameter id="I_amp" value="0.5" constant="true"/>
+      <parameter id="t_on" value="0" constant="true"/>
+      <parameter id="V" value="-1.2" constant="false"/>
+      <parameter id="W" value="-0.625" constant="false"/>
+      <parameter id="I_ext" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="v">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>v</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="w">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>w</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="I_ext"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>I_amp</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_on</ci></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><apply><minus/><apply><minus/><ci>V</ci><apply><divide/><apply><power/><ci>V</ci><cn>3</cn></apply><cn>3</cn></apply></apply><ci>W</ci></apply><ci>I_ext</ci></apply></math></rateRule>
+      <rateRule variable="W"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>eps_FHN</ci><apply><minus/><apply><plus/><ci>V</ci><ci>a_FHN</ci></apply><apply><times/><ci>b_FHN</ci><ci>W</ci></apply></apply></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

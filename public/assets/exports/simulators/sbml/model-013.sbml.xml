@@ -1,43 +1,67 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_013" name="MODEL-013: Bi-Exponential AMPA &amp; GABA_A Conductance Synapse">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Captures distinct transmitter binding rise time (tau_r) and unbinding/desensitization decay time (tau_d) for AMPA and GABA_A. Scale: L4 | Family: Conductance-Based Synapses | Default Solver: SOLVER-EXACT-LIF (dt=0.1 ms).</p>
+        <p>MODEL-013: Bi-Exponential AMPA &amp; GABA_A Conductance Synapse</p>
+        <p>Equations and default parameters of the CORTEXIA browser model. Current clamp: the postsynaptic membrane is free to move.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-DESTEXHE-1994, REF-SIGEL-2012. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 50 ms with steps of 0.05 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="A" name="Rise trace" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="B" name="Decay trace" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_042" name="tau_r_AMPA — AMPA Receptor Conductance Rise Time" value="0.4" constant="true" />
-      <parameter id="PARAM_043" name="tau_d_AMPA — AMPA Receptor Conductance Decay Time" value="2.0" constant="true" />
-      <parameter id="PARAM_044" name="tau_d_GABAA — GABA_A Receptor Conductance Decay Time" value="8.0" constant="true" />
-      <parameter id="PARAM_045" name="E_GABAA — GABA_A Chloride Reversal Potential" value="-75.0" constant="true" />
+      <parameter id="tau_r_AMPA" value="0.4" constant="true"/>
+      <parameter id="tau_d_AMPA" value="2" constant="true"/>
+      <parameter id="g_AMPA" value="1" constant="true"/>
+      <parameter id="E_AMPA" value="0" constant="true"/>
+      <parameter id="tau_r_GABAA" value="0.5" constant="true"/>
+      <parameter id="tau_d_GABAA" value="8" constant="true"/>
+      <parameter id="g_GABA" value="1" constant="true"/>
+      <parameter id="E_GABAA" value="-75" constant="true"/>
+      <parameter id="C_post" value="200" constant="true"/>
+      <parameter id="gL_post" value="10" constant="true"/>
+      <parameter id="EL_post" value="-70" constant="true"/>
+      <parameter id="t_interval" value="20" constant="true"/>
+      <parameter id="r_A" value="0" constant="false"/>
+      <parameter id="d_A" value="0" constant="false"/>
+      <parameter id="r_G" value="0" constant="false"/>
+      <parameter id="d_G" value="0" constant="false"/>
+      <parameter id="V" value="-70" constant="false"/>
+      <parameter id="t_next" value="10" constant="false"/>
+      <parameter id="n_left" value="1" constant="false"/>
+      <parameter id="q_A" constant="false"/>
+      <parameter id="norm_A" constant="false"/>
+      <parameter id="q_G" constant="false"/>
+      <parameter id="norm_G" constant="false"/>
+      <parameter id="gA" constant="false"/>
+      <parameter id="gG" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="A">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>A</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="B">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>B</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="q_A"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><ci>tau_r_AMPA</ci><ci>tau_d_AMPA</ci></apply></math></assignmentRule>
+      <assignmentRule variable="norm_A"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><cn>1</cn><apply><minus/><apply><power/><ci>q_A</ci><apply><divide/><ci>tau_r_AMPA</ci><apply><minus/><ci>tau_d_AMPA</ci><ci>tau_r_AMPA</ci></apply></apply></apply><apply><power/><ci>q_A</ci><apply><divide/><ci>tau_d_AMPA</ci><apply><minus/><ci>tau_d_AMPA</ci><ci>tau_r_AMPA</ci></apply></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="q_G"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><ci>tau_r_GABAA</ci><ci>tau_d_GABAA</ci></apply></math></assignmentRule>
+      <assignmentRule variable="norm_G"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><cn>1</cn><apply><minus/><apply><power/><ci>q_G</ci><apply><divide/><ci>tau_r_GABAA</ci><apply><minus/><ci>tau_d_GABAA</ci><ci>tau_r_GABAA</ci></apply></apply></apply><apply><power/><ci>q_G</ci><apply><divide/><ci>tau_d_GABAA</ci><apply><minus/><ci>tau_d_GABAA</ci><ci>tau_r_GABAA</ci></apply></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="gA"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><apply><times/><ci>g_AMPA</ci><ci>norm_A</ci></apply><apply><minus/><ci>d_A</ci><ci>r_A</ci></apply></apply></math></assignmentRule>
+      <assignmentRule variable="gG"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><apply><times/><ci>g_GABA</ci><ci>norm_G</ci></apply><apply><minus/><ci>d_G</ci><ci>r_G</ci></apply></apply></math></assignmentRule>
+      <rateRule variable="r_A"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>r_A</ci></apply><ci>tau_r_AMPA</ci></apply></math></rateRule>
+      <rateRule variable="d_A"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>d_A</ci></apply><ci>tau_d_AMPA</ci></apply></math></rateRule>
+      <rateRule variable="r_G"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>r_G</ci></apply><ci>tau_r_GABAA</ci></apply></math></rateRule>
+      <rateRule variable="d_G"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>d_G</ci></apply><ci>tau_d_GABAA</ci></apply></math></rateRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><apply><minus/><apply><times/><apply><minus/><ci>gL_post</ci></apply><apply><minus/><ci>V</ci><ci>EL_post</ci></apply></apply><apply><times/><ci>gA</ci><apply><minus/><ci>V</ci><ci>E_AMPA</ci></apply></apply></apply><apply><times/><ci>gG</ci><apply><minus/><ci>V</ci><ci>E_GABAA</ci></apply></apply></apply><ci>C_post</ci></apply></math></rateRule>
     </listOfRules>
+    <listOfEvents>
+      <event id="event_1" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><and/><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_next</ci></apply><apply><gt/><ci>n_left</ci><cn>0</cn></apply></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="r_A"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>r_A</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="d_A"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>d_A</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="r_G"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>r_G</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="d_G"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>d_G</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="t_next"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>t_next</ci><ci>t_interval</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_left"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><ci>n_left</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
   </model>
 </sbml>

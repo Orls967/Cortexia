@@ -1,36 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_018">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-018: Jansen-Rit Cortical Column Neural Mass Model (Neural Mass &amp; Macroscopic Rhythm, scale L6). Couples pyramidal cells, excitatory stellate cells, and inhibitory interneurons to generate EEG alpha rhythms and VEPs. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_018" description="6-ODE three-population cortical column model">
-    <Parameter name="A_JR" dimension="mV" description="PARAM-056: Jansen-Rit Excitatory Synaptic Gain A (default=3.25 mV)" />
-    <Parameter name="B_JR" dimension="mV" description="PARAM-057: Jansen-Rit Inhibitory Synaptic Gain B (default=22.0 mV)" />
-    <Parameter name="C_JR" dimension="dimensionless" description="PARAM-058: Jansen-Rit Global Connectivity Constant C (default=135.0 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_018">
+  <notes>MODEL-018: Jansen-Rit Cortical Column Neural Mass Model
+Equations and default parameters of the CORTEXIA browser model. The random pulse input is replaced by its mean, p_mean. EEG signal = y1 - y2.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-JANSEN-RIT-1995, REF-BUZSAKI-2012. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel018. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.5 ms.</notes>
+  <ComponentType name="CortexiaModel018" description="MODEL-018: Jansen-Rit Cortical Column Neural Mass Model">
+    <Parameter name="A_JR" dimension="none"/>
+    <Parameter name="B_JR" dimension="none"/>
+    <Parameter name="C_JR" dimension="none"/>
+    <Parameter name="a_rate" dimension="none"/>
+    <Parameter name="b_rate" dimension="none"/>
+    <Parameter name="p_mean" dimension="none"/>
+    <Parameter name="v0" dimension="none"/>
+    <Parameter name="e0" dimension="none"/>
+    <Parameter name="r_slope" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="y0" dimension="none"/>
+    <Exposure name="y1" dimension="none"/>
+    <Exposure name="y2" dimension="none"/>
+    <Exposure name="y3" dimension="none"/>
+    <Exposure name="y4" dimension="none"/>
+    <Exposure name="y5" dimension="none"/>
     <Dynamics>
-      <StateVariable name="y0" dimension="mV" exposure="y0" />
-      <StateVariable name="y1" dimension="mV" exposure="y1" />
-      <StateVariable name="y2" dimension="mV" exposure="y2" />
-      <StateVariable name="y3" dimension="mV/s" exposure="y3" />
-      <StateVariable name="y4" dimension="mV/s" exposure="y4" />
-      <StateVariable name="y5" dimension="mV/s" exposure="y5" />
+      <StateVariable name="y0" dimension="none" exposure="y0"/>
+      <StateVariable name="y1" dimension="none" exposure="y1"/>
+      <StateVariable name="y2" dimension="none" exposure="y2"/>
+      <StateVariable name="y3" dimension="none" exposure="y3"/>
+      <StateVariable name="y4" dimension="none" exposure="y4"/>
+      <StateVariable name="y5" dimension="none" exposure="y5"/>
+      <DerivedVariable name="S_pyr" dimension="none" value="2 * e0 / (1 + exp(r_slope * (v0 - (y1 - y2))))"/>
+      <DerivedVariable name="S_exc" dimension="none" value="2 * e0 / (1 + exp(r_slope * (v0 - C_JR * y0)))"/>
+      <DerivedVariable name="S_inh" dimension="none" value="2 * e0 / (1 + exp(r_slope * (v0 - 0.25 * C_JR * y0)))"/>
+      <TimeDerivative variable="y0" value="(0.001 * y3) / MSEC"/>
+      <TimeDerivative variable="y1" value="(0.001 * y4) / MSEC"/>
+      <TimeDerivative variable="y2" value="(0.001 * y5) / MSEC"/>
+      <TimeDerivative variable="y3" value="(0.001 * (A_JR * a_rate * S_pyr - 2 * a_rate * y3 - a_rate^2 * y0)) / MSEC"/>
+      <TimeDerivative variable="y4" value="(0.001 * (A_JR * a_rate * (p_mean + 0.8 * C_JR * S_exc) - 2 * a_rate * y4 - a_rate^2 * y1)) / MSEC"/>
+      <TimeDerivative variable="y5" value="(0.001 * (B_JR * b_rate * 0.25 * C_JR * S_inh - 2 * b_rate * y5 - b_rate^2 * y2)) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="y0" value="0.0" />
-        <StateAssignment variable="y1" value="0.0" />
-        <StateAssignment variable="y2" value="0.0" />
-        <StateAssignment variable="y3" value="0.0" />
-        <StateAssignment variable="y4" value="0.0" />
-        <StateAssignment variable="y5" value="0.0" />
+        <StateAssignment variable="y0" value="0"/>
+        <StateAssignment variable="y1" value="0"/>
+        <StateAssignment variable="y2" value="0"/>
+        <StateAssignment variable="y3" value="0"/>
+        <StateAssignment variable="y4" value="0"/>
+        <StateAssignment variable="y5" value="0"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-018" solver="SOLVER-RK4" defaultDtMs="0.5">
-      <equation id="EQ-055" name="Jansen-Rit Postsynaptic Potential Second-Order ODE Operator" lhsUnit="mV/s^2" rhsUnit="mV/s^2">\ddot{y}_k(t) + 2a\dot{y}_k(t) + a^2 y_k(t) = A a\,\mathrm{Sigm}(v_k(t))</equation>
-      <equation id="EQ-056" name="Jansen-Rit Population Firing-Rate Sigmoid" lhsUnit="Hz" rhsUnit="Hz">\mathrm{Sigm}(v) = \frac{2e_0}{1 + \exp[r(v_0 - v)]}</equation>
-      <equation id="EQ-057" name="Jansen-Rit Pyramidal EEG Dipole Proxy Signal" lhsUnit="mV" rhsUnit="mV">V_{\mathrm{EEG}}(t) = y_1(t) - y_2(t)</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-JANSEN-RIT-1995" />
-      <reference id="REF-BUZSAKI-2012" />
-    </references>
-  </annotation>
+  <CortexiaModel018 id="CortexiaModel018_default" A_JR="3.25" B_JR="22" C_JR="135" a_rate="100" b_rate="50" p_mean="220" v0="6" e0="2.5" r_slope="0.56"/>
 </neuroml>

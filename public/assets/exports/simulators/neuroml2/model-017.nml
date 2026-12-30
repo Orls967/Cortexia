@@ -1,29 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_017">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model (Neural Population Rate Models, scale L6). Coarse-grained firing rates of interacting excitatory and inhibitory populations exhibiting bistability and limit cycles. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_017" description="2D nonlinear mean-field population ODE system">
-    <Parameter name="w_EE_WC" dimension="dimensionless" description="PARAM-052: Wilson-Cowan Recurrent Excitatory Weight w_EE (default=16.0 dimensionless)" />
-    <Parameter name="w_EI_WC" dimension="dimensionless" description="PARAM-053: Wilson-Cowan Inhibitory-to-Excitatory Weight w_EI (default=12.0 dimensionless)" />
-    <Parameter name="w_IE_WC" dimension="dimensionless" description="PARAM-054: Wilson-Cowan Excitatory-to-Inhibitory Weight w_IE (default=15.0 dimensionless)" />
-    <Parameter name="P_ext_WC" dimension="dimensionless" description="PARAM-055: Wilson-Cowan External Excitatory Drive P_ext (default=1.25 dimensionless)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_017">
+  <notes>MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model
+Equations and default parameters of the CORTEXIA browser model.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-WILSON-COWAN-1972. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel017. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.1 ms.</notes>
+  <ComponentType name="CortexiaModel017" description="MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model">
+    <Parameter name="w_EE_WC" dimension="none"/>
+    <Parameter name="w_EI_WC" dimension="none"/>
+    <Parameter name="w_IE_WC" dimension="none"/>
+    <Parameter name="w_II" dimension="none"/>
+    <Parameter name="P_ext_WC" dimension="none"/>
+    <Parameter name="Q_ext" dimension="none"/>
+    <Parameter name="tau_E" dimension="none"/>
+    <Parameter name="tau_I" dimension="none"/>
+    <Parameter name="a_E" dimension="none"/>
+    <Parameter name="theta_E" dimension="none"/>
+    <Parameter name="a_I" dimension="none"/>
+    <Parameter name="theta_I" dimension="none"/>
+    <Parameter name="r_E" dimension="none"/>
+    <Parameter name="r_I" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="rE" dimension="none"/>
+    <Exposure name="rI" dimension="none"/>
     <Dynamics>
-      <StateVariable name="E" dimension="dimensionless" exposure="E" />
-      <StateVariable name="I" dimension="dimensionless" exposure="I" />
+      <StateVariable name="rE" dimension="none" exposure="rE"/>
+      <StateVariable name="rI" dimension="none" exposure="rI"/>
+      <DerivedVariable name="S_E" dimension="none" value="1 / (1 + exp(-a_E * (w_EE_WC * rE - w_EI_WC * rI + P_ext_WC - theta_E))) - 1 / (1 + exp(a_E * theta_E))"/>
+      <DerivedVariable name="S_I" dimension="none" value="1 / (1 + exp(-a_I * (w_IE_WC * rE - w_II * rI + Q_ext - theta_I))) - 1 / (1 + exp(a_I * theta_I))"/>
+      <TimeDerivative variable="rE" value="((-rE + (1 - r_E * rE) * S_E) / tau_E) / MSEC"/>
+      <TimeDerivative variable="rI" value="((-rI + (1 - r_I * rI) * S_I) / tau_I) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="E" value="0.1" />
-        <StateAssignment variable="I" value="0.05" />
+        <StateAssignment variable="rE" value="0.1"/>
+        <StateAssignment variable="rI" value="0.05"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-017" solver="SOLVER-RK4" defaultDtMs="0.1">
-      <equation id="EQ-051" name="Wilson-Cowan Excitatory Population Rate ODE" lhsUnit="1/ms" rhsUnit="1/ms">\tau_E \frac{dE}{dt} = -E + (1 - r_E E)\,\mathcal{S}_E(w_{EE}E - w_{EI}I + P_{\mathrm{ext}}(t))</equation>
-      <equation id="EQ-052" name="Wilson-Cowan Inhibitory Population Rate ODE" lhsUnit="1/ms" rhsUnit="1/ms">\tau_I \frac{dI}{dt} = -I + (1 - r_I I)\,\mathcal{S}_I(w_{IE}E - w_{II}I + Q_{\mathrm{ext}}(t))</equation>
-      <equation id="EQ-053" name="Wilson-Cowan Zero-Baseline Logistic Transfer Function" lhsUnit="dimensionless" rhsUnit="dimensionless">\mathcal{S}_k(x) = \frac{1}{1 + \exp[-a_k(x - \theta_k)]} - \frac{1}{1 + \exp(a_k \theta_k)}</equation>
-      <equation id="EQ-054" name="2D Dynamical System Jacobian Trace-Determinant Stability" lhsUnit="1/ms" rhsUnit="1/ms">\lambda_{1,2} = \frac{\mathrm{Tr}(\mathbf{J}) \pm \sqrt{\mathrm{Tr}(\mathbf{J})^2 - 4\det(\mathbf{J})}}{2}</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-WILSON-COWAN-1972" />
-    </references>
-  </annotation>
+  <CortexiaModel017 id="CortexiaModel017_default" w_EE_WC="16" w_EI_WC="12" w_IE_WC="15" w_II="3" P_ext_WC="1.25" Q_ext="0" tau_E="10" tau_I="20" a_E="1.3" theta_E="4" a_I="2" theta_I="3.7" r_E="1" r_I="1"/>
 </neuroml>

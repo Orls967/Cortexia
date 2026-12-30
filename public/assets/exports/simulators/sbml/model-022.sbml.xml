@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_022" name="MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Demonstrates how symmetric inhibitory STDP on I-to-E synapses establishes detailed E/I balance and cortical memory stability. Scale: L5 | Family: Spiking Neural Networks (SNN) | Default Solver: SOLVER-HYBRID-SPIKE (dt=0.1 ms).</p>
+        <p>MODEL-022: Vogels Inhibitory-Plasticity Balanced E/I Network</p>
+        <p>Equations and default parameters of the CORTEXIA browser model. One excitatory neuron with a plastic inhibitory pathway that fires regularly at 100 Hz; it settles at the target rate rho0_Vogels. The full network is in the Brian2 export.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-VOGELS-2011. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 60000 ms with steps of 0.1 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L5" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="V_i" name="Neuron voltages" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="w_IE" name="Plastic inhibitory weights" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_066" name="rho0_Vogels — Vogels Target Postsynaptic Firing Rate rho_0" value="5.0" constant="true" />
-      <parameter id="PARAM_067" name="eta_Vogels — Vogels Inhibitory Plasticity Learning Rate" value="0.001" constant="true" />
+      <parameter id="rho0_Vogels" value="5" constant="true"/>
+      <parameter id="eta_Vogels" value="0.005" constant="true"/>
+      <parameter id="tau_STDP" value="20" constant="true"/>
+      <parameter id="g_I_total" value="20" constant="true"/>
+      <parameter id="g_E_mean" value="2" constant="true"/>
+      <parameter id="I_bg" value="200" constant="true"/>
+      <parameter id="C_m" value="200" constant="true"/>
+      <parameter id="g_L" value="10" constant="true"/>
+      <parameter id="E_L" value="-60" constant="true"/>
+      <parameter id="V_th" value="-50" constant="true"/>
+      <parameter id="V_reset" value="-60" constant="true"/>
+      <parameter id="tau_ref" value="5" constant="true"/>
+      <parameter id="E_I" value="-80" constant="true"/>
+      <parameter id="tau_I" value="10" constant="true"/>
+      <parameter id="w_max" value="3" constant="true"/>
+      <parameter id="t_interval" value="10" constant="true"/>
+      <parameter id="V" value="-60" constant="false"/>
+      <parameter id="gI" value="0" constant="false"/>
+      <parameter id="x_pre" value="0" constant="false"/>
+      <parameter id="x_post" value="0" constant="false"/>
+      <parameter id="w" value="0.02" constant="false"/>
+      <parameter id="t_ref_end" value="0" constant="false"/>
+      <parameter id="n_spikes" value="0" constant="false"/>
+      <parameter id="t_next" value="20" constant="false"/>
+      <parameter id="n_left" value="1000000" constant="false"/>
+      <parameter id="alpha" constant="false"/>
+      <parameter id="w_pre" constant="false"/>
+      <parameter id="w_post" constant="false"/>
+      <parameter id="rate_V" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="V_i">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>V_i</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="w_IE">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>w_IE</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="alpha"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><apply><times/><apply><times/><cn>2</cn><ci>rho0_Vogels</ci></apply><cn>0.001</cn></apply><ci>tau_STDP</ci></apply></math></assignmentRule>
+      <assignmentRule variable="w_pre"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>0</cn><apply><lt/><apply><plus/><ci>w</ci><apply><times/><ci>eta_Vogels</ci><apply><minus/><ci>x_post</ci><ci>alpha</ci></apply></apply></apply><cn>0</cn></apply></piece><otherwise><apply><plus/><ci>w</ci><apply><times/><ci>eta_Vogels</ci><apply><minus/><ci>x_post</ci><ci>alpha</ci></apply></apply></apply></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="w_post"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>w_max</ci><apply><gt/><apply><plus/><ci>w</ci><apply><times/><ci>eta_Vogels</ci><ci>x_pre</ci></apply></apply><ci>w_max</ci></apply></piece><otherwise><apply><plus/><ci>w</ci><apply><times/><ci>eta_Vogels</ci><ci>x_pre</ci></apply></apply></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="rate_V"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><cn>0</cn><apply><lt/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_ref_end</ci></apply></piece><otherwise><apply><divide/><apply><plus/><apply><minus/><apply><minus/><apply><times/><apply><minus/><ci>g_L</ci></apply><apply><minus/><ci>V</ci><ci>E_L</ci></apply></apply><apply><times/><ci>g_E_mean</ci><ci>V</ci></apply></apply><apply><times/><ci>gI</ci><apply><minus/><ci>V</ci><ci>E_I</ci></apply></apply></apply><ci>I_bg</ci></apply><ci>C_m</ci></apply></otherwise></piecewise></math></assignmentRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>rate_V</ci></math></rateRule>
+      <rateRule variable="gI"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>gI</ci></apply><ci>tau_I</ci></apply></math></rateRule>
+      <rateRule variable="x_pre"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>x_pre</ci></apply><ci>tau_STDP</ci></apply></math></rateRule>
+      <rateRule variable="x_post"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>x_post</ci></apply><ci>tau_STDP</ci></apply></math></rateRule>
     </listOfRules>
+    <listOfEvents>
+      <event id="event_1" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><and/><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_next</ci></apply><apply><gt/><ci>n_left</ci><cn>0</cn></apply></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="gI"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>gI</ci><apply><times/><ci>g_I_total</ci><ci>w</ci></apply></apply></math></eventAssignment>
+          <eventAssignment variable="w"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>w_pre</ci></math></eventAssignment>
+          <eventAssignment variable="x_pre"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>x_pre</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="t_next"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>t_next</ci><ci>t_interval</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_left"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><ci>n_left</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+      <event id="event_2" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><gt/><ci>V</ci><ci>V_th</ci></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>V_reset</ci></math></eventAssignment>
+          <eventAssignment variable="w"><math xmlns="http://www.w3.org/1998/Math/MathML"><ci>w_post</ci></math></eventAssignment>
+          <eventAssignment variable="x_post"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>x_post</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="t_ref_end"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>tau_ref</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_spikes"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>n_spikes</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
   </model>
 </sbml>

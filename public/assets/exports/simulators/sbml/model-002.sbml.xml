@@ -1,43 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_002" name="MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Excitable membrane driven by instantaneous voltage-gated Ca2+ activation and slow K+ recovery. Scale: L3 | Family: Reduced Conductance-Based | Default Solver: SOLVER-RK4 (dt=0.05 ms).</p>
+        <p>MODEL-002: Morris-Lecar Ca2+/K+ Conductance Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-MORRIS-LECAR-1981, REF-GERSTNER-2014. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 600 ms with steps of 0.05 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="V" name="Membrane potential" compartment="neural_compartment" initialConcentration="-60.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="W" name="Slow K+ recovery gate" compartment="neural_compartment" initialConcentration="0.0149" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_009" name="C_m_ML — Morris-Lecar Membrane Capacitance" value="20.0" constant="true" />
-      <parameter id="PARAM_010" name="g_Ca_ML — Morris-Lecar Calcium Conductance" value="4.4" constant="true" />
-      <parameter id="PARAM_011" name="g_K_ML — Morris-Lecar Potassium Conductance" value="8.0" constant="true" />
-      <parameter id="PARAM_012" name="phi_ML — Morris-Lecar Recovery Rate Scale" value="0.04" constant="true" />
+      <parameter id="C_m_ML" value="20" constant="true"/>
+      <parameter id="g_Ca_ML" value="4.4" constant="true"/>
+      <parameter id="g_K_ML" value="8" constant="true"/>
+      <parameter id="g_L_ML" value="2" constant="true"/>
+      <parameter id="E_Ca" value="120" constant="true"/>
+      <parameter id="E_K_ML" value="-84" constant="true"/>
+      <parameter id="E_L_ML" value="-60" constant="true"/>
+      <parameter id="V_1" value="-1.2" constant="true"/>
+      <parameter id="V_2" value="18" constant="true"/>
+      <parameter id="V_3" value="2" constant="true"/>
+      <parameter id="V_4" value="30" constant="true"/>
+      <parameter id="phi_ML" value="0.04" constant="true"/>
+      <parameter id="I_amp" value="100" constant="true"/>
+      <parameter id="t_on" value="20" constant="true"/>
+      <parameter id="V" value="-60" constant="false"/>
+      <parameter id="W" value="0.0149" constant="false"/>
+      <parameter id="I_ext" constant="false"/>
+      <parameter id="m_ss" constant="false"/>
+      <parameter id="w_ss" constant="false"/>
+      <parameter id="w_speed" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="V">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>V</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="W">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>W</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="I_ext"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>I_amp</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_on</ci></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="m_ss"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.5</cn><apply><plus/><cn>1</cn><apply><tanh/><apply><divide/><apply><minus/><ci>V</ci><ci>V_1</ci></apply><ci>V_2</ci></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="w_ss"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.5</cn><apply><plus/><cn>1</cn><apply><tanh/><apply><divide/><apply><minus/><ci>V</ci><ci>V_3</ci></apply><ci>V_4</ci></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="w_speed"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><cosh/><apply><divide/><apply><minus/><ci>V</ci><ci>V_3</ci></apply><apply><times/><cn>2</cn><ci>V_4</ci></apply></apply></apply></math></assignmentRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><apply><minus/><apply><minus/><ci>I_ext</ci><apply><times/><apply><times/><ci>g_Ca_ML</ci><ci>m_ss</ci></apply><apply><minus/><ci>V</ci><ci>E_Ca</ci></apply></apply></apply><apply><times/><apply><times/><ci>g_K_ML</ci><ci>W</ci></apply><apply><minus/><ci>V</ci><ci>E_K_ML</ci></apply></apply></apply><apply><times/><ci>g_L_ML</ci><apply><minus/><ci>V</ci><ci>E_L_ML</ci></apply></apply></apply><ci>C_m_ML</ci></apply></math></rateRule>
+      <rateRule variable="W"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><apply><times/><ci>phi_ML</ci><apply><minus/><ci>w_ss</ci><ci>W</ci></apply></apply><ci>w_speed</ci></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

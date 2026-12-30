@@ -1,67 +1,58 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_001" name="MODEL-001: Hodgkin-Huxley Conductance-Based Membrane Model">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Space-clamped squid giant axon membrane patch with voltage-gated Na+, K+, and leak channels. Scale: L3 | Family: Biophysical Conductance Membrane | Default Solver: SOLVER-RK4 (dt=0.01 ms).</p>
+        <p>MODEL-001: Hodgkin-Huxley Conductance-Based Membrane Model</p>
+        <p>Equations and default parameters of the CORTEXIA browser model.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-HH-1952, REF-DAYAN-2001. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 50 ms with steps of 0.01 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L3" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="V" name="Membrane potential" compartment="neural_compartment" initialConcentration="-65.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="m" name="Na+ activation gate" compartment="neural_compartment" initialConcentration="0.05293" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="h" name="Na+ inactivation gate" compartment="neural_compartment" initialConcentration="0.59612" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="n" name="K+ activation gate" compartment="neural_compartment" initialConcentration="0.31768" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_001" name="C_m — Specific Membrane Capacitance" value="1.0" constant="true" />
-      <parameter id="PARAM_002" name="g_Na_max — Maximum Sodium Conductance" value="120.0" constant="true" />
-      <parameter id="PARAM_003" name="g_K_max — Maximum Delayed-Rectifier Potassium Conductance" value="36.0" constant="true" />
-      <parameter id="PARAM_004" name="g_L — Membrane Leak Conductance" value="0.3" constant="true" />
-      <parameter id="PARAM_005" name="E_Na — Sodium Reversal Potential" value="50.0" constant="true" />
-      <parameter id="PARAM_006" name="E_K — Potassium Reversal Potential" value="-77.0" constant="true" />
-      <parameter id="PARAM_007" name="E_L — Leak Reversal Potential" value="-54.387" constant="true" />
-      <parameter id="PARAM_008" name="T_celsius — Operating Temperature" value="6.3" constant="true" />
+      <parameter id="C_m" value="1" constant="true"/>
+      <parameter id="g_Na_max" value="120" constant="true"/>
+      <parameter id="g_K_max" value="36" constant="true"/>
+      <parameter id="g_L" value="0.3" constant="true"/>
+      <parameter id="E_Na" value="50" constant="true"/>
+      <parameter id="E_K" value="-77" constant="true"/>
+      <parameter id="E_L" value="-54.387" constant="true"/>
+      <parameter id="T_celsius" value="6.3" constant="true"/>
+      <parameter id="I_amp" value="10" constant="true"/>
+      <parameter id="t_on" value="5" constant="true"/>
+      <parameter id="V" value="-65" constant="false"/>
+      <parameter id="m" value="0.05293" constant="false"/>
+      <parameter id="h" value="0.59612" constant="false"/>
+      <parameter id="n" value="0.31768" constant="false"/>
+      <parameter id="I_ext" constant="false"/>
+      <parameter id="phi" constant="false"/>
+      <parameter id="x_am" constant="false"/>
+      <parameter id="am" constant="false"/>
+      <parameter id="bm" constant="false"/>
+      <parameter id="ah" constant="false"/>
+      <parameter id="bh" constant="false"/>
+      <parameter id="x_ln" constant="false"/>
+      <parameter id="ln" constant="false"/>
+      <parameter id="an" constant="false"/>
+      <parameter id="bn" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="V">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>V</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="m">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>m</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="h">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>h</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="n">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>n</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="I_ext"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><ci>I_amp</ci><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_on</ci></apply></piece><otherwise><cn>0</cn></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="phi"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><power/><cn>3</cn><apply><divide/><apply><minus/><ci>T_celsius</ci><cn>6.3</cn></apply><cn>10</cn></apply></apply></math></assignmentRule>
+      <assignmentRule variable="x_am"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><ci>V</ci><cn>40</cn></apply><cn>10</cn></apply></math></assignmentRule>
+      <assignmentRule variable="am"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><apply><plus/><cn>1</cn><apply><divide/><ci>x_am</ci><cn>2</cn></apply></apply><apply><lt/><apply><abs/><ci>x_am</ci></apply><cn>0.000001</cn></apply></piece><otherwise><apply><divide/><ci>x_am</ci><apply><minus/><cn>1</cn><apply><exp/><apply><minus/><ci>x_am</ci></apply></apply></apply></apply></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="bm"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>4</cn><apply><exp/><apply><divide/><apply><minus/><apply><plus/><ci>V</ci><cn>65</cn></apply></apply><cn>18</cn></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="ah"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.07</cn><apply><exp/><apply><divide/><apply><minus/><apply><plus/><ci>V</ci><cn>65</cn></apply></apply><cn>20</cn></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="bh"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><cn>1</cn><apply><plus/><cn>1</cn><apply><exp/><apply><divide/><apply><minus/><apply><plus/><ci>V</ci><cn>35</cn></apply></apply><cn>10</cn></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="x_ln"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><plus/><ci>V</ci><cn>55</cn></apply><cn>10</cn></apply></math></assignmentRule>
+      <assignmentRule variable="ln"><math xmlns="http://www.w3.org/1998/Math/MathML"><piecewise><piece><apply><plus/><cn>1</cn><apply><divide/><ci>x_ln</ci><cn>2</cn></apply></apply><apply><lt/><apply><abs/><ci>x_ln</ci></apply><cn>0.000001</cn></apply></piece><otherwise><apply><divide/><ci>x_ln</ci><apply><minus/><cn>1</cn><apply><exp/><apply><minus/><ci>x_ln</ci></apply></apply></apply></apply></otherwise></piecewise></math></assignmentRule>
+      <assignmentRule variable="an"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.1</cn><ci>ln</ci></apply></math></assignmentRule>
+      <assignmentRule variable="bn"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><cn>0.125</cn><apply><exp/><apply><divide/><apply><minus/><apply><plus/><ci>V</ci><cn>65</cn></apply></apply><cn>80</cn></apply></apply></apply></math></assignmentRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><apply><minus/><apply><minus/><ci>I_ext</ci><apply><times/><apply><times/><apply><times/><ci>g_Na_max</ci><apply><power/><ci>m</ci><cn>3</cn></apply></apply><ci>h</ci></apply><apply><minus/><ci>V</ci><ci>E_Na</ci></apply></apply></apply><apply><times/><apply><times/><ci>g_K_max</ci><apply><power/><ci>n</ci><cn>4</cn></apply></apply><apply><minus/><ci>V</ci><ci>E_K</ci></apply></apply></apply><apply><times/><ci>g_L</ci><apply><minus/><ci>V</ci><ci>E_L</ci></apply></apply></apply><ci>C_m</ci></apply></math></rateRule>
+      <rateRule variable="m"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>phi</ci><apply><minus/><apply><times/><ci>am</ci><apply><minus/><cn>1</cn><ci>m</ci></apply></apply><apply><times/><ci>bm</ci><ci>m</ci></apply></apply></apply></math></rateRule>
+      <rateRule variable="h"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>phi</ci><apply><minus/><apply><times/><ci>ah</ci><apply><minus/><cn>1</cn><ci>h</ci></apply></apply><apply><times/><ci>bh</ci><ci>h</ci></apply></apply></apply></math></rateRule>
+      <rateRule variable="n"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><ci>phi</ci><apply><minus/><apply><times/><ci>an</ci><apply><minus/><cn>1</cn><ci>n</ci></apply></apply><apply><times/><ci>bn</ci><ci>n</ci></apply></apply></apply></math></rateRule>
     </listOfRules>
   </model>
 </sbml>

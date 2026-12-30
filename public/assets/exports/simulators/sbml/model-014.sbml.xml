@@ -1,41 +1,54 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<sbml xmlns="http://www.sbml.org/sbml/level3/version2/core" level="3" version="2">
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
   <model id="cortexia_model_014" name="MODEL-014: Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse">
     <notes>
       <body xmlns="http://www.w3.org/1999/xhtml">
-        <p>Requires simultaneous presynaptic glutamate release and postsynaptic depolarization to expel Mg2+ and pass Ca2+/Na+. Scale: L4 | Family: Conductance-Based Synapses | Default Solver: SOLVER-RK4 (dt=0.1 ms).</p>
+        <p>MODEL-014: Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse</p>
+        <p>Equations and default parameters of the CORTEXIA browser model. Current clamp: the magnesium block changes with the postsynaptic voltage.</p>
+        <p>Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).</p>
+        <p>References: REF-TRAYNELIS-2010, REF-DESTEXHE-1994. For education and research, not for clinical use.</p>
+        <p>Time is in milliseconds. Simulate 400 ms with steps of 0.1 ms or smaller.</p>
       </body>
     </notes>
-    <listOfCompartments>
-      <compartment id="neural_compartment" name="L4" spatialDimensions="3" size="1" constant="true" />
-    </listOfCompartments>
-    <listOfSpecies>
-      <species id="A_NMDA" name="NMDA rise state" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-      <species id="B_NMDA" name="NMDA decay state" compartment="neural_compartment" initialConcentration="0.0" hasOnlySubstanceUnits="false" boundaryCondition="false" constant="false" />
-    </listOfSpecies>
     <listOfParameters>
-      <parameter id="PARAM_046" name="tau_d_NMDA — NMDA Receptor Slow Decay Time Constant" value="100.0" constant="true" />
-      <parameter id="PARAM_047" name="Mg_out_NMDA — Extracellular Magnesium Concentration [Mg2+]_o" value="1.0" constant="true" />
+      <parameter id="tau_d_NMDA" value="100" constant="true"/>
+      <parameter id="Mg_out_NMDA" value="1" constant="true"/>
+      <parameter id="tau_r_NMDA" value="2" constant="true"/>
+      <parameter id="g_NMDA" value="1" constant="true"/>
+      <parameter id="E_NMDA" value="0" constant="true"/>
+      <parameter id="C_post" value="200" constant="true"/>
+      <parameter id="gL_post" value="10" constant="true"/>
+      <parameter id="EL_post" value="-70" constant="true"/>
+      <parameter id="t_interval" value="20" constant="true"/>
+      <parameter id="A_NMDA" value="0" constant="false"/>
+      <parameter id="B_NMDA" value="0" constant="false"/>
+      <parameter id="V" value="-70" constant="false"/>
+      <parameter id="t_next" value="10" constant="false"/>
+      <parameter id="n_left" value="1" constant="false"/>
+      <parameter id="q_N" constant="false"/>
+      <parameter id="norm_N" constant="false"/>
+      <parameter id="unblock" constant="false"/>
+      <parameter id="g_open" constant="false"/>
     </listOfParameters>
     <listOfRules>
-      <rateRule variable="A_NMDA">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>A_NMDA</ci>
-          </apply>
-        </math>
-      </rateRule>
-      <rateRule variable="B_NMDA">
-        <math xmlns="http://www.w3.org/1998/Math/MathML">
-          <apply>
-            <minus />
-            <cn>0.0</cn>
-            <ci>B_NMDA</ci>
-          </apply>
-        </math>
-      </rateRule>
+      <assignmentRule variable="q_N"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><ci>tau_r_NMDA</ci><ci>tau_d_NMDA</ci></apply></math></assignmentRule>
+      <assignmentRule variable="norm_N"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><cn>1</cn><apply><minus/><apply><power/><ci>q_N</ci><apply><divide/><ci>tau_r_NMDA</ci><apply><minus/><ci>tau_d_NMDA</ci><ci>tau_r_NMDA</ci></apply></apply></apply><apply><power/><ci>q_N</ci><apply><divide/><ci>tau_d_NMDA</ci><apply><minus/><ci>tau_d_NMDA</ci><ci>tau_r_NMDA</ci></apply></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="unblock"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><cn>1</cn><apply><plus/><cn>1</cn><apply><times/><apply><divide/><ci>Mg_out_NMDA</ci><cn>3.57</cn></apply><apply><exp/><apply><times/><apply><minus/><cn>0.062</cn></apply><ci>V</ci></apply></apply></apply></apply></apply></math></assignmentRule>
+      <assignmentRule variable="g_open"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><times/><apply><times/><apply><times/><ci>g_NMDA</ci><ci>norm_N</ci></apply><apply><minus/><ci>B_NMDA</ci><ci>A_NMDA</ci></apply></apply><ci>unblock</ci></apply></math></assignmentRule>
+      <rateRule variable="A_NMDA"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>A_NMDA</ci></apply><ci>tau_r_NMDA</ci></apply></math></rateRule>
+      <rateRule variable="B_NMDA"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><ci>B_NMDA</ci></apply><ci>tau_d_NMDA</ci></apply></math></rateRule>
+      <rateRule variable="V"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><divide/><apply><minus/><apply><times/><apply><minus/><ci>gL_post</ci></apply><apply><minus/><ci>V</ci><ci>EL_post</ci></apply></apply><apply><times/><ci>g_open</ci><apply><minus/><ci>V</ci><ci>E_NMDA</ci></apply></apply></apply><ci>C_post</ci></apply></math></rateRule>
     </listOfRules>
+    <listOfEvents>
+      <event id="event_1" useValuesFromTriggerTime="true">
+        <trigger initialValue="false" persistent="true"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><and/><apply><geq/><csymbol encoding="text" definitionURL="http://www.sbml.org/sbml/symbols/time">t</csymbol><ci>t_next</ci></apply><apply><gt/><ci>n_left</ci><cn>0</cn></apply></apply></math></trigger>
+        <listOfEventAssignments>
+          <eventAssignment variable="A_NMDA"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>A_NMDA</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="B_NMDA"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>B_NMDA</ci><cn>1</cn></apply></math></eventAssignment>
+          <eventAssignment variable="t_next"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><plus/><ci>t_next</ci><ci>t_interval</ci></apply></math></eventAssignment>
+          <eventAssignment variable="n_left"><math xmlns="http://www.w3.org/1998/Math/MathML"><apply><minus/><ci>n_left</ci><cn>1</cn></apply></math></eventAssignment>
+        </listOfEventAssignments>
+      </event>
+    </listOfEvents>
   </model>
 </sbml>

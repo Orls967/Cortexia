@@ -1,26 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" id="cortexia_model_019">
-  <notes>CORTEXIA v1.0.0 Educational Export — MODEL-019: Wong-Wang Two-Population Decision Attractor Model (Neural Population Rate Models, scale L6). Models perceptual evidence accumulation and working memory persistence via slow NMDA recurrent excitation and mutual inhibition. Non-clinical educational model.</notes>
-  <ComponentType name="Cortexia_model_019" description="2D stochastic NMDA attractor SDE system">
-    <Parameter name="J_self_WW" dimension="nA" description="PARAM-059: Wong-Wang Recurrent NMDA Self-Excitation J_11 (default=0.2609 nA)" />
-    <Parameter name="J_cross_WW" dimension="nA" description="PARAM-060: Wong-Wang Mutual Cross-Inhibition J_12 (default=0.0497 nA)" />
+<neuroml xmlns="http://www.neuroml.org/schema/neuroml2" id="cortexia_model_019">
+  <notes>MODEL-019: Wong-Wang Two-Population Decision Attractor Model
+Equations and default parameters of the CORTEXIA browser model. Without the synaptic noise of the app, so the stronger input always wins.
+Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+References: REF-GERSTNER-2014. For education and research, not for clinical use.
+
+Defines the LEMS component type CortexiaModel019. All quantities are plain numbers in the units above.
+Include this file in a LEMS simulation (jNeuroML, pyNeuroML) with dt = 0.5 ms.</notes>
+  <ComponentType name="CortexiaModel019" description="MODEL-019: Wong-Wang Two-Population Decision Attractor Model">
+    <Parameter name="J_self_WW" dimension="none"/>
+    <Parameter name="J_cross_WW" dimension="none"/>
+    <Parameter name="coherence" dimension="none"/>
+    <Parameter name="mu0" dimension="none"/>
+    <Parameter name="stim_on" dimension="none"/>
+    <Parameter name="stim_dur" dimension="none"/>
+    <Parameter name="I0" dimension="none"/>
+    <Parameter name="tau_S" dimension="none"/>
+    <Parameter name="gamma_WW" dimension="none"/>
+    <Constant name="MSEC" dimension="time" value="1ms"/>
+    <Exposure name="S1" dimension="none"/>
+    <Exposure name="S2" dimension="none"/>
     <Dynamics>
-      <StateVariable name="S_1" dimension="dimensionless" exposure="S_1" />
-      <StateVariable name="S_2" dimension="dimensionless" exposure="S_2" />
+      <StateVariable name="S1" dimension="none" exposure="S1"/>
+      <StateVariable name="S2" dimension="none" exposure="S2"/>
+      <ConditionalDerivedVariable name="gate" dimension="none">
+        <Case condition="(t / MSEC) .geq. stim_on .and. (t / MSEC) .lt. stim_on + stim_dur" value="1"/>
+        <Case value="0"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="x_in1" dimension="none" value="J_self_WW * S1 - J_cross_WW * S2 + I0 + gate * 0.00052 * mu0 * (1 + coherence / 100)"/>
+      <DerivedVariable name="x_in2" dimension="none" value="J_self_WW * S2 - J_cross_WW * S1 + I0 + gate * 0.00052 * mu0 * (1 - coherence / 100)"/>
+      <DerivedVariable name="u1" dimension="none" value="270 * x_in1 - 108"/>
+      <ConditionalDerivedVariable name="r1" dimension="none">
+        <Case condition="abs(u1) .lt. 0.000001" value="1 / 0.154"/>
+        <Case value="u1 / (1 - exp(-0.154 * u1))"/>
+      </ConditionalDerivedVariable>
+      <DerivedVariable name="u2" dimension="none" value="270 * x_in2 - 108"/>
+      <ConditionalDerivedVariable name="r2" dimension="none">
+        <Case condition="abs(u2) .lt. 0.000001" value="1 / 0.154"/>
+        <Case value="u2 / (1 - exp(-0.154 * u2))"/>
+      </ConditionalDerivedVariable>
+      <TimeDerivative variable="S1" value="(-S1 / tau_S + (1 - S1) * gamma_WW * r1 * 0.001) / MSEC"/>
+      <TimeDerivative variable="S2" value="(-S2 / tau_S + (1 - S2) * gamma_WW * r2 * 0.001) / MSEC"/>
       <OnStart>
-        <StateAssignment variable="S_1" value="0.1" />
-        <StateAssignment variable="S_2" value="0.1" />
+        <StateAssignment variable="S1" value="0.1"/>
+        <StateAssignment variable="S2" value="0.1"/>
       </OnStart>
     </Dynamics>
   </ComponentType>
-  <annotation>
-    <cortexiaEquations modelId="MODEL-019" solver="SOLVER-EULER-MARUYAMA" defaultDtMs="0.5">
-      <equation id="EQ-058" name="Wong-Wang Competing NMDA Decision Attractor SDE" lhsUnit="1/ms" rhsUnit="1/ms">\frac{dS_i}{dt} = -\frac{S_i}{\tau_S} + (1 - S_i)\gamma H(x_i), \qquad i \in \{1, 2\}</equation>
-      <equation id="EQ-059" name="Abbott-Chance Gain-Modulated Population Input-Output Function" lhsUnit="Hz" rhsUnit="Hz">H(x_i) = \frac{a x_i - b}{1 - \exp[-d(a x_i - b)]}</equation>
-      <equation id="EQ-078" name="Euler-Maruyama Stochastic Differential Equation Update" lhsUnit="state_unit" rhsUnit="state_unit">\mathbf{y}_{n+1} = \mathbf{y}_n + \mathbf{f}(t_n, \mathbf{y}_n)h + \mathbf{G}(t_n, \mathbf{y}_n)\sqrt{h}\,\boldsymbol{\xi}_n, \qquad \boldsymbol{\xi}_n \sim \mathcal{N}(\mathbf{0}, \mathbf{I})</equation>
-    </cortexiaEquations>
-    <references>
-      <reference id="REF-GERSTNER-2014" />
-    </references>
-  </annotation>
+  <CortexiaModel019 id="CortexiaModel019_default" J_self_WW="0.2609" J_cross_WW="0.0497" coherence="6.4" mu0="30" stim_on="500" stim_dur="2000" I0="0.3255" tau_S="100" gamma_WW="0.641"/>
 </neuroml>

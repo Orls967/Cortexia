@@ -1,56 +1,68 @@
-TITLE CORTEXIA MODEL-017 — Wilson-Cowan Excitatory-Inhibitory Population Model
+TITLE MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model
 COMMENT
-  CORTEXIA v1.0.0 NEURON NMODL Mechanism Export
-  Model Family: FAM-10 (Neural Population Rate Models) | Scale: L6
-  Default Solver: SOLVER-RK4 (dt = 0.1 ms)
-  Educational computational neuroscience mechanism; non-clinical.
+  MODEL-017: Wilson-Cowan Excitatory-Inhibitory Population Model
+  Equations and default parameters of the CORTEXIA browser model.
+  Units: ms, mV; currents, conductances and capacitances as in the app (µA/cm2, mS/cm2, µF/cm2 or pA, nS, pF).
+  References: REF-WILSON-COWAN-1972. For education and research, not for clinical use.
+
+  Point process with its own state variables (it does not use the section's voltage v).
+  Compile with nrnivmodl, insert as CortexiaModel017, and use a fixed step of 0.1 ms (cvode off).
 ENDCOMMENT
 
 NEURON {
-    SUFFIX cortexia_model_017
-    NONSPECIFIC_CURRENT i
-    RANGE gbar, e_rev, tau_w, i
+    POINT_PROCESS CortexiaModel017
+    RANGE rE, rI, w_EE_WC, w_EI_WC, w_IE_WC, w_II, P_ext_WC, Q_ext, tau_E, tau_I, a_E, theta_E, a_I, theta_I, r_E, r_I, S_E, S_I
 }
 
-UNITS {
-    (mA) = (milliamp)
-    (mV) = (millivolt)
-    (S)  = (siemens)
-}
+UNITSOFF
 
 PARAMETER {
-    gbar = 0.036 (S/cm2)
-    e_rev = -65.0 (mV)
-    tau_w = 12.5 (ms)
-    vhalf = -40.0 (mV)
-    kslope = 6.5 (mV)
-}
-
-ASSIGNED {
-    v (mV)
-    i (mA/cm2)
-    w_inf
+    w_EE_WC = 16
+    w_EI_WC = 12
+    w_IE_WC = 15
+    w_II = 3
+    P_ext_WC = 1.25
+    Q_ext = 0
+    tau_E = 10
+    tau_I = 20
+    a_E = 1.3
+    theta_E = 4
+    a_I = 2
+    theta_I = 3.7
+    r_E = 1
+    r_I = 1
 }
 
 STATE {
-    w
+    rE
+    rI
+}
+
+ASSIGNED {
+    dt
+    S_E
+    S_I
 }
 
 INITIAL {
-    rates(v)
-    w = w_inf
+    rE = 0.1
+    rI = 0.05
+    rates()
 }
 
 BREAKPOINT {
-    SOLVE states METHOD cnexp
-    i = gbar * w * (v - e_rev)
+    SOLVE states METHOD derivimplicit
 }
 
 DERIVATIVE states {
-    rates(v)
-    w' = (w_inf - w) / tau_w
+    rates()
+    rE' = (-rE + (1 - r_E * rE) * S_E) / tau_E
+    rI' = (-rI + (1 - r_I * rI) * S_I) / tau_I
 }
 
-PROCEDURE rates(v (mV)) {
-    w_inf = 1.0 / (1.0 + exp(-(v - vhalf) / kslope))
+PROCEDURE rates() {
+    S_E = 1 / (1 + exp(-a_E * (w_EE_WC * rE - w_EI_WC * rI + P_ext_WC - theta_E))) - 1 / (1 + exp(a_E * theta_E))
+    S_I = 1 / (1 + exp(-a_I * (w_IE_WC * rE - w_II * rI + Q_ext - theta_I))) - 1 / (1 + exp(a_I * theta_I))
 }
+
+UNITSON
