@@ -1,31 +1,157 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-013",
-  "title": "COBA-LIF High-Conductance State & Shunting Inhibition",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-006",
-  "primaryScale": "L3",
-  "hypothesis": "Simultaneous balanced E/I conductance bombardment slashes effective membrane time constant tau_eff and divisively shunts EPSPs.",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-013",
+ "title": "COBA-LIF High-Conductance State & Shunting Inhibition",
+ "question": "What changes when thousands of synapses are active?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-006",
+ "hypothesis": "Simultaneous balanced E/I conductance bombardment slashes effective membrane time constant tau_eff and divisively shunts EPSPs.",
+ "steps": {
+  "change": "Rates of excitatory and inhibitory input",
+  "measure": "Effective time constant and firing",
+  "result": "The time constant falls from 16 to 6.4 and 3 ms. The cell reacts faster but each input counts less."
+ },
+ "runs": [
+  {
+   "label": "Quiet",
+   "modelId": "MODEL-006",
+   "config": {
+    "params": {
+     "C_m_COBA": 200,
+     "g_L_COBA": 10,
+     "E_L": -70,
+     "V_th": -50,
+     "V_reset": -65,
+     "tau_ref": 2,
+     "E_E": 0,
+     "E_I": -75,
+     "tau_E": 5,
+     "tau_I": 10,
+     "w_E": 0.6,
+     "w_I": 2,
+     "rate_E": 300,
+     "rate_I": 60
+    },
+    "initial": {
+     "V": -70,
+     "g_E": 0,
+     "g_I": 0
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 250,
+     "baseline": 0,
+     "startMs": 100,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.1,
-    "durationMs": 300.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 1000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "g_E baseline (nS)",
-    "g_I shunting conductance (nS)"
-  ],
-  "dependentMetrics": [
-    "Effective time constant tau_eff (ms)",
-    "EPSP peak attenuation"
-  ],
-  "validationCaseId": "VAL-LIF-001",
-  "references": [
-    "REF-DESTEXHE-1994"
-  ]
+  {
+   "label": "Balanced",
+   "modelId": "MODEL-006",
+   "config": {
+    "params": {
+     "C_m_COBA": 200,
+     "g_L_COBA": 10,
+     "E_L": -70,
+     "V_th": -50,
+     "V_reset": -65,
+     "tau_ref": 2,
+     "E_E": 0,
+     "E_I": -75,
+     "tau_E": 5,
+     "tau_I": 10,
+     "w_E": 0.6,
+     "w_I": 2,
+     "rate_E": 3000,
+     "rate_I": 600
+    },
+    "initial": {
+     "V": -70,
+     "g_E": 0,
+     "g_I": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Strong inhibition",
+   "modelId": "MODEL-006",
+   "config": {
+    "params": {
+     "C_m_COBA": 200,
+     "g_L_COBA": 10,
+     "E_L": -70,
+     "V_th": -50,
+     "V_reset": -65,
+     "tau_ref": 2,
+     "E_E": 0,
+     "E_I": -75,
+     "tau_E": 5,
+     "tau_I": 10,
+     "w_E": 0.6,
+     "w_I": 2,
+     "rate_E": 3000,
+     "rate_I": 2400
+    },
+    "initial": {
+     "V": -70,
+     "g_E": 0,
+     "g_I": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-LIF-001",
+ "references": [
+  "REF-DESTEXHE-1994"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

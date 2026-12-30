@@ -43,7 +43,7 @@ export interface ParamSpec {
   options?: { value: number; label: string }[];
 }
 
-export type StimulusKind = 'none' | 'step' | 'pulse-train' | 'ramp' | 'sine' | 'ou-noise';
+export type StimulusKind = 'none' | 'step' | 'pulse-train' | 'ramp' | 'sine' | 'chirp' | 'burst-train' | 'ou-noise' | 'poisson';
 
 export interface StimulusConfig {
   kind: StimulusKind;
@@ -53,15 +53,17 @@ export interface StimulusConfig {
   baseline: number;
   startMs: number;
   durationMs: number;
-  /** pulse-train: pulse width and inter-pulse interval (onset to onset). */
+  /** pulse-train and burst-train: pulse width and inter-pulse interval (onset to onset). burst-train repeats `pulseCount` pulses at `frequencyHz`. */
   pulseWidthMs: number;
   pulseIntervalMs: number;
   pulseCount: number;
   /** Amplitude scale of the second and later pulses (paired-pulse probes). */
   laterPulseScale: number;
-  /** sine: frequency in Hz. */
+  /** sine: frequency in Hz; chirp: first frequency; burst-train: bursts per second; poisson: mean events per second. */
   frequencyHz: number;
-  /** ou-noise: standard deviation and correlation time. */
+  /** chirp: frequency reached at the end (default: `frequencyHz`). */
+  endFrequencyHz?: number;
+  /** ou-noise: standard deviation and correlation time; poisson uses `tauMs` as the decay of each event. */
   sigma: number;
   tauMs: number;
 }

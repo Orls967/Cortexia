@@ -1,30 +1,82 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-012",
-  "title": "CUBA-LIF Analytical vs Numerical f-I Curve Verification",
-  "experimentType": "EXP_PARAM_SWEEP",
-  "modelId": "MODEL-005",
-  "primaryScale": "L3",
-  "hypothesis": "Simulated LIF firing rates across suprathreshold currents match the logarithmic analytical solution within <0.2%.",
-  "executionConfig": {
-    "solverId": "SOLVER-EXACT-LIF",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-012",
+ "title": "CUBA-LIF Analytical vs Numerical f-I Curve Verification",
+ "question": "Does the simulation match the exact formula?",
+ "experimentType": "EXP_PARAM_SWEEP",
+ "modelId": "MODEL-005",
+ "hypothesis": "Simulated LIF firing rates across suprathreshold currents match the logarithmic analytical solution within <0.2%.",
+ "steps": {
+  "change": "Current from 150 to 600 pA",
+  "measure": "Firing rate, simulated and calculated",
+  "result": "The largest difference is below 0.001 %. Firing starts at 200 pA."
+ },
+ "runs": [
+  {
+   "label": "Injected current: 375 of 150 to 600",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 375,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
     "dtMs": 0.1,
-    "durationMs": 500.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
-  },
-  "independentVariables": [
-    "I_ext (200..600 pA)"
-  ],
-  "dependentMetrics": [
-    "Simulated vs analytical firing rate (Hz)"
-  ],
-  "validationCaseId": "VAL-LIF-001",
-  "references": [
-    "REF-ABBOTT-1999",
-    "REF-DAYAN-2001"
+    "durationMs": 5000,
+    "seed": 42
+   }
+  }
+ ],
+ "sweep": {
+  "key": "stimulus.amplitude",
+  "values": [
+   150,
+   175,
+   200,
+   225,
+   250,
+   275,
+   300,
+   325,
+   350,
+   375,
+   400,
+   425,
+   450,
+   475,
+   500,
+   525,
+   550,
+   575,
+   600
   ]
+ },
+ "validationCaseId": "VAL-LIF-001",
+ "references": [
+  "REF-ABBOTT-1999",
+  "REF-DAYAN-2001"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

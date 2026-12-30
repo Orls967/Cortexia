@@ -1,33 +1,60 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-036",
-  "title": "Dopamine TD-RL Conditioning: US-to-CS Shift & Omission Dip",
-  "experimentType": "EXP_TIME_SERIES",
-  "modelId": "MODEL-026",
-  "primaryScale": "L9",
-  "hypothesis": "Across Pavlovian conditioning trials, phasic RPE delta_t transfers from reward delivery (US) to the predictive cue (CS) and dips negative when expected reward is omitted.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "durationMs": 5000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
-  },
-  "independentVariables": [
-    "alpha_TDRL",
-    "gamma_TDRL",
-    "Reward omission trial"
-  ],
-  "dependentMetrics": [
-    "Phasic RPE delta_t at CS and US",
-    "Value function V(t)"
-  ],
-  "validationCaseId": "VAL-TDRL-001",
-  "references": [
-    "REF-SCHULTZ-1997",
-    "REF-SUTTON-BARTO-2018"
-  ]
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-036",
+ "title": "Dopamine TD-RL Conditioning: US-to-CS Shift & Omission Dip",
+ "question": "What does dopamine report?",
+ "experimentType": "EXP_TIME_SERIES",
+ "modelId": "MODEL-026",
+ "hypothesis": "Across Pavlovian conditioning trials, phasic RPE delta_t transfers from reward delivery (US) to the predictive cue (CS) and dips negative when expected reward is omitted.",
+ "steps": {
+  "change": "A cue, then a reward one second later; at last no reward",
+  "measure": "Prediction error within a trial",
+  "result": "Before learning the signal comes with the reward (1), after learning with the cue (0.6). Without the reward it dips to -1."
+ },
+ "runs": [
+  {
+   "label": "Learning",
+   "modelId": "MODEL-026",
+   "config": {
+    "params": {
+     "alpha_TDRL": 0.15,
+     "gamma_TDRL": 0.95,
+     "tau_e_TDRL": 1000,
+     "bin_ms": 100,
+     "t_cs": 500,
+     "t_us": 1500,
+     "trial_ms": 2500,
+     "reward": 1,
+     "p_reward": 1,
+     "omission": 1
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-FE",
+    "dtMs": 1,
+    "durationMs": 60,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-TDRL-001",
+ "references": [
+  "REF-SCHULTZ-1997",
+  "REF-SUTTON-BARTO-2018"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

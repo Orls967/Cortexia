@@ -854,3 +854,26 @@ label {
 .cx-mx[aria-pressed='true'] { border-color: var(--accent-ice-blue); }
 .cx-mx img { display: block; width: 100%; height: auto; image-rendering: pixelated; border-radius: 4px; }
 .cx-table-wrap { overflow-x: auto; max-width: 100%; }
+
+/* ---------- Physiology and Lab ---------- */
+.cx-atlas h3 { margin: 4px 0 0; font-size: 14px; }
+.cx-widget { width: 100%; max-width: 760px; height: 560px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); background: var(--bg-surface-deep); }
+.cx-bands { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
+.cx-band { display: flex; flex-direction: column; gap: 6px; font-size: 12px; min-width: 0; }
+.cx-band strong { font-size: 14px; }
+.cx-band img { width: 100%; height: auto; border-radius: var(--radius-md); }
+.cx-band p { flex: 1; color: var(--text-secondary); }
+.cx-sounds { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 8px 16px; font-size: 13px; }
+.cx-sounds li { display: flex; align-items: center; gap: 10px; }
+.cx-sounds .cx-btn { flex-shrink: 0; min-width: 76px; }
+.cx-sounds span { color: var(--text-secondary); }
+.cx-sounds strong { color: var(--text-primary); display: block; }
+.cx-scalp { width: 100%; max-width: 460px; height: auto; }
+.cx-scalp > circle, .cx-scalp > path, .cx-scalp > ellipse { fill: var(--bg-surface-sub); stroke: var(--text-muted); stroke-width: 1.4; }
+.cx-scalp > line { stroke: var(--accent-indicator-amber); stroke-width: 1.8; }
+.cx-scalp g { cursor: pointer; outline: none; }
+.cx-scalp g circle { fill: var(--bg-surface-deep); stroke: var(--accent-ice-blue); }
+.cx-scalp g text { fill: var(--text-primary); font-weight: 600; pointer-events: none; }
+.cx-scalp g.on circle { fill: var(--accent-ice-blue); }
+.cx-scalp g.on text { fill: var(--bg-surface-deep); }
+.cx-scalp g:focus-visible circle { stroke: var(--accent-indicator-amber); stroke-width: 2.5; }

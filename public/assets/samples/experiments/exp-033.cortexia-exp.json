@@ -1,31 +1,106 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-033",
-  "title": "BCM Sliding-Threshold Orientation Selectivity & Bidirectional Plasticity",
-  "experimentType": "EXP_SINGLE_PARAM",
-  "modelId": "MODEL-023",
-  "primaryScale": "L4",
-  "hypothesis": "Sliding modification threshold theta_M (~ <y^2>) stabilizes synaptic competition so the neuron becomes selective to a single preferred input pattern.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "durationMs": 10000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-033",
+ "title": "BCM Sliding-Threshold Orientation Selectivity & Bidirectional Plasticity",
+ "question": "How does a neuron become selective?",
+ "experimentType": "EXP_SINGLE_PARAM",
+ "modelId": "MODEL-023",
+ "hypothesis": "Sliding modification threshold theta_M (~ <y^2>) stabilizes synaptic competition so the neuron becomes selective to a single preferred input pattern.",
+ "steps": {
+  "change": "Two input patterns in turn; a threshold that follows the activity",
+  "measure": "Response to each pattern",
+  "result": "At first both patterns count alike. At the end the selectivity is 1 (1 means that only one pattern works)."
+ },
+ "runs": [
+  {
+   "label": "Fast threshold",
+   "modelId": "MODEL-023",
+   "config": {
+    "params": {
+     "rule": 2,
+     "alpha_Oja": 1,
+     "tau_theta_BCM": 1000,
+     "tau_w": 3000,
+     "w_max": 5,
+     "rho_in": 0.8,
+     "sigma_1": 1,
+     "sigma_2": 0.7,
+     "pattern_sep": 90,
+     "T_pres": 10,
+     "pattern_noise": 0.02
+    },
+    "initial": {
+     "w_1": 0.5,
+     "w_2": 0.2,
+     "theta_M": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 1,
+    "durationMs": 50000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "tau_theta_BCM",
-    "Stimulus presentation rate"
-  ],
-  "dependentMetrics": [
-    "Selectivity index",
-    "Threshold trajectory theta_M(t)"
-  ],
-  "validationCaseId": "VAL-OJA-001",
-  "references": [
-    "REF-BCM-1982"
-  ]
+  {
+   "label": "Slow threshold",
+   "modelId": "MODEL-023",
+   "config": {
+    "params": {
+     "rule": 2,
+     "alpha_Oja": 1,
+     "tau_theta_BCM": 1300,
+     "tau_w": 1000,
+     "w_max": 5,
+     "rho_in": 0.8,
+     "sigma_1": 1,
+     "sigma_2": 0.7,
+     "pattern_sep": 90,
+     "T_pres": 10,
+     "pattern_noise": 0.02
+    },
+    "initial": {
+     "w_1": 0.5,
+     "w_2": 0.2,
+     "theta_M": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 1,
+    "durationMs": 40000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-OJA-001",
+ "references": [
+  "REF-BCM-1982"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

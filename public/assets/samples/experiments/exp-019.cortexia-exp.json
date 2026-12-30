@@ -1,29 +1,104 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-019",
-  "title": "Rall 3/2 Dendritic Branch Impedance Matching Test",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-010",
-  "primaryScale": "L2",
-  "hypothesis": "Action potential or subthreshold wave propagates smoothly across a bifurcation when d_parent^(3/2) = sum d_child^(3/2), but reflects/fails when mismatched.",
-  "executionConfig": {
-    "solverId": "SOLVER-CRANK-NICOLSON",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-019",
+ "title": "Rall 3/2 Dendritic Branch Impedance Matching Test",
+ "question": "When does a branch point disturb a signal?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-010",
+ "hypothesis": "Action potential or subthreshold wave propagates smoothly across a bifurcation when d_parent^(3/2) = sum d_child^(3/2), but reflects/fails when mismatched.",
+ "steps": {
+  "change": "Thickness of the two daughter branches",
+  "measure": "Steady voltage along the dendrite",
+  "result": "With daughters of 63 % of the parent the profile is smooth, as in one single cable. With thicker ones the far end reaches 0.0698 instead of 0.0994 mV."
+ },
+ "runs": [
+  {
+   "label": "Matched (0.63)",
+   "modelId": "MODEL-010",
+   "config": {
+    "params": {
+     "lambda_cable": 250,
+     "N_comp_cable": 50,
+     "length_um": 500,
+     "tau_m": 20,
+     "R_inf": 100,
+     "E_L": -70,
+     "inject_frac": 0,
+     "input_mode": 0,
+     "tau_alpha": 1,
+     "branch_mode": 1,
+     "daughter_ratio": 0.63,
+     "daughter_L": 1
+    },
+    "initial": {
+     "V_1": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 100,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-CRANK-NICOLSON",
     "dtMs": 0.05,
-    "durationMs": 100.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 250,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Daughter branch diameter ratio"
-  ],
-  "dependentMetrics": [
-    "Branch transmission ratio"
-  ],
-  "validationCaseId": "VAL-CABLE-001",
-  "references": [
-    "REF-RALL-1962"
-  ]
+  {
+   "label": "Daughters too thick (1.0)",
+   "modelId": "MODEL-010",
+   "config": {
+    "params": {
+     "lambda_cable": 250,
+     "N_comp_cable": 50,
+     "length_um": 500,
+     "tau_m": 20,
+     "R_inf": 100,
+     "E_L": -70,
+     "inject_frac": 0,
+     "input_mode": 0,
+     "tau_alpha": 1,
+     "branch_mode": 1,
+     "daughter_ratio": 1,
+     "daughter_L": 1
+    },
+    "initial": {
+     "V_1": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 100,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "durationMs": 250,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-CABLE-001",
+ "references": [
+  "REF-RALL-1962"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

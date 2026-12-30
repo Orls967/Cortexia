@@ -1,31 +1,99 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-002",
-  "title": "Hodgkin-Huxley Repetitive Firing f-I Curve Sweep",
-  "experimentType": "EXP_PARAM_SWEEP",
-  "modelId": "MODEL-001",
-  "primaryScale": "L3",
-  "hypothesis": "Sweeping constant current I_ext from 0 to 30 uA/cm^2 reveals a Type II discontinuous onset of repetitive spiking near 65 Hz.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-002",
+ "title": "Hodgkin-Huxley Repetitive Firing f-I Curve Sweep",
+ "question": "How does the firing rate depend on the input?",
+ "experimentType": "EXP_PARAM_SWEEP",
+ "modelId": "MODEL-001",
+ "hypothesis": "Sweeping constant current I_ext from 0 to 30 uA/cm^2 reveals a Type II discontinuous onset of repetitive spiking near 65 Hz.",
+ "steps": {
+  "change": "Constant current from 0 to 30 µA/cm² in 31 steps",
+  "measure": "Firing rate over 500 ms",
+  "result": "Steady firing starts at 7 µA/cm² and at once with 58.3 Hz. Slower rhythms are not possible."
+ },
+ "runs": [
+  {
+   "label": "Injected current density: 15 of 0 to 30",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.01,
-    "durationMs": 200.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
-  },
-  "independentVariables": [
-    "I_ext (0..30 uA/cm^2)"
-  ],
-  "dependentMetrics": [
-    "Firing rate f (Hz)",
-    "Mean ISI (ms)"
-  ],
-  "validationCaseId": "VAL-HH-002",
-  "references": [
-    "REF-HH-1952",
-    "REF-GERSTNER-2014"
+    "durationMs": 500,
+    "seed": 42
+   }
+  }
+ ],
+ "sweep": {
+  "key": "stimulus.amplitude",
+  "values": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30
   ]
+ },
+ "validationCaseId": "VAL-HH-002",
+ "references": [
+  "REF-HH-1952",
+  "REF-GERSTNER-2014"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

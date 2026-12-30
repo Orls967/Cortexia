@@ -1,81 +1,81 @@
-delta_t_ms,delta_w_percent,regime
--80,-3.958,LTD
--78,-4.199,LTD
--76,-4.456,LTD
--74,-4.729,LTD
--72,-5.018,LTD
--70,-5.325,LTD
--68,-5.650,LTD
--66,-5.996,LTD
--64,-6.362,LTD
--62,-6.751,LTD
--60,-7.164,LTD
--58,-7.602,LTD
--56,-8.067,LTD
--54,-8.560,LTD
--52,-9.084,LTD
--50,-9.639,LTD
--48,-10.228,LTD
--46,-10.854,LTD
--44,-11.517,LTD
--42,-12.222,LTD
--40,-12.969,LTD
--38,-13.762,LTD
--36,-14.603,LTD
--34,-15.496,LTD
--32,-16.444,LTD
--30,-17.449,LTD
--28,-18.516,LTD
--26,-19.648,LTD
--24,-20.850,LTD
--22,-22.124,LTD
--20,-23.477,LTD
--18,-24.913,LTD
--16,-26.436,LTD
--14,-28.052,LTD
--12,-29.768,LTD
--10,-31.588,LTD
--8,-33.519,LTD
--6,-35.569,LTD
--4,-37.743,LTD
--2,-40.051,LTD
-2,68.979,LTP
-4,61.238,LTP
-6,54.365,LTP
-8,48.263,LTP
-10,42.846,LTP
-12,38.037,LTP
-14,33.768,LTP
-16,29.978,LTP
-18,26.614,LTP
-20,23.627,LTP
-22,20.975,LTP
-24,18.621,LTP
-26,16.531,LTP
-28,14.676,LTP
-30,13.029,LTP
-32,11.566,LTP
-34,10.268,LTP
-36,9.116,LTP
-38,8.093,LTP
-40,7.184,LTP
-42,6.378,LTP
-44,5.662,LTP
-46,5.027,LTP
-48,4.463,LTP
-50,3.962,LTP
-52,3.517,LTP
-54,3.122,LTP
-56,2.772,LTP
-58,2.461,LTP
-60,2.185,LTP
-62,1.939,LTP
-64,1.722,LTP
-66,1.528,LTP
-68,1.357,LTP
-70,1.205,LTP
-72,1.069,LTP
-74,0.949,LTP
-76,0.843,LTP
-78,0.748,LTP
-80,0.664,LTP
+delta_t_ms,delta_w_percent,regime,source
+-80,-2.542,LTD,fitted curve
+-78,-2.698,LTD,fitted curve
+-76,-2.862,LTD,fitted curve
+-74,-3.038,LTD,fitted curve
+-72,-3.223,LTD,fitted curve
+-70,-3.420,LTD,fitted curve
+-68,-3.629,LTD,fitted curve
+-66,-3.851,LTD,fitted curve
+-64,-4.087,LTD,fitted curve
+-62,-4.337,LTD,fitted curve
+-60,-4.602,LTD,fitted curve
+-58,-4.883,LTD,fitted curve
+-56,-5.182,LTD,fitted curve
+-54,-5.499,LTD,fitted curve
+-52,-5.835,LTD,fitted curve
+-50,-6.192,LTD,fitted curve
+-48,-6.570,LTD,fitted curve
+-46,-6.972,LTD,fitted curve
+-44,-7.398,LTD,fitted curve
+-42,-7.851,LTD,fitted curve
+-40,-8.331,LTD,fitted curve
+-38,-8.840,LTD,fitted curve
+-36,-9.381,LTD,fitted curve
+-34,-9.954,LTD,fitted curve
+-32,-10.563,LTD,fitted curve
+-30,-11.209,LTD,fitted curve
+-28,-11.894,LTD,fitted curve
+-26,-12.621,LTD,fitted curve
+-24,-13.393,LTD,fitted curve
+-22,-14.212,LTD,fitted curve
+-20,-15.081,LTD,fitted curve
+-18,-16.003,LTD,fitted curve
+-16,-16.981,LTD,fitted curve
+-14,-18.020,LTD,fitted curve
+-12,-19.121,LTD,fitted curve
+-10,-20.290,LTD,fitted curve
+-8,-21.531,LTD,fitted curve
+-6,-22.848,LTD,fitted curve
+-4,-24.245,LTD,fitted curve
+-2,-25.727,LTD,fitted curve
+2,68.979,LTP,fitted curve
+4,61.238,LTP,fitted curve
+6,54.365,LTP,fitted curve
+8,48.263,LTP,fitted curve
+10,42.846,LTP,fitted curve
+12,38.037,LTP,fitted curve
+14,33.768,LTP,fitted curve
+16,29.978,LTP,fitted curve
+18,26.614,LTP,fitted curve
+20,23.627,LTP,fitted curve
+22,20.975,LTP,fitted curve
+24,18.621,LTP,fitted curve
+26,16.531,LTP,fitted curve
+28,14.676,LTP,fitted curve
+30,13.029,LTP,fitted curve
+32,11.566,LTP,fitted curve
+34,10.268,LTP,fitted curve
+36,9.116,LTP,fitted curve
+38,8.093,LTP,fitted curve
+40,7.184,LTP,fitted curve
+42,6.378,LTP,fitted curve
+44,5.662,LTP,fitted curve
+46,5.027,LTP,fitted curve
+48,4.463,LTP,fitted curve
+50,3.962,LTP,fitted curve
+52,3.517,LTP,fitted curve
+54,3.122,LTP,fitted curve
+56,2.772,LTP,fitted curve
+58,2.461,LTP,fitted curve
+60,2.185,LTP,fitted curve
+62,1.939,LTP,fitted curve
+64,1.722,LTP,fitted curve
+66,1.528,LTP,fitted curve
+68,1.357,LTP,fitted curve
+70,1.205,LTP,fitted curve
+72,1.069,LTP,fitted curve
+74,0.949,LTP,fitted curve
+76,0.843,LTP,fitted curve
+78,0.748,LTP,fitted curve
+80,0.664,LTP,fitted curve

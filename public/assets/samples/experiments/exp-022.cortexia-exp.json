@@ -1,32 +1,118 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-022",
-  "title": "AMPA vs GABA_A Bi-Exponential Postsynaptic Kinetic Comparison",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-013",
-  "primaryScale": "L4",
-  "hypothesis": "Contrasts fast AMPA excitation (rise 0.4 ms, decay 2 ms) against slower GABA_A chloride inhibition (decay 8 ms) and temporal summation.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-022",
+ "title": "AMPA vs GABA_A Bi-Exponential Postsynaptic Kinetic Comparison",
+ "question": "How do fast excitation and inhibition differ?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-013",
+ "hypothesis": "Contrasts fast AMPA excitation (rise 0.4 ms, decay 2 ms) against slower GABA_A chloride inhibition (decay 8 ms) and temporal summation.",
+ "steps": {
+  "change": "AMPA and GABA-A receptors with their own rise and decay times",
+  "measure": "Time to peak and duration",
+  "result": "AMPA peaks after 0.8 ms, GABA-A after 1.5 ms, and GABA-A lasts four times longer."
+ },
+ "runs": [
+  {
+   "label": "Conductances",
+   "modelId": "MODEL-013",
+   "config": {
+    "params": {
+     "tau_r_AMPA": 0.4,
+     "tau_d_AMPA": 2,
+     "g_AMPA": 1,
+     "E_AMPA": 0,
+     "tau_r_GABAA": 0.5,
+     "tau_d_GABAA": 8,
+     "E_GABAA": -75,
+     "g_GABA": 1,
+     "gaba_offset": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -60,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A": 0,
+     "B": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
     "dtMs": 0.1,
-    "durationMs": 150.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 60,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "tau_r_AMPA",
-    "tau_d_AMPA",
-    "tau_d_GABAA"
-  ],
-  "dependentMetrics": [
-    "EPSP/IPSP integral (mV*ms)",
-    "Peak latency (ms)"
-  ],
-  "validationCaseId": "VAL-SYN-001",
-  "references": [
-    "REF-DESTEXHE-1994"
-  ]
+  {
+   "label": "Voltage",
+   "modelId": "MODEL-013",
+   "config": {
+    "params": {
+     "tau_r_AMPA": 0.4,
+     "tau_d_AMPA": 2,
+     "g_AMPA": 3,
+     "E_AMPA": 0,
+     "tau_r_GABAA": 0.5,
+     "tau_d_GABAA": 8,
+     "E_GABAA": -75,
+     "g_GABA": 6,
+     "gaba_offset": 2,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 1,
+     "V_hold": -70,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A": 0,
+     "B": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 100,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-SYN-001",
+ "references": [
+  "REF-DESTEXHE-1994"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

@@ -64,7 +64,7 @@ let clip = 0;
  */
 export function plot(box, o, T = DARK) {
   const pal = T === LIGHT ? SERIES.light : SERIES.dark, small = o.small ?? false, fs = small ? 9 : 10.5;
-  const L = o.bare ? 6 : small ? 40 : 54, R = o.matrix && !o.bare ? 46 : 10, B = o.bare ? 6 : o.xLabel ? (small ? 28 : 36) : 20, top = o.title ? (small ? 18 : 22) : 6;
+  const L = o.bare ? 6 : small ? 40 : 54, R = o.matrix && !o.bare && !o.noBar ? 46 : 10, B = o.bare ? 6 : o.xLabel ? (small ? 28 : 36) : 20, top = o.title ? (small ? 18 : 22) : 6;
   const legend = !o.bare && (o.legend ?? (o.curves?.length ?? 0) > 1), shown = (o.curves ?? []).filter((c) => c.label);
   let legendSvg = '', legendH = 0;
   if (legend && shown.length) {
@@ -90,7 +90,7 @@ export function plot(box, o, T = DARK) {
       const yy = m.flip ? py + ph - (Math.min(i + stepR, m.rows)) * ch : py + i * ch;
       s += `<rect x="${r(px + j * cw)}" y="${r(yy)}" width="${r(cw * stepC + 0.4)}" height="${r(ch * stepR + 0.4)}" fill="${Number.isFinite(v) ? ramp((v - lo) / (hi - lo || 1), m.diverging) : T.strong}"/>`;
     }
-    if (!o.bare) {
+    if (!o.bare && !o.noBar) {
       const bx = px + pw + 8; for (let i = 0; i < 40; i++) s += `<rect x="${r(bx)}" y="${r(py + ph - ((i + 1) * ph) / 40)}" width="9" height="${r(ph / 40 + 0.5)}" fill="${ramp(i / 39, m.diverging)}"/>`;
       s += text(bx + 4, py - 4, num(hi, 2), { size: 9, fill: T.muted, anchor: 'middle', mono: true }) + text(bx + 4, py + ph + 11, num(lo, 2), { size: 9, fill: T.muted, anchor: 'middle', mono: true });
     }
@@ -135,7 +135,7 @@ export function plot(box, o, T = DARK) {
   return s;
 }
 const fit = (s, size, max) => { let t = s; while (textWidth(t, size) > max && t.length > 4) t = `${t.slice(0, -2).trimEnd()}…`.replace('……', '…'); return t; };
-const decades = ([a, b]) => { const lo = Math.ceil(Math.min(a, b) - 1e-9), hi = Math.floor(Math.max(a, b) + 1e-9); const step = Math.max(1, Math.ceil((hi - lo) / 6)); const o = []; for (let i = lo; i <= hi; i += step) o.push(i); return o.length > 1 ? o : niceTicks(Math.min(a, b), Math.max(a, b), 4); };
+const decades = ([a, b]) => { const lo = Math.ceil(Math.min(a, b) - 1e-9), hi = Math.floor(Math.max(a, b) + 1e-9); const step = Math.max(1, Math.ceil((hi - lo) / 6)); const o = []; for (let i = lo; i <= hi; i += step) o.push(i); if (o.length > 2) return o; const q = []; for (let e = lo - 1; e <= hi + 1; e++) for (const m of [1, 2, 5]) { const v = e + Math.log10(m); if (v >= Math.min(a, b) - 1e-9 && v <= Math.max(a, b) + 1e-9) q.push(v); } return q.length > 1 ? q : niceTicks(Math.min(a, b), Math.max(a, b), 4); };
 const logLabel = (e) => { const v = 10 ** e; return Number.isInteger(e) && (e < -3 || e > 4) ? `1e${e}` : num(v, 2); };
 const decimate = (X, Y, n) => { const k = Math.max(1, Math.ceil(X.length / n)), o = []; for (let i = 0; i < X.length; i += k) o.push(Number.isFinite(X[i]) && Number.isFinite(Y[i]) ? [X[i], Y[i]] : null); return o; };
 

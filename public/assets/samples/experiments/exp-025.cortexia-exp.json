@@ -1,32 +1,98 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-025",
-  "title": "Tsodyks-Markram Short-Term Depression vs Facilitation Filter",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-016",
-  "primaryScale": "L4",
-  "hypothesis": "A 20 Hz spike train depresses monotonically in high-U0 pyramidal-pyramidal synapses (low-pass filter) but facilitates in low-U0 pyramidal-SST synapses (band/high-pass).",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-025",
+ "title": "Tsodyks-Markram Short-Term Depression vs Facilitation Filter",
+ "question": "What do synapses do during a train of spikes?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-016",
+ "hypothesis": "A 20 Hz spike train depresses monotonically in high-U0 pyramidal-pyramidal synapses (low-pass filter) but facilitates in low-U0 pyramidal-SST synapses (band/high-pass).",
+ "steps": {
+  "change": "Release probability and recovery times",
+  "measure": "Tenth response divided by the first",
+  "result": "After ten spikes the depressing synapse is at 7.9 % of its first response, the facilitating one at 163 %."
+ },
+ "runs": [
+  {
+   "label": "Depressing",
+   "modelId": "MODEL-016",
+   "config": {
+    "params": {
+     "U0_STP": 0.5,
+     "tau_rec_STP": 800,
+     "tau_facil_STP": 20,
+     "g_max": 5,
+     "tau_syn": 3,
+     "train_rate": 20,
+     "train_count": 10,
+     "train_start": 50,
+     "recovery_gap": 500
+    },
+    "initial": {
+     "x": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.1,
-    "durationMs": 600.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 1200,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "U0_STP",
-    "tau_rec_STP",
-    "tau_facil_STP",
-    "Train frequency (Hz)"
-  ],
-  "dependentMetrics": [
-    "Normalized EPSC_10 / EPSC_1 ratio"
-  ],
-  "validationCaseId": "VAL-STP-001",
-  "references": [
-    "REF-TSODYKS-1997"
-  ]
+  {
+   "label": "Facilitating",
+   "modelId": "MODEL-016",
+   "config": {
+    "params": {
+     "U0_STP": 0.1,
+     "tau_rec_STP": 100,
+     "tau_facil_STP": 750,
+     "g_max": 5,
+     "tau_syn": 3,
+     "train_rate": 20,
+     "train_count": 10,
+     "train_start": 50,
+     "recovery_gap": 500
+    },
+    "initial": {
+     "x": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1200,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-STP-001",
+ "references": [
+  "REF-TSODYKS-1997"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

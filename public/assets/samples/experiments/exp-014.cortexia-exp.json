@@ -1,29 +1,70 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-014",
-  "title": "Quadratic Integrate-and-Fire (QIF) SNIC Latency Scaling",
-  "experimentType": "EXP_PARAM_SWEEP",
-  "modelId": "MODEL-007",
-  "primaryScale": "L3",
-  "hypothesis": "Near rheobase I_rh, first-spike latency scales inversely with sqrt(I - I_rh), characteristic of a saddle-node bifurcation.",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-014",
+ "title": "Quadratic Integrate-and-Fire (QIF) SNIC Latency Scaling",
+ "question": "How long does a neuron hesitate near threshold?",
+ "experimentType": "EXP_PARAM_SWEEP",
+ "modelId": "MODEL-007",
+ "hypothesis": "Near rheobase I_rh, first-spike latency scales inversely with sqrt(I - I_rh), characteristic of a saddle-node bifurcation.",
+ "steps": {
+  "change": "Current just above the threshold of 20 pA",
+  "measure": "Time to the first spike",
+  "result": "The delay grows without limit near threshold. Between 1 and 10 pA above it the slope is -0.57; theory predicts −0.5."
+ },
+ "runs": [
+  {
+   "label": "Injected current: 25 of 20.5 to 70",
+   "modelId": "MODEL-007",
+   "config": {
+    "params": {
+     "a0_QIF": 0.08,
+     "V_c_QIF": -55,
+     "V_rest_QIF": -65,
+     "tau_m_QIF": 20,
+     "R_m_QIF": 100,
+     "V_peak_QIF": 30,
+     "V_reset_QIF": -65
+    },
+    "initial": {
+     "V": -65
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 25,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.05,
-    "durationMs": 500.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
-  },
-  "independentVariables": [
-    "I_ext near rheobase"
-  ],
-  "dependentMetrics": [
-    "First-spike latency T_lat (ms)"
-  ],
-  "validationCaseId": "VAL-LIF-001",
-  "references": [
-    "REF-GERSTNER-2014"
+    "durationMs": 3000,
+    "seed": 42
+   }
+  }
+ ],
+ "sweep": {
+  "key": "stimulus.amplitude",
+  "values": [
+   20.5,
+   21,
+   22,
+   25,
+   30,
+   40,
+   70
   ]
+ },
+ "validationCaseId": "VAL-LIF-001",
+ "references": [
+  "REF-GERSTNER-2014"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

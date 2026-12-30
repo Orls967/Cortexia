@@ -1,31 +1,92 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-017",
-  "title": "Ornstein-Uhlenbeck Colored Synaptic Noise Spike-Timing Reliability",
-  "experimentType": "EXP_STOCHASTIC_REPEAT",
-  "modelId": "MODEL-005",
-  "primaryScale": "L3",
-  "hypothesis": "Fluctuating colored noise (sigma_I > 0) elicits millisecond-precise reproducible spike rasters across 25 trials compared to flat DC steps.",
-  "executionConfig": {
-    "solverId": "SOLVER-EULER-MARUYAMA",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-017",
+ "title": "Ornstein-Uhlenbeck Colored Synaptic Noise Spike-Timing Reliability",
+ "question": "When are spikes precisely timed?",
+ "experimentType": "EXP_STOCHASTIC_REPEAT",
+ "modelId": "MODEL-005",
+ "hypothesis": "Fluctuating colored noise (sigma_I > 0) elicits millisecond-precise reproducible spike rasters across 25 trials compared to flat DC steps.",
+ "steps": {
+  "change": "Constant current, or one fluctuating current repeated 25 times",
+  "measure": "Spike times in 25 trials that start at different voltages",
+  "result": "After 500 ms the first spikes scatter by 16 ms with constant current and by less than 0.1 ms with the fluctuating one."
+ },
+ "runs": [
+  {
+   "label": "Constant current",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 215,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
     "dtMs": 0.1,
-    "durationMs": 1000.0,
-    "randomSeed": 101,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 1000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Noise sigma_I (pA)",
-    "Mean mu_I (pA)"
-  ],
-  "dependentMetrics": [
-    "Fano factor F",
-    "Cross-trial spike reliability"
-  ],
-  "validationCaseId": "VAL-LIF-001",
-  "references": [
-    "REF-DAYAN-2001"
-  ]
+  {
+   "label": "Repeated noise",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "ou-noise",
+     "amplitude": 190,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 90,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-LIF-001",
+ "references": [
+  "REF-DAYAN-2001"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

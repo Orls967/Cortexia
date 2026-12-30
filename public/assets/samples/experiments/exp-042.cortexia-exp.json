@@ -1,34 +1,37 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-042",
+ "title": "Digital Twin Exp C: Connectome Coupling & Delays -> Oscillatory Phase Locking -> Signal Analytics",
+ "question": "How do links and delays shape brain rhythms?",
+ "experimentType": "EXP_DIGITAL_TWIN",
+ "modelId": "MODEL-027",
+ "hypothesis": "Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.",
+ "steps": {
+  "change": "Coupling from 1.5 to 10, conduction speed from 15 to 6 m/s",
+  "measure": "Order over time and phase locking of all pairs",
+  "result": "Mean order rises from 0.28 to 0.96. Nearly all areas lock together, so the pattern of the links is hardly visible any more."
+ },
+ "runs": [],
+ "digitalTwin": {
   "experimentId": "EXP-042",
-  "title": "Digital Twin Exp C: Connectome Coupling & Delays -> Oscillatory Phase Locking -> Signal Analytics",
-  "experimentType": "EXP_DIGITAL_TWIN",
-  "modelId": "MODEL-027",
-  "primaryScale": "L8",
-  "hypothesis": "Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 0.5,
-    "durationMs": 10000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "MULTI_STAGE_MECHANISTIC_AND_CONCEPTUAL"
+  "parameters": {
+   "G_base": 1.5,
+   "v_base": 15,
+   "G_int": 10,
+   "v_int": 6,
+   "f0": 10,
+   "sigma_omega": 1.5,
+   "sigma_noise": 0.3,
+   "duration": 4000
   },
-  "independentVariables": [
-    "Global coupling G",
-    "Conduction velocity v (m/s)"
-  ],
-  "dependentMetrics": [
-    "Kuramoto order parameter R(t)",
-    "Pairwise PLV matrix",
-    "SC-to-PLV correlation r"
-  ],
-  "validationCaseId": "VAL-KURAMOTO-001",
-  "references": [
-    "REF-SANZ-LEON-2013",
-    "REF-BREAKSPEAR-2017",
-    "REF-LACHAUX-1999"
-  ]
+  "seed": 42
+ },
+ "validationCaseId": "VAL-KURAMOTO-001",
+ "references": [
+  "REF-SANZ-LEON-2013",
+  "REF-BREAKSPEAR-2017",
+  "REF-LACHAUX-1999"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

@@ -1,31 +1,96 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-031",
-  "title": "Vogels Inhibitory STDP Self-Organization of Detailed E/I Balance",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-022",
-  "primaryScale": "L5",
-  "hypothesis": "Turning on symmetric iSTDP automatically scales I-to-E weights to cancel runaway excitation and clamp postsynaptic firing at rho_0 = 5 Hz.",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-031",
+ "title": "Vogels Inhibitory STDP Self-Organization of Detailed E/I Balance",
+ "question": "Can a network find its balance by itself?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-022",
+ "hypothesis": "Turning on symmetric iSTDP automatically scales I-to-E weights to cancel runaway excitation and clamp postsynaptic firing at rho_0 = 5 Hz.",
+ "steps": {
+  "change": "Plasticity of inhibitory synapses on or off",
+  "measure": "Firing rate of the excitatory cells",
+  "result": "With plasticity the rate settles at 5.3 Hz, close to the target of 5 Hz. Without it stays at 140 Hz."
+ },
+ "runs": [
+  {
+   "label": "Plastic inhibition",
+   "modelId": "MODEL-022",
+   "config": {
+    "params": {
+     "rho0_Vogels": 5,
+     "eta_Vogels": 0.001,
+     "tau_STDP": 20,
+     "W0": 0.02,
+     "plastic_on": 500,
+     "N": 1000,
+     "epsilon": 0.1,
+     "g_E_bar": 0.3,
+     "g_I_bar": 10,
+     "I_bg": 200
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.1,
-    "durationMs": 5000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 10000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "rho0_Vogels (Hz)",
-    "eta_Vogels"
-  ],
-  "dependentMetrics": [
-    "Postsynaptic rate convergence (Hz)",
-    "E/I current correlation"
-  ],
-  "validationCaseId": "VAL-BRUNEL-001",
-  "references": [
-    "REF-VOGELS-2011"
-  ]
+  {
+   "label": "Fixed inhibition",
+   "modelId": "MODEL-022",
+   "config": {
+    "params": {
+     "rho0_Vogels": 5,
+     "eta_Vogels": 0,
+     "tau_STDP": 20,
+     "W0": 0.02,
+     "plastic_on": 500,
+     "N": 1000,
+     "epsilon": 0.1,
+     "g_E_bar": 0.3,
+     "g_I_bar": 10,
+     "I_bg": 200
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 2000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-BRUNEL-001",
+ "references": [
+  "REF-VOGELS-2011"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

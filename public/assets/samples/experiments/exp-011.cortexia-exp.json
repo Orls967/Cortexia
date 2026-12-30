@@ -1,31 +1,121 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-011",
-  "title": "FitzHugh-Nagumo Phase-Plane Nullcline & Separatrix Exploration",
-  "experimentType": "EXP_SINGLE_PARAM",
-  "modelId": "MODEL-004",
-  "primaryScale": "L3",
-  "hypothesis": "Phase-plane trajectories cross the cubic v-nullcline middle branch to execute a large excitable excursion before relaxing along w.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-011",
+ "title": "FitzHugh-Nagumo Phase-Plane Nullcline & Separatrix Exploration",
+ "question": "What does firing look like in the phase plane?",
+ "experimentType": "EXP_SINGLE_PARAM",
+ "modelId": "MODEL-004",
+ "hypothesis": "Phase-plane trajectories cross the cubic v-nullcline middle branch to execute a large excitable excursion before relaxing along w.",
+ "steps": {
+  "change": "No input, a short kick, or a constant input",
+  "measure": "Path of the two variables",
+  "result": "After a kick the point makes one large loop and returns to rest. With constant input it circles for ever, once every 39.7 time units."
+ },
+ "runs": [
+  {
+   "label": "No input",
+   "modelId": "MODEL-004",
+   "config": {
+    "params": {
+     "a_FHN": 0.7,
+     "b_FHN": 0.8,
+     "eps_FHN": 0.08
+    },
+    "initial": {
+     "v": -1.2,
+     "w": -0.625
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.05,
-    "durationMs": 200.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 300,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "I_ext",
-    "Initial state (v_0, w_0)"
-  ],
-  "dependentMetrics": [
-    "Phase-plane trajectory",
-    "Limit-cycle period"
-  ],
-  "validationCaseId": "VAL-FHN-001",
-  "references": [
-    "REF-FITZHUGH-1961"
-  ]
+  {
+   "label": "Short kick",
+   "modelId": "MODEL-004",
+   "config": {
+    "params": {
+     "a_FHN": 0.7,
+     "b_FHN": 0.8,
+     "eps_FHN": 0.08
+    },
+    "initial": {
+     "v": -1.2,
+     "w": -0.625
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 0.8,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 4,
+     "pulseIntervalMs": 100,
+     "pulseCount": 1,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Constant input",
+   "modelId": "MODEL-004",
+   "config": {
+    "params": {
+     "a_FHN": 0.7,
+     "b_FHN": 0.8,
+     "eps_FHN": 0.08
+    },
+    "initial": {
+     "v": -1.2,
+     "w": -0.625
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 0.5,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.05,
+    "durationMs": 300,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-FHN-001",
+ "references": [
+  "REF-FITZHUGH-1961"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

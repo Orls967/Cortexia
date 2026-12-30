@@ -1,31 +1,137 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-020",
-  "title": "Single-Neuron Model Family Benchmark (HH vs AdEx vs LIF)",
-  "experimentType": "EXP_MODEL_COMPARISON",
-  "modelId": "MODEL-008",
-  "primaryScale": "L3",
-  "hypothesis": "Compares action potential waveform, adaptation trajectory, and computational runtime across HH, AdEx, and LIF under matched drive.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 0.02,
-    "durationMs": 300.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-020",
+ "title": "Single-Neuron Model Family Benchmark (HH vs AdEx vs LIF)",
+ "question": "How much detail does a neuron model need?",
+ "experimentType": "EXP_MODEL_COMPARISON",
+ "modelId": "MODEL-008",
+ "hypothesis": "Compares action potential waveform, adaptation trajectory, and computational runtime across HH, AdEx, and LIF under matched drive.",
+ "steps": {
+  "change": "Three models, each with 1.5 times its threshold current or more",
+  "measure": "Shape of the voltage and firing rate",
+  "result": "Rates: Hodgkin–Huxley 68 Hz, AdEx 38 Hz, Integrate-and-fire 49 Hz. Only the first model has real spikes; the others reset the voltage."
+ },
+ "runs": [
+  {
+   "label": "Hodgkin–Huxley",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 300,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Model family selection",
-    "Step current amplitude"
-  ],
-  "dependentMetrics": [
-    "Firing rate (Hz)",
-    "Compute time (ms)"
-  ],
-  "validationCaseId": "VAL-ADEX-001",
-  "references": [
-    "REF-GERSTNER-2014"
-  ]
+  {
+   "label": "AdEx",
+   "modelId": "MODEL-008",
+   "config": {
+    "params": {
+     "Delta_T_AdEx": 2,
+     "V_T_AdEx": -50.4,
+     "a_AdEx": 4,
+     "b_AdEx": 80.5,
+     "tau_w_AdEx": 144,
+     "C_m": 281,
+     "g_L": 30,
+     "E_L": -70.6,
+     "V_reset": -70.6,
+     "V_peak": 0
+    },
+    "initial": {
+     "V": -70.6,
+     "w": 0
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 1000,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.05,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Integrate-and-fire",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 300,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-ADEX-001",
+ "references": [
+  "REF-GERSTNER-2014"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

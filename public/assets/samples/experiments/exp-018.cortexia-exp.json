@@ -1,31 +1,186 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-018",
-  "title": "Passive Dendritic Cable Spatial Attenuation & Temporal Filtering",
-  "experimentType": "EXP_SINGLE_PARAM",
-  "modelId": "MODEL-010",
-  "primaryScale": "L2",
-  "hypothesis": "Distal dendritic EPSPs attenuate exponentially with distance x/lambda and broaden temporally as they propagate to the soma.",
-  "executionConfig": {
-    "solverId": "SOLVER-CRANK-NICOLSON",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-018",
+ "title": "Passive Dendritic Cable Spatial Attenuation & Temporal Filtering",
+ "question": "What is left of a distant input at the soma?",
+ "experimentType": "EXP_SINGLE_PARAM",
+ "modelId": "MODEL-010",
+ "hypothesis": "Distal dendritic EPSPs attenuate exponentially with distance x/lambda and broaden temporally as they propagate to the soma.",
+ "steps": {
+  "change": "Position of the synapse on a 500 µm dendrite",
+  "measure": "Height and timing of the response at the soma",
+  "result": "The peak at the soma falls from 2.4 to 0.44 mV as the synapse moves to the far end. It also comes later."
+ },
+ "runs": [
+  {
+   "label": "100 µm away",
+   "modelId": "MODEL-010",
+   "config": {
+    "params": {
+     "lambda_cable": 250,
+     "N_comp_cable": 40,
+     "length_um": 500,
+     "tau_m": 20,
+     "R_inf": 100,
+     "E_L": -70,
+     "inject_frac": 0.2,
+     "input_mode": 1,
+     "tau_alpha": 1,
+     "branch_mode": 0,
+     "daughter_ratio": 0.63,
+     "daughter_L": 1
+    },
+    "initial": {
+     "V_1": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 200,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-CRANK-NICOLSON",
     "dtMs": 0.05,
-    "durationMs": 100.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 80,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Synapse distance x/lambda",
-    "lambda_cable (um)"
-  ],
-  "dependentMetrics": [
-    "Somatic EPSP peak (mV)",
-    "Somatic rise time (ms)"
-  ],
-  "validationCaseId": "VAL-CABLE-001",
-  "references": [
-    "REF-RALL-1962"
-  ]
+  {
+   "label": "200 µm away",
+   "modelId": "MODEL-010",
+   "config": {
+    "params": {
+     "lambda_cable": 250,
+     "N_comp_cable": 40,
+     "length_um": 500,
+     "tau_m": 20,
+     "R_inf": 100,
+     "E_L": -70,
+     "inject_frac": 0.4,
+     "input_mode": 1,
+     "tau_alpha": 1,
+     "branch_mode": 0,
+     "daughter_ratio": 0.63,
+     "daughter_L": 1
+    },
+    "initial": {
+     "V_1": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 200,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "durationMs": 80,
+    "seed": 42
+   }
+  },
+  {
+   "label": "350 µm away",
+   "modelId": "MODEL-010",
+   "config": {
+    "params": {
+     "lambda_cable": 250,
+     "N_comp_cable": 40,
+     "length_um": 500,
+     "tau_m": 20,
+     "R_inf": 100,
+     "E_L": -70,
+     "inject_frac": 0.7,
+     "input_mode": 1,
+     "tau_alpha": 1,
+     "branch_mode": 0,
+     "daughter_ratio": 0.63,
+     "daughter_L": 1
+    },
+    "initial": {
+     "V_1": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 200,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "durationMs": 80,
+    "seed": 42
+   }
+  },
+  {
+   "label": "500 µm away",
+   "modelId": "MODEL-010",
+   "config": {
+    "params": {
+     "lambda_cable": 250,
+     "N_comp_cable": 40,
+     "length_um": 500,
+     "tau_m": 20,
+     "R_inf": 100,
+     "E_L": -70,
+     "inject_frac": 1,
+     "input_mode": 1,
+     "tau_alpha": 1,
+     "branch_mode": 0,
+     "daughter_ratio": 0.63,
+     "daughter_L": 1
+    },
+    "initial": {
+     "V_1": -70
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 200,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-CRANK-NICOLSON",
+    "dtMs": 0.05,
+    "durationMs": 80,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-CABLE-001",
+ "references": [
+  "REF-RALL-1962"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

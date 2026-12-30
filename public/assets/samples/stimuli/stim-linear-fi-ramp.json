@@ -1,14 +1,45 @@
 {
-  "stimulusId": "STIM-LINEAR-FI-RAMP",
-  "title": "Linear Current Ramp 0→400 pA (Continuous f–I Curve Sweep)",
-  "kind": "ramp",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 5.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1004,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-LINEAR-FI-RAMP",
+ "title": "Slow ramp",
+ "question": "From which current on does it fire, and how does the rate grow?",
+ "modelId": "MODEL-005",
+ "runs": [
+  {
+   "label": "Leaky Integrate-and-Fire (current-based)",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "ramp",
+     "amplitude": 400,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 960,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   }
+  }
+ ]
 }

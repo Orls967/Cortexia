@@ -142,7 +142,7 @@ export const MODEL_005: ModelDefinition = {
   initial: [{ key: 'V', label: 'Membrane potential V₀', unit: 'mV', default: -70 }],
   stimulus: {
     label: 'Injected current', unit: 'pA', description: 'Electrode current into the cell (positive = depolarizing).',
-    default: { kind: 'step', amplitude: 300, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 800], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'ou-noise', 'none'],
+    default: { kind: 'step', amplitude: 300, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 800], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'chirp', 'burst-train', 'ou-noise', 'poisson', 'none'],
   },
   solvers: ['SOLVER-EXACT-LIF', 'SOLVER-HYBRID-SPIKE', 'SOLVER-FE'],
   defaultSolver: 'SOLVER-EXACT-LIF', defaultDtMs: 0.1, minDtMs: 0.01, maxSafeDtMs: 0.5, defaultDurationMs: 500, maxDurationMs: 10000,
@@ -386,7 +386,7 @@ export const MODEL_007: ModelDefinition = {
   initial: [{ key: 'V', label: 'Membrane potential V₀', unit: 'mV', default: -65 }],
   stimulus: {
     label: 'Injected current', unit: 'pA', description: 'Electrode current (positive = depolarizing).',
-    default: { kind: 'step', amplitude: 40, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 200], kinds: ['step', 'pulse-train', 'ramp', 'ou-noise', 'none'],
+    default: { kind: 'step', amplitude: 40, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 200], kinds: ['step', 'pulse-train', 'ramp', 'chirp', 'burst-train', 'ou-noise', 'poisson', 'none'],
   },
   solvers: ['SOLVER-HYBRID-SPIKE', 'SOLVER-RK4'],
   defaultSolver: 'SOLVER-HYBRID-SPIKE', defaultDtMs: 0.05, minDtMs: 0.01, maxSafeDtMs: 0.2, defaultDurationMs: 1000, maxDurationMs: 10000,
@@ -512,7 +512,7 @@ export const MODEL_008: ModelDefinition = {
   ],
   stimulus: {
     label: 'Injected current', unit: 'pA', description: 'Electrode current (positive = depolarizing).',
-    default: { kind: 'step', amplitude: 1000, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 2000], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'ou-noise', 'none'],
+    default: { kind: 'step', amplitude: 1000, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 2000], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'chirp', 'burst-train', 'ou-noise', 'poisson', 'none'],
   },
   solvers: ['SOLVER-HYBRID-SPIKE', 'SOLVER-RK4'],
   defaultSolver: 'SOLVER-HYBRID-SPIKE', defaultDtMs: 0.05, minDtMs: 0.005, maxSafeDtMs: 0.1, defaultDurationMs: 500, maxDurationMs: 10000,
@@ -625,7 +625,7 @@ export const MODEL_009: ModelDefinition = {
   ],
   stimulus: {
     label: 'Input current', unit: 'model units (≈ pA)', description: 'Phenomenological drive; does not correspond to a specific physical current scale.',
-    default: { kind: 'step', amplitude: 10, startMs: 20, durationMs: 1e9 }, amplitudeRange: [-10, 40], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'ou-noise', 'none'],
+    default: { kind: 'step', amplitude: 10, startMs: 20, durationMs: 1e9 }, amplitudeRange: [-10, 40], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'chirp', 'burst-train', 'ou-noise', 'poisson', 'none'],
   },
   solvers: ['SOLVER-HYBRID-SPIKE'],
   defaultSolver: 'SOLVER-HYBRID-SPIKE', defaultDtMs: 0.1, minDtMs: 0.02, maxSafeDtMs: 0.5, defaultDurationMs: 500, maxDurationMs: 10000,

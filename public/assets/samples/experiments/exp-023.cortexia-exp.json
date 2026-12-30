@@ -1,31 +1,198 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-023",
-  "title": "NMDA Receptor Mg2+ Unblock & Coincidence Detection Curve",
-  "experimentType": "EXP_PARAM_SWEEP",
-  "modelId": "MODEL-014",
-  "primaryScale": "L4",
-  "hypothesis": "Sweeping holding potential from -80 to +40 mV at [Mg2+]=1 mM demonstrates negative slope conductance below -30 mV that vanishes in 0 mM Mg2+.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-023",
+ "title": "NMDA Receptor Mg2+ Unblock & Coincidence Detection Curve",
+ "question": "Why does the NMDA receptor need depolarization?",
+ "experimentType": "EXP_PARAM_SWEEP",
+ "modelId": "MODEL-014",
+ "hypothesis": "Sweeping holding potential from -80 to +40 mV at [Mg2+]=1 mM demonstrates negative slope conductance below -30 mV that vanishes in 0 mM Mg2+.",
+ "steps": {
+  "change": "Magnesium outside: 0, 0.5, 1 and 2 mM",
+  "measure": "Peak current at each voltage",
+  "result": "With 1 mM magnesium the inward current is largest at -27 mV and small at rest. Without magnesium the line is straight."
+ },
+ "runs": [
+  {
+   "label": "0 mM Mg²⁺",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 0,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -70,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.1,
-    "durationMs": 300.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 400,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Postsynaptic V_hold (-80..+40 mV)",
-    "[Mg2+]_out (0..2 mM)"
-  ],
-  "dependentMetrics": [
-    "Peak I_NMDA (pA)",
-    "Unblock fraction B(V)"
-  ],
-  "validationCaseId": "VAL-SYN-001",
-  "references": [
-    "REF-TRAYNELIS-2010"
-  ]
+  {
+   "label": "0.5 mM Mg²⁺",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 0.5,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -70,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 400,
+    "seed": 42
+   }
+  },
+  {
+   "label": "1 mM Mg²⁺",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -70,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 400,
+    "seed": 42
+   }
+  },
+  {
+   "label": "2 mM Mg²⁺",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 2,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -70,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 400,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-SYN-001",
+ "references": [
+  "REF-TRAYNELIS-2010"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

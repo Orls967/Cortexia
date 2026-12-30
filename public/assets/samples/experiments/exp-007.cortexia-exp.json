@@ -1,29 +1,62 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-007",
-  "title": "Hodgkin-Huxley Local Parameter Sensitivity Matrix",
-  "experimentType": "EXP_SENSITIVITY",
-  "modelId": "MODEL-001",
-  "primaryScale": "L3",
-  "hypothesis": "Normalized elasticity analysis identifies E_Na, g_Na_max, and g_K_max as dominant determinants of spike amplitude and frequency.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-007",
+ "title": "Hodgkin-Huxley Local Parameter Sensitivity Matrix",
+ "question": "Which parameter matters most?",
+ "experimentType": "EXP_SENSITIVITY",
+ "modelId": "MODEL-001",
+ "hypothesis": "Normalized elasticity analysis identifies E_Na, g_Na_max, and g_K_max as dominant determinants of spike amplitude and frequency.",
+ "steps": {
+  "change": "Each parameter by ±5 %, one at a time",
+  "measure": "Relative change of firing rate and spike height",
+  "result": "The firing rate reacts most to: Temperature. Its index is 0.61: 1 % more changes the rate by 0.61 %."
+ },
+ "runs": [
+  {
+   "label": "Baseline",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.01,
-    "durationMs": 100.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
-  },
-  "independentVariables": [
-    "All 8 HH parameters (+/- 5%)"
-  ],
-  "dependentMetrics": [
-    "Normalized sensitivity index S_pk^M"
-  ],
-  "validationCaseId": "VAL-HH-002",
-  "references": [
-    "REF-DAYAN-2001"
-  ]
+    "durationMs": 300,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-HH-002",
+ "references": [
+  "REF-DAYAN-2001"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

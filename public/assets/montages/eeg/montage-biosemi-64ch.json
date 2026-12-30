@@ -1,649 +1,842 @@
 {
-  "montageId": "montage-biosemi-64ch",
-  "title": "BioSemi ActiveTwo Equidistant 64-ch",
-  "channelCount": 64,
-  "coordinateFrame": "2D-Azimuthal + MNI152-Scalp-mm",
-  "electrodes": [
-    {
-      "name": "Fp1",
-      "x2d": -0.31,
-      "y2d": 0.95,
-      "mniScalpMm": [
-        -26.4,
-        90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "Fp2",
-      "x2d": 0.31,
-      "y2d": 0.95,
-      "mniScalpMm": [
-        26.4,
-        90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "F7",
-      "x2d": -0.81,
-      "y2d": 0.59,
-      "mniScalpMm": [
-        -68.9,
-        56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "F3",
-      "x2d": -0.39,
-      "y2d": 0.54,
-      "mniScalpMm": [
-        -33.1,
-        51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "Fz",
-      "x2d": 0.0,
-      "y2d": 0.5,
-      "mniScalpMm": [
-        0.0,
-        47.5,
-        73.6
-      ]
-    },
-    {
-      "name": "F4",
-      "x2d": 0.39,
-      "y2d": 0.54,
-      "mniScalpMm": [
-        33.1,
-        51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "F8",
-      "x2d": 0.81,
-      "y2d": 0.59,
-      "mniScalpMm": [
-        68.9,
-        56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "T7",
-      "x2d": -1.0,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        -85.0,
-        0.0,
-        8.5
-      ]
-    },
-    {
-      "name": "C3",
-      "x2d": -0.5,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        -42.5,
-        0.0,
-        73.6
-      ]
-    },
-    {
-      "name": "Cz",
-      "x2d": 0.0,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        0.0,
-        0.0,
-        85.0
-      ]
-    },
-    {
-      "name": "C4",
-      "x2d": 0.5,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        42.5,
-        0.0,
-        73.6
-      ]
-    },
-    {
-      "name": "T8",
-      "x2d": 1.0,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        85.0,
-        0.0,
-        8.5
-      ]
-    },
-    {
-      "name": "P7",
-      "x2d": -0.81,
-      "y2d": -0.59,
-      "mniScalpMm": [
-        -68.9,
-        -56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "P3",
-      "x2d": -0.39,
-      "y2d": -0.54,
-      "mniScalpMm": [
-        -33.1,
-        -51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "Pz",
-      "x2d": 0.0,
-      "y2d": -0.5,
-      "mniScalpMm": [
-        0.0,
-        -47.5,
-        73.6
-      ]
-    },
-    {
-      "name": "P4",
-      "x2d": 0.39,
-      "y2d": -0.54,
-      "mniScalpMm": [
-        33.1,
-        -51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "P8",
-      "x2d": 0.81,
-      "y2d": -0.59,
-      "mniScalpMm": [
-        68.9,
-        -56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "O1",
-      "x2d": -0.31,
-      "y2d": -0.95,
-      "mniScalpMm": [
-        -26.4,
-        -90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "O2",
-      "x2d": 0.31,
-      "y2d": -0.95,
-      "mniScalpMm": [
-        26.4,
-        -90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "E01",
-      "x2d": 0.25,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        21.2,
-        0.0,
-        82.3
-      ]
-    },
-    {
-      "name": "E02",
-      "x2d": 0.569,
-      "y2d": 0.08,
-      "mniScalpMm": [
-        48.4,
-        7.6,
-        69.5
-      ]
-    },
-    {
-      "name": "E03",
-      "x2d": 0.865,
-      "y2d": 0.248,
-      "mniScalpMm": [
-        73.5,
-        23.6,
-        37.1
-      ]
-    },
-    {
-      "name": "E04",
-      "x2d": 0.228,
-      "y2d": 0.102,
-      "mniScalpMm": [
-        19.4,
-        9.7,
-        82.3
-      ]
-    },
-    {
-      "name": "E05",
-      "x2d": 0.488,
-      "y2d": 0.305,
-      "mniScalpMm": [
-        41.5,
-        29.0,
-        69.5
-      ]
-    },
-    {
-      "name": "E06",
-      "x2d": 0.689,
-      "y2d": 0.579,
-      "mniScalpMm": [
-        58.6,
-        55.0,
-        37.1
-      ]
-    },
-    {
-      "name": "E07",
-      "x2d": 0.167,
-      "y2d": 0.186,
-      "mniScalpMm": [
-        14.2,
-        17.7,
-        82.3
-      ]
-    },
-    {
-      "name": "E08",
-      "x2d": 0.322,
-      "y2d": 0.477,
-      "mniScalpMm": [
-        27.4,
-        45.3,
-        69.5
-      ]
-    },
-    {
-      "name": "E09",
-      "x2d": 0.395,
-      "y2d": 0.809,
-      "mniScalpMm": [
-        33.6,
-        76.9,
-        37.0
-      ]
-    },
-    {
-      "name": "E10",
-      "x2d": 0.077,
-      "y2d": 0.238,
-      "mniScalpMm": [
-        6.5,
-        22.6,
-        82.3
-      ]
-    },
-    {
-      "name": "E11",
-      "x2d": 0.1,
-      "y2d": 0.566,
-      "mniScalpMm": [
-        8.5,
-        53.8,
-        69.5
-      ]
-    },
-    {
-      "name": "E12",
-      "x2d": 0.031,
-      "y2d": 0.899,
-      "mniScalpMm": [
-        2.6,
-        85.4,
-        37.1
-      ]
-    },
-    {
-      "name": "E13",
-      "x2d": -0.026,
-      "y2d": 0.249,
-      "mniScalpMm": [
-        -2.2,
-        23.7,
-        82.3
-      ]
-    },
-    {
-      "name": "E14",
-      "x2d": -0.139,
-      "y2d": 0.558,
-      "mniScalpMm": [
-        -11.8,
-        53.0,
-        69.5
-      ]
-    },
-    {
-      "name": "E15",
-      "x2d": -0.337,
-      "y2d": 0.834,
-      "mniScalpMm": [
-        -28.6,
-        79.2,
-        37.1
-      ]
-    },
-    {
-      "name": "E16",
-      "x2d": -0.125,
-      "y2d": 0.217,
-      "mniScalpMm": [
-        -10.6,
-        20.6,
-        82.3
-      ]
-    },
-    {
-      "name": "E17",
-      "x2d": -0.354,
-      "y2d": 0.453,
-      "mniScalpMm": [
-        -30.1,
-        43.0,
-        69.5
-      ]
-    },
-    {
-      "name": "E18",
-      "x2d": -0.647,
-      "y2d": 0.625,
-      "mniScalpMm": [
-        -55.0,
-        59.4,
-        37.1
-      ]
-    },
-    {
-      "name": "E19",
-      "x2d": -0.202,
-      "y2d": 0.147,
-      "mniScalpMm": [
-        -17.2,
-        14.0,
-        82.3
-      ]
-    },
-    {
-      "name": "E20",
-      "x2d": -0.508,
-      "y2d": 0.27,
-      "mniScalpMm": [
-        -43.2,
-        25.7,
-        69.5
-      ]
-    },
-    {
-      "name": "E21",
-      "x2d": -0.846,
-      "y2d": 0.308,
-      "mniScalpMm": [
-        -71.9,
-        29.3,
-        37.0
-      ]
-    },
-    {
-      "name": "E22",
-      "x2d": -0.245,
-      "y2d": 0.052,
-      "mniScalpMm": [
-        -20.8,
-        4.9,
-        82.3
-      ]
-    },
-    {
-      "name": "E23",
-      "x2d": -0.574,
-      "y2d": 0.04,
-      "mniScalpMm": [
-        -48.8,
-        3.8,
-        69.5
-      ]
-    },
-    {
-      "name": "E24",
-      "x2d": -0.898,
-      "y2d": -0.063,
-      "mniScalpMm": [
-        -76.3,
-        -6.0,
-        37.0
-      ]
-    },
-    {
-      "name": "E25",
-      "x2d": -0.245,
-      "y2d": -0.052,
-      "mniScalpMm": [
-        -20.8,
-        -4.9,
-        82.3
-      ]
-    },
-    {
-      "name": "E26",
-      "x2d": -0.54,
-      "y2d": -0.197,
-      "mniScalpMm": [
-        -45.9,
-        -18.7,
-        69.5
-      ]
-    },
-    {
-      "name": "E27",
-      "x2d": -0.795,
-      "y2d": -0.423,
-      "mniScalpMm": [
-        -67.6,
-        -40.2,
-        37.0
-      ]
-    },
-    {
-      "name": "E28",
-      "x2d": -0.202,
-      "y2d": -0.147,
-      "mniScalpMm": [
-        -17.2,
-        -14.0,
-        82.3
-      ]
-    },
-    {
-      "name": "E29",
-      "x2d": -0.414,
-      "y2d": -0.399,
-      "mniScalpMm": [
-        -35.2,
-        -37.9,
-        69.5
-      ]
-    },
-    {
-      "name": "E30",
-      "x2d": -0.554,
-      "y2d": -0.709,
-      "mniScalpMm": [
-        -47.1,
-        -67.4,
-        37.1
-      ]
-    },
-    {
-      "name": "E31",
-      "x2d": -0.125,
-      "y2d": -0.217,
-      "mniScalpMm": [
-        -10.6,
-        -20.6,
-        82.3
-      ]
-    },
-    {
-      "name": "E32",
-      "x2d": -0.215,
-      "y2d": -0.533,
-      "mniScalpMm": [
-        -18.3,
-        -50.6,
-        69.5
-      ]
-    },
-    {
-      "name": "E33",
-      "x2d": -0.218,
-      "y2d": -0.873,
-      "mniScalpMm": [
-        -18.5,
-        -82.9,
-        37.1
-      ]
-    },
-    {
-      "name": "E34",
-      "x2d": -0.026,
-      "y2d": -0.249,
-      "mniScalpMm": [
-        -2.2,
-        -23.7,
-        82.3
-      ]
-    },
-    {
-      "name": "E35",
-      "x2d": 0.02,
-      "y2d": -0.575,
-      "mniScalpMm": [
-        1.7,
-        -54.6,
-        69.5
-      ]
-    },
-    {
-      "name": "E36",
-      "x2d": 0.156,
-      "y2d": -0.886,
-      "mniScalpMm": [
-        13.3,
-        -84.2,
-        37.1
-      ]
-    },
-    {
-      "name": "E37",
-      "x2d": 0.077,
-      "y2d": -0.238,
-      "mniScalpMm": [
-        6.5,
-        -22.6,
-        82.3
-      ]
-    },
-    {
-      "name": "E38",
-      "x2d": 0.252,
-      "y2d": -0.517,
-      "mniScalpMm": [
-        21.4,
-        -49.1,
-        69.5
-      ]
-    },
-    {
-      "name": "E39",
-      "x2d": 0.503,
-      "y2d": -0.746,
-      "mniScalpMm": [
-        42.8,
-        -70.9,
-        37.1
-      ]
-    },
-    {
-      "name": "E40",
-      "x2d": 0.167,
-      "y2d": -0.186,
-      "mniScalpMm": [
-        14.2,
-        -17.7,
-        82.3
-      ]
-    },
-    {
-      "name": "E41",
-      "x2d": 0.44,
-      "y2d": -0.37,
-      "mniScalpMm": [
-        37.4,
-        -35.1,
-        69.5
-      ]
-    },
-    {
-      "name": "E42",
-      "x2d": 0.763,
-      "y2d": -0.477,
-      "mniScalpMm": [
-        64.9,
-        -45.3,
-        37.1
-      ]
-    },
-    {
-      "name": "E43",
-      "x2d": 0.228,
-      "y2d": -0.102,
-      "mniScalpMm": [
-        19.4,
-        -9.7,
-        82.3
-      ]
-    },
-    {
-      "name": "E44",
-      "x2d": 0.553,
-      "y2d": -0.158,
-      "mniScalpMm": [
-        47.0,
-        -15.0,
-        69.5
-      ]
-    },
-    {
-      "name": "E45",
-      "x2d": 0.891,
-      "y2d": -0.125,
-      "mniScalpMm": [
-        75.7,
-        -11.9,
-        37.1
-      ]
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "montageId": "montage-biosemi-64ch",
+ "title": "BioSemi 64-channel cap",
+ "channelCount": 64,
+ "note": "The channel names of the 64-channel BioSemi cap. Positions are the ideal 10-10 sites on a sphere, not a measured cap.",
+ "coordinateFrame": "Unit sphere: x right ear, y nose, z vertex. x2d and y2d: angle from the vertex divided by 90°.",
+ "electrodes": [
+  {
+   "name": "Fp1",
+   "kind": "EEG",
+   "region": "Frontal pole",
+   "side": "left",
+   "x2d": -0.2472,
+   "y2d": 0.7608,
+   "sphere": [
+    -0.2939,
+    0.9045,
+    0.309
+   ]
+  },
+  {
+   "name": "Fpz",
+   "kind": "EEG",
+   "region": "Frontal pole",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": 0.8,
+   "sphere": [
+    0,
+    0.9511,
+    0.309
+   ]
+  },
+  {
+   "name": "Fp2",
+   "kind": "EEG",
+   "region": "Frontal pole",
+   "side": "right",
+   "x2d": 0.2472,
+   "y2d": 0.7608,
+   "sphere": [
+    0.2939,
+    0.9045,
+    0.309
+   ]
+  },
+  {
+   "name": "AF7",
+   "kind": "EEG",
+   "region": "Between frontal pole and frontal",
+   "side": "left",
+   "x2d": -0.4702,
+   "y2d": 0.6472,
+   "sphere": [
+    -0.559,
+    0.7694,
+    0.309
+   ]
+  },
+  {
+   "name": "AF3",
+   "kind": "EEG",
+   "region": "Between frontal pole and frontal",
+   "side": "left",
+   "x2d": -0.2293,
+   "y2d": 0.6476,
+   "sphere": [
+    -0.2943,
+    0.831,
+    0.4721
+   ]
+  },
+  {
+   "name": "AFz",
+   "kind": "EEG",
+   "region": "Between frontal pole and frontal",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": 0.6,
+   "sphere": [
+    0,
+    0.809,
+    0.5878
+   ]
+  },
+  {
+   "name": "AF4",
+   "kind": "EEG",
+   "region": "Between frontal pole and frontal",
+   "side": "right",
+   "x2d": 0.2293,
+   "y2d": 0.6476,
+   "sphere": [
+    0.2943,
+    0.831,
+    0.4721
+   ]
+  },
+  {
+   "name": "AF8",
+   "kind": "EEG",
+   "region": "Between frontal pole and frontal",
+   "side": "right",
+   "x2d": 0.4702,
+   "y2d": 0.6472,
+   "sphere": [
+    0.559,
+    0.7694,
+    0.309
+   ]
+  },
+  {
+   "name": "F7",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "left",
+   "x2d": -0.6472,
+   "y2d": 0.4702,
+   "sphere": [
+    -0.7694,
+    0.559,
+    0.309
+   ]
+  },
+  {
+   "name": "F5",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "left",
+   "x2d": -0.4799,
+   "y2d": 0.4807,
+   "sphere": [
+    -0.6187,
+    0.6198,
+    0.4828
+   ]
+  },
+  {
+   "name": "F3",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "left",
+   "x2d": -0.3158,
+   "y2d": 0.4706,
+   "sphere": [
+    -0.433,
+    0.6454,
+    0.6292
+   ]
+  },
+  {
+   "name": "F1",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "left",
+   "x2d": -0.1556,
+   "y2d": 0.4431,
+   "sphere": [
+    -0.2228,
+    0.6346,
+    0.7401
+   ]
+  },
+  {
+   "name": "Fz",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": 0.4,
+   "sphere": [
+    0,
+    0.5878,
+    0.809
+   ]
+  },
+  {
+   "name": "F2",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "right",
+   "x2d": 0.1556,
+   "y2d": 0.4431,
+   "sphere": [
+    0.2228,
+    0.6346,
+    0.7401
+   ]
+  },
+  {
+   "name": "F4",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "right",
+   "x2d": 0.3158,
+   "y2d": 0.4706,
+   "sphere": [
+    0.433,
+    0.6454,
+    0.6292
+   ]
+  },
+  {
+   "name": "F6",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "right",
+   "x2d": 0.4799,
+   "y2d": 0.4807,
+   "sphere": [
+    0.6187,
+    0.6198,
+    0.4828
+   ]
+  },
+  {
+   "name": "F8",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "right",
+   "x2d": 0.6472,
+   "y2d": 0.4702,
+   "sphere": [
+    0.7694,
+    0.559,
+    0.309
+   ]
+  },
+  {
+   "name": "FT7",
+   "kind": "EEG",
+   "region": "Between frontal and temporal",
+   "side": "left",
+   "x2d": -0.7608,
+   "y2d": 0.2472,
+   "sphere": [
+    -0.9045,
+    0.2939,
+    0.309
+   ]
+  },
+  {
+   "name": "FC5",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "left",
+   "x2d": -0.5683,
+   "y2d": 0.2575,
+   "sphere": [
+    -0.7565,
+    0.3428,
+    0.557
+   ]
+  },
+  {
+   "name": "FC3",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "left",
+   "x2d": -0.3771,
+   "y2d": 0.2513,
+   "sphere": [
+    -0.5435,
+    0.3623,
+    0.7572
+   ]
+  },
+  {
+   "name": "FC1",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "left",
+   "x2d": -0.1875,
+   "y2d": 0.2316,
+   "sphere": [
+    -0.2839,
+    0.3507,
+    0.8924
+   ]
+  },
+  {
+   "name": "FCz",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": 0.2,
+   "sphere": [
+    0,
+    0.309,
+    0.9511
+   ]
+  },
+  {
+   "name": "FC2",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "right",
+   "x2d": 0.1875,
+   "y2d": 0.2316,
+   "sphere": [
+    0.2839,
+    0.3507,
+    0.8924
+   ]
+  },
+  {
+   "name": "FC4",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "right",
+   "x2d": 0.3771,
+   "y2d": 0.2513,
+   "sphere": [
+    0.5435,
+    0.3623,
+    0.7572
+   ]
+  },
+  {
+   "name": "FC6",
+   "kind": "EEG",
+   "region": "Between frontal and central",
+   "side": "right",
+   "x2d": 0.5683,
+   "y2d": 0.2575,
+   "sphere": [
+    0.7565,
+    0.3428,
+    0.557
+   ]
+  },
+  {
+   "name": "FT8",
+   "kind": "EEG",
+   "region": "Between frontal and temporal",
+   "side": "right",
+   "x2d": 0.7608,
+   "y2d": 0.2472,
+   "sphere": [
+    0.9045,
+    0.2939,
+    0.309
+   ]
+  },
+  {
+   "name": "T7",
+   "kind": "EEG",
+   "region": "Temporal",
+   "side": "left",
+   "x2d": -0.8,
+   "y2d": 0,
+   "sphere": [
+    -0.9511,
+    0,
+    0.309
+   ]
+  },
+  {
+   "name": "C5",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "left",
+   "x2d": -0.6,
+   "y2d": 0,
+   "sphere": [
+    -0.809,
+    0,
+    0.5878
+   ]
+  },
+  {
+   "name": "C3",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "left",
+   "x2d": -0.4,
+   "y2d": 0,
+   "sphere": [
+    -0.5878,
+    0,
+    0.809
+   ]
+  },
+  {
+   "name": "C1",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "left",
+   "x2d": -0.2,
+   "y2d": 0,
+   "sphere": [
+    -0.309,
+    0,
+    0.9511
+   ]
+  },
+  {
+   "name": "Cz",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": 0,
+   "sphere": [
+    0,
+    0,
+    1
+   ]
+  },
+  {
+   "name": "C2",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "right",
+   "x2d": 0.2,
+   "y2d": 0,
+   "sphere": [
+    0.309,
+    0,
+    0.9511
+   ]
+  },
+  {
+   "name": "C4",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "right",
+   "x2d": 0.4,
+   "y2d": 0,
+   "sphere": [
+    0.5878,
+    0,
+    0.809
+   ]
+  },
+  {
+   "name": "C6",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "right",
+   "x2d": 0.6,
+   "y2d": 0,
+   "sphere": [
+    0.809,
+    0,
+    0.5878
+   ]
+  },
+  {
+   "name": "T8",
+   "kind": "EEG",
+   "region": "Temporal",
+   "side": "right",
+   "x2d": 0.8,
+   "y2d": 0,
+   "sphere": [
+    0.9511,
+    0,
+    0.309
+   ]
+  },
+  {
+   "name": "TP7",
+   "kind": "EEG",
+   "region": "Between temporal and parietal",
+   "side": "left",
+   "x2d": -0.7608,
+   "y2d": -0.2472,
+   "sphere": [
+    -0.9045,
+    -0.2939,
+    0.309
+   ]
+  },
+  {
+   "name": "CP5",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "left",
+   "x2d": -0.5683,
+   "y2d": -0.2575,
+   "sphere": [
+    -0.7565,
+    -0.3428,
+    0.557
+   ]
+  },
+  {
+   "name": "CP3",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "left",
+   "x2d": -0.3771,
+   "y2d": -0.2513,
+   "sphere": [
+    -0.5435,
+    -0.3623,
+    0.7572
+   ]
+  },
+  {
+   "name": "CP1",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "left",
+   "x2d": -0.1875,
+   "y2d": -0.2316,
+   "sphere": [
+    -0.2839,
+    -0.3507,
+    0.8924
+   ]
+  },
+  {
+   "name": "CPz",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": -0.2,
+   "sphere": [
+    0,
+    -0.309,
+    0.9511
+   ]
+  },
+  {
+   "name": "CP2",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "right",
+   "x2d": 0.1875,
+   "y2d": -0.2316,
+   "sphere": [
+    0.2839,
+    -0.3507,
+    0.8924
+   ]
+  },
+  {
+   "name": "CP4",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "right",
+   "x2d": 0.3771,
+   "y2d": -0.2513,
+   "sphere": [
+    0.5435,
+    -0.3623,
+    0.7572
+   ]
+  },
+  {
+   "name": "CP6",
+   "kind": "EEG",
+   "region": "Between central and parietal",
+   "side": "right",
+   "x2d": 0.5683,
+   "y2d": -0.2575,
+   "sphere": [
+    0.7565,
+    -0.3428,
+    0.557
+   ]
+  },
+  {
+   "name": "TP8",
+   "kind": "EEG",
+   "region": "Between temporal and parietal",
+   "side": "right",
+   "x2d": 0.7608,
+   "y2d": -0.2472,
+   "sphere": [
+    0.9045,
+    -0.2939,
+    0.309
+   ]
+  },
+  {
+   "name": "P9",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "left",
+   "x2d": -0.845,
+   "y2d": -0.6139,
+   "sphere": [
+    -0.807,
+    -0.5864,
+    -0.0698
+   ]
+  },
+  {
+   "name": "P7",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "left",
+   "x2d": -0.6472,
+   "y2d": -0.4702,
+   "sphere": [
+    -0.7694,
+    -0.559,
+    0.309
+   ]
+  },
+  {
+   "name": "P5",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "left",
+   "x2d": -0.4799,
+   "y2d": -0.4807,
+   "sphere": [
+    -0.6187,
+    -0.6198,
+    0.4828
+   ]
+  },
+  {
+   "name": "P3",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "left",
+   "x2d": -0.3158,
+   "y2d": -0.4706,
+   "sphere": [
+    -0.433,
+    -0.6454,
+    0.6292
+   ]
+  },
+  {
+   "name": "P1",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "left",
+   "x2d": -0.1556,
+   "y2d": -0.4431,
+   "sphere": [
+    -0.2228,
+    -0.6346,
+    0.7401
+   ]
+  },
+  {
+   "name": "Pz",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": -0.4,
+   "sphere": [
+    0,
+    -0.5878,
+    0.809
+   ]
+  },
+  {
+   "name": "P2",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "right",
+   "x2d": 0.1556,
+   "y2d": -0.4431,
+   "sphere": [
+    0.2228,
+    -0.6346,
+    0.7401
+   ]
+  },
+  {
+   "name": "P4",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "right",
+   "x2d": 0.3158,
+   "y2d": -0.4706,
+   "sphere": [
+    0.433,
+    -0.6454,
+    0.6292
+   ]
+  },
+  {
+   "name": "P6",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "right",
+   "x2d": 0.4799,
+   "y2d": -0.4807,
+   "sphere": [
+    0.6187,
+    -0.6198,
+    0.4828
+   ]
+  },
+  {
+   "name": "P8",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "right",
+   "x2d": 0.6472,
+   "y2d": -0.4702,
+   "sphere": [
+    0.7694,
+    -0.559,
+    0.309
+   ]
+  },
+  {
+   "name": "P10",
+   "kind": "EEG",
+   "region": "Parietal",
+   "side": "right",
+   "x2d": 0.845,
+   "y2d": -0.6139,
+   "sphere": [
+    0.807,
+    -0.5864,
+    -0.0698
+   ]
+  },
+  {
+   "name": "PO7",
+   "kind": "EEG",
+   "region": "Between parietal and occipital",
+   "side": "left",
+   "x2d": -0.4702,
+   "y2d": -0.6472,
+   "sphere": [
+    -0.559,
+    -0.7694,
+    0.309
+   ]
+  },
+  {
+   "name": "PO3",
+   "kind": "EEG",
+   "region": "Between parietal and occipital",
+   "side": "left",
+   "x2d": -0.2293,
+   "y2d": -0.6476,
+   "sphere": [
+    -0.2943,
+    -0.831,
+    0.4721
+   ]
+  },
+  {
+   "name": "POz",
+   "kind": "EEG",
+   "region": "Between parietal and occipital",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": -0.6,
+   "sphere": [
+    0,
+    -0.809,
+    0.5878
+   ]
+  },
+  {
+   "name": "PO4",
+   "kind": "EEG",
+   "region": "Between parietal and occipital",
+   "side": "right",
+   "x2d": 0.2293,
+   "y2d": -0.6476,
+   "sphere": [
+    0.2943,
+    -0.831,
+    0.4721
+   ]
+  },
+  {
+   "name": "PO8",
+   "kind": "EEG",
+   "region": "Between parietal and occipital",
+   "side": "right",
+   "x2d": 0.4702,
+   "y2d": -0.6472,
+   "sphere": [
+    0.559,
+    -0.7694,
+    0.309
+   ]
+  },
+  {
+   "name": "O1",
+   "kind": "EEG",
+   "region": "Occipital",
+   "side": "left",
+   "x2d": -0.2472,
+   "y2d": -0.7608,
+   "sphere": [
+    -0.2939,
+    -0.9045,
+    0.309
+   ]
+  },
+  {
+   "name": "Oz",
+   "kind": "EEG",
+   "region": "Occipital",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": -0.8,
+   "sphere": [
+    0,
+    -0.9511,
+    0.309
+   ]
+  },
+  {
+   "name": "O2",
+   "kind": "EEG",
+   "region": "Occipital",
+   "side": "right",
+   "x2d": 0.2472,
+   "y2d": -0.7608,
+   "sphere": [
+    0.2939,
+    -0.9045,
+    0.309
+   ]
+  },
+  {
+   "name": "Iz",
+   "kind": "EEG",
+   "region": "Inion",
+   "side": "middle",
+   "x2d": 0,
+   "y2d": -1,
+   "sphere": [
+    0,
+    -1,
+    0
+   ]
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

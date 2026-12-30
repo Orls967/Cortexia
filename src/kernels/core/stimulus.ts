@@ -1,4 +1,5 @@
-// Stimulus waveform generator (MODEL_CATALOG §3, Panel 2): step, pulse train, ramp, sine, Ornstein–Uhlenbeck noise.
+// Stimulus waveform generator (MODEL_CATALOG §3, Panel 2): step, pulse and burst trains, ramp, sine, chirp,
+// Ornstein–Uhlenbeck noise and Poisson shot noise.
 import { Rng } from './prng';
 import type { StimulusConfig } from './types';
 
@@ -32,6 +33,34 @@ export function makeStimulus(cfg: StimulusConfig, dtMs: number, durationMs: numb
     case 'sine': {
       const w = (2 * Math.PI * cfg.frequencyHz) / 1000;
       return (t) => (t >= startMs && t < end ? baseline + amplitude * Math.sin(w * (t - startMs)) : baseline);
+    }
+    case 'chirp': {
+      // The frequency rises linearly, so the phase is its integral.
+      const span = Math.max(1e-9, Math.min(cfg.durationMs, durationMs - startMs)), f0 = cfg.frequencyHz, f1 = cfg.endFrequencyHz ?? f0;
+      return (t) => {
+        if (t < startMs || t >= end) return baseline;
+        const u = t - startMs;
+        return baseline + amplitude * Math.sin((2 * Math.PI * (f0 * u + ((f1 - f0) * u * u) / (2 * span))) / 1000);
+      };
+    }
+    case 'burst-train': {
+      const period = 1000 / Math.max(1e-9, cfg.frequencyHz), { pulseWidthMs: w, pulseIntervalMs: iv, pulseCount: n } = cfg;
+      return (t) => {
+        if (t < startMs || t >= end) return baseline;
+        const u = (t - startMs) % period, k = Math.floor(u / iv);
+        return k < n && u - k * iv < w ? baseline + amplitude : baseline;
+      };
+    }
+    case 'poisson': {
+      // Each event adds `amplitude` and decays with `tauMs`; events are drawn once on the solver grid.
+      const n = Math.ceil(durationMs / dtMs) + 2, rng = new Rng(seed ^ 0x2545f491), samples = new Float64Array(n), decay = Math.exp(-dtMs / cfg.tauMs), p = Math.min(1, (cfg.frequencyHz * dtMs) / 1000);
+      for (let i = 0, x = 0; i < n; i++) {
+        const at = i * dtMs;
+        x *= decay;
+        if (rng.next() < p && at >= startMs && at < end) x += amplitude;
+        samples[i] = x;
+      }
+      return (t) => baseline + samples[Math.min(n - 1, Math.max(0, Math.floor(t / dtMs + 1e-9)))]!;
     }
     case 'ou-noise': {
       const n = Math.ceil(durationMs / dtMs) + 2;

@@ -134,7 +134,7 @@ export const MODEL_001: ModelDefinition = {
     label: 'Injected current density', unit: 'µA/cm²',
     description: 'Depolarizing electrode current per unit membrane area (positive = inward, depolarizing).',
     default: { kind: 'step', amplitude: 10, startMs: 5, durationMs: 1e9 }, amplitudeRange: [-30, 60],
-    kinds: ['step', 'pulse-train', 'ramp', 'sine', 'ou-noise', 'none'],
+    kinds: ['step', 'pulse-train', 'ramp', 'sine', 'chirp', 'burst-train', 'ou-noise', 'poisson', 'none'],
   },
   solvers: ['SOLVER-RK4', 'SOLVER-RUSH-LARSEN', 'SOLVER-RK45', 'SOLVER-FE'],
   defaultSolver: 'SOLVER-RK4', defaultDtMs: 0.01, minDtMs: 0.001, maxSafeDtMs: 0.025, defaultDurationMs: 50, maxDurationMs: 2000,
@@ -240,7 +240,7 @@ export const MODEL_002: ModelDefinition = {
   ],
   stimulus: {
     label: 'Injected current density', unit: 'µA/cm²', description: 'Constant or time-varying depolarizing current.',
-    default: { kind: 'step', amplitude: 100, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 200], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'none'],
+    default: { kind: 'step', amplitude: 100, startMs: 20, durationMs: 1e9 }, amplitudeRange: [0, 200], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'chirp', 'burst-train', 'none'],
   },
   solvers: ['SOLVER-RK4', 'SOLVER-RK45', 'SOLVER-FE'],
   defaultSolver: 'SOLVER-RK4', defaultDtMs: 0.05, minDtMs: 0.005, maxSafeDtMs: 0.2, defaultDurationMs: 600, maxDurationMs: 5000,
@@ -446,7 +446,7 @@ export const MODEL_004: ModelDefinition = {
   ],
   stimulus: {
     label: 'External drive', unit: 'dimensionless', description: 'Constant input that shifts the cubic v-nullcline upward.',
-    default: { kind: 'step', amplitude: 0.5, startMs: 0, durationMs: 1e9 }, amplitudeRange: [-0.5, 1.5], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'none'],
+    default: { kind: 'step', amplitude: 0.5, startMs: 0, durationMs: 1e9 }, amplitudeRange: [-0.5, 1.5], kinds: ['step', 'pulse-train', 'ramp', 'sine', 'chirp', 'burst-train', 'none'],
   },
   solvers: ['SOLVER-RK4', 'SOLVER-FE'],
   defaultSolver: 'SOLVER-RK4', defaultDtMs: 0.05, minDtMs: 0.005, maxSafeDtMs: 0.25, defaultDurationMs: 300, maxDurationMs: 5000,

@@ -1,14 +1,45 @@
 {
-  "stimulusId": "STIM-SINUSOIDAL-10HZ",
-  "title": "10 Hz Alpha Sinusoidal Drive (Subthreshold Resonance)",
-  "kind": "sine",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 10.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1005,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-SINUSOIDAL-10HZ",
+ "title": "Sine wave at 10 Hz",
+ "question": "How strongly does a slow rhythm move the voltage?",
+ "modelId": "MODEL-005",
+ "runs": [
+  {
+   "label": "Leaky Integrate-and-Fire (current-based)",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "sine",
+     "amplitude": 150,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 600,
+    "seed": 42
+   }
+  }
+ ]
 }

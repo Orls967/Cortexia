@@ -1,32 +1,153 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-009",
-  "title": "Morris-Lecar Type I (SNIC) vs Type II (Hopf) Excitability Bifurcation",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-002",
-  "primaryScale": "L3",
-  "hypothesis": "Shifting V_3 and V_4 switches membrane onset between continuous low-frequency SNIC integration and discontinuous Hopf resonance.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 0.05,
-    "durationMs": 300.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-009",
+ "title": "Morris-Lecar Type I (SNIC) vs Type II (Hopf) Excitability Bifurcation",
+ "question": "Do all neurons start to fire in the same way?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-002",
+ "hypothesis": "Shifting V_3 and V_4 switches membrane onset between continuous low-frequency SNIC integration and discontinuous Hopf resonance.",
+ "steps": {
+  "change": "Position and slope of the potassium curve (V₃, V₄), then the current",
+  "measure": "Firing rate at the onset",
+  "result": "Class 1 starts slowly at 42 µA/cm². Class 2 jumps to 9.7 Hz at 90 µA/cm²."
+ },
+ "runs": [
+  {
+   "label": "Class 1",
+   "modelId": "MODEL-002",
+   "config": {
+    "params": {
+     "C_m_ML": 20,
+     "g_Ca_ML": 4,
+     "g_K_ML": 8,
+     "g_L_ML": 2,
+     "E_Ca": 120,
+     "E_K_ML": -84,
+     "E_L_ML": -60,
+     "V_1": -1.2,
+     "V_2": 18,
+     "V_3": 12,
+     "V_4": 17.4,
+     "phi_ML": 0.0667
+    },
+    "initial": {
+     "V": -60,
+     "W": 0.0149
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 72,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 3000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "V_3",
-    "V_4",
-    "I_ext"
-  ],
-  "dependentMetrics": [
-    "Onset frequency (Hz)",
-    "Nullcline intersection Jacobian eigenvalues"
-  ],
-  "validationCaseId": "VAL-ML-001",
-  "references": [
-    "REF-MORRIS-LECAR-1981"
+  {
+   "label": "Class 2",
+   "modelId": "MODEL-002",
+   "config": {
+    "params": {
+     "C_m_ML": 20,
+     "g_Ca_ML": 4.4,
+     "g_K_ML": 8,
+     "g_L_ML": 2,
+     "E_Ca": 120,
+     "E_K_ML": -84,
+     "E_L_ML": -60,
+     "V_1": -1.2,
+     "V_2": 18,
+     "V_3": 2,
+     "V_4": 30,
+     "phi_ML": 0.04
+    },
+    "initial": {
+     "V": -60,
+     "W": 0.0149
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 72,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 3000,
+    "seed": 42
+   }
+  }
+ ],
+ "sweep": {
+  "key": "stimulus.amplitude",
+  "values": [
+   30,
+   32,
+   34,
+   36,
+   38,
+   40,
+   42,
+   44,
+   46,
+   48,
+   50,
+   52,
+   54,
+   56,
+   58,
+   60,
+   62,
+   64,
+   66,
+   68,
+   70,
+   72,
+   74,
+   76,
+   78,
+   80,
+   82,
+   84,
+   86,
+   88,
+   90,
+   92,
+   94,
+   96,
+   98,
+   100,
+   102,
+   104,
+   106,
+   108,
+   110,
+   112
   ]
+ },
+ "validationCaseId": "VAL-ML-001",
+ "references": [
+  "REF-MORRIS-LECAR-1981"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

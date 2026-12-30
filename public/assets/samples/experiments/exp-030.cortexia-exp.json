@@ -1,32 +1,170 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-030",
-  "title": "Brunel (g, eta) Phase Diagram: AI, SR, SI-Fast & SI-Slow Regimes",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-021",
-  "primaryScale": "L5",
-  "hypothesis": "Co-varying relative inhibition g and external drive eta across a 1000-neuron sparse network transitions dynamics from synchronous regular (g<4) to asynchronous irregular (g>4).",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-030",
+ "title": "Brunel (g, eta) Phase Diagram: AI, SR, SI-Fast & SI-Slow Regimes",
+ "question": "Which states can one network have?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-021",
+ "hypothesis": "Co-varying relative inhibition g and external drive eta across a 1000-neuron sparse network transitions dynamics from synchronous regular (g<4) to asynchronous irregular (g>4).",
+ "steps": {
+  "change": "Strength of inhibition g and external drive η",
+  "measure": "Regularity and synchrony of the spikes",
+  "result": "Irregularity (CV): SR 0.03, AI 1.1, SIfast 1.3, SIslow 0.79. The cortex at rest looks most like the second state."
+ },
+ "runs": [
+  {
+   "label": "Synchronous, regular",
+   "modelId": "MODEL-021",
+   "config": {
+    "params": {
+     "g_Brunel": 3,
+     "eta_Brunel": 2,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.1,
-    "durationMs": 1000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 300,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "g_Brunel (2..8)",
-    "eta_Brunel (0.8..4.0)"
-  ],
-  "dependentMetrics": [
-    "Mean CV_ISI",
-    "Population synchrony chi",
-    "Mean firing rate (Hz)"
-  ],
-  "validationCaseId": "VAL-BRUNEL-001",
-  "references": [
-    "REF-BRUNEL-2000"
-  ]
+  {
+   "label": "Asynchronous, irregular",
+   "modelId": "MODEL-021",
+   "config": {
+    "params": {
+     "g_Brunel": 5,
+     "eta_Brunel": 2,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Fast rhythm",
+   "modelId": "MODEL-021",
+   "config": {
+    "params": {
+     "g_Brunel": 6,
+     "eta_Brunel": 4,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Slow rhythm",
+   "modelId": "MODEL-021",
+   "config": {
+    "params": {
+     "g_Brunel": 4.5,
+     "eta_Brunel": 0.9,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1500,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-BRUNEL-001",
+ "references": [
+  "REF-BRUNEL-2000"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

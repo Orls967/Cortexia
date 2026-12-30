@@ -1,31 +1,145 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-027",
-  "title": "Jansen-Rit Cortical Column Alpha Rhythm & Visual Evoked Potential",
-  "experimentType": "EXP_SINGLE_PARAM",
-  "modelId": "MODEL-018",
-  "primaryScale": "L6",
-  "hypothesis": "Standard connectivity C=135 under noisy thalamic drive generates a prominent ~10 Hz alpha PSD peak; transient pulse input evokes a triphasic VEP.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-027",
+ "title": "Jansen-Rit Cortical Column Alpha Rhythm & Visual Evoked Potential",
+ "question": "Where does the alpha rhythm come from?",
+ "experimentType": "EXP_SINGLE_PARAM",
+ "modelId": "MODEL-018",
+ "hypothesis": "Standard connectivity C=135 under noisy thalamic drive generates a prominent ~10 Hz alpha PSD peak; transient pulse input evokes a triphasic VEP.",
+ "steps": {
+  "change": "Strength of the connections inside a cortical column (C)",
+  "measure": "Frequency of the strongest rhythm",
+  "result": "With the standard value C = 135 the peak lies at 10.7 Hz, in the alpha band."
+ },
+ "runs": [
+  {
+   "label": "C = 68",
+   "modelId": "MODEL-018",
+   "config": {
+    "params": {
+     "A_JR": 3.25,
+     "B_JR": 22,
+     "C_JR": 68,
+     "a_rate": 100,
+     "b_rate": 50,
+     "p_mean": 220,
+     "p_sd": 22,
+     "v0": 6,
+     "e0": 2.5,
+     "r_slope": 0.56
+    },
+    "initial": {
+     "y0": 0,
+     "y1": 0,
+     "y2": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.5,
-    "durationMs": 5000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 6000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Connectivity C_JR (68..270)",
-    "Mean thalamic input p(t)"
-  ],
-  "dependentMetrics": [
-    "Peak PSD frequency (Hz)",
-    "Alpha band power"
-  ],
-  "validationCaseId": "VAL-JR-001",
-  "references": [
-    "REF-JANSEN-RIT-1995"
-  ]
+  {
+   "label": "C = 135",
+   "modelId": "MODEL-018",
+   "config": {
+    "params": {
+     "A_JR": 3.25,
+     "B_JR": 22,
+     "C_JR": 135,
+     "a_rate": 100,
+     "b_rate": 50,
+     "p_mean": 220,
+     "p_sd": 22,
+     "v0": 6,
+     "e0": 2.5,
+     "r_slope": 0.56
+    },
+    "initial": {
+     "y0": 0,
+     "y1": 0,
+     "y2": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 6000,
+    "seed": 42
+   }
+  },
+  {
+   "label": "C = 270",
+   "modelId": "MODEL-018",
+   "config": {
+    "params": {
+     "A_JR": 3.25,
+     "B_JR": 22,
+     "C_JR": 270,
+     "a_rate": 100,
+     "b_rate": 50,
+     "p_mean": 220,
+     "p_sd": 22,
+     "v0": 6,
+     "e0": 2.5,
+     "r_slope": 0.56
+    },
+    "initial": {
+     "y0": 0,
+     "y1": 0,
+     "y2": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 6000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-JR-001",
+ "references": [
+  "REF-JANSEN-RIT-1995"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

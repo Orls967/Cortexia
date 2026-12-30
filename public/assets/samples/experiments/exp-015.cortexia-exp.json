@@ -1,32 +1,142 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-015",
-  "title": "AdEx Cortical Firing Regimes (Regular Spiking, Adapting, Bursting)",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-008",
-  "primaryScale": "L3",
-  "hypothesis": "Co-varying adaptation conductance a, jump b, and V_reset transitions AdEx between regular adaptation, initial bursting, and tonic spiking.",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-015",
+ "title": "AdEx Cortical Firing Regimes (Regular Spiking, Adapting, Bursting)",
+ "question": "Can one model show different firing patterns?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-008",
+ "hypothesis": "Co-varying adaptation conductance a, jump b, and V_reset transitions AdEx between regular adaptation, initial bursting, and tonic spiking.",
+ "steps": {
+  "change": "Adaptation (a, b) and reset voltage",
+  "measure": "Pattern of spikes under a constant current",
+  "result": "Firing rates: adapting 34 Hz, regular 85 Hz, bursting 25 Hz. Only three numbers differ."
+ },
+ "runs": [
+  {
+   "label": "Adapting",
+   "modelId": "MODEL-008",
+   "config": {
+    "params": {
+     "Delta_T_AdEx": 2,
+     "V_T_AdEx": -50.4,
+     "a_AdEx": 4,
+     "b_AdEx": 80.5,
+     "tau_w_AdEx": 144,
+     "C_m": 281,
+     "g_L": 30,
+     "E_L": -70.6,
+     "V_reset": -70.6,
+     "V_peak": 0
+    },
+    "initial": {
+     "V": -70.6,
+     "w": 0
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 1000,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.05,
-    "durationMs": 600.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 500,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "a_AdEx (nS)",
-    "b_AdEx (pA)",
-    "V_reset (mV)"
-  ],
-  "dependentMetrics": [
-    "Adaptation index",
-    "Burst spike count"
-  ],
-  "validationCaseId": "VAL-ADEX-001",
-  "references": [
-    "REF-BRETTE-GERSTNER-2005"
-  ]
+  {
+   "label": "Regular",
+   "modelId": "MODEL-008",
+   "config": {
+    "params": {
+     "Delta_T_AdEx": 2,
+     "V_T_AdEx": -50.4,
+     "a_AdEx": 0,
+     "b_AdEx": 0,
+     "tau_w_AdEx": 144,
+     "C_m": 281,
+     "g_L": 30,
+     "E_L": -70.6,
+     "V_reset": -70.6,
+     "V_peak": 0
+    },
+    "initial": {
+     "V": -70.6,
+     "w": 0
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 1000,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.05,
+    "durationMs": 500,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Bursting",
+   "modelId": "MODEL-008",
+   "config": {
+    "params": {
+     "Delta_T_AdEx": 2,
+     "V_T_AdEx": -50.4,
+     "a_AdEx": 2,
+     "b_AdEx": 60,
+     "tau_w_AdEx": 100,
+     "C_m": 281,
+     "g_L": 30,
+     "E_L": -70.6,
+     "V_reset": -47.4,
+     "V_peak": 0
+    },
+    "initial": {
+     "V": -70.6,
+     "w": 0
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 650,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.05,
+    "durationMs": 500,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-ADEX-001",
+ "references": [
+  "REF-BRETTE-GERSTNER-2005"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

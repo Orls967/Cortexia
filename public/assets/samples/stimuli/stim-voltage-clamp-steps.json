@@ -1,14 +1,318 @@
 {
-  "stimulusId": "STIM-VOLTAGE-CLAMP-STEPS",
-  "title": "Multi-Step Voltage-Clamp Staircase (−80 → +40 mV, I–V Curve)",
-  "kind": "step",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 5.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1010,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-VOLTAGE-CLAMP-STEPS",
+ "title": "Voltage steps",
+ "question": "What current flows at each fixed voltage? The electronics hold the voltage, so only the current changes.",
+ "modelId": "MODEL-014",
+ "runs": [
+  {
+   "label": "-80 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -80,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "-60 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -60,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "-40 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -40,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "-20 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": -20,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "0 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": 0,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "20 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": 20,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  },
+  {
+   "label": "40 mV",
+   "modelId": "MODEL-014",
+   "config": {
+    "params": {
+     "tau_d_NMDA": 100,
+     "Mg_out_NMDA": 1,
+     "tau_r_NMDA": 2,
+     "g_NMDA": 1,
+     "E_NMDA": 0,
+     "pre_start": 10,
+     "pre_rate": 0,
+     "pre_count": 1,
+     "pre_poisson": 0,
+     "clamp_mode": 0,
+     "V_hold": 40,
+     "C_post": 200,
+     "gL_post": 10,
+     "EL_post": -70
+    },
+    "initial": {
+     "A_NMDA": 0,
+     "B_NMDA": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   }
+  }
+ ]
 }

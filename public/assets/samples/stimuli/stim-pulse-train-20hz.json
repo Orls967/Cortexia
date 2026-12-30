@@ -1,14 +1,50 @@
 {
-  "stimulusId": "STIM-PULSE-TRAIN-20HZ",
-  "title": "20 Hz Periodic Square Pulse Train (Synaptic Entrainment)",
-  "kind": "pulse-train",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 20.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1002,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-PULSE-TRAIN-20HZ",
+ "title": "Pulses at 20 Hz",
+ "question": "Does the cell answer every pulse?",
+ "modelId": "MODEL-001",
+ "runs": [
+  {
+   "label": "Hodgkin–Huxley",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 50,
+     "pulseCount": 8,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 400,
+    "seed": 42
+   }
+  }
+ ]
 }

@@ -1,32 +1,22 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-039",
-  "title": "Synthetic Ground-Truth EEG Spectral & Wavelet Resolution Benchmark",
-  "experimentType": "EXP_TIME_SERIES",
-  "modelId": "MODEL-018",
-  "primaryScale": "L6",
-  "hypothesis": "Evaluates Butterworth filtering, Welch PSD, STFT, and Morlet wavelets on a multi-component chirp + 10 Hz alpha + 40 Hz gamma burst benchmark signal.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 0.5,
-    "durationMs": 10000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
-  },
-  "independentVariables": [
-    "Window length L",
-    "Wavelet cycle count n_cycles"
-  ],
-  "dependentMetrics": [
-    "Peak frequency error (Hz)",
-    "Time-frequency resolution"
-  ],
-  "validationCaseId": "VAL-JR-001",
-  "references": [
-    "REF-WELCH-1967",
-    "REF-TALLON-BAUDRY-1996"
-  ]
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-039",
+ "title": "Synthetic Ground-Truth EEG Spectral & Wavelet Resolution Benchmark",
+ "question": "Can we find known rhythms in a signal?",
+ "experimentType": "EXP_TIME_SERIES",
+ "modelId": "MODEL-018",
+ "hypothesis": "Evaluates Butterworth filtering, Welch PSD, STFT, and Morlet wavelets on a multi-component chirp + 10 Hz alpha + 40 Hz gamma burst benchmark signal.",
+ "steps": {
+  "change": "A signal with 10 Hz, a rising tone and a 40 Hz burst",
+  "measure": "Frequency of the peak and time of the burst",
+  "result": "The spectrum finds 9.77 Hz for the 10 Hz wave. Only the wavelet map shows that the 40 Hz burst comes at 2 s and that one tone rises."
+ },
+ "runs": [],
+ "validationCaseId": "VAL-JR-001",
+ "references": [
+  "REF-WELCH-1967",
+  "REF-TALLON-BAUDRY-1996"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

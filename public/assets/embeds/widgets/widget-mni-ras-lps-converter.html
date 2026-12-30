@@ -1,48 +1,33 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>CORTEXIA Widget — Interactive MNI152 RAS+ ↔ DICOM LPS+ ↔ Three.js Coordinate Converter</title>
-<style>
-  body{margin:0;padding:20px;font-family:Inter,system-ui,sans-serif;background:#0a0e17;color:#f1f5f9}
-  .card{max-width:680px;margin:auto;background:#111827;border:1px solid #1e293b;border-radius:14px;padding:20px}
-  h1{margin:0 0 6px;font-size:18px;color:#38bdf8}
-  .sub{font-size:12px;color:#94a3b8;margin-bottom:16px;font-family:ui-monospace,monospace}
-  .row{display:flex;align-items:center;gap:12px;margin:10px 0}
-  label{min-width:190px;font-size:13px;color:#cbd5e1}
-  input[type=range]{flex:1;accent-color:#38bdf8}
-  .val{min-width:70px;text-align:right;font-family:ui-monospace,monospace;color:#fbbf24}
-  .out{margin:14px 0;padding:12px;background:#0f172a;border:1px solid #334155;border-radius:8px;font-family:ui-monospace,monospace;color:#34d399;font-size:14px}
-  canvas{width:100%;height:190px;background:#0a0e17;border:1px solid #1e293b;border-radius:8px;display:block}
-</style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One point, three coordinate systems</title>
+<style>:root{--bg:#0a0e17;--p:#0f172a;--l:#1e293b;--s:#334155;--t:#f1f5f9;--u:#cbd5e1;--m:#94a3b8;--a:#38bdf8;--b:#f59e0b;--c:#10b981;--d:#f43f5e}
+:root.light{--bg:#fff;--p:#f8fafc;--l:#e2e8f0;--s:#94a3b8;--t:#0f172a;--u:#334155;--m:#475569;--a:#0369a1;--b:#b45309;--c:#047857;--d:#be123c}
+*{box-sizing:border-box}body{margin:0;padding:14px;font:14px/1.45 Inter,system-ui,sans-serif;background:var(--bg);color:var(--t)}h1{margin:0 0 2px;font-size:16px}p{margin:0 0 10px;color:var(--u);font-size:13px}
+.r{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(80px,1.5fr) 88px;gap:10px;align-items:center;margin:5px 0;font-size:13px;color:var(--u)}.r output{text-align:right;color:var(--t);font-variant-numeric:tabular-nums}input[type=range]{width:100%;accent-color:var(--a)}
+#o{margin:10px 0;padding:9px 11px;background:var(--p);border:1px solid var(--l);border-radius:8px;font-size:14px}#o b{color:var(--a)}canvas{width:100%;height:220px;display:block}input:focus-visible{outline:2px solid var(--a);outline-offset:3px}</style>
 </head>
 <body>
-<div class="card">
-  <h1>Interactive MNI152 RAS+ ↔ DICOM LPS+ ↔ Three.js Coordinate Converter</h1>
-  <div class="sub">CORTEXIA v1.0.0 · Zero-Dependency Educational Micro-Widget (Non-Clinical)</div>
-  <div class="row"><label for="pa">MNI X Right (mm)</label><input id="pa" type="range" min="-70" max="70" step="1" value="24" /><span class="val" id="va"></span></div>
-  <div class="row"><label for="pb">MNI Y Anterior (mm)</label><input id="pb" type="range" min="-100" max="70" step="1" value="-18" /><span class="val" id="vb"></span></div>
-  <div class="out" id="out"></div>
-  <canvas id="cv" width="640" height="190"></canvas>
-</div>
+<h1>One point, three coordinate systems</h1>
+<p>Brain atlases, scanners and 3D graphics name the same point differently.</p>
+<div id="c"></div>
+<div id="o" aria-live="polite"></div>
+<canvas id="v" role="img" aria-label="One point, three coordinate systems"></canvas>
 <script>
-const pa=document.getElementById('pa'),pb=document.getElementById('pb'),va=document.getElementById('va'),vb=document.getElementById('vb'),out=document.getElementById('out'),cv=document.getElementById('cv'),ctx=cv.getContext('2d');
-function compute(a,b,u){ return -a*(1-u) + (-b)*u; }
-function render(){
-  const a=parseFloat(pa.value),b=parseFloat(pb.value);
-  va.textContent=a; vb.textContent=b;
-  const res=compute(a,b,0.5);
-  out.textContent="LPS Transform Projection (mm): " + res.toFixed(3);
-  ctx.fillStyle='#0a0e17'; ctx.fillRect(0,0,cv.width,cv.height);
-  ctx.strokeStyle='#1e293b'; ctx.beginPath(); ctx.moveTo(0,95); ctx.lineTo(640,95); ctx.stroke();
-  ctx.strokeStyle='#38bdf8'; ctx.lineWidth=2.5; ctx.beginPath();
-  let vals=[]; for(let i=0;i<=120;i++) vals.push(compute(a,b,i/120));
-  const lo=Math.min(...vals), hi=Math.max(...vals), span=Math.max(1e-6,hi-lo);
-  vals.forEach((v,i)=>{ const x=16+(i/120)*608, y=170-((v-lo)/span)*145; i===0?ctx.moveTo(x,y):ctx.lineTo(x,y); });
-  ctx.stroke();
-}
-pa.addEventListener('input',render); pb.addEventListener('input',render); render();
+const W={c:[['x','MNI x: right',-90,90,1,-42,'mm'],['y','MNI y: front',-126,90,1,-22,'mm'],['z','MNI z: up',-72,108,1,50,'mm']],out:p=>'MNI (RAS) <b>'+[p.x,p.y,p.z].join(', ')+'</b> · Scanner files (LPS) <b>'+[-p.x,-p.y,p.z].map(v=>v||0).join(', ')+'</b> · 3D view (y up) <b>'+[p.x,p.z,-p.y].map(v=>v||0).join(', ')+'</b>. The point lies '+(p.x<0?'on the left':p.x>0?'on the right':'in the middle')+'.',plot:p=>({custom:(g,w,h,c)=>{const k=(h-34)/200,one=(cx,a,b,A,B,n)=>{g.strokeStyle=c('--s');g.lineWidth=1.5;g.beginPath();g.ellipse(cx,h/2+4,A*k,B*k,0,0,7);g.stroke();g.fillStyle=c('--b');g.beginPath();g.arc(cx+a*k,h/2+4-b*k,6,0,7);g.fill();g.fillStyle=c('--u');g.textAlign='center';g.fillText(n,cx,12)};one(w*.25,p.x,p.y+18,72,90,'From above: front is up');one(w*.75,p.x,p.z-18,72,70,'From behind: left is left')}})};
+function lin(a,b,n){return Array.from({length:n},(_,i)=>a+(b-a)*i/(n-1))}
+if(location.hash==='#light')document.documentElement.classList.add('light');
+const $=(i)=>document.getElementById(i),css=(n)=>getComputedStyle(document.documentElement).getPropertyValue(n).trim(),f=(v,d)=>Number.isFinite(v)?String(+v.toPrecision(d||3)):'–',P={};
+const box=$('c');W.c.forEach(([k,l,a,b,s,v,u])=>{P[k]=v;const e=document.createElement('label');e.className='r';e.innerHTML='<span></span><input type="range"><output></output>';e.children[0].textContent=l;const i=e.children[1],o=e.children[2];Object.assign(i,{min:a,max:b,step:s,value:v});i.setAttribute('aria-label',l);const sh=()=>{P[k]=+i.value;o.textContent=f(P[k],4)+(u?' '+u:'')};i.oninput=()=>{sh();draw()};sh();box.append(e)});
+const ticks=(a,b)=>{const r=(b-a)/4,m=10**Math.floor(Math.log10(r)),s=[1,2,5,10].map(x=>x*m).find(x=>x>=r*.8),o=[];for(let v=Math.ceil(a/s-1e-9)*s;v<=b+s*1e-6;v+=s)o.push(+v.toPrecision(10));return o};
+function draw(){$('o').innerHTML=W.out(P);const cv=$('v'),d=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;cv.width=w*d;cv.height=h*d;const g=cv.getContext('2d');g.scale(d,d);g.font='11px Inter,system-ui,sans-serif';const q=W.plot(P);if(q.custom){q.custom(g,w,h,css);return}
+let X=q.x,Y=q.y;if(!Y){let a=1/0,b=-1/0;q.s.forEach(s=>s.d.forEach(v=>{if(Number.isFinite(v[1])){a=Math.min(a,v[1]);b=Math.max(b,v[1])}}));const e=(b-a)*.08||1;Y=[a-e,b+e]}
+const L=52,B=34,T=q.s.some(s=>s.n)?22:8,R=10,x=v=>L+(v-X[0])/(X[1]-X[0])*(w-L-R),y=v=>h-B-(v-Y[0])/(Y[1]-Y[0])*(h-B-T);g.fillStyle=css('--p');g.fillRect(L,T,w-L-R,h-B-T);g.textAlign='right';g.lineWidth=1;ticks(...Y).forEach(v=>{g.strokeStyle=css('--l');g.beginPath();g.moveTo(L,y(v));g.lineTo(w-R,y(v));g.stroke();g.fillStyle=css('--m');g.fillText(f(v,4),L-5,y(v)+4)});g.textAlign='center';ticks(...X).forEach(v=>g.fillText(f(v,4),x(v),h-B+14));g.fillStyle=css('--u');g.fillText(q.xl,(L+w-R)/2,h-4);g.save();g.translate(11,(T+h-B)/2);g.rotate(-Math.PI/2);g.fillText(q.yl,0,0);g.restore();
+g.save();g.beginPath();g.rect(L,T,w-L-R,h-B-T);g.clip();const col=['--a','--b','--c','--d'].map(css);q.s.forEach((s,i)=>{const c=col[s.k??i%4];g.strokeStyle=g.fillStyle=c;g.lineWidth=2;if(s.p){s.d.forEach(v=>{g.beginPath();g.arc(x(v[0]),y(v[1]),s.p,0,7);g.fill()});return}g.setLineDash(s.h?[6,4]:[]);g.beginPath();s.d.forEach((v,j)=>j?g.lineTo(x(v[0]),y(v[1])):g.moveTo(x(v[0]),y(v[1])));g.stroke();g.setLineDash([])});g.restore();g.textAlign='left';let lx=L;q.s.forEach((s,i)=>{if(!s.n)return;g.fillStyle=col[s.k??i%4];g.fillRect(lx,8,12,4);g.fillStyle=css('--u');g.fillText(s.n,lx+17,14);lx+=g.measureText(s.n).width+34})}
+draw();addEventListener('resize',draw);
 </script>
 </body>
 </html>

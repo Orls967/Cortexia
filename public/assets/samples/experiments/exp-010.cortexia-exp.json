@@ -1,30 +1,138 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-010",
-  "title": "Connor-Stevens A-Current Linearization of Low-Frequency Firing",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-003",
-  "primaryScale": "L3",
-  "hypothesis": "Presence of transient inactivating K+ conductance g_A delays inter-spike depolarization to permit arbitrarily slow Type I spiking.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-010",
+ "title": "Connor-Stevens A-Current Linearization of Low-Frequency Firing",
+ "question": "Why can some neurons fire very slowly?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-003",
+ "hypothesis": "Presence of transient inactivating K+ conductance g_A delays inter-spike depolarization to permit arbitrarily slow Type I spiking.",
+ "steps": {
+  "change": "A-type potassium channels present or removed",
+  "measure": "Lowest steady firing rate",
+  "result": "With A-type channels the slowest rhythm found is 9.7 Hz, without them 160 Hz."
+ },
+ "runs": [
+  {
+   "label": "With A-type channels",
+   "modelId": "MODEL-003",
+   "config": {
+    "params": {
+     "g_A_max": 47.7,
+     "E_A": -75,
+     "g_Na_CS": 120,
+     "g_K_CS": 20,
+     "g_L_CS": 0.3,
+     "C_m_CS": 1
+    },
+    "initial": {
+     "V": -68
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.01,
-    "durationMs": 300.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 2000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "g_A_max (0 vs 47.7 mS/cm^2)",
-    "I_ext"
-  ],
-  "dependentMetrics": [
-    "Minimum sustainable firing rate (Hz)"
-  ],
-  "validationCaseId": "VAL-ML-001",
-  "references": [
-    "REF-DAYAN-2001"
+  {
+   "label": "Without",
+   "modelId": "MODEL-003",
+   "config": {
+    "params": {
+     "g_A_max": 0,
+     "E_A": -75,
+     "g_Na_CS": 120,
+     "g_K_CS": 20,
+     "g_L_CS": 0.3,
+     "C_m_CS": 1
+    },
+    "initial": {
+     "V": -68
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 2000,
+    "seed": 42
+   }
+  }
+ ],
+ "sweep": {
+  "key": "stimulus.amplitude",
+  "values": [
+   0,
+   0.5,
+   1,
+   1.5,
+   2,
+   2.5,
+   3,
+   3.5,
+   4,
+   4.5,
+   5,
+   5.5,
+   6,
+   6.5,
+   7,
+   7.5,
+   8,
+   8.5,
+   9,
+   9.5,
+   10,
+   10.5,
+   11,
+   11.5,
+   12,
+   12.5,
+   13,
+   13.5,
+   14,
+   14.5,
+   15,
+   15.5,
+   16,
+   16.5,
+   17,
+   17.5,
+   18,
+   18.5,
+   19,
+   19.5,
+   20
   ]
+ },
+ "validationCaseId": "VAL-ML-001",
+ "references": [
+  "REF-DAYAN-2001"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

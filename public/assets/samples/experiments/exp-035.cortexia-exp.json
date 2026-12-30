@@ -1,31 +1,104 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-035",
-  "title": "Multiplicative Homeostatic Scaling Under Chronic Deprivation / Hyperdrive",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-025",
-  "primaryScale": "L4",
-  "hypothesis": "Halving afferent input rate triggers slow multiplicative upscaling of all excitatory weights to restore target firing rate while preserving relative weight ratios.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "durationMs": 20000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-035",
+ "title": "Multiplicative Homeostatic Scaling Under Chronic Deprivation / Hyperdrive",
+ "question": "How does a neuron keep its usual rate?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-025",
+ "hypothesis": "Halving afferent input rate triggers slow multiplicative upscaling of all excitatory weights to restore target firing rate while preserving relative weight ratios.",
+ "steps": {
+  "change": "Input halved or doubled after 5 s",
+  "measure": "Firing rate and all weights",
+  "result": "All weights are multiplied by 1.98 after halving and by 0.5 after doubling. Their ratios stay the same."
+ },
+ "runs": [
+  {
+   "label": "Input halved",
+   "modelId": "MODEL-025",
+   "config": {
+    "params": {
+     "r_target_Homeo": 5,
+     "tau_H_Homeo": 5000,
+     "tau_r": 1000,
+     "gamma_H": 0.25,
+     "scaling_mode": 0,
+     "n_syn": 8,
+     "w_spread": 0.6,
+     "w_max": 10,
+     "x_in": 1.25,
+     "input_scale": 0.5,
+     "t_perturb": 5000
+    },
+    "initial": {
+     "r_bar": 5,
+     "w_mean": 0.5
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 1,
+    "durationMs": 20000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Input rate perturbation",
-    "r_target_Homeo (Hz)"
-  ],
-  "dependentMetrics": [
-    "Mean firing rate trajectory (Hz)",
-    "Relative weight ratio invariance"
-  ],
-  "validationCaseId": "VAL-STDP-001",
-  "references": [
-    "REF-TURRIGIANO-2008"
-  ]
+  {
+   "label": "Input doubled",
+   "modelId": "MODEL-025",
+   "config": {
+    "params": {
+     "r_target_Homeo": 5,
+     "tau_H_Homeo": 5000,
+     "tau_r": 1000,
+     "gamma_H": 0.25,
+     "scaling_mode": 0,
+     "n_syn": 8,
+     "w_spread": 0.6,
+     "w_max": 10,
+     "x_in": 1.25,
+     "input_scale": 2,
+     "t_perturb": 5000
+    },
+    "initial": {
+     "r_bar": 5,
+     "w_mean": 0.5
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 1,
+    "durationMs": 20000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-STDP-001",
+ "references": [
+  "REF-TURRIGIANO-2008"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

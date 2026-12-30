@@ -1,6 +1,8 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { TraceCanvasPlot } from '../../components/charts/TraceCanvasPlot';
+import { Calculators } from '../../components/media/Calculators';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadRegistry } from '../../data/registry';
@@ -8,27 +10,23 @@ import type { MechanismEntity } from '../../data/types';
 import { configWith } from '../../kernels/core/config';
 import { getModel } from '../../kernels/models';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { LiveSound } from './LiveSound';
+import { MechanismAtlas } from './MechanismAtlas';
+import { EegPanel, Rhythms } from './Rhythms';
 
 const AP_STAGES = [
   { id: 'MECH-001', stage: '1. Resting Potential (~−65 mV)', detail: 'K⁺ leak channels and Na⁺/K⁺-ATPase maintain polarized baseline with inward Na⁺ driving force.' },
-  { id: 'MECH-002', stage: '2. Depolarization & NaV Activation', detail: 'Threshold (~−55 mV) triggers regenerative opening of fast m³ NaV gates.' },
-  { id: 'MECH-002', stage: '3. Overshoot (~+35 mV) & NaV Inactivation', detail: 'Peak approaches E_Na; h gates inactivate Na⁺ current while delayed KV n⁴ gates open.' },
-  { id: 'MECH-002', stage: '4. Repolarization & After-Hyperpolarization', detail: 'Persistent K⁺ efflux drives V_m toward E_K (below resting potential).' },
-  { id: 'MECH-003', stage: '5. Absolute & Relative Refractory Period', detail: 'Inactivated NaV channels prevent re-excitation until h recovers and KV conductance decays.' },
-];
-
-const BANDS = [
-  { band: 'Delta (δ · 0.5–4 Hz)', mechId: 'MECH-044', role: 'Slow thalamocortical / cortical up-down synchronization during NREM sleep.' },
-  { band: 'Theta (θ · 4–8 Hz)', mechId: 'MECH-045', role: 'Hippocampal-entorhinal spatial navigation, sequence ordering & phase-amplitude coupling.' },
-  { band: 'Alpha (α · 8–12 Hz)', mechId: 'MECH-044', role: 'Thalamocortical-reticular idling rhythm, sensory gating & visual cortex alpha.' },
-  { band: 'Beta (β · 13–30 Hz)', mechId: 'MECH-046', role: 'Sensorimotor cortical-basal ganglia status quo maintenance.' },
-  { band: 'Gamma (γ · 30–80 Hz)', mechId: 'MECH-043', role: 'Local Pyramidal–PV+ Interneuron Network Gamma (PING) temporal binding.' },
+  { id: 'MECH-007', stage: '2. Depolarization & NaV Activation', detail: 'Threshold (~−55 mV) triggers regenerative opening of fast m³ NaV gates.' },
+  { id: 'MECH-008', stage: '3. Overshoot (~+35 mV) & NaV Inactivation', detail: 'Peak approaches E_Na; h gates inactivate Na⁺ current while delayed KV n⁴ gates open.' },
+  { id: 'MECH-009', stage: '4. Repolarization & After-Hyperpolarization', detail: 'Persistent K⁺ efflux drives V_m toward E_K (below resting potential).' },
+  { id: 'MECH-010', stage: '5. Absolute & Relative Refractory Period', detail: 'Inactivated NaV channels prevent re-excitation until h recovers and KV conductance decays.' },
 ];
 
 export function NeurophysiologyPage() {
   const { entityId } = useParams();
   const [mechanisms, setMechanisms] = useState<MechanismEntity[]>([]);
   const [apStage, setApStage] = useState(0);
+  const [chosen, setChosen] = useState<string | null>(null);
   const [stimAmp, setStimAmp] = useState(10);
   const selectEntity = useSelectionStore((s) => s.selectEntity);
 
@@ -40,15 +38,13 @@ export function NeurophysiologyPage() {
     if (entityId) selectEntity(entityId, { openInspector: true, scale: 'L2' });
   }, [entityId, selectEntity]);
 
+  // A stage of the action potential and the picker both choose the mechanism; an address with an entry wins at first.
+  const mechanism = chosen ?? (entityId?.startsWith('MECH-') ? entityId : AP_STAGES[apStage]!.id);
+
   const hhOut = useMemo(() => {
     const m = getModel('MODEL-001');
     return m.run(configWith(m, { durationMs: 60, stimulus: { kind: 'step', amplitude: stimAmp, startMs: 8, durationMs: 40 } }));
   }, [stimAmp]);
-
-  const physioMechs = useMemo(
-    () => mechanisms.filter((m) => m.primaryScale === 'L2' || m.primaryScale === 'L3' || m.primaryScale === 'L5' || m.primaryScale === 'L6'),
-    [mechanisms],
-  );
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
@@ -120,7 +116,7 @@ export function NeurophysiologyPage() {
           </svg>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 8 }}>
             {AP_STAGES.map((st, idx) => (
-              <button key={st.stage} type="button" className={`cx-btn${apStage === idx ? ' cx-btn-primary' : ''}`} style={{ fontSize: 11, padding: '4px 8px' }} onClick={() => { setApStage(idx); selectEntity(st.id, { openInspector: false }); }}>
+              <button key={st.stage} type="button" className={`cx-btn${apStage === idx ? ' cx-btn-primary' : ''}`} style={{ fontSize: 11, padding: '4px 8px' }} onClick={() => { setApStage(idx); setChosen(st.id); selectEntity(st.id, { openInspector: false }); }}>
                 {st.stage}
               </button>
             ))}
@@ -159,31 +155,15 @@ export function NeurophysiologyPage() {
             ]}
             height={155}
           />
+          <LiveSound t={hhOut.t} v={hhOut.series.V!} />
         </div>
       </div>
 
-      {/* Neural Oscillation Bands */}
-      <div className="cx-card">
-        <div className="cx-card-title">Neural Oscillation Bands & Dynamical Regimes</div>
-        <div className="cx-grid-auto">
-          {BANDS.map((b) => (
-            <div key={b.band} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10 }}>
-              <EntityRef id={b.mechId} label={b.band} />
-              <p style={{ margin: '6px 0 0', fontSize: 12, color: 'var(--text-secondary)' }}>{b.role}</p>
-            </div>
-          ))}
-        </div>
-      </div>
-
-      {/* Physiological Mechanisms Catalog */}
-      <div className="cx-card">
-        <div className="cx-card-title">Physiological Mechanisms ({physioMechs.length})</div>
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
-          {physioMechs.map((m) => (
-            <EntityRef key={m.id} id={m.id} label={m.canonicalName} />
-          ))}
-        </div>
-      </div>
+      <MechanismAtlas items={mechanisms} chosen={mechanism} onChoose={setChosen} />
+      <Rhythms />
+      <EegPanel />
+      <Calculators ids={['nernst-ghk-calculator', 'hh-gating-curves', 'cable-lambda-tau', 'rall-32-branch-check', 'scale-ruler-l1-l9']} />
+      <VisualLibrary page="physiology" title="Physiology library" intro="All pictures, sounds and data of this page, for viewing and download." />
     </div>
   );
 }

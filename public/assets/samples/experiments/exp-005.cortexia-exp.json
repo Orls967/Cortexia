@@ -1,32 +1,143 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-005",
-  "title": "Simulated TTX (g_Na Block) vs TEA (g_K Block) Channel Pharmacology",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-001",
-  "primaryScale": "L3",
-  "hypothesis": "Reducing g_Na_max mimics tetrodotoxin abolish of upstroke; reducing g_K_max mimics tetraethylammonium broadening of action potential duration.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-005",
+ "title": "Simulated TTX (g_Na Block) vs TEA (g_K Block) Channel Pharmacology",
+ "question": "What does each channel type do?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-001",
+ "hypothesis": "Reducing g_Na_max mimics tetrodotoxin abolish of upstroke; reducing g_K_max mimics tetraethylammonium broadening of action potential duration.",
+ "steps": {
+  "change": "Sodium conductance cut to 5 %, or potassium conductance to 20 %",
+  "measure": "Height and width of the spike",
+  "result": "Without sodium channels there is no spike. With fewer potassium channels the spike lasts 2.9 instead of 1.7 ms, and the cell fires even without input."
+ },
+ "runs": [
+  {
+   "label": "No toxin",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 100,
+     "pulseCount": 1,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.01,
-    "durationMs": 50.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 30,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "g_Na_max",
-    "g_K_max"
-  ],
-  "dependentMetrics": [
-    "Action potential half-width (ms)",
-    "Peak overshoot (mV)"
-  ],
-  "validationCaseId": "VAL-HH-002",
-  "references": [
-    "REF-HH-1952",
-    "REF-HILLE-2001"
-  ]
+  {
+   "label": "Sodium channels blocked (TTX)",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 6,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 100,
+     "pulseCount": 1,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 30,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Potassium channels blocked (TEA)",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 7.2,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 100,
+     "pulseCount": 1,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 30,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-HH-002",
+ "references": [
+  "REF-HH-1952",
+  "REF-HILLE-2001"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

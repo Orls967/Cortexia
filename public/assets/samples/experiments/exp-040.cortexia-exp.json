@@ -1,33 +1,35 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-040",
+ "title": "Digital Twin Exp A: Neuronal Excitability -> Synaptic Response -> Microcircuit Synchrony",
+ "question": "What does one change in a cell do to a network?",
+ "experimentType": "EXP_DIGITAL_TWIN",
+ "modelId": "MODEL-021",
+ "hypothesis": "Coupled pipeline: lowering pyramidal adaptation/leak conductance increases single-cell f-I gain, elevating recurrent AMPA/GABA drive and shifting E/I microcircuit gamma power.",
+ "steps": {
+  "change": "Leak conductance of the pyramidal cells from 30 to 24 nS",
+  "measure": "Threshold current of one cell and firing rate of the network",
+  "result": "The threshold falls from 627 to 518 pA. In the network the excitatory rate rises from 6.1 to 8.7 Hz."
+ },
+ "runs": [],
+ "digitalTwin": {
   "experimentId": "EXP-040",
-  "title": "Digital Twin Exp A: Neuronal Excitability -> Synaptic Response -> Microcircuit Synchrony",
-  "experimentType": "EXP_DIGITAL_TWIN",
-  "modelId": "MODEL-021",
-  "primaryScale": "L5",
-  "hypothesis": "Coupled pipeline: lowering pyramidal adaptation/leak conductance increases single-cell f-I gain, elevating recurrent AMPA/GABA drive and shifting E/I microcircuit gamma power.",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "durationMs": 2000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "MULTI_STAGE_MECHANISTIC_AND_CONCEPTUAL"
+  "parameters": {
+   "gL_base": 30,
+   "a_base": 4,
+   "tauG_base": 10,
+   "gL_int": 24,
+   "a_int": 4,
+   "tauG_int": 10,
+   "duration": 1500
   },
-  "independentVariables": [
-    "Pyramidal leak g_L / adaptation a",
-    "Inhibitory synaptic decay tau_d_GABAA"
-  ],
-  "dependentMetrics": [
-    "Single-cell rheobase (pA)",
-    "Microcircuit firing rate (Hz)",
-    "Gamma PSD power (30-80 Hz)"
-  ],
-  "validationCaseId": "VAL-BRUNEL-001",
-  "references": [
-    "REF-BRUNEL-2000",
-    "REF-BRETTE-GERSTNER-2005"
-  ]
+  "seed": 42
+ },
+ "validationCaseId": "VAL-BRUNEL-001",
+ "references": [
+  "REF-BRUNEL-2000",
+  "REF-BRETTE-GERSTNER-2005"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

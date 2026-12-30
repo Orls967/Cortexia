@@ -1,31 +1,182 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-003",
-  "title": "Absolute vs Relative Refractory Period Paired-Pulse Probe",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-001",
-  "primaryScale": "L3",
-  "hypothesis": "A second current pulse delivered within 1.5 ms fails due to h-gate inactivation; pulses at 2–8 ms require elevated amplitude.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-003",
+ "title": "Absolute vs Relative Refractory Period Paired-Pulse Probe",
+ "question": "When can the membrane fire again?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-001",
+ "hypothesis": "A second current pulse delivered within 1.5 ms fails due to h-gate inactivation; pulses at 2–8 ms require elevated amplitude.",
+ "steps": {
+  "change": "Two equal pulses, 5, 10, 15 or 20 ms apart",
+  "measure": "Does the second pulse trigger a spike?",
+  "result": "Spikes per pair: 1, 1, 2, 2. At 6.3 °C the membrane needs more than 10 ms to answer a pulse of this size again."
+ },
+ "runs": [
+  {
+   "label": "5 ms apart",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 5,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.01,
-    "durationMs": 40.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 40,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Inter-pulse interval Delta_t (ms)",
-    "Pulse 2 amplitude"
-  ],
-  "dependentMetrics": [
-    "Second spike occurrence",
-    "Peak dV/dt"
-  ],
-  "validationCaseId": "VAL-HH-003",
-  "references": [
-    "REF-HH-1952"
-  ]
+  {
+   "label": "10 ms apart",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 10,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 40,
+    "seed": 42
+   }
+  },
+  {
+   "label": "15 ms apart",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 15,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 40,
+    "seed": 42
+   }
+  },
+  {
+   "label": "20 ms apart",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "pulse-train",
+     "amplitude": 15,
+     "baseline": 0,
+     "startMs": 3,
+     "durationMs": 100,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 40,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-HH-003",
+ "references": [
+  "REF-HH-1952"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

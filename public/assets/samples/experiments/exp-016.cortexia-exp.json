@@ -1,33 +1,192 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-016",
-  "title": "Izhikevich 5-Class Firing Pattern Taxonomy (RS, IB, CH, FS, LTS)",
-  "experimentType": "EXP_MULTI_PARAM",
-  "modelId": "MODEL-009",
-  "primaryScale": "L3",
-  "hypothesis": "Switching canonical (a,b,c,d) parameter quadruplets reproduces distinct cortical and thalamic spiking signatures.",
-  "executionConfig": {
-    "solverId": "SOLVER-HYBRID-SPIKE",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-016",
+ "title": "Izhikevich 5-Class Firing Pattern Taxonomy (RS, IB, CH, FS, LTS)",
+ "question": "How do cell types differ in their rhythm?",
+ "experimentType": "EXP_MULTI_PARAM",
+ "modelId": "MODEL-009",
+ "hypothesis": "Switching canonical (a,b,c,d) parameter quadruplets reproduces distinct cortical and thalamic spiking signatures.",
+ "steps": {
+  "change": "Four numbers (a, b, c, d) for five cell types",
+  "measure": "Pattern of spikes",
+  "result": "Under a constant input the rates are 23, 35, 93, 130, 78 Hz, in the order shown."
+ },
+ "runs": [
+  {
+   "label": "Regular",
+   "modelId": "MODEL-009",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.2,
+     "c_Izh": -65,
+     "d_Izh": 8
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
     "dtMs": 0.1,
-    "durationMs": 400.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 500,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "a_Izh",
-    "b_Izh",
-    "c_Izh",
-    "d_Izh"
-  ],
-  "dependentMetrics": [
-    "ISI sequence",
-    "Burst frequency (Hz)"
-  ],
-  "validationCaseId": "VAL-IZH-001",
-  "references": [
-    "REF-IZHIKEVICH-2003"
-  ]
+  {
+   "label": "Burst first",
+   "modelId": "MODEL-009",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.2,
+     "c_Izh": -55,
+     "d_Izh": 4
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Chattering",
+   "modelId": "MODEL-009",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.2,
+     "c_Izh": -50,
+     "d_Izh": 2
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Fast",
+   "modelId": "MODEL-009",
+   "config": {
+    "params": {
+     "a_Izh": 0.1,
+     "b_Izh": 0.2,
+     "c_Izh": -65,
+     "d_Izh": 2
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Low threshold",
+   "modelId": "MODEL-009",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.25,
+     "c_Izh": -65,
+     "d_Izh": 2
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-IZH-001",
+ "references": [
+  "REF-IZHIKEVICH-2003"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

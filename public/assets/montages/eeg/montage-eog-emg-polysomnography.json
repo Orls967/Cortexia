@@ -1,239 +1,174 @@
 {
-  "montageId": "montage-eog-emg-polysomnography",
-  "title": "AASM Polysomnography (EEG + EOG + Chin EMG)",
-  "channelCount": 23,
-  "coordinateFrame": "2D-Azimuthal + MNI152-Scalp-mm",
-  "electrodes": [
-    {
-      "name": "Fp1",
-      "x2d": -0.31,
-      "y2d": 0.95,
-      "mniScalpMm": [
-        -26.4,
-        90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "Fp2",
-      "x2d": 0.31,
-      "y2d": 0.95,
-      "mniScalpMm": [
-        26.4,
-        90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "F7",
-      "x2d": -0.81,
-      "y2d": 0.59,
-      "mniScalpMm": [
-        -68.9,
-        56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "F3",
-      "x2d": -0.39,
-      "y2d": 0.54,
-      "mniScalpMm": [
-        -33.1,
-        51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "Fz",
-      "x2d": 0.0,
-      "y2d": 0.5,
-      "mniScalpMm": [
-        0.0,
-        47.5,
-        73.6
-      ]
-    },
-    {
-      "name": "F4",
-      "x2d": 0.39,
-      "y2d": 0.54,
-      "mniScalpMm": [
-        33.1,
-        51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "F8",
-      "x2d": 0.81,
-      "y2d": 0.59,
-      "mniScalpMm": [
-        68.9,
-        56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "T7",
-      "x2d": -1.0,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        -85.0,
-        0.0,
-        8.5
-      ]
-    },
-    {
-      "name": "C3",
-      "x2d": -0.5,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        -42.5,
-        0.0,
-        73.6
-      ]
-    },
-    {
-      "name": "Cz",
-      "x2d": 0.0,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        0.0,
-        0.0,
-        85.0
-      ]
-    },
-    {
-      "name": "C4",
-      "x2d": 0.5,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        42.5,
-        0.0,
-        73.6
-      ]
-    },
-    {
-      "name": "T8",
-      "x2d": 1.0,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        85.0,
-        0.0,
-        8.5
-      ]
-    },
-    {
-      "name": "P7",
-      "x2d": -0.81,
-      "y2d": -0.59,
-      "mniScalpMm": [
-        -68.9,
-        -56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "P3",
-      "x2d": -0.39,
-      "y2d": -0.54,
-      "mniScalpMm": [
-        -33.1,
-        -51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "Pz",
-      "x2d": 0.0,
-      "y2d": -0.5,
-      "mniScalpMm": [
-        0.0,
-        -47.5,
-        73.6
-      ]
-    },
-    {
-      "name": "P4",
-      "x2d": 0.39,
-      "y2d": -0.54,
-      "mniScalpMm": [
-        33.1,
-        -51.3,
-        63.4
-      ]
-    },
-    {
-      "name": "P8",
-      "x2d": 0.81,
-      "y2d": -0.59,
-      "mniScalpMm": [
-        68.9,
-        -56.0,
-        8.5
-      ]
-    },
-    {
-      "name": "O1",
-      "x2d": -0.31,
-      "y2d": -0.95,
-      "mniScalpMm": [
-        -26.4,
-        -90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "O2",
-      "x2d": 0.31,
-      "y2d": -0.95,
-      "mniScalpMm": [
-        26.4,
-        -90.2,
-        8.5
-      ]
-    },
-    {
-      "name": "E01",
-      "x2d": 0.25,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        21.2,
-        0.0,
-        82.3
-      ]
-    },
-    {
-      "name": "E02",
-      "x2d": 0.0,
-      "y2d": 0.575,
-      "mniScalpMm": [
-        0.0,
-        54.6,
-        69.5
-      ]
-    },
-    {
-      "name": "E03",
-      "x2d": -0.9,
-      "y2d": 0.0,
-      "mniScalpMm": [
-        -76.5,
-        0.0,
-        37.1
-      ]
-    },
-    {
-      "name": "E04",
-      "x2d": -0.0,
-      "y2d": -0.25,
-      "mniScalpMm": [
-        -0.0,
-        -23.8,
-        82.3
-      ]
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "montageId": "montage-eog-emg-polysomnography",
+ "title": "Sleep recording: EEG, eyes and chin",
+ "channelCount": 12,
+ "note": "The channels needed to score sleep stages: brain waves, eye movements and muscle tone.",
+ "coordinateFrame": "Unit sphere: x right ear, y nose, z vertex. x2d and y2d: angle from the vertex divided by 90°.",
+ "derivations": [
+  "F4-A1",
+  "C4-A1",
+  "O2-A1",
+  "E1-A2",
+  "E2-A2",
+  "Chin1-Chin2"
+ ],
+ "electrodes": [
+  {
+   "name": "F3",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "left",
+   "x2d": -0.3158,
+   "y2d": 0.4706,
+   "sphere": [
+    -0.433,
+    0.6454,
+    0.6292
+   ]
+  },
+  {
+   "name": "F4",
+   "kind": "EEG",
+   "region": "Frontal",
+   "side": "right",
+   "x2d": 0.3158,
+   "y2d": 0.4706,
+   "sphere": [
+    0.433,
+    0.6454,
+    0.6292
+   ]
+  },
+  {
+   "name": "C3",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "left",
+   "x2d": -0.4,
+   "y2d": 0,
+   "sphere": [
+    -0.5878,
+    0,
+    0.809
+   ]
+  },
+  {
+   "name": "C4",
+   "kind": "EEG",
+   "region": "Central",
+   "side": "right",
+   "x2d": 0.4,
+   "y2d": 0,
+   "sphere": [
+    0.5878,
+    0,
+    0.809
+   ]
+  },
+  {
+   "name": "O1",
+   "kind": "EEG",
+   "region": "Occipital",
+   "side": "left",
+   "x2d": -0.2472,
+   "y2d": -0.7608,
+   "sphere": [
+    -0.2939,
+    -0.9045,
+    0.309
+   ]
+  },
+  {
+   "name": "O2",
+   "kind": "EEG",
+   "region": "Occipital",
+   "side": "right",
+   "x2d": 0.2472,
+   "y2d": -0.7608,
+   "sphere": [
+    0.2939,
+    -0.9045,
+    0.309
+   ]
+  },
+  {
+   "name": "A1",
+   "kind": "reference",
+   "region": "Ear lobe",
+   "side": "left",
+   "x2d": -1.1911,
+   "y2d": -0.1462,
+   "sphere": [
+    -0.944,
+    -0.1159,
+    -0.309
+   ]
+  },
+  {
+   "name": "A2",
+   "kind": "reference",
+   "region": "Ear lobe",
+   "side": "right",
+   "x2d": 1.1911,
+   "y2d": -0.1462,
+   "sphere": [
+    0.944,
+    -0.1159,
+    -0.309
+   ]
+  },
+  {
+   "name": "E1",
+   "kind": "EOG",
+   "region": "Beside the eye",
+   "side": "left",
+   "x2d": -0.4429,
+   "y2d": 0.9947,
+   "sphere": [
+    -0.4028,
+    0.9047,
+    -0.1392
+   ]
+  },
+  {
+   "name": "E2",
+   "kind": "EOG",
+   "region": "Beside the eye",
+   "side": "right",
+   "x2d": 0.4429,
+   "y2d": 0.9947,
+   "sphere": [
+    0.4028,
+    0.9047,
+    -0.1392
+   ]
+  },
+  {
+   "name": "Chin1",
+   "kind": "EMG",
+   "region": "Chin muscle",
+   "side": "left",
+   "x2d": -0.2605,
+   "y2d": 1.4772,
+   "sphere": [
+    -0.1228,
+    0.6964,
+    -0.7071
+   ]
+  },
+  {
+   "name": "Chin2",
+   "kind": "EMG",
+   "region": "Chin muscle",
+   "side": "right",
+   "x2d": 0.2605,
+   "y2d": 1.4772,
+   "sphere": [
+    0.1228,
+    0.6964,
+    -0.7071
+   ]
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

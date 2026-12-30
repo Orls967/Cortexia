@@ -1,14 +1,86 @@
 {
-  "stimulusId": "STIM-PAIRED-PULSE-50MS",
-  "title": "Paired-Pulse 50 ms ISI Protocol (STP Facilitation / Depression)",
-  "kind": "pulse-train",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 5.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1003,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-PAIRED-PULSE-50MS",
+ "title": "Two spikes, 50 ms apart",
+ "question": "Is the second answer of the synapse larger or smaller?",
+ "modelId": "MODEL-016",
+ "runs": [
+  {
+   "label": "Synapse that tires",
+   "modelId": "MODEL-016",
+   "config": {
+    "params": {
+     "U0_STP": 0.5,
+     "tau_rec_STP": 800,
+     "tau_facil_STP": 20,
+     "g_max": 5,
+     "tau_syn": 3,
+     "train_rate": 20,
+     "train_count": 2,
+     "train_start": 50,
+     "recovery_gap": 0
+    },
+    "initial": {
+     "x": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 200,
+    "seed": 42
+   }
+  },
+  {
+   "label": "Synapse that warms up",
+   "modelId": "MODEL-016",
+   "config": {
+    "params": {
+     "U0_STP": 0.1,
+     "tau_rec_STP": 100,
+     "tau_facil_STP": 750,
+     "g_max": 5,
+     "tau_syn": 3,
+     "train_rate": 20,
+     "train_count": 2,
+     "train_start": 50,
+     "recovery_gap": 0
+    },
+    "initial": {
+     "x": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 200,
+    "seed": 42
+   }
+  }
+ ]
 }

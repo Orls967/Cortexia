@@ -1,14 +1,46 @@
 {
-  "stimulusId": "STIM-ZAP-CHIRP-1-50HZ",
-  "title": "1→50 Hz ZAP Linear Chirp (Membrane Impedance Profile |Z(f)|)",
-  "kind": "chirp",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 5.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1006,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-ZAP-CHIRP-1-50HZ",
+ "title": "Rising tone, 1 to 50 Hz",
+ "question": "Which rhythms pass the membrane? A passive cell lets slow ones through and damps fast ones.",
+ "modelId": "MODEL-005",
+ "runs": [
+  {
+   "label": "Leaky Integrate-and-Fire (current-based)",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "chirp",
+     "amplitude": 150,
+     "baseline": 0,
+     "startMs": 0,
+     "durationMs": 4000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 1,
+     "sigma": 0,
+     "tauMs": 5,
+     "endFrequencyHz": 50
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 4000,
+    "seed": 42
+   }
+  }
+ ]
 }

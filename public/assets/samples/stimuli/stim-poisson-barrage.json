@@ -1,14 +1,45 @@
 {
-  "stimulusId": "STIM-POISSON-BARRAGE",
-  "title": "Stochastic Poisson Excitatory/Inhibitory Spike Barrage",
-  "kind": "ou-noise",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 5.0,
-  "tauMs": 3.0,
-  "sigma": 2.5,
-  "seed": 1009,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-POISSON-BARRAGE",
+ "title": "Random synaptic events",
+ "question": "What do many small random inputs add up to?",
+ "modelId": "MODEL-005",
+ "runs": [
+  {
+   "label": "Leaky Integrate-and-Fire (current-based)",
+   "modelId": "MODEL-005",
+   "config": {
+    "params": {
+     "tau_m_LIF": 20,
+     "R_m_LIF": 100,
+     "V_th_LIF": -50,
+     "V_reset_LIF": -65,
+     "tau_ref_LIF": 2,
+     "E_L_LIF": -70
+    },
+    "initial": {
+     "V": -70
+    },
+    "stimulus": {
+     "kind": "poisson",
+     "amplitude": 45,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 900,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-EXACT-LIF",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   }
+  }
+ ]
 }

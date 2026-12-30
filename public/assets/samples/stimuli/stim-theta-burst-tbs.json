@@ -1,14 +1,50 @@
 {
-  "stimulusId": "STIM-THETA-BURST-TBS",
-  "title": "Theta-Burst Stimulation (5 Hz Bursts of 100 Hz — LTP Induction)",
-  "kind": "pulse-train",
-  "baseline": 0.0,
-  "amplitude": 10.0,
-  "startMs": 20.0,
-  "durationMs": 200.0,
-  "frequencyHz": 5.0,
-  "tauMs": null,
-  "sigma": null,
-  "seed": 1008,
-  "schemaVersion": "1.0.0"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "stimulusId": "STIM-THETA-BURST-TBS",
+ "title": "Theta bursts",
+ "question": "Four pulses at 100 Hz, five times per second: the pattern that best strengthens hippocampal synapses.",
+ "modelId": "MODEL-001",
+ "runs": [
+  {
+   "label": "Hodgkin–Huxley",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 18.5
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "burst-train",
+     "amplitude": 40,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 780,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 10,
+     "pulseCount": 4,
+     "laterPulseScale": 1,
+     "frequencyHz": 5,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 800,
+    "seed": 42
+   }
+  }
+ ]
 }

@@ -1,31 +1,142 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-004",
-  "title": "Anodal Break (Post-Hyperpolarization Rebound) Excitation",
-  "experimentType": "EXP_BASELINE_INTERVENTION",
-  "modelId": "MODEL-001",
-  "primaryScale": "L3",
-  "hypothesis": "Brief hyperpolarizing current removes resting Na+ inactivation (raises h) and lowers n, eliciting a rebound action potential upon release.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-004",
+ "title": "Anodal Break (Post-Hyperpolarization Rebound) Excitation",
+ "question": "Can a cell fire when an inhibiting current ends?",
+ "experimentType": "EXP_BASELINE_INTERVENTION",
+ "modelId": "MODEL-001",
+ "hypothesis": "Brief hyperpolarizing current removes resting Na+ inactivation (raises h) and lowers n, eliciting a rebound action potential upon release.",
+ "steps": {
+  "change": "Negative current of −3, −6 and −10 µA/cm² for 30 ms",
+  "measure": "Voltage after the end of the current",
+  "result": "A rebound spike follows after -3 µA/cm² and -6 µA/cm² and -10 µA/cm². No positive current was ever applied."
+ },
+ "runs": [
+  {
+   "label": "-3 µA/cm²",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": -3,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 30,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
     "dtMs": 0.01,
-    "durationMs": 60.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+    "durationMs": 70,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "Hyperpolarizing step amplitude",
-    "Step duration (ms)"
-  ],
-  "dependentMetrics": [
-    "Rebound spike peak (mV)",
-    "h-gate recovery"
-  ],
-  "validationCaseId": "VAL-HH-001",
-  "references": [
-    "REF-HH-1952"
-  ]
+  {
+   "label": "-6 µA/cm²",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": -6,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 30,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 70,
+    "seed": 42
+   }
+  },
+  {
+   "label": "-10 µA/cm²",
+   "modelId": "MODEL-001",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": -10,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 30,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 70,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-HH-001",
+ "references": [
+  "REF-HH-1952"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }

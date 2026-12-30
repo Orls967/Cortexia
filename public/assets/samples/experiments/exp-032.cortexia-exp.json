@@ -1,31 +1,106 @@
 {
-  "schemaVersion": "1.0.0",
-  "artifactType": "CORTEXIA_EXPERIMENT_CONFIG",
-  "provenance": "SYNTHETIC_BENCHMARK",
-  "license": "CC0-1.0",
-  "experimentId": "EXP-032",
-  "title": "Oja Normalized Hebbian Rule vs Unbounded Hebbian PCA Convergence",
-  "experimentType": "EXP_MODEL_COMPARISON",
-  "modelId": "MODEL-023",
-  "primaryScale": "L4",
-  "hypothesis": "Unbounded correlation Hebbian weights diverge to saturation, whereas Oja's rule converges smoothly to the unit-norm first principal eigenvector.",
-  "executionConfig": {
-    "solverId": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "durationMs": 5000.0,
-    "randomSeed": 42,
-    "digitalTwinCouplingMode": "SINGLE_SCALE_MECHANISTIC"
+ "format": "cortexia-experiment",
+ "schemaVersion": "1.1.0",
+ "experimentId": "EXP-032",
+ "title": "Oja Normalized Hebbian Rule vs Unbounded Hebbian PCA Convergence",
+ "question": "What keeps synapses from growing without end?",
+ "experimentType": "EXP_MODEL_COMPARISON",
+ "modelId": "MODEL-023",
+ "hypothesis": "Unbounded correlation Hebbian weights diverge to saturation, whereas Oja's rule converges smoothly to the unit-norm first principal eigenvector.",
+ "steps": {
+  "change": "Learning rule with or without a limit",
+  "measure": "Length of the weight vector and its direction",
+  "result": "With Oja's rule the length settles at 1 and the error of the direction falls to 0.27°. Simple Hebb runs into the upper limit."
+ },
+ "runs": [
+  {
+   "label": "Oja",
+   "modelId": "MODEL-023",
+   "config": {
+    "params": {
+     "rule": 1,
+     "alpha_Oja": 1,
+     "tau_theta_BCM": 1000,
+     "tau_w": 500,
+     "w_max": 5,
+     "rho_in": 0.8,
+     "sigma_1": 1,
+     "sigma_2": 0.7,
+     "pattern_sep": 50,
+     "T_pres": 20,
+     "pattern_noise": 0.02
+    },
+    "initial": {
+     "w_1": 0.5,
+     "w_2": 0.2,
+     "theta_M": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 1,
+    "durationMs": 5000,
+    "seed": 42
+   }
   },
-  "independentVariables": [
-    "alpha_Oja",
-    "Input correlation r"
-  ],
-  "dependentMetrics": [
-    "Weight norm ||w||_2",
-    "Principal eigenvector angle error (deg)"
-  ],
-  "validationCaseId": "VAL-OJA-001",
-  "references": [
-    "REF-OJA-1982"
-  ]
+  {
+   "label": "Simple Hebb",
+   "modelId": "MODEL-023",
+   "config": {
+    "params": {
+     "rule": 0,
+     "alpha_Oja": 1,
+     "tau_theta_BCM": 1000,
+     "tau_w": 500,
+     "w_max": 5,
+     "rho_in": 0.8,
+     "sigma_1": 1,
+     "sigma_2": 0.7,
+     "pattern_sep": 50,
+     "T_pres": 20,
+     "pattern_noise": 0.02
+    },
+    "initial": {
+     "w_1": 0.5,
+     "w_2": 0.2,
+     "theta_M": 1
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 1,
+    "durationMs": 5000,
+    "seed": 42
+   }
+  }
+ ],
+ "validationCaseId": "VAL-OJA-001",
+ "references": [
+  "REF-OJA-1982"
+ ],
+ "generatedBy": "scripts/assets/gen-experiments.mjs"
 }
