@@ -1,9 +1,13 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { AssetImage } from '../../components/media/AssetImage';
+import { EntityMedia } from '../../components/media/EntityMedia';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadRegistry } from '../../data/registry';
 import type { AnatomicalEntity } from '../../data/types';
+import { AtlasPanel } from './AtlasPanel';
 import { useSelectionStore } from '../../stores/selectionStore';
 
 const StudioABrain = lazy(() => import('../../studios/StudioABrain').then((m) => ({ default: m.StudioABrain })));
@@ -45,6 +49,8 @@ export function NeuroanatomyPage() {
     [items, selectedId, entityId],
   );
 
+  const slug = division.toLowerCase().replace(/_/g, '-');
+
   const childrenOfActive = useMemo(
     () => (active ? items.filter((i) => i.parentId === active.id) : []),
     [items, active],
@@ -75,6 +81,12 @@ export function NeuroanatomyPage() {
           <select className="cx-select" value={division} onChange={(e) => setDivision(e.target.value)} aria-label="Filter anatomical division">
             {divisions.map((d) => <option key={d} value={d}>{d}</option>)}
           </select>
+          {division !== 'ALL' && (
+            <details className="cx-division" key={division}>
+              <summary><AssetImage path={`banners/anatomy-divisions/div-${slug}.svg`} alt={`${division.replace(/_/g, ' ').toLowerCase()}: show the tree of structures`} /></summary>
+              <AssetImage path={`diagrams/anatomy-trees/tree-${slug}.svg`} alt={`Tree of the structures in ${division.replace(/_/g, ' ').toLowerCase()}`} />
+            </details>
+          )}
           <div style={{ flex: 1, overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 3 }}>
             {filtered.map((item) => {
               const isSel = active?.id === item.id;
@@ -164,8 +176,12 @@ export function NeuroanatomyPage() {
               )}
             </div>
           )}
+          {active && <EntityMedia key={active.id} id={active.id} title={`${active.canonicalName}: position and shape`} />}
         </div>
       </div>
+
+      <AtlasPanel active={active} />
+      <VisualLibrary page="anatomy" title="Neuroanatomy library" intro="Every plate, 3D model and download of this module." />
     </div>
   );
 }

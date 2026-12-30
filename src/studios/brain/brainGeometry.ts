@@ -253,9 +253,30 @@ export function buildTube(path: Mni[], radius: number, mirror: boolean, flattenX
 
 /** True when a structure exists on both sides and the registry gives one lateral centroid. */
 export function isBilateral(a: AnatomicalEntity, shape: Shape): boolean {
-  if (shape.kind === 'tube') return shape.path.every((p) => Math.abs(p[0]) >= 3) && !a.id.includes('ARCUATE');
+  if (shape.kind === 'tube') return (shape.path.every((p) => Math.abs(p[0]) >= 3) && !a.id.includes('ARCUATE')) || a.id.startsWith('ANAT-CN-');
   return a.mniCentroidMm !== null && Math.abs(a.mniCentroidMm[0]) >= 3;
 }
 
 /** Midline structures given at x = 0 that are really paired just off the midline (cingulate cortex markers). */
 export const PAIRED_MIDLINE_OFFSET_MM = 5;
+
+/**
+ * Texture coordinates for the surface maps in assets/textures/cortical-maps (see scripts/assets/gen-cortex-maps.mjs).
+ * Each half of a map is one hemisphere: direction around its vertical axis runs across, angle from the top runs down.
+ */
+export function addMapUv(geometry: THREE.BufferGeometry, side: 'L' | 'R'): void {
+  if (geometry.getAttribute('uv')) return;
+  const p = geometry.getAttribute('position'), uv = new Float32Array(p.count * 2);
+  for (let i = 0; i < p.count; i += 3) {
+    let first = 0;
+    for (let k = i; k < i + 3; k++) {
+      const dx = (Math.abs(p.getX(k)) / MM - 34) / 33, dy = (-p.getZ(k) / MM + 17) / 85, dz = (p.getY(k) / MM - 18) / 50;
+      let u = (Math.atan2(dy, dx) / Math.PI + 1) / 4;
+      // Both halves hold the same picture, so a triangle across the seam can run on into the next half.
+      if (k === i) first = u; else if (u - first > 0.25) u -= 0.5; else if (first - u > 0.25) u += 0.5;
+      uv[2 * k] = u + (side === 'R' ? 0.5 : 0);
+      uv[2 * k + 1] = 1 - Math.acos(Math.max(-1, Math.min(1, dz / (Math.hypot(dx, dy, dz) || 1)))) / Math.PI;
+    }
+  }
+  geometry.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+}

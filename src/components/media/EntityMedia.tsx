@@ -8,7 +8,11 @@ export function EntityMedia({ id, title = 'Visuals and files', slots: only, excl
   const { data } = useLoaded(`media:${id}`, () => loadEntityMedia(id));
   const [picked, setPicked] = useState<string | null>(null);
   const [at, setAt] = useState<{ key: string; i: number }>({ key: '', i: 0 });
-  const slots = (data ?? []).filter((s) => (!only || only.includes(s.slot)) && !exclude?.includes(s.slot));
+  // Small screens get the light mesh, larger ones the detailed mesh.
+  const [small] = useState(() => window.matchMedia('(max-width: 768px)').matches);
+  const has = (slot: string) => (data ?? []).some((s) => s.slot === slot);
+  const spare = has('3D') && has('3D light') ? (small ? '3D' : '3D light') : null;
+  const slots = (data ?? []).filter((s) => s.slot !== spare && (!only || only.includes(s.slot)) && !exclude?.includes(s.slot));
   if (!slots.length) return null;
   const active = slots.find((s) => s.slot === picked) ?? slots[0]!;
   const key = `${id}/${active.slot}`;
@@ -18,7 +22,7 @@ export function EntityMedia({ id, title = 'Visuals and files', slots: only, excl
       {!bare && <div className="cx-card-title"><span>{title}</span></div>}
       {slots.length > 1 && (
         <div className="cx-library-groups" role="group" aria-label={title}>
-          {slots.map((s) => <button key={s.slot} type="button" aria-pressed={s === active} className={`cx-btn cx-btn-sm${s === active ? ' cx-btn-primary' : ''}`} onClick={() => setPicked(s.slot)}>{s.slot}</button>)}
+          {slots.map((s) => <button key={s.slot} type="button" aria-pressed={s === active} className={`cx-btn cx-btn-sm${s === active ? ' cx-btn-primary' : ''}`} onClick={() => setPicked(s.slot)}>{s.slot === '3D light' ? '3D' : s.slot}</button>)}
         </div>
       )}
       {active.items.length > 1 && (

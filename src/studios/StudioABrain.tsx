@@ -4,10 +4,11 @@ import * as THREE from 'three';
 import { loadRegistry } from '../data/registry';
 import type { AnatomicalEntity } from '../data/types';
 import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../stores/selectionStore';
-import {
+import { addMapUv,
   BRAIN_CENTER, buildCortex, buildTube, DIVISION_COLOR, DIVISION_LAYER, getFoliaSphere, getUnitSphere, isBilateral, MM,
   PAIRED_MIDLINE_OFFSET_MM, shapeOf, toWorld, type LayerKey, type LobeId, type Mni, type Shape,
 } from './brain/brainGeometry';
+import { OVERLAYS, SURFACE_MAPS, useOverlay, useSurfaceMap, type OverlayId } from './brain/overlays';
 import { AssetIcon } from '../components/media/AssetIcon';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
@@ -51,6 +52,8 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
   const [clipSagittal, setClipSagittal] = useState(100);
   const [clipCoronal, setClipCoronal] = useState(100);
   const [clipAxial, setClipAxial] = useState(100);
+  const [mapId, setMapId] = useState('');
+  const [overlay, setOverlay] = useState<OverlayId | ''>('');
 
   const selectedId = useSelectionStore((s) => s.selectedEntityId);
   const selectEntity = useSelectionStore((s) => s.selectEntity);
@@ -59,10 +62,18 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
     loadRegistry('anatomy').then(setAnatomy).catch(() => {});
   }, []);
 
+  const surfaceMap = useSurfaceMap(mapId);
+  const overlayObject = useOverlay(overlay);
+  const chooseOverlay = (id: OverlayId | '') => {
+    setOverlay(id);
+    if (id) setCortexOpacity((o) => Math.min(o, 0.15));
+  };
+
   const byId = useMemo(() => new Map(anatomy.map((a) => [a.id, a])), [anatomy]);
 
   const cortex = useMemo(() => buildCortex(), []);
   useEffect(() => () => { for (const m of cortex) m.geometry.dispose(); }, [cortex]);
+  useEffect(() => { if (mapId) for (const m of cortex) addMapUv(m.geometry, m.side); }, [mapId, cortex]);
 
   // One entry per rendered mesh; bilateral structures get a mirrored twin.
   const placed = useMemo(() => {
@@ -234,7 +245,9 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
               {...(cortexInteractive && !dim ? handlers(m.lobe, m.side === 'L' ? 'Left hemisphere' : 'Right hemisphere') : { raycast: () => null })}
             >
               <meshStandardMaterial
-                vertexColors
+                key={surfaceMap ? mapId : 'lobes'}
+                vertexColors={!surfaceMap}
+                map={surfaceMap}
                 color={e === 'selected' ? '#bae6fd' : '#ffffff'}
                 emissive={e === 'selected' ? '#0ea5e9' : e === 'part' ? '#0e7490' : e === 'connected' ? '#b45309' : '#000000'}
                 emissiveIntensity={e === 'none' ? 0 : 0.4}
@@ -289,6 +302,8 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
           );
         })}
 
+        {overlayObject && <primitive object={overlayObject} dispose={null} />}
+
         {layers.tracts && arcs.map((a) => (
           <mesh key={a.key} geometry={a.geometry} raycast={() => null}>
             <meshBasicMaterial color="#f59e0b" transparent opacity={0.9} />
@@ -322,6 +337,21 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
               <span className="tabular" style={{ width: 52, textAlign: 'right' }}>{text}</span>
             </label>
           ))}
+          <div className="cx-studio-selects">
+            <label>Surface map
+              <select className="cx-select" value={mapId} onChange={(e) => { setMapId(e.target.value); if (e.target.value) setCortexOpacity(1); }}>
+                <option value="">Lobes</option>
+                {SURFACE_MAPS.map(([id, name]) => <option key={id} value={id}>{name}</option>)}
+              </select>
+            </label>
+            <label>Vessels and fibres
+              <select className="cx-select" value={overlay} onChange={(e) => chooseOverlay(e.target.value as OverlayId | '')}>
+                <option value="">None</option>
+                {OVERLAYS.map((o) => <option key={o.id} value={o.id}>{o.name}</option>)}
+              </select>
+            </label>
+          </div>
+          {mapId && <p className="cx-map-legend"><span>low</span><i aria-hidden="true" /><span>high</span> {mapId === 'map-cortical-thickness-mm' ? 'Rounded typical values, about 1.6 to 3.6 mm.' : mapId === 'map-sulcal-depth-curv' ? 'Fold depth of this model brain.' : 'Schematic ranking of areas, not measured values.'}</p>}
           <p style={{ fontSize: 11, color: 'var(--text-secondary)', margin: 0 }}>
             Lower the cortex opacity below 50% to hover and select structures inside the hemispheres. Amber arcs join the selected structure to its registry connections; they are schematic and do not trace fibre pathways.
           </p>

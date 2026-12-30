@@ -49,7 +49,8 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-26 | Phase 1d: Digital Twin stage figures, engineering diagrams, mask icons | DONE | `gen-twins.mjs`, `gen-engineering.mjs` |
 | CP-27 | Phases 2: mount assets page by page, final QA | DONE | Phase 2: six themes, fonts, preferences menu, help, tours, glossary, icons, viewport HUD, 404 page, per-page share tags and sitemap. 178 unit tests and 10 e2e tests pass (`E2E_CHANNEL=chrome npx playwright test`). |
 | CP-28 | Phase 3: Landing and Observatory, 26 recorded videos | DONE | `scripts/assets/gen-videos.mjs` (model videos), `gen-screens.mjs videos` (studio recordings, needs a build). 178 unit, 10 e2e. |
-| CP-29 | Phases 4–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-29 | Phase 4: Neuroanatomy atlas, Studio A maps, vessels and fibres | DONE | Plates, surface maps and slices are generated from the Studio A geometry: `gen-cortex-maps.mjs`, `gen-atlas-plates.mjs` (run after `gen-3d-anatomy.mjs`). |
+| CP-30 | Phases 5–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 
@@ -77,23 +78,9 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-29 (asset integration, Phase 4)
+## Resume point for CP-30 (asset integration, Phase 5)
 
-Phase 2 is committed. Phase 3 was only inspected; no Phase 3 file has been changed yet.
-
-**Contents to rebuild before mounting** (new generator, for example `scripts/assets/gen-observatory.mjs`):
-- `illustrations/guided-path` (8): all show the same curve and the caption overlaps it.
-- `illustrations/domains` (12): all show the same icon and the text is cut off.
-- `illustrations/journeys/persona-*` (5): labels are cut off.
-- `badges/shields/shield-uces-100pct-coverage.svg`: "17/17" must be checked against the registry.
-- Good as they are: `illustrations/modules`, `scales`, `timeline`, `journeys/journey-*`, `posters/domains`.
-
-**Videos to rebuild (26):** `media/showcases` (8 with posters), `docs-media/demo-*` (6), `docs-media/videos-ext` (12). They are invented drawings labelled as model output.
-- `ffmpeg` with `libvpx-vp9` is installed. Model loops: run the kernel (`withKernels`), draw frames with `plot()` from `svg.mjs`, render them in Chrome (`png.mjs`), encode.
-- Studio videos: record the real studios from the built app, using Playwright's `page.clock` to step the animation.
-- `loop-brunel-ai-to-sr`: use the MODEL-021 presets g = 5 and g = 3. EEG topography: electrode positions are in `montages/eeg/montage-10-20-19ch.json`.
-
-**Then mount on Landing and Observatory** (plan, Phase 3): module covers, scale pictures, guided-path pictures, personas and journeys on the landing page, domains, timeline, showcases, and `<VisualLibrary page="observatory">`.
+Phases 0–4 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
 
 **Still open from earlier phases:**
 - `social/subroutes` (12), `social/showcase-*` (4) and `pwa/screenshots` (6) are mock-ups; replace them with real screenshots after the final build. `social/github-social-preview.png` has overlapping text.
