@@ -73,3 +73,29 @@ This file is the resume point and execution audit log for Phase 1 implementation
 - [IMPLEMENTATION_ROADMAP.md](IMPLEMENTATION_ROADMAP.md)
 - [PROGRESS_TRACKER.md](PROGRESS_TRACKER.md)
 - [COMPLETION_REPORT.md](COMPLETION_REPORT.md)
+
+---
+
+## Resume point for CP-28 (asset integration, Phase 3)
+
+Phase 2 is committed. Phase 3 was only inspected; no Phase 3 file has been changed yet.
+
+**Contents to rebuild before mounting** (new generator, for example `scripts/assets/gen-observatory.mjs`):
+- `illustrations/guided-path` (8): all show the same curve and the caption overlaps it.
+- `illustrations/domains` (12): all show the same icon and the text is cut off.
+- `illustrations/journeys/persona-*` (5): labels are cut off.
+- `badges/shields/shield-uces-100pct-coverage.svg`: "17/17" must be checked against the registry.
+- Good as they are: `illustrations/modules`, `scales`, `timeline`, `journeys/journey-*`, `posters/domains`.
+
+**Videos to rebuild (26):** `media/showcases` (8 with posters), `docs-media/demo-*` (6), `docs-media/videos-ext` (12). They are invented drawings labelled as model output.
+- `ffmpeg` with `libvpx-vp9` is installed. Model loops: run the kernel (`withKernels`), draw frames with `plot()` from `svg.mjs`, render them in Chrome (`png.mjs`), encode.
+- Studio videos: record the real studios from the built app, using Playwright's `page.clock` to step the animation.
+- `loop-brunel-ai-to-sr`: use the MODEL-021 presets g = 5 and g = 3. EEG topography: electrode positions are in `montages/eeg/montage-10-20-19ch.json`.
+
+**Then mount on Landing and Observatory** (plan, Phase 3): module covers, scale pictures, guided-path pictures, personas and journeys on the landing page, domains, timeline, showcases, and `<VisualLibrary page="observatory">`.
+
+**Still open from earlier phases:**
+- `social/subroutes` (12), `social/showcase-*` (4) and `pwa/screenshots` (6) are mock-ups; replace them with real screenshots after the final build. `social/github-social-preview.png` has overlapping text.
+- `/learn` and `/about` are linked in the preferences menu and listed in the sitemap, but the pages do not exist until Phases 12 and 13. Do not deploy before then.
+- `/knowledge` does not read `?q=` yet (needed by the browser search entry).
+- The repository has no LICENSE file, so the MIT line was removed from `CITATION.cff`. The owner has to choose a licence.
