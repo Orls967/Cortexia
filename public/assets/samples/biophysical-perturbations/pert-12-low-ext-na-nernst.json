@@ -1,10 +1,129 @@
 {
-  "perturbationId": "PERT-12-LOW-EXT-NA-NERNST",
-  "targetModelId": "MODEL-001",
-  "description": "Reduced Extracellular [Na+]_o Lowering AP Overshoot",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-12-LOW-EXT-NA-NERNST",
+ "title": "Low extracellular Na⁺: E_Na from +50 to +30 mV",
+ "targetModelId": "MODEL-001",
+ "targetModelName": "Hodgkin–Huxley",
+ "explanation": "Lowering extracellular Na⁺ reduces E_Na, so the action potential overshoots less.",
+ "changedParameters": [
+  {
+   "key": "E_Na",
+   "label": "Sodium reversal potential",
+   "unit": "mV",
+   "registryId": "PARAM-005",
+   "control": 50,
+   "perturbed": 30
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 30,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
+  },
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 3,
+   "perturbed": 1
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 67.634,
+   "perturbed": 20
+  },
+  {
+   "key": "firstSpikeLatencyMs",
+   "label": "First-spike latency",
+   "unit": "ms",
+   "control": 1.8991,
+   "perturbed": 2.1378
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": 0.01302,
+   "perturbed": null
+  },
+  {
+   "key": "peakVoltageMv",
+   "label": "Peak voltage",
+   "unit": "mV",
+   "control": 40.26,
+   "perturbed": 21.256
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

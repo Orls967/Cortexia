@@ -1,63 +1,127 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-008-subrheo",
-  "modelId": "MODEL-008",
-  "modelName": "Adaptive Exponential Integrate-and-Fire (AdEx)",
-  "presetId": "subrheo",
-  "label": "Below rheobase (500 pA)",
-  "description": "The step stays below the 546 pA onset current of the default parameters: the membrane depolarizes but never spikes.",
-  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
-  "experimentId": "EXP-015",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.05,
-    "maxSafeDtMs": 0.1,
-    "durationMs": 500,
-    "seed": 4237
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-008",
+ "modelName": "Adaptive Exponential Integrate-and-Fire",
+ "presetId": "subrheo",
+ "label": "Below rheobase (500 pA)",
+ "description": "The step stays below the 546 pA onset current of the default parameters: the membrane depolarizes but never spikes.",
+ "experimentId": "EXP-015",
+ "config": {
+  "params": {
+   "Delta_T_AdEx": 2,
+   "V_T_AdEx": -50.4,
+   "a_AdEx": 4,
+   "b_AdEx": 80.5,
+   "tau_w_AdEx": 144,
+   "C_m": 281,
+   "g_L": 30,
+   "E_L": -70.6,
+   "V_reset": -70.6,
+   "V_peak": 0
+  },
+  "initial": {
+   "V": -70.6,
+   "w": 0
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 500,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -70.6,
-    "w": 0.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.05,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "Delta_T_AdEx",
+   "label": "Slope factor",
+   "value": 2,
+   "unit": "mV",
+   "registryId": "PARAM-027"
   },
-  "parameters": {
-    "PARAM-027": {
-      "symbol": "Delta_T_AdEx",
-      "value": 2.0,
-      "unit": "mV"
-    },
-    "PARAM-028": {
-      "symbol": "V_T_AdEx",
-      "value": -50.4,
-      "unit": "mV"
-    },
-    "PARAM-029": {
-      "symbol": "a_AdEx",
-      "value": 4.0,
-      "unit": "nS"
-    },
-    "PARAM-030": {
-      "symbol": "b_AdEx",
-      "value": 80.5,
-      "unit": "pA"
-    },
-    "PARAM-031": {
-      "symbol": "tau_w_AdEx",
-      "value": 144.0,
-      "unit": "ms"
-    }
+  {
+   "key": "V_T_AdEx",
+   "label": "Effective threshold",
+   "value": -50.4,
+   "unit": "mV",
+   "registryId": "PARAM-028"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 4000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "a_AdEx",
+   "label": "Subthreshold adaptation",
+   "value": 4,
+   "unit": "nS",
+   "registryId": "PARAM-029"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "b_AdEx",
+   "label": "Spike-triggered adaptation",
+   "value": 80.5,
+   "unit": "pA",
+   "registryId": "PARAM-030"
+  },
+  {
+   "key": "tau_w_AdEx",
+   "label": "Adaptation time constant",
+   "value": 144,
+   "unit": "ms",
+   "registryId": "PARAM-031"
+  },
+  {
+   "key": "C_m",
+   "label": "Membrane capacitance",
+   "value": 281,
+   "unit": "pF"
+  },
+  {
+   "key": "g_L",
+   "label": "Leak conductance",
+   "value": 30,
+   "unit": "nS"
+  },
+  {
+   "key": "E_L",
+   "label": "Leak reversal",
+   "value": -70.6,
+   "unit": "mV"
+  },
+  {
+   "key": "V_reset",
+   "label": "Reset potential",
+   "value": -70.6,
+   "unit": "mV"
+  },
+  {
+   "key": "V_peak",
+   "label": "Spike cutoff",
+   "value": 0,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 0,
+   "firingRateHz": 0,
+   "meanAdaptationPa": 41.35872,
+   "rheobasePa": 627.1825,
+   "rheobaseNoAdaptationPa": 546
+  },
+  "notes": [
+   "No spikes: the 500 pA step is below the 546 pA needed to reach exponential spike initiation from rest (sustained firing needs 627 pA, Andronov–Hopf onset)."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

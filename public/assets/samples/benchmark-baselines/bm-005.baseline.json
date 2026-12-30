@@ -1,13 +1,19 @@
 {
-  "benchmarkId": "BM-005",
-  "workload": "HH 25-Point I_ext Parameter Sweep",
-  "desktopBudgetSpec": "Pool \u2264 220 ms",
-  "mobileBudgetSpec": "Pool \u2264 600 ms",
-  "referenceDistributionMs": {
-    "p50": 46.0,
-    "p95": 66.7,
-    "p99": 83.7,
-    "ciFailThresholdMs": 104.6
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-005",
+ "workload": "Hodgkin–Huxley current sweep, 25 runs of 200 ms, one thread",
+ "desktopBudgetSpec": "Pool ≤ 220 ms",
+ "mobileBudgetSpec": "Pool ≤ 600 ms",
+ "unit": "ms",
+ "budget": 220,
+ "target": "At most 220 ms with the worker pool",
+ "measured": {
+  "p50": 125.2,
+  "p95": 129.8,
+  "p99": 157.2,
+  "runs": 40
+ },
+ "targetMet": true,
+ "environment": "Node v24, arm64, one thread",
+ "note": "The app spreads a sweep over several workers, so it finishes sooner there."
 }

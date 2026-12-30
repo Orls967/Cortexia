@@ -1,10 +1,133 @@
 {
-  "perturbationId": "PERT-04-CD-CAV-BLOCK",
-  "targetModelId": "MODEL-002",
-  "description": "Cd2+ Block of Voltage-Gated Ca2+ Channels (g_Ca \u00d7 0.15)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-04-CD-CAV-BLOCK",
+ "title": "Cadmium: Ca²⁺ conductance cut to 15 %",
+ "targetModelId": "MODEL-002",
+ "targetModelName": "Morris–Lecar",
+ "explanation": "Cd²⁺ blocks high-voltage-activated Ca²⁺ channels. The Morris–Lecar spike is a Ca²⁺ spike, so it is lost. The model range stops at 1 mS/cm², which is 23 % of control.",
+ "changedParameters": [
+  {
+   "key": "g_Ca_ML",
+   "label": "Calcium conductance",
+   "unit": "mS/cm²",
+   "registryId": "PARAM-010",
+   "control": 4.4,
+   "perturbed": 1
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "C_m_ML": 20,
+   "g_Ca_ML": 4.4,
+   "g_K_ML": 8,
+   "g_L_ML": 2,
+   "E_Ca": 120,
+   "E_K_ML": -84,
+   "E_L_ML": -60,
+   "V_1": -1.2,
+   "V_2": 18,
+   "V_3": 2,
+   "V_4": 30,
+   "phi_ML": 0.04
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -60,
+   "W": 0.0149
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 100,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.05,
+  "durationMs": 400,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "C_m_ML": 20,
+   "g_Ca_ML": 1,
+   "g_K_ML": 8,
+   "g_L_ML": 2,
+   "E_Ca": 120,
+   "E_K_ML": -84,
+   "E_L_ML": -60,
+   "V_1": -1.2,
+   "V_2": 18,
+   "V_3": 2,
+   "V_4": 30,
+   "phi_ML": 0.04
+  },
+  "initial": {
+   "V": -60,
+   "W": 0.0149
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 100,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.05,
+  "durationMs": 400,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 5,
+   "perturbed": 0
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 11.678,
+   "perturbed": 0
+  },
+  {
+   "key": "firstSpikeLatencyMs",
+   "label": "First-spike latency",
+   "unit": "ms",
+   "control": 16.005,
+   "perturbed": null
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": 0.0079241,
+   "perturbed": null
+  },
+  {
+   "key": "peakVoltageMv",
+   "label": "Peak voltage",
+   "unit": "mV",
+   "control": 40.958,
+   "perturbed": -22.453
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

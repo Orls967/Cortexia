@@ -1,10 +1,129 @@
 {
-  "perturbationId": "PERT-13-Q10-TEMP-37C",
-  "targetModelId": "MODEL-001",
-  "description": "Q10 Temperature Elevation (6.3\u00b0C \u2192 37\u00b0C Narrowing AP)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-13-Q10-TEMP-37C",
+ "title": "Temperature from 6.3 to 37 °C",
+ "targetModelId": "MODEL-001",
+ "targetModelName": "Hodgkin–Huxley",
+ "explanation": "All gating rates speed up by 3^((T − 6.3)/10). At 37 °C the squid parameters no longer sustain an action potential: K⁺ activation catches up with Na⁺ activation. Mammalian neurons use other channel densities and kinetics.",
+ "changedParameters": [
+  {
+   "key": "T_celsius",
+   "label": "Temperature",
+   "unit": "°C",
+   "registryId": "PARAM-008",
+   "control": 6.3,
+   "perturbed": 37
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 30,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 37
+  },
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 30,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 2,
+   "perturbed": 0
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 67.017,
+   "perturbed": 0
+  },
+  {
+   "key": "firstSpikeLatencyMs",
+   "label": "First-spike latency",
+   "unit": "ms",
+   "control": 1.8991,
+   "perturbed": null
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": 0,
+   "perturbed": null
+  },
+  {
+   "key": "peakVoltageMv",
+   "label": "Peak voltage",
+   "unit": "mV",
+   "control": 40.26,
+   "perturbed": -59.253
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

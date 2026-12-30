@@ -1,52 +1,109 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-027-sync",
-  "modelId": "MODEL-027",
-  "modelName": "Kuramoto Coupled Phase Oscillator Network",
-  "presetId": "sync",
-  "label": "Above critical coupling (K = 2 K_c)",
-  "description": "Partial synchronization, R ≈ 0.71.",
-  "sourceKernelFile": "src/kernels/models/populations.ts",
-  "experimentId": "EXP-037",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.5,
-    "maxSafeDtMs": 2.0,
-    "durationMs": 500,
-    "seed": 4280
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-027",
+ "modelName": "Kuramoto Phase Oscillators",
+ "presetId": "sync",
+ "label": "Above critical coupling (K = 2 K_c)",
+ "description": "Partial synchronization, R ≈ 0.71.",
+ "experimentId": "EXP-037",
+ "config": {
+  "params": {
+   "K_Kuramoto": 4,
+   "f0_Kuramoto": 10,
+   "gamma_Kuramoto": 1,
+   "N_osc": 100,
+   "topology": 0,
+   "delay_ms": 0,
+   "sigma_K": 0,
+   "freq_dist": 0
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "R": 0.1
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.5,
+  "durationMs": 10000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "K_Kuramoto",
+   "label": "Global coupling strength",
+   "value": 4,
+   "unit": "rad/s",
+   "registryId": "PARAM-079"
   },
-  "parameters": {
-    "PARAM-079": {
-      "symbol": "K_Kuramoto",
-      "value": 4.0,
-      "unit": "rad/s"
-    },
-    "PARAM-080": {
-      "symbol": "f0_Kuramoto",
-      "value": 10.0,
-      "unit": "Hz"
-    },
-    "PARAM-081": {
-      "symbol": "gamma_Kuramoto",
-      "value": 1.0,
-      "unit": "rad/s"
-    }
+  {
+   "key": "f0_Kuramoto",
+   "label": "Mean intrinsic frequency",
+   "value": 10,
+   "unit": "Hz",
+   "registryId": "PARAM-080"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 200,
-    "maxDurationMs": 30000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "gamma_Kuramoto",
+   "label": "Frequency dispersion (Lorentzian half-width)",
+   "value": 1,
+   "unit": "rad/s",
+   "registryId": "PARAM-081"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "N_osc",
+   "label": "Number of oscillators",
+   "value": 100,
+   "unit": ""
+  },
+  {
+   "key": "topology",
+   "label": "Coupling topology",
+   "value": 0,
+   "unit": "",
+   "choice": "All-to-all"
+  },
+  {
+   "key": "delay_ms",
+   "label": "Uniform coupling delay",
+   "value": 0,
+   "unit": "ms"
+  },
+  {
+   "key": "sigma_K",
+   "label": "Phase noise",
+   "value": 0,
+   "unit": "rad/√s"
+  },
+  {
+   "key": "freq_dist",
+   "label": "Frequency sampling",
+   "value": 0,
+   "unit": "",
+   "choice": "Lorentzian quantiles (deterministic)"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "orderParameterMean": 0.699814,
+   "orderParameterPredicted": 0.7071068,
+   "criticalCoupling": 2,
+   "finiteSizeFloor": 0.1
+  },
+  "notes": [
+   "Mean-field theory: K_c = 2γ = 2.00 rad/s; predicted R = 0.707, simulated ⟨R⟩ = 0.700 (finite-size floor ≈ 0.100)."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

@@ -1,54 +1,129 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-026-conditioning",
-  "modelId": "MODEL-026",
-  "modelName": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
-  "presetId": "conditioning",
-  "label": "Pavlovian conditioning with omission probe",
-  "description": "The error transfers from reward to cue; omitting the reward gives a negative dip.",
-  "sourceKernelFile": "src/kernels/models/plasticity.ts",
-  "experimentId": "EXP-036",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "maxSafeDtMs": 10.0,
-    "durationMs": 500,
-    "seed": 4267
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-026",
+ "modelName": "Dopamine Reward-Prediction Error (TD Learning)",
+ "presetId": "conditioning",
+ "label": "Pavlovian conditioning with omission probe",
+ "description": "The error transfers from reward to cue; omitting the reward gives a negative dip.",
+ "experimentId": "EXP-036",
+ "config": {
+  "params": {
+   "alpha_TDRL": 0.15,
+   "gamma_TDRL": 0.95,
+   "tau_e_TDRL": 1000,
+   "bin_ms": 100,
+   "t_cs": 500,
+   "t_us": 1500,
+   "trial_ms": 2500,
+   "reward": 1,
+   "p_reward": 1,
+   "omission": 1
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V_0": 0.0,
-    "delta": 0.0,
-    "e_ij": 0.0
+  "solver": "SOLVER-FE",
+  "dtMs": 1,
+  "durationMs": 60,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "alpha_TDRL",
+   "label": "Learning rate",
+   "value": 0.15,
+   "unit": "",
+   "registryId": "PARAM-076"
   },
-  "parameters": {
-    "PARAM-076": {
-      "symbol": "alpha_TDRL",
-      "value": 0.15,
-      "unit": "dimensionless"
-    },
-    "PARAM-077": {
-      "symbol": "gamma_TDRL",
-      "value": 0.95,
-      "unit": "dimensionless"
-    },
-    "PARAM-078": {
-      "symbol": "tau_e_TDRL",
-      "value": 1000.0,
-      "unit": "ms"
-    }
+  {
+   "key": "gamma_TDRL",
+   "label": "Discount factor",
+   "value": 0.95,
+   "unit": "",
+   "registryId": "PARAM-077"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 500,
-    "maxDurationMs": 50000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_e_TDRL",
+   "label": "Eligibility-trace time constant",
+   "value": 1000,
+   "unit": "ms",
+   "registryId": "PARAM-078"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "bin_ms",
+   "label": "Time-bin width",
+   "value": 100,
+   "unit": "ms"
+  },
+  {
+   "key": "t_cs",
+   "label": "Cue (CS) onset",
+   "value": 500,
+   "unit": "ms"
+  },
+  {
+   "key": "t_us",
+   "label": "Reward (US) time",
+   "value": 1500,
+   "unit": "ms"
+  },
+  {
+   "key": "trial_ms",
+   "label": "Trial length",
+   "value": 2500,
+   "unit": "ms"
+  },
+  {
+   "key": "reward",
+   "label": "Reward magnitude",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "p_reward",
+   "label": "Reward probability",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "omission",
+   "label": "Omission probe",
+   "value": 1,
+   "unit": "",
+   "choice": "Omit reward on the final trial"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "deltaUsFirst": 1,
+   "deltaCsTrained": 0.5982806,
+   "deltaUsTrained": 0.00008059307,
+   "deltaOmission": -0.9999315,
+   "deltaCsTheory": 0.5987369,
+   "deltaUsLateMean": 0.000566303,
+   "transferTrial": 9,
+   "effectiveLambda": 0.9524604
+  },
+  "notes": [
+   "First rewarded trial (1): the unpredicted reward produces a prediction error of 1.000 at the reward time and 0.000 at the cue.",
+   "Last rewarded trial (59): the error has moved to the cue (δ_CS = 0.598, theory r·γ^n = 0.599) and the fully predicted reward evokes δ_US = 0.000.",
+   "Omission probe (trial 60): withholding the expected reward gives a negative error δ = -1.000 at the usual reward time (a dopamine pause).",
+   "The cue response first exceeded the reward response on trial 9."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

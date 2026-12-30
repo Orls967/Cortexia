@@ -1,57 +1,122 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-018-alpha",
-  "modelId": "MODEL-018",
-  "modelName": "Jansen-Rit Cortical Column Neural Mass Model",
-  "presetId": "alpha",
-  "label": "Alpha rhythm (C = 135)",
-  "description": "Noise-driven ~10 Hz oscillation.",
-  "sourceKernelFile": "src/kernels/models/populations.ts",
-  "experimentId": "EXP-027",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.5,
-    "maxSafeDtMs": 1.0,
-    "durationMs": 500,
-    "seed": 4274
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-018",
+ "modelName": "Jansen–Rit Neural Mass",
+ "presetId": "alpha",
+ "label": "Alpha rhythm (C = 135)",
+ "description": "Noise-driven ~10 Hz oscillation.",
+ "experimentId": "EXP-027",
+ "config": {
+  "params": {
+   "A_JR": 3.25,
+   "B_JR": 22,
+   "C_JR": 135,
+   "a_rate": 100,
+   "b_rate": 50,
+   "p_mean": 220,
+   "p_sd": 22,
+   "v0": 6,
+   "e0": 2.5,
+   "r_slope": 0.56
+  },
+  "initial": {
+   "y0": 0,
+   "y1": 0,
+   "y2": 0
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "y0": 0.0,
-    "y1": 0.0,
-    "y2": 0.0,
-    "y3": 0.0,
-    "y4": 0.0,
-    "y5": 0.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.5,
+  "durationMs": 6000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "A_JR",
+   "label": "Excitatory synaptic gain",
+   "value": 3.25,
+   "unit": "mV",
+   "registryId": "PARAM-056"
   },
-  "parameters": {
-    "PARAM-056": {
-      "symbol": "A_JR",
-      "value": 3.25,
-      "unit": "mV"
-    },
-    "PARAM-057": {
-      "symbol": "B_JR",
-      "value": 22.0,
-      "unit": "mV"
-    },
-    "PARAM-058": {
-      "symbol": "C_JR",
-      "value": 135.0,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "B_JR",
+   "label": "Inhibitory synaptic gain",
+   "value": 22,
+   "unit": "mV",
+   "registryId": "PARAM-057"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 100,
-    "maxDurationMs": 30000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "C_JR",
+   "label": "Connectivity constant",
+   "value": 135,
+   "unit": "",
+   "registryId": "PARAM-058"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "a_rate",
+   "label": "Excitatory rate constant",
+   "value": 100,
+   "unit": "1/s"
+  },
+  {
+   "key": "b_rate",
+   "label": "Inhibitory rate constant",
+   "value": 50,
+   "unit": "1/s"
+  },
+  {
+   "key": "p_mean",
+   "label": "Mean afferent input",
+   "value": 220,
+   "unit": "Hz"
+  },
+  {
+   "key": "p_sd",
+   "label": "Input standard deviation",
+   "value": 22,
+   "unit": "Hz"
+  },
+  {
+   "key": "v0",
+   "label": "Sigmoid threshold",
+   "value": 6,
+   "unit": "mV"
+  },
+  {
+   "key": "e0",
+   "label": "Half maximal firing rate",
+   "value": 2.5,
+   "unit": "1/s"
+  },
+  {
+   "key": "r_slope",
+   "label": "Sigmoid steepness",
+   "value": 0.56,
+   "unit": "1/mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "peakFrequencyHz": 10.74219,
+   "alphaBandFraction": 0.8889063,
+   "eegAmplitudeMv": 3.506084
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

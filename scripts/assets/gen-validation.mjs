@@ -1,0 +1,129 @@
+// Validation plots, numerical convergence studies and biophysical perturbation pairs, all computed by the app's kernels.
+// Usage: node scripts/assets/gen-validation.mjs
+import { writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { ASSETS, withKernels } from './kernels.mjs';
+import { figure, num, plot, text, wrap } from './svg.mjs';
+
+const put = (p, s) => writeFileSync(join(ASSETS, p), typeof s === 'string' ? s : `${JSON.stringify(s, null, 1)}\n`);
+const OFF = { kind: 'none', amplitude: 0 }, step = (a, startMs = 5) => ({ kind: 'step', amplitude: a, startMs, durationMs: 1e9 });
+
+/** An empty or diverged run must stop the generator instead of producing an empty chart. */
+const ok = (m, o) => { if (o.status === 'DIVERGED' || (o.t.length < 2 && !o.spikes)) throw new Error(`${m.id}: run ended with status ${o.status}`); return o; };
+
+await withKernels(async (K) => {
+  const { configWith, presetConfig } = K, M = (n) => K.MODELS.find((m) => m.id === `MODEL-${String(n).padStart(3, '0')}`);
+  const { runValidation } = await K.load('/src/kernels/validation/cases.ts');
+  const graphs = await K.load('/src/kernels/models/graphs.ts'), ga = await K.load('/src/kernels/analytics/graph.ts');
+  const run = (n, o = {}) => { const m = M(n), { preset, ...rest } = o; const base = preset ? presetConfig(m, m.presets.find((p) => p.id === preset)) : K.defaultConfig(m); return ok(m, m.run({ ...base, ...rest, stimulus: { ...base.stimulus, ...(rest.stimulus ?? {}) }, params: { ...base.params, ...(rest.params ?? {}) } })); };
+  const ser = (o, k, label, x = {}) => ({ label, x: o.t, y: o.series[k], ...x });
+  const rng = (a, b, s) => { const o = []; for (let v = a; v <= b + s * 1e-6; v += s) o.push(+v.toFixed(9)); return o; };
+  const late = (o, d) => { const t = Array.from(o.curves.spikeTimes?.x ?? []).filter((v) => v > d / 2); return t.length < 2 ? 0 : (1000 * (t.length - 1)) / (t[t.length - 1] - t[0]); };
+
+  // ---- one plot (or two) of the quantity each case tests ----
+  const PLOTS = {
+    'VAL-HH-001': () => { const o = run(1, { preset: 'rest' }); return [{ curves: [ser(o, 'V', 'V')], xLabel: 'time (ms)', yLabel: 'V (mV)', yRange: [-65.02, -64.98], hlines: [{ y: -65, label: 'reference −65 mV' }] }]; },
+    'VAL-HH-002': () => { const o = run(1, { durationMs: 200, stimulus: step(10) }); return [{ curves: [ser(o, 'V', 'V')], xLabel: 'time (ms)', yLabel: 'V (mV)' }]; },
+    'VAL-HH-003': () => { const p = (i, n) => run(1, { durationMs: 45, stimulus: { kind: 'pulse-train', amplitude: 15, startMs: 5, pulseWidthMs: 1, pulseIntervalMs: i, pulseCount: n } }); return [{ curves: [ser(p(3.5, 2), 'V', 'second pulse 3.5 ms after the first'), ser(p(25, 2), 'V', '25 ms after the first')], xLabel: 'time (ms)', yLabel: 'V (mV)' }]; },
+    'VAL-ML-001': () => { const f = (params, xs) => xs.map((I) => late(run(2, { params, durationMs: 3000, stimulus: step(I, 0) }), 3000)); const a = rng(36, 60, 1), b = rng(84, 120, 1.5); return [{ curves: [{ label: 'Type I (SNIC)', x: a, y: f({ g_Ca_ML: 4, V_3: 12, V_4: 17.4, phi_ML: 0.0667 }, a), points: true, line: true }, { label: 'Type II (Hopf)', x: b, y: f({}, b), points: true, line: true }], xLabel: 'I (µA/cm²)', yLabel: 'firing rate (Hz)' }]; },
+    'VAL-FHN-001': () => { const f = (I) => run(4, { durationMs: 200, stimulus: I ? step(I, 0) : OFF }); return [{ curves: [ser(f(0), 'v', 'I = 0'), ser(f(0.5), 'v', 'I = 0.5')], xLabel: 'time (dimensionless)', yLabel: 'v' }]; },
+    'VAL-LIF-001': () => { const x = rng(150, 600, 25), o = x.map((I) => run(5, { durationMs: 3000, stimulus: step(I, 0) }).metrics); return [{ curves: [{ label: 'closed form', x, y: o.map((q) => q.analyticRateHz ?? 0), dashed: false }, { label: 'simulated', x, y: o.map((q) => q.firingRateHz), points: true }], xLabel: 'I (pA)', yLabel: 'firing rate (Hz)' }]; },
+    'VAL-ADEX-001': () => { const o = run(8, { preset: 'rs' }), i = o.curves.isiSequence; return [{ curves: [ser(o, 'V', 'V')], xLabel: 'time (ms)', yLabel: 'V (mV)' }, { curves: [{ label: 'ISI', ...i, points: true, line: true }], xLabel: 'interval number', yLabel: 'inter-spike interval (ms)', legend: false }]; },
+    'VAL-IZH-001': () => ['RS', 'IB', 'CH', 'FS'].map((p) => ({ title: p, curves: [ser(run(9, { preset: p, durationMs: 300 }), 'v', 'v')], xLabel: 'time (ms)', yLabel: 'v (mV)', small: true })),
+    'VAL-CABLE-001': () => { const m = M(10), v = m.views.find((q) => q.kind === 'curve' && q.curves.length > 1), o = run(10, { preset: 'steady' }); return [{ curves: v.curves.filter((c) => o.curves[c.key]?.x.length).map((c) => ({ label: c.label, ...o.curves[c.key], points: c.points })), xLabel: v.xLabel, yLabel: v.yLabel }]; },
+    'VAL-SYN-001': () => { const m = M(14), v = m.views.find((q) => q.kind === 'curve'), o = run(14), a = run(12, { dtMs: 0.01 }), b = run(13, { dtMs: 0.01 }); return [{ title: 'Unit conductance time courses', curves: [ser(a, 'g_syn', 'alpha'), ser(b, 'g_AMPA', 'AMPA'), ser(b, 'g_GABA', 'GABA-A')], xLabel: 'time (ms)', yLabel: 'g (nS)' }, { title: v.title, curves: v.curves.filter((c) => o.curves[c.key]?.x.length).map((c) => ({ label: c.label, ...o.curves[c.key] })), xLabel: v.xLabel, yLabel: v.yLabel }]; },
+    'VAL-STP-001': () => { const f = (p, l) => { const c = run(16, { preset: p }).curves.normalized_amplitude; return { label: l, x: c.x.slice(0, 10), y: c.y.slice(0, 10), points: true, line: true }; }; return [{ curves: [f('std', 'depressing'), f('stf', 'facilitating')], xLabel: 'spike number', yLabel: 'amplitude relative to spike 1' }]; },
+    'VAL-WC-001': () => [{ title: 'Limit cycle', curves: [ser(run(17, { preset: 'cycle' }), 'E', 'E')], xLabel: 'time (ms)', yLabel: 'E', legend: false }, { title: 'Bistable', curves: [ser(run(17, { preset: 'bistable' }), 'E', 'with cue'), ser(run(17, { preset: 'bistable_nocue' }), 'E', 'without cue')], xLabel: 'time (ms)', yLabel: 'E' }],
+    'VAL-JR-001': () => { const m = M(18), v = m.views.find((q) => q.kind === 'curve'), o = run(18, { durationMs: 12000 }); return [{ curves: v.curves.map((c) => ({ label: c.label, ...o.curves[c.key] })), xLabel: v.xLabel, yLabel: v.yLabel, vlines: [{ x: 8 }, { x: 12 }], xRange: [0, 30] }]; },
+    'VAL-BRUNEL-001': () => ['AI', 'SR'].map((p) => { const o = run(21, { preset: p, durationMs: 500 }), q = o.spikes, keep = Array.from(q.ids.keys()).filter((i) => q.ids[i] < 200 && q.times[i] > 300); return { title: `${p}: CV of ISI ${num(o.metrics.cvIsi, 2)}`, raster: { times: keep.map((i) => q.times[i]), ids: keep.map((i) => q.ids[i]), n: 200, groups: [] }, xRange: [300, 500], xLabel: 'time (ms)', yLabel: 'first 200 cells' }; }),
+    'VAL-STDP-001': () => { const m = M(24), v = m.views.find((q) => q.kind === 'curve' && /window/i.test(q.title)), o = run(24, { preset: 'ltp' }); return [{ curves: v.curves.filter((c) => o.curves[c.key]?.x.length).map((c) => ({ label: c.label, ...o.curves[c.key], points: c.points })), xLabel: v.xLabel, yLabel: v.yLabel }]; },
+    'VAL-OJA-001': () => { const o = run(23, { durationMs: 3000 }); return [{ curves: [ser(o, 'norm', '‖w‖')], xLabel: 'time (ms)', yLabel: 'weight norm', hlines: [{ y: 1, label: 'expected 1' }] }]; },
+    'VAL-TDRL-001': () => { const o = run(26, { preset: 'conditioning' }); return [{ curves: [ser(o, 'delta_US', 'δ at reward'), ...(o.series.delta_CS ? [ser(o, 'delta_CS', 'δ at cue')] : [ser(o, 'V_CS', 'value of the cue')])], xLabel: 'trial', yLabel: 'prediction error or value' }]; },
+    'VAL-KURAMOTO-001': () => { const x = rng(0.5, 8, 0.5), y = x.map((k) => run(27, { params: { K_Kuramoto: k, N_osc: 200 }, durationMs: 8000 }).metrics.orderParameterMean), th = rng(0.5, 8, 0.05); return [{ curves: [{ label: '√(1 − K_c/K)', x: th, y: th.map((k) => (k > 2 ? Math.sqrt(1 - 2 / k) : 0)) }, { label: 'simulated, N = 200', x, y, points: true }], xLabel: 'coupling K (rad/s, K_c = 2)', yLabel: 'mean order parameter R' }]; },
+    'VAL-GRAPH-001': () => [['Complete graph K₁₀', graphs.completeGraph(10)], ['Ring lattice R₁₀,₄', graphs.ringLattice(10, 4)], ['Two cliques', graphs.twoCliques(10)]].map(([title, w]) => ({ title: `${title}: C = ${num(ga.clusteringCoefficient(w, 10).mean)}, L = ${num(ga.pathMetrics(ga.distanceMatrix(w, 10), 10).charPathLength)}`, matrix: { rows: 10, cols: 10, data: w }, small: true, xLabel: 'node', yLabel: 'node' })),
+  };
+
+  // ---- convergence: error against a finer reference, or against theory as the sample grows ----
+  const dtStudy = (n, base, q, dts, solvers, ref = dts[dts.length - 1] / 4, what = '', extra = '') => {
+    const rf = q(run(n, { ...base, solver: solvers[0], dtMs: ref }));
+    return { x: 'time step dt', y: '|error|', sub: `Absolute error in ${what}.`, logX: true, logY: true, slope: true, note: `Reference: the same run at dt = ${num(ref)}.${extra}`, curves: solvers.map((s) => ({ label: s.replace('SOLVER-', ''), x: dts, y: dts.map((dt) => Math.abs(q(run(n, { ...base, solver: s, dtMs: dt })) - rf)) })) };
+  };
+  const at = (k, frac = 1) => (o) => o.series[k][Math.min(o.t.length - 1, Math.round((o.t.length - 1) * frac))], half = (a, n) => Array.from({ length: n }, (_, i) => a / 2 ** i);
+  const grow = (x, xs, y, f, note) => ({ x, y, logX: true, logY: true, note, curves: [{ label: y, x: xs, y: xs.map(f) }] });
+  const CONV = {
+    'VAL-HH-001': () => dtStudy(1, { durationMs: 20, stimulus: step(2, 0) }, at('V'), half(0.08, 5), ['SOLVER-RK4', 'SOLVER-RUSH-LARSEN', 'SOLVER-FE'], 0.00125, 'V at 20 ms (mV), subthreshold step'),
+    'VAL-HH-002': () => dtStudy(1, { durationMs: 40, stimulus: step(10, 0) }, at('V'), half(0.04, 5), ['SOLVER-RK4', 'SOLVER-RUSH-LARSEN', 'SOLVER-FE'], 0.000625, 'V at 40 ms (mV), repetitive firing'),
+    'VAL-HH-003': () => dtStudy(1, { durationMs: 8, stimulus: { kind: 'pulse-train', amplitude: 15, startMs: 0, pulseWidthMs: 1.28, pulseIntervalMs: 5.12, pulseCount: 2 } }, at('V'), half(0.04, 5), ['SOLVER-RK4', 'SOLVER-RUSH-LARSEN', 'SOLVER-FE'], 0.000625, 'V at 8 ms (mV), paired pulses', ' The current pulses switch on and off abruptly. A step that contains such an edge is only first-order accurate, which is why RK4 loses its fourth order here.'),
+    'VAL-ML-001': () => dtStudy(2, { durationMs: 200, stimulus: step(100, 0) }, at('V'), half(0.4, 6), ['SOLVER-RK4', 'SOLVER-FE'], 0.003125, 'V at 200 ms (mV)'),
+    'VAL-FHN-001': () => dtStudy(4, { durationMs: 60, stimulus: step(0.5, 0) }, at('v'), half(0.4, 6), ['SOLVER-RK4', 'SOLVER-FE'], 0.003125, 'v at t = 60'),
+    'VAL-LIF-001': () => { const o = dtStudy(5, { durationMs: 40, stimulus: step(150, 0) }, at('V'), half(0.8, 6), ['SOLVER-EXACT-LIF', 'SOLVER-FE'], 0.00625, 'V at 40 ms (mV), subthreshold step'); o.note += ' Exact integration has no truncation error, so its curve is at round-off level.'; return o; },
+    'VAL-ADEX-001': () => dtStudy(8, { durationMs: 6.4, stimulus: step(400, 0) }, at('V'), half(0.1, 5), ['SOLVER-RK4', 'SOLVER-HYBRID-SPIKE'], 0.0015625, 'V at 6.4 ms (mV), subthreshold step'),
+    'VAL-IZH-001': () => dtStudy(9, { durationMs: 6.4, stimulus: step(2, 0) }, at('v'), half(0.4, 6), ['SOLVER-HYBRID-SPIKE'], 0.003125, 'v at 6.4 ms (mV), subthreshold step'),
+    'VAL-CABLE-001': () => { const xs = [5, 10, 20, 40, 50]; return { ...grow('number of compartments', xs, 'max. error of the steady profile (%)', (n) => run(10, { preset: 'steady', params: { N_comp_cable: n } }).metrics.profileMaxRelErrorPct, 'Spatial refinement against the analytic cosh profile.'), slope: true }; },
+    'VAL-SYN-001': () => dtStudy(12, { durationMs: 20 }, at('g_syn'), half(0.4, 6), ['SOLVER-RK4', 'SOLVER-FE'], 0.003125, 'g at 20 ms (nS), alpha synapse'),
+    'VAL-STP-001': () => { const xs = [2, 5, 10, 20, 40, 80]; return { ...grow('spikes in the train', xs, '|release − steady state|', (n) => { const r = run(16, { params: { train_count: n, recovery_gap: 0 }, durationMs: 60 + n * 50 }).metrics; return Math.abs(r.lastTrainRelease - r.steadyStateReleaseAnalytic); }, 'The release per spike approaches the analytical steady state geometrically.'), logX: false }; },
+    'VAL-WC-001': () => dtStudy(17, { durationMs: 100 }, at('E'), half(0.8, 6), ['SOLVER-RK4', 'SOLVER-FE'], 0.00625, 'E at 100 ms'),
+    'VAL-JR-001': () => { const xs = [3000, 6000, 12000, 24000, 48000]; const all = xs.map((d) => [1, 2, 3, 4, 5, 6].map((seed) => run(18, { durationMs: d, seed }).metrics.alphaBandFraction)); const sd = all.map((a) => { const m = a.reduce((p, q) => p + q) / a.length; return Math.sqrt(a.reduce((p, q) => p + (q - m) ** 2, 0) / (a.length - 1)); }); return grow('run duration (ms)', xs, 'SD of alpha share over 6 seeds', (d) => sd[xs.indexOf(d)], 'The model is stochastic, so this shows how the estimate settles as the run gets longer.'); },
+    'VAL-BRUNEL-001': () => { const xs = [300, 600, 1200, 2400]; const s = [1, 2, 3, 4], v = xs.map((d) => s.map((seed) => run(21, { preset: 'AI', durationMs: d, seed, params: { N: 1000 } }).metrics.meanRateEHz)); const sd = v.map((a) => { const m = a.reduce((p, q) => p + q) / a.length; return Math.sqrt(a.reduce((p, q) => p + (q - m) ** 2, 0) / (a.length - 1)); }); return grow('run duration (ms)', xs, 'SD of the mean rate over 4 seeds (Hz)', (d) => sd[xs.indexOf(d)], 'Asynchronous-irregular state with N = 1000. The model is stochastic, so this is a sampling study.'); },
+    'VAL-STDP-001': () => { const xs = half(0.4, 5), o = xs.map((dt) => run(24, { preset: 'ltp', dtMs: dt }).metrics.windowMaxAbsError); return { ...grow('time step dt (ms)', xs, 'max. |trace rule − analytic window|', (d) => Math.max(o[xs.indexOf(d)], 1e-18), 'The trace update between spikes is exact, so the error stays at round-off and does not depend on dt.'), yRange: [1e-19, 1e-6] }; },
+    'VAL-OJA-001': () => grow('training time (ms)', [100, 200, 400, 800, 1600, 3200], 'angle to the principal component (°)', (d) => run(23, { durationMs: d }).metrics.angleErrorDeg, 'Stochastic learning: the remaining angle fluctuates with the last inputs once the weight has converged.'),
+    'VAL-TDRL-001': () => { const o = run(26, { preset: 'conditioning' }), d = o.series.delta_US, n = 40; return { x: 'trial', y: '|δ at reward|', logX: false, logY: true, note: 'The prediction error at the time of the reward decays as the cue comes to predict it.', curves: [{ label: 'δ at reward', x: Array.from({ length: n }, (_, i) => i + 1), y: Array.from(d).slice(0, n).map(Math.abs) }] }; },
+    'VAL-KURAMOTO-001': () => grow('number of oscillators N', [10, 25, 50, 100, 200], '|R − theory| at K = 2 K_c', (N) => Math.abs(run(27, { params: { K_Kuramoto: 4, N_osc: N }, durationMs: 10000 }).metrics.orderParameterMean - Math.SQRT1_2), 'Finite-size study against the infinite-population value √(1 − K_c/K).'),
+    'VAL-GRAPH-001': () => grow('run duration (ms)', [2000, 4000, 8000, 16000, 32000], '1 − correlation with theory', (d) => 1 - run(28, { params: { graph: 1, N_nodes: 20, G_Connectome: 0.9 }, durationMs: d }).metrics.fcTheoryCorrelation, 'Simulated functional connectivity of a 20-node ring against the Lyapunov prediction.'),
+  };
+  for (const c of K.VALIDATION_CASES) {
+    const res = runValidation(c.id), low = c.id.toLowerCase(), ps = PLOTS[c.id](), rows = res.checks.map((q) => wrap(q.label, 10.5, 372)), tableH = 26 + rows.reduce((a, l) => a + 6 + 14 * l.length, 0);
+    put(`validation/plots/${low}.svg`, figure({ w: 720, id: c.id, title: c.title, subtitle: c.reference, bodyH: 250 + tableH, note: res.discrepancy }, (b, T) => {
+      const w = (b.w - 10 * (ps.length - 1)) / ps.length; let s = ps.map((p, i) => plot({ x: b.x + i * (w + 10), y: b.y, w, h: 240 }, p, T)).join('');
+      s += text(b.x + 4, b.y + 262, 'Check', { size: 10.5, fill: T.muted, weight: 600 }) + text(b.x + 410, b.y + 262, 'Measured', { size: 10.5, fill: T.muted, weight: 600 }) + text(b.x + 510, b.y + 262, 'Criterion', { size: 10.5, fill: T.muted, weight: 600 });
+      let y = b.y + 282;
+      res.checks.forEach((q, i) => {
+        s += `<line x1="${b.x}" x2="${b.x + b.w}" y1="${y - 14}" y2="${y - 14}" stroke="${T.line}"/>` + text(b.x + 4, y, q.passed ? '✓' : '✗', { size: 11, fill: q.passed ? '#10b981' : '#f43f5e' });
+        rows[i].forEach((l, k) => { s += text(b.x + 20, y + k * 14, l, { size: 10.5, fill: T.sub }); });
+        s += text(b.x + 410, y, q.measured, { size: 10.5, mono: true, fill: T.text }) + text(b.x + 510, y, q.criterion, { size: 10, fill: T.muted }); y += 6 + 14 * rows[i].length;
+      });
+      return s;
+    }));
+    const cv = CONV[c.id](), cs = cv.curves.map((q) => ({ ...q, points: true, line: true }));
+    const orders = cv.slope ? cs.map((q) => { const p = q.x.map((v, i) => [Math.log(v), Math.log(q.y[i])]).filter((z) => Number.isFinite(z[1]) && z[1] > Math.log(1e-11)); if (p.length < 3) return null; const mx = p.reduce((a, z) => a + z[0], 0) / p.length, my = p.reduce((a, z) => a + z[1], 0) / p.length; return [q.label, p.reduce((a, z) => a + (z[0] - mx) * (z[1] - my), 0) / p.reduce((a, z) => a + (z[0] - mx) ** 2, 0)]; }).filter(Boolean) : [];
+    put(`validation/convergence/conv-${low}.svg`, figure({ w: 640, id: c.id, title: `Convergence: ${c.title}`, subtitle: cv.sub, bodyH: 280, note: `${cv.note}${orders.length ? ` Fitted slope on log axes: ${orders.map(([l, o]) => `${l} ${num(o, 2)}`).join(', ')}.` : ''}` }, (b, T) => plot(b, { curves: cs, xLabel: cv.x, yLabel: cv.y, logX: cv.logX, logY: cv.logY, yRange: cv.yRange, legend: cs.length > 1 }, T)));
+    console.log(c.id, res.passed ? 'pass' : 'FAIL', orders.map(([l, o]) => `${l}:${o.toFixed(2)}`).join(' '));
+  }
+
+  // ---- perturbations: control and changed run, stored as real kernel parameters ----
+  const P = {
+    'pert-01-ttx-nav-block': ['Tetrodotoxin: Na⁺ conductance cut to 5 %', 1, {}, { params: { g_Na_max: 6 } }, 'V', 'Tetrodotoxin blocks the pore of most voltage-gated Na⁺ channels. The model lowers g_Na and the action potential disappears.'],
+    'pert-02-tea-kv-block': ['Tetraethylammonium: K⁺ conductance cut to 15 %', 1, { stimulus: { kind: 'pulse-train', amplitude: 15, startMs: 5, pulseWidthMs: 1, pulseCount: 1, pulseIntervalMs: 100 } }, { params: { g_K_max: 5.4 } }, 'V', 'Tetraethylammonium blocks delayed-rectifier K⁺ channels. With less K⁺ current the membrane repolarizes late.'],
+    'pert-03-4ap-ka-block': ['4-Aminopyridine: A-type K⁺ conductance cut to 10 %', 3, { preset: 'typeI', durationMs: 200 }, { params: { g_A_max: 4.77 } }, 'V', '4-Aminopyridine blocks A-type K⁺ channels, which normally delay the first spike and keep firing slow near threshold. In this model the cell then fires even before the current step.'],
+    'pert-04-cd-cav-block': ['Cadmium: Ca²⁺ conductance cut to 15 %', 2, { durationMs: 400 }, { params: { g_Ca_ML: 1 } }, 'V', 'Cd²⁺ blocks high-voltage-activated Ca²⁺ channels. The Morris–Lecar spike is a Ca²⁺ spike, so it is lost. The model range stops at 1 mS/cm², which is 23 % of control.'],
+    'pert-05-zd7288-hcn-block': ['ZD7288: loss of the subthreshold sag current', 8, { durationMs: 400, stimulus: { kind: 'step', amplitude: -300, startMs: 50, durationMs: 200 } }, { params: { a_AdEx: 0 } }, 'V', 'ZD7288 blocks HCN channels. The AdEx model has no HCN channel: its subthreshold adaptation a is used as a stand-in because it also produces a sag and a rebound.'],
+    'pert-06-cnqx-ampar-block': ['CNQX: AMPA conductance removed', 13, { preset: 'epspIpsp' }, { params: { g_AMPA: 0 } }, 'V', 'CNQX is a competitive antagonist of AMPA and kainate receptors. Only the inhibitory potential remains.'],
+    'pert-07-apv-nmdar-block': ['D-AP5 (APV): NMDA conductance removed', 14, { preset: 'coincidence' }, { params: { g_NMDA: 0 } }, 'V', 'D-AP5 competes with glutamate at the NMDA receptor. The slow, voltage-dependent part of the response is lost.'],
+    'pert-08-zero-mg-nmdar': ['Zero extracellular Mg²⁺', 14, { preset: 'rest' }, { params: { Mg_out_NMDA: 0 } }, 'I_NMDA', 'Without Mg²⁺ the NMDA pore is not blocked at −70 mV, so a single input drives a large inward current.'],
+    'pert-09-bicuculline-gabaa': ['Bicuculline: weaker recurrent inhibition', 21, { preset: 'AI', durationMs: 500 }, { params: { g_Brunel: 3 } }, 'rate_E', 'Bicuculline blocks GABA-A receptors. Lowering the relative inhibitory strength g from 5 to 3 moves the network from irregular to fast synchronous firing.'],
+    'pert-10-baclofen-gabab': ['Baclofen: stronger inhibition of the excitatory population', 17, { preset: 'cycle' }, { params: { w_EI_WC: 18 } }, 'E', 'Baclofen activates GABA-B receptors. The rate model has no GABA-B kinetics: the effect is represented by a larger inhibitory weight onto E (12 to 18).'],
+    'pert-11-high-ext-k-nernst': ['High extracellular K⁺: E_K from −77 to −60 mV', 1, { stimulus: OFF, durationMs: 80 }, { params: { E_K: -60 } }, 'V', 'Raising extracellular K⁺ makes E_K less negative and depolarizes the membrane until it fires without any injected current. Leak and pump effects are not changed here.'],
+    'pert-12-low-ext-na-nernst': ['Low extracellular Na⁺: E_Na from +50 to +30 mV', 1, {}, { params: { E_Na: 30 } }, 'V', 'Lowering extracellular Na⁺ reduces E_Na, so the action potential overshoots less.'],
+    'pert-13-q10-temp-37c': ['Temperature from 6.3 to 37 °C', 1, { durationMs: 30 }, { params: { T_celsius: 37 } }, 'V', 'All gating rates speed up by 3^((T − 6.3)/10). At 37 °C the squid parameters no longer sustain an action potential: K⁺ activation catches up with Na⁺ activation. Mammalian neurons use other channel densities and kinetics.'],
+    'pert-14-rall-impedance-mismatch': ['Branch point that breaks the 3/2 power rule', 10, { preset: 'rallMatched' }, { params: { daughter_ratio: 1 } }, null, 'Daughter branches as thick as the parent draw more current than the 3/2 rule allows, so the profile departs from the equivalent cylinder.'],
+    'pert-15-shunting-inhibition': ['Four times more inhibitory input', 6, { preset: 'balanced', durationMs: 500 }, { params: { rate_I: 2400 } }, 'V', 'More inhibitory input raises the total conductance. The membrane becomes leakier and faster, and the same excitation drives fewer spikes.'],
+    'pert-16-high-ca-stp-depression': ['High extracellular Ca²⁺: release probability from 0.1 to 0.7', 16, { preset: 'stf' }, { params: { U0_STP: 0.7 } }, 'g_syn', 'More Ca²⁺ entry raises release probability. The first response grows and the synapse switches from facilitation to depression.'],
+    'pert-17-stdp-timing-reversal': ['Spike order reversed: Δt from +10 to −10 ms', 24, { preset: 'ltp' }, { params: { delta_t: -10 } }, 'w', 'Presynaptic spikes that lead postsynaptic spikes strengthen the synapse. Reversing the order weakens it.'],
+    'pert-18-kuramoto-critical-k': ['Coupling from below to above the critical value', 27, { preset: 'incoh' }, { params: { K_Kuramoto: 4 } }, 'R', 'The critical coupling is K_c = 2 rad/s here. At K = 1 the phases drift; at K = 4 a large group locks.'],
+  };
+  for (const [slug, [title, n, base, change, key, why]] of Object.entries(P)) {
+    const m = M(n), cfg = (o) => { const { preset, ...rest } = o; const b = preset ? presetConfig(m, m.presets.find((p) => p.id === preset)) : K.defaultConfig(m); return { ...b, ...rest, stimulus: { ...b.stimulus, ...(rest.stimulus ?? {}) }, params: { ...b.params, ...(rest.params ?? {}) } }; };
+    const c0 = cfg(base), c1 = cfg({ ...base, ...change, params: { ...(base.params ?? {}), ...change.params } }), a = ok(m, m.run(c0)), b1 = ok(m, m.run(c1));
+    for (const [k, v] of Object.entries(change.params)) { const p = m.params.find((q) => q.key === k); if (!p || v < p.min || v > p.max) throw new Error(`${slug}: ${k}=${v} is outside the kernel range`); }
+    const metrics = m.metrics.filter((q) => !(q.key === 'firstSpikeLatencyMs' && b1.metrics[q.key] < 0) && (Number.isFinite(a.metrics[q.key]) || Number.isFinite(b1.metrics[q.key]))).slice(0, 5).map((q) => ({ key: q.key, label: q.label, unit: q.unit, control: +(a.metrics[q.key] ?? NaN).toPrecision(5) || (a.metrics[q.key] === 0 ? 0 : null), perturbed: +(b1.metrics[q.key] ?? NaN).toPrecision(5) || (b1.metrics[q.key] === 0 ? 0 : null) }));
+    const id = slug.toUpperCase(), changed = Object.entries(change.params).map(([k, v]) => { const p = m.params.find((q) => q.key === k); return { key: k, label: p.label, unit: p.unit, ...(p.registryId ? { registryId: p.registryId } : {}), control: c0.params[k], perturbed: v }; });
+    put(`samples/biophysical-perturbations/${slug}.json`, { schemaVersion: '1.1.0', format: 'cortexia-perturbation', perturbationId: id, title, targetModelId: m.id, targetModelName: m.name, explanation: why, changedParameters: changed, controlConfig: c0, perturbedConfig: c1, metrics, note: 'Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information.' });
+    const s = m.views.find((v) => v.kind === 'traces' && v.series.some((q) => q.key === key)), cu = s?.series.find((q) => q.key === key);
+    let q;
+    if (key) q = { curves: [ser(a, key, 'control'), ser(b1, key, 'changed')], xLabel: `time (${m.timeUnit ?? 'ms'})`, yLabel: s?.yLabel ?? cu?.label ?? key };
+    else { const v = m.views.find((z) => z.kind === 'curve' && a.curves[z.curves[0].key]?.x.length), k0 = v.curves.find((z) => /compart/i.test(z.label)).key; q = { curves: [{ label: 'control (ratio 0.63)', ...a.curves[k0] }, { label: 'changed (ratio 1)', ...b1.curves[k0] }], xLabel: v.xLabel, yLabel: v.yLabel }; }
+    const mm = metrics.filter((z) => z.control !== z.perturbed).slice(0, 3).map((z) => `${z.label}: ${z.control ?? 'n/a'} to ${z.perturbed ?? 'n/a'}${z.unit ? ` ${z.unit}` : ''}`).join(' · ');
+    put(`diagrams/biophysical-perturbations/${slug}.svg`, figure({ w: 640, id: id.split('-').slice(0, 2).join('-'), title, subtitle: why, bodyH: 260, note: `${m.id} ${m.name}. ${changed.map((z) => `${z.label}: ${z.control} to ${z.perturbed}${z.unit ? ` ${z.unit}` : ''}`).join(', ')}.${mm ? ` ${mm}.` : ''}` }, (b, T) => plot(b, q, T)));
+    console.log(id, mm);
+  }
+});

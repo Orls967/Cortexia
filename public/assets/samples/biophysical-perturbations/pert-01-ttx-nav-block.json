@@ -1,10 +1,129 @@
 {
-  "perturbationId": "PERT-01-TTX-NAV-BLOCK",
-  "targetModelId": "MODEL-001",
-  "description": "TTX Block of Voltage-Gated Na+ Channels (g_Na \u00d7 0.05)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-01-TTX-NAV-BLOCK",
+ "title": "Tetrodotoxin: Na⁺ conductance cut to 5 %",
+ "targetModelId": "MODEL-001",
+ "targetModelName": "Hodgkin–Huxley",
+ "explanation": "Tetrodotoxin blocks the pore of most voltage-gated Na⁺ channels. The model lowers g_Na and the action potential disappears.",
+ "changedParameters": [
+  {
+   "key": "g_Na_max",
+   "label": "Maximum sodium conductance",
+   "unit": "mS/cm²",
+   "registryId": "PARAM-002",
+   "control": 120,
+   "perturbed": 6
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 6,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
+  },
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 3,
+   "perturbed": 0
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 67.634,
+   "perturbed": 0
+  },
+  {
+   "key": "firstSpikeLatencyMs",
+   "label": "First-spike latency",
+   "unit": "ms",
+   "control": 1.8991,
+   "perturbed": null
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": 0.01302,
+   "perturbed": null
+  },
+  {
+   "key": "peakVoltageMv",
+   "label": "Peak voltage",
+   "unit": "mV",
+   "control": 40.26,
+   "perturbed": -55.743
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

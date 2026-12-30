@@ -1,52 +1,140 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-028-random",
-  "modelId": "MODEL-028",
-  "modelName": "Connectome Graph Diffusion & Structural-to-Functional Model",
-  "presetId": "random",
-  "label": "Random lesion (15%)",
-  "description": "Removing the same number of random regions has a much smaller effect.",
-  "sourceKernelFile": "src/kernels/models/connectome.ts",
-  "experimentId": "EXP-038",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.5,
-    "maxSafeDtMs": 2.0,
-    "durationMs": 500,
-    "seed": 4221
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-028",
+ "modelName": "Connectome Graph Diffusion",
+ "presetId": "random",
+ "label": "Random lesion (15%)",
+ "description": "Removing the same number of random regions has a much smaller effect.",
+ "experimentId": "EXP-038",
+ "config": {
+  "params": {
+   "G_Connectome": 0.65,
+   "sigma_Connectome": 0.1,
+   "tau_x": 20,
+   "graph": 0,
+   "N_nodes": 68,
+   "graph_seed": 1,
+   "delays": 0,
+   "v_cond_Connectome": 6,
+   "lesion": 1,
+   "lesion_fraction": 0.15
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "x_mean": 0.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.5,
+  "durationMs": 20000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "G_Connectome",
+   "label": "Global coupling gain",
+   "value": 0.65,
+   "unit": "",
+   "registryId": "PARAM-082"
   },
-  "parameters": {
-    "PARAM-082": {
-      "symbol": "G_Connectome",
-      "value": 0.65,
-      "unit": "dimensionless"
-    },
-    "PARAM-083": {
-      "symbol": "v_cond_Connectome",
-      "value": 6.0,
-      "unit": "m/s"
-    },
-    "PARAM-084": {
-      "symbol": "sigma_Connectome",
-      "value": 0.1,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "sigma_Connectome",
+   "label": "Regional noise amplitude",
+   "value": 0.1,
+   "unit": "",
+   "registryId": "PARAM-084"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 180,
-    "maxDurationMs": 30000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_x",
+   "label": "Regional decay time",
+   "value": 20,
+   "unit": "ms"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "graph",
+   "label": "Structural graph",
+   "value": 0,
+   "unit": "",
+   "choice": "Synthetic 68-region graph (Desikan–Killiany labels)"
+  },
+  {
+   "key": "N_nodes",
+   "label": "Number of regions",
+   "value": 68,
+   "unit": ""
+  },
+  {
+   "key": "graph_seed",
+   "label": "Graph seed",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "delays",
+   "label": "Conduction delays",
+   "value": 0,
+   "unit": "",
+   "choice": "Instantaneous coupling"
+  },
+  {
+   "key": "v_cond_Connectome",
+   "label": "Conduction velocity",
+   "value": 6,
+   "unit": "m/s",
+   "registryId": "PARAM-083"
+  },
+  {
+   "key": "lesion",
+   "label": "Lesion strategy",
+   "value": 1,
+   "unit": "",
+   "choice": "Random regions",
+   "default": 0
+  },
+  {
+   "key": "lesion_fraction",
+   "label": "Lesioned fraction",
+   "value": 0.15,
+   "unit": "",
+   "default": 0.1
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "scFcCorrelation": 0.6843091,
+   "fcTheoryCorrelation": 0.7283059,
+   "fcSarCorrelation": 0.7191465,
+   "globalEfficiency": 0.5904302,
+   "clustering": 0.5435425,
+   "pathLength": 1.959175,
+   "modularity": 0.5031995,
+   "smallWorldSigma": 1.972018,
+   "lesionEfficiencyRatio": 0.9996778,
+   "efficiencyAt20Random": 0.9914076,
+   "efficiencyAt20Targeted": 0.9304787,
+   "lesionLcc": 0.8529412,
+   "slowestModeMs": 57.14286
+  },
+  "notes": [
+   "Coupling graph provenance: SYNTHETIC_TOPOLOGY — Synthetic 68-node graph on Desikan–Killiany labels: exponential distance rule, lobe bonus, homotopic links (not a measured connectome; schematic coordinates).",
+   "Simulated FC vs the closed-form Ornstein–Uhlenbeck prediction: r = 0.728 over 9,858 samples. Structure–function correlation: simulated r(SC, FC) = 0.684, noise-free prediction 0.946.",
+   "Pairwise correlations are weak at this coupling gain, so finite-sample noise limits how closely a simulated FC matrix can match the prediction; a longer run or a larger G raises the agreement.",
+   "Functional connectivity is a statistical dependency between regional signals; it does not establish a direct anatomical connection or a causal direction.",
+   "10 of 68 regions were removed (random); global efficiency among the surviving regions is 100.0% of the intact value and the largest connected component holds 85% of all regions.",
+   "Robustness: after removing 20% of regions the survivors keep 99% of global efficiency for random lesions and 93% for betweenness-targeted lesions. Degrees are fairly homogeneous in this topology, so targeted and random lesions differ only modestly; the scale-free graph shows the classic hub vulnerability."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

@@ -1,49 +1,156 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-006-balanced",
-  "modelId": "MODEL-006",
-  "modelName": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF)",
-  "presetId": "balanced",
-  "label": "Balanced bombardment",
-  "description": "Irregular firing driven by fluctuations.",
-  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
-  "experimentId": "EXP-013",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.25,
-    "durationMs": 500,
-    "seed": 4229
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-006",
+ "modelName": "Leaky Integrate-and-Fire (conductance-based)",
+ "presetId": "balanced",
+ "label": "Balanced bombardment",
+ "description": "Irregular firing driven by fluctuations.",
+ "experimentId": "EXP-013",
+ "config": {
+  "params": {
+   "C_m_COBA": 200,
+   "g_L_COBA": 10,
+   "E_L": -70,
+   "V_th": -50,
+   "V_reset": -65,
+   "tau_ref": 2,
+   "E_E": 0,
+   "E_I": -75,
+   "tau_E": 5,
+   "tau_I": 10,
+   "w_E": 0.6,
+   "w_I": 2,
+   "rate_E": 3000,
+   "rate_I": 600
+  },
+  "initial": {
+   "V": -70,
+   "g_E": 0,
+   "g_I": 0
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -70.0,
-    "g_E": 0.0,
-    "g_I": 0.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 1000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "C_m_COBA",
+   "label": "Membrane capacitance",
+   "value": 200,
+   "unit": "pF",
+   "registryId": "PARAM-023"
   },
-  "parameters": {
-    "PARAM-023": {
-      "symbol": "C_m_COBA",
-      "value": 200.0,
-      "unit": "pF"
-    },
-    "PARAM-024": {
-      "symbol": "g_L_COBA",
-      "value": 10.0,
-      "unit": "nS"
-    }
+  {
+   "key": "g_L_COBA",
+   "label": "Leak conductance",
+   "value": 10,
+   "unit": "nS",
+   "registryId": "PARAM-024"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 4000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "E_L",
+   "label": "Leak reversal",
+   "value": -70,
+   "unit": "mV"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "V_th",
+   "label": "Spike threshold",
+   "value": -50,
+   "unit": "mV"
+  },
+  {
+   "key": "V_reset",
+   "label": "Reset potential",
+   "value": -65,
+   "unit": "mV"
+  },
+  {
+   "key": "tau_ref",
+   "label": "Refractory period",
+   "value": 2,
+   "unit": "ms"
+  },
+  {
+   "key": "E_E",
+   "label": "Excitatory reversal",
+   "value": 0,
+   "unit": "mV"
+  },
+  {
+   "key": "E_I",
+   "label": "Inhibitory reversal",
+   "value": -75,
+   "unit": "mV"
+  },
+  {
+   "key": "tau_E",
+   "label": "Excitatory decay",
+   "value": 5,
+   "unit": "ms"
+  },
+  {
+   "key": "tau_I",
+   "label": "Inhibitory decay",
+   "value": 10,
+   "unit": "ms"
+  },
+  {
+   "key": "w_E",
+   "label": "Excitatory quantal conductance",
+   "value": 0.6,
+   "unit": "nS"
+  },
+  {
+   "key": "w_I",
+   "label": "Inhibitory quantal conductance",
+   "value": 2,
+   "unit": "nS"
+  },
+  {
+   "key": "rate_E",
+   "label": "Excitatory input rate",
+   "value": 3000,
+   "unit": "Hz"
+  },
+  {
+   "key": "rate_I",
+   "label": "Inhibitory input rate",
+   "value": 600,
+   "unit": "Hz"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 26,
+   "firingRateHz": 26,
+   "firstSpikeLatencyMs": 37.04601,
+   "cvIsi": 0.7621857,
+   "meanGE": 9.023928,
+   "meanGI": 12.11351,
+   "effectiveTauMs": 6.423136,
+   "conductanceRatio": 2.113744
+  },
+  "notes": [
+   "High-conductance state: synaptic conductance is 2.1× the leak, shortening the effective membrane time constant to 6.4 ms."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

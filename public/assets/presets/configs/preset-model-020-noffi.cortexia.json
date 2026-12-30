@@ -1,47 +1,124 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-020-noffi",
-  "modelId": "MODEL-020",
-  "modelName": "Feedforward Spiking Cascade / Synfire Network",
-  "presetId": "noFfi",
-  "label": "Without feedforward inhibition",
-  "description": "g_ffi = 0 widens the integration window, so a dispersed packet can still ignite the chain.",
-  "sourceKernelFile": "src/kernels/models/networks.ts",
-  "experimentId": "EXP-029",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.25,
-    "durationMs": 500,
-    "seed": 4250
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-020",
+ "modelName": "Feedforward Synfire Chain",
+ "presetId": "noFfi",
+ "label": "Without feedforward inhibition",
+ "description": "g_ffi = 0 widens the integration window, so a dispersed packet can still ignite the chain.",
+ "experimentId": "EXP-029",
+ "config": {
+  "params": {
+   "p_ff_SNN": 0.25,
+   "J_ff_SNN": 0.4,
+   "layers": 8,
+   "M": 150,
+   "a1": 120,
+   "sigma1": 5,
+   "g_ffi": 0,
+   "bg_mean": 8,
+   "bg_sigma": 2,
+   "delay": 1.5
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V_mean": -70.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 120,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "p_ff_SNN",
+   "label": "Inter-layer connection probability",
+   "value": 0.25,
+   "unit": "",
+   "registryId": "PARAM-061"
   },
-  "parameters": {
-    "PARAM-061": {
-      "symbol": "p_ff_SNN",
-      "value": 0.25,
-      "unit": "dimensionless"
-    },
-    "PARAM-062": {
-      "symbol": "J_ff_SNN",
-      "value": 0.4,
-      "unit": "mV"
-    }
+  {
+   "key": "J_ff_SNN",
+   "label": "Feedforward synaptic weight",
+   "value": 0.4,
+   "unit": "mV",
+   "registryId": "PARAM-062"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 3000,
-    "maxDurationMs": 5000,
-    "workerMemoryBudgetMb": 128
+  {
+   "key": "layers",
+   "label": "Number of layers",
+   "value": 8,
+   "unit": ""
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "M",
+   "label": "Excitatory neurons per layer",
+   "value": 150,
+   "unit": ""
+  },
+  {
+   "key": "a1",
+   "label": "Initial packet size",
+   "value": 120,
+   "unit": "spikes"
+  },
+  {
+   "key": "sigma1",
+   "label": "Initial packet jitter",
+   "value": 5,
+   "unit": "ms",
+   "default": 1
+  },
+  {
+   "key": "g_ffi",
+   "label": "Feedforward inhibition strength",
+   "value": 0,
+   "unit": "",
+   "default": 2
+  },
+  {
+   "key": "bg_mean",
+   "label": "Background depolarization",
+   "value": 8,
+   "unit": "mV"
+  },
+  {
+   "key": "bg_sigma",
+   "label": "Background fluctuation",
+   "value": 2,
+   "unit": "mV"
+  },
+  {
+   "key": "delay",
+   "label": "Axonal delay",
+   "value": 1.5,
+   "unit": "ms"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "propagated": 1,
+   "layersReached": 8,
+   "finalPacketSize": 150,
+   "finalPacketJitterMs": 1.776357e-13,
+   "meanLayerDelayMs": 1.714405,
+   "spontaneousRateHz": 0.2037037
+  },
+  "notes": [
+   "The pulse packet propagated through all 8 layers and sharpened to σ = 0.00 ms: a stable synfire attractor."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

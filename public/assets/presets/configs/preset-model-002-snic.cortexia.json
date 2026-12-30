@@ -1,58 +1,142 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-002-snic",
-  "modelId": "MODEL-002",
-  "modelName": "Morris-Lecar Ca2+/K+ Conductance Model",
-  "presetId": "snic",
-  "label": "Type I (SNIC) oscillation",
-  "description": "Saddle-node on invariant circle: arbitrarily slow firing near rheobase.",
-  "sourceKernelFile": "src/kernels/models/conductance.ts",
-  "experimentId": "EXP-009",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.05,
-    "maxSafeDtMs": 0.2,
-    "durationMs": 500,
-    "seed": 4212
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-002",
+ "modelName": "Morris–Lecar",
+ "presetId": "snic",
+ "label": "Type I (SNIC) oscillation",
+ "description": "Saddle-node on invariant circle: arbitrarily slow firing near rheobase.",
+ "experimentId": "EXP-009",
+ "config": {
+  "params": {
+   "C_m_ML": 20,
+   "g_Ca_ML": 4,
+   "g_K_ML": 8,
+   "g_L_ML": 2,
+   "E_Ca": 120,
+   "E_K_ML": -84,
+   "E_L_ML": -60,
+   "V_1": -1.2,
+   "V_2": 18,
+   "V_3": 12,
+   "V_4": 17.4,
+   "phi_ML": 0.0667
+  },
+  "initial": {
+   "V": -60,
+   "W": 0.0149
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 42,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -60.0,
-    "W": 0.0149
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.05,
+  "durationMs": 1500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "C_m_ML",
+   "label": "Membrane capacitance",
+   "value": 20,
+   "unit": "µF/cm²",
+   "registryId": "PARAM-009"
   },
-  "parameters": {
-    "PARAM-009": {
-      "symbol": "C_m_ML",
-      "value": 20.0,
-      "unit": "uF/cm^2"
-    },
-    "PARAM-010": {
-      "symbol": "g_Ca_ML",
-      "value": 4.4,
-      "unit": "mS/cm^2"
-    },
-    "PARAM-011": {
-      "symbol": "g_K_ML",
-      "value": 8.0,
-      "unit": "mS/cm^2"
-    },
-    "PARAM-012": {
-      "symbol": "phi_ML",
-      "value": 0.04,
-      "unit": "1/ms"
-    }
+  {
+   "key": "g_Ca_ML",
+   "label": "Calcium conductance",
+   "value": 4,
+   "unit": "mS/cm²",
+   "registryId": "PARAM-010",
+   "default": 4.4
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 500,
-    "maxDurationMs": 5000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "g_K_ML",
+   "label": "Potassium conductance",
+   "value": 8,
+   "unit": "mS/cm²",
+   "registryId": "PARAM-011"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "g_L_ML",
+   "label": "Leak conductance",
+   "value": 2,
+   "unit": "mS/cm²"
+  },
+  {
+   "key": "E_Ca",
+   "label": "Calcium reversal potential",
+   "value": 120,
+   "unit": "mV"
+  },
+  {
+   "key": "E_K_ML",
+   "label": "Potassium reversal potential",
+   "value": -84,
+   "unit": "mV"
+  },
+  {
+   "key": "E_L_ML",
+   "label": "Leak reversal potential",
+   "value": -60,
+   "unit": "mV"
+  },
+  {
+   "key": "V_1",
+   "label": "Ca²⁺ activation midpoint",
+   "value": -1.2,
+   "unit": "mV"
+  },
+  {
+   "key": "V_2",
+   "label": "Ca²⁺ activation slope",
+   "value": 18,
+   "unit": "mV"
+  },
+  {
+   "key": "V_3",
+   "label": "K⁺ activation midpoint",
+   "value": 12,
+   "unit": "mV",
+   "default": 2
+  },
+  {
+   "key": "V_4",
+   "label": "K⁺ activation slope",
+   "value": 17.4,
+   "unit": "mV",
+   "default": 30
+  },
+  {
+   "key": "phi_ML",
+   "label": "Recovery rate scale",
+   "value": 0.0667,
+   "unit": "1/ms",
+   "registryId": "PARAM-012",
+   "default": 0.04
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 10,
+   "firingRateHz": 6.875747,
+   "firstSpikeLatencyMs": 118.2608,
+   "cvIsi": 3.788418e-7,
+   "peakVoltageMv": 30.45687
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

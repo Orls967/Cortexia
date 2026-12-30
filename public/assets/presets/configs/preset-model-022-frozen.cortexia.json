@@ -1,48 +1,123 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-022-frozen",
-  "modelId": "MODEL-022",
-  "modelName": "Vogels Inhibitory-Plasticity Balanced E/I Network",
-  "presetId": "frozen",
-  "label": "Plasticity off (control)",
-  "description": "Weak fixed inhibition: the network stays in a high-rate state.",
-  "sourceKernelFile": "src/kernels/models/networks.ts",
-  "experimentId": "EXP-031",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.2,
-    "durationMs": 500,
-    "seed": 4252
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-022",
+ "modelName": "Vogels Inhibitory-Plasticity Network",
+ "presetId": "frozen",
+ "label": "Plasticity off (control)",
+ "description": "Weak fixed inhibition: the network stays in a high-rate state.",
+ "experimentId": "EXP-031",
+ "config": {
+  "params": {
+   "rho0_Vogels": 5,
+   "eta_Vogels": 0,
+   "tau_STDP": 20,
+   "W0": 0.02,
+   "plastic_on": 500,
+   "N": 1000,
+   "epsilon": 0.1,
+   "g_E_bar": 0.3,
+   "g_I_bar": 10,
+   "I_bg": 200
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V_mean": -65.0,
-    "w_IE_mean": 1.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 2000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "rho0_Vogels",
+   "label": "Target firing rate",
+   "value": 5,
+   "unit": "Hz",
+   "registryId": "PARAM-066"
   },
-  "parameters": {
-    "PARAM-066": {
-      "symbol": "rho0_Vogels",
-      "value": 5.0,
-      "unit": "Hz"
-    },
-    "PARAM-067": {
-      "symbol": "eta_Vogels",
-      "value": 0.001,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "eta_Vogels",
+   "label": "Learning rate",
+   "value": 0,
+   "unit": "",
+   "registryId": "PARAM-067",
+   "default": 0.001
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 2500,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 192
+  {
+   "key": "tau_STDP",
+   "label": "Plasticity trace time constant",
+   "value": 20,
+   "unit": "ms"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "W0",
+   "label": "Initial I→E weight",
+   "value": 0.02,
+   "unit": ""
+  },
+  {
+   "key": "plastic_on",
+   "label": "Plasticity onset",
+   "value": 500,
+   "unit": "ms"
+  },
+  {
+   "key": "N",
+   "label": "Network size",
+   "value": 1000,
+   "unit": "neurons"
+  },
+  {
+   "key": "epsilon",
+   "label": "Connection probability",
+   "value": 0.1,
+   "unit": ""
+  },
+  {
+   "key": "g_E_bar",
+   "label": "Excitatory quantal conductance",
+   "value": 0.3,
+   "unit": "nS"
+  },
+  {
+   "key": "g_I_bar",
+   "label": "Inhibitory unit conductance",
+   "value": 10,
+   "unit": "nS"
+  },
+  {
+   "key": "I_bg",
+   "label": "Background current",
+   "value": 200,
+   "unit": "pA"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "initialRateEHz": 136.25,
+   "finalRateEHz": 139.7269,
+   "targetRateHz": 5,
+   "finalMeanWeight": 0.02,
+   "cvIsi": 0.01311943,
+   "finalRateIHz": 118.5
+  },
+  "notes": [
+   "Plasticity disabled: the network stays at 139.7 Hz with fixed inhibitory weights."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

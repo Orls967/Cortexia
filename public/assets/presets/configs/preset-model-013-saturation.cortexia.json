@@ -1,58 +1,188 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-013-saturation",
-  "modelId": "MODEL-013",
-  "modelName": "Bi-Exponential AMPA & GABA_A Conductance Synapse",
-  "presetId": "saturation",
-  "label": "Conductance saturation under bombardment",
-  "description": "Depolarization saturates toward E_AMPA, unlike MODEL-011.",
-  "sourceKernelFile": "src/kernels/models/synapses.ts",
-  "experimentId": "EXP-021",
-  "numerical": {
-    "solver": "SOLVER-EXACT-LIF",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.25,
-    "durationMs": 500,
-    "seed": 4295
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-013",
+ "modelName": "Bi-Exponential AMPA / GABA_A Synapse",
+ "presetId": "saturation",
+ "label": "Conductance saturation under bombardment",
+ "description": "Depolarization saturates toward E_AMPA, unlike MODEL-011.",
+ "experimentId": "EXP-021",
+ "config": {
+  "params": {
+   "tau_r_AMPA": 0.4,
+   "tau_d_AMPA": 2,
+   "g_AMPA": 1,
+   "E_AMPA": 0,
+   "tau_r_GABAA": 0.5,
+   "tau_d_GABAA": 8,
+   "E_GABAA": -75,
+   "g_GABA": 0,
+   "gaba_offset": 0,
+   "pre_start": 10,
+   "pre_rate": 400,
+   "pre_count": 2000,
+   "pre_poisson": 1,
+   "clamp_mode": 1,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
+  },
+  "initial": {
+   "A": 0,
+   "B": 0
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "A": 0.0,
-    "B": 0.0
+  "solver": "SOLVER-EXACT-LIF",
+  "dtMs": 0.1,
+  "durationMs": 1000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "tau_r_AMPA",
+   "label": "AMPA rise time",
+   "value": 0.4,
+   "unit": "ms",
+   "registryId": "PARAM-042"
   },
-  "parameters": {
-    "PARAM-042": {
-      "symbol": "tau_r_AMPA",
-      "value": 0.4,
-      "unit": "ms"
-    },
-    "PARAM-043": {
-      "symbol": "tau_d_AMPA",
-      "value": 2.0,
-      "unit": "ms"
-    },
-    "PARAM-044": {
-      "symbol": "tau_d_GABAA",
-      "value": 8.0,
-      "unit": "ms"
-    },
-    "PARAM-045": {
-      "symbol": "E_GABAA",
-      "value": -75.0,
-      "unit": "mV"
-    }
+  {
+   "key": "tau_d_AMPA",
+   "label": "AMPA decay time",
+   "value": 2,
+   "unit": "ms",
+   "registryId": "PARAM-043"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 4000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "g_AMPA",
+   "label": "AMPA peak conductance",
+   "value": 1,
+   "unit": "nS"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "E_AMPA",
+   "label": "AMPA reversal potential",
+   "value": 0,
+   "unit": "mV"
+  },
+  {
+   "key": "tau_r_GABAA",
+   "label": "GABA_A rise time",
+   "value": 0.5,
+   "unit": "ms"
+  },
+  {
+   "key": "tau_d_GABAA",
+   "label": "GABA_A decay time",
+   "value": 8,
+   "unit": "ms",
+   "registryId": "PARAM-044"
+  },
+  {
+   "key": "E_GABAA",
+   "label": "GABA_A reversal potential",
+   "value": -75,
+   "unit": "mV",
+   "registryId": "PARAM-045"
+  },
+  {
+   "key": "g_GABA",
+   "label": "GABA_A peak conductance",
+   "value": 0,
+   "unit": "nS",
+   "default": 1
+  },
+  {
+   "key": "gaba_offset",
+   "label": "GABA_A spike offset",
+   "value": 0,
+   "unit": "ms"
+  },
+  {
+   "key": "pre_start",
+   "label": "First presynaptic spike",
+   "value": 10,
+   "unit": "ms"
+  },
+  {
+   "key": "pre_rate",
+   "label": "Presynaptic rate",
+   "value": 400,
+   "unit": "Hz",
+   "default": 0
+  },
+  {
+   "key": "pre_count",
+   "label": "Number of spikes",
+   "value": 2000,
+   "unit": "",
+   "default": 1
+  },
+  {
+   "key": "pre_poisson",
+   "label": "Train statistics",
+   "value": 1,
+   "unit": "",
+   "choice": "Poisson (seeded)",
+   "default": 0
+  },
+  {
+   "key": "clamp_mode",
+   "label": "Recording mode",
+   "value": 1,
+   "unit": "",
+   "choice": "Current clamp (free membrane)",
+   "default": 0
+  },
+  {
+   "key": "V_hold",
+   "label": "Holding potential",
+   "value": -70,
+   "unit": "mV"
+  },
+  {
+   "key": "C_post",
+   "label": "Postsynaptic capacitance",
+   "value": 200,
+   "unit": "pF"
+  },
+  {
+   "key": "gL_post",
+   "label": "Postsynaptic leak conductance",
+   "value": 10,
+   "unit": "nS"
+  },
+  {
+   "key": "EL_post",
+   "label": "Postsynaptic resting potential",
+   "value": -70,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "peakGAmpaNs": 5.222099,
+   "ampaTimeToPeakMs": 4.1,
+   "ampaAnalyticPeakTimeMs": 0.804719,
+   "peakGGabaNs": 0,
+   "peakDepolarizationMv": 11.09386,
+   "meanDepolarizationMv": 7.16535
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

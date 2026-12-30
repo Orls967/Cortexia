@@ -1,10 +1,137 @@
 {
-  "perturbationId": "PERT-10-BACLOFEN-GABAB",
-  "targetModelId": "MODEL-017",
-  "description": "GABA_B Slow Hyperpolarizing Modulatory Dampening",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-10-BACLOFEN-GABAB",
+ "title": "Baclofen: stronger inhibition of the excitatory population",
+ "targetModelId": "MODEL-017",
+ "targetModelName": "Wilson–Cowan",
+ "explanation": "Baclofen activates GABA-B receptors. The rate model has no GABA-B kinetics: the effect is represented by a larger inhibitory weight onto E (12 to 18).",
+ "changedParameters": [
+  {
+   "key": "w_EI_WC",
+   "label": "I → E weight",
+   "unit": "",
+   "registryId": "PARAM-053",
+   "control": 12,
+   "perturbed": 18
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "w_EE_WC": 16,
+   "w_EI_WC": 12,
+   "w_IE_WC": 15,
+   "w_II": 3,
+   "P_ext_WC": 1.25,
+   "Q_ext": 0,
+   "tau_E": 10,
+   "tau_I": 20,
+   "a_E": 1.3,
+   "theta_E": 4,
+   "a_I": 2,
+   "theta_I": 3.7,
+   "r_E": 1,
+   "r_I": 1
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "E": 0.1,
+   "I": 0.05
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "w_EE_WC": 16,
+   "w_EI_WC": 18,
+   "w_IE_WC": 15,
+   "w_II": 3,
+   "P_ext_WC": 1.25,
+   "Q_ext": 0,
+   "tau_E": 10,
+   "tau_I": 20,
+   "a_E": 1.3,
+   "theta_E": 4,
+   "a_I": 2,
+   "theta_I": 3.7,
+   "r_E": 1,
+   "r_I": 1
+  },
+  "initial": {
+   "E": 0.1,
+   "I": 0.05
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "oscillationFrequencyHz",
+   "label": "Oscillation frequency",
+   "unit": "Hz",
+   "control": 6.93,
+   "perturbed": 7.2046
+  },
+  {
+   "key": "lateAmplitudeE",
+   "label": "Late amplitude of E",
+   "unit": "",
+   "control": 0.35278,
+   "perturbed": 0.26781
+  },
+  {
+   "key": "fixedPointCount",
+   "label": "Fixed points",
+   "unit": "",
+   "control": 1,
+   "perturbed": 1
+  },
+  {
+   "key": "stableFixedPointCount",
+   "label": "Stable fixed points",
+   "unit": "",
+   "control": 0,
+   "perturbed": 0
+  },
+  {
+   "key": "jacobianTrace",
+   "label": "Jacobian trace (first fixed point)",
+   "unit": "1/ms",
+   "control": 0.10855,
+   "perturbed": 0.090167
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

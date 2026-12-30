@@ -1,10 +1,123 @@
 {
-  "perturbationId": "PERT-09-BICUCULLINE-GABAA",
-  "targetModelId": "MODEL-021",
-  "description": "Bicuculline GABA_A Disinhibition Shifting E/I Ratio g",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-09-BICUCULLINE-GABAA",
+ "title": "Bicuculline: weaker recurrent inhibition",
+ "targetModelId": "MODEL-021",
+ "targetModelName": "Brunel Balanced E/I Network",
+ "explanation": "Bicuculline blocks GABA-A receptors. Lowering the relative inhibitory strength g from 5 to 3 moves the network from irregular to fast synchronous firing.",
+ "changedParameters": [
+  {
+   "key": "g_Brunel",
+   "label": "Relative inhibitory strength",
+   "unit": "",
+   "registryId": "PARAM-063",
+   "control": 5,
+   "perturbed": 3
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "g_Brunel": 5,
+   "eta_Brunel": 2,
+   "D_Brunel": 1.5,
+   "N": 3000,
+   "epsilon": 0.1,
+   "J_E": 0.42,
+   "tau_m": 20,
+   "V_th": 20,
+   "V_reset": 10,
+   "tau_ref": 2
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {},
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "g_Brunel": 3,
+   "eta_Brunel": 2,
+   "D_Brunel": 1.5,
+   "N": 3000,
+   "epsilon": 0.1,
+   "J_E": 0.42,
+   "tau_m": 20,
+   "V_th": 20,
+   "V_reset": 10,
+   "tau_ref": 2
+  },
+  "initial": {},
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "meanRateEHz",
+   "label": "Mean excitatory rate",
+   "unit": "Hz",
+   "control": 46.418,
+   "perturbed": 332.63
+  },
+  {
+   "key": "meanRateIHz",
+   "label": "Mean inhibitory rate",
+   "unit": "Hz",
+   "control": 46.162,
+   "perturbed": 332.57
+  },
+  {
+   "key": "cvIsi",
+   "label": "Mean CV of ISI",
+   "unit": "",
+   "control": 0.99718,
+   "perturbed": 0.028669
+  },
+  {
+   "key": "synchronyChi",
+   "label": "Synchrony index χ",
+   "unit": "",
+   "control": 0.20154,
+   "perturbed": 0.31106
+  },
+  {
+   "key": "populationPeakHz",
+   "label": "Population oscillation peak",
+   "unit": "Hz",
+   "control": 97.656,
+   "perturbed": 332.03
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

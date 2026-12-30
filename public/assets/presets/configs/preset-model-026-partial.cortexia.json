@@ -1,54 +1,129 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-026-partial",
-  "modelId": "MODEL-026",
-  "modelName": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
-  "presetId": "partial",
-  "label": "Partial reinforcement (p = 0.5)",
-  "description": "The reward is never fully predicted, so a positive error at reward persists.",
-  "sourceKernelFile": "src/kernels/models/plasticity.ts",
-  "experimentId": "EXP-036",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "maxSafeDtMs": 10.0,
-    "durationMs": 500,
-    "seed": 4269
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-026",
+ "modelName": "Dopamine Reward-Prediction Error (TD Learning)",
+ "presetId": "partial",
+ "label": "Partial reinforcement (p = 0.5)",
+ "description": "The reward is never fully predicted, so a positive error at reward persists.",
+ "experimentId": "EXP-036",
+ "config": {
+  "params": {
+   "alpha_TDRL": 0.15,
+   "gamma_TDRL": 0.95,
+   "tau_e_TDRL": 1000,
+   "bin_ms": 100,
+   "t_cs": 500,
+   "t_us": 1500,
+   "trial_ms": 2500,
+   "reward": 1,
+   "p_reward": 0.5,
+   "omission": 0
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V_0": 0.0,
-    "delta": 0.0,
-    "e_ij": 0.0
+  "solver": "SOLVER-FE",
+  "dtMs": 1,
+  "durationMs": 300,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "alpha_TDRL",
+   "label": "Learning rate",
+   "value": 0.15,
+   "unit": "",
+   "registryId": "PARAM-076"
   },
-  "parameters": {
-    "PARAM-076": {
-      "symbol": "alpha_TDRL",
-      "value": 0.15,
-      "unit": "dimensionless"
-    },
-    "PARAM-077": {
-      "symbol": "gamma_TDRL",
-      "value": 0.95,
-      "unit": "dimensionless"
-    },
-    "PARAM-078": {
-      "symbol": "tau_e_TDRL",
-      "value": 1000.0,
-      "unit": "ms"
-    }
+  {
+   "key": "gamma_TDRL",
+   "label": "Discount factor",
+   "value": 0.95,
+   "unit": "",
+   "registryId": "PARAM-077"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 500,
-    "maxDurationMs": 50000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_e_TDRL",
+   "label": "Eligibility-trace time constant",
+   "value": 1000,
+   "unit": "ms",
+   "registryId": "PARAM-078"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "bin_ms",
+   "label": "Time-bin width",
+   "value": 100,
+   "unit": "ms"
+  },
+  {
+   "key": "t_cs",
+   "label": "Cue (CS) onset",
+   "value": 500,
+   "unit": "ms"
+  },
+  {
+   "key": "t_us",
+   "label": "Reward (US) time",
+   "value": 1500,
+   "unit": "ms"
+  },
+  {
+   "key": "trial_ms",
+   "label": "Trial length",
+   "value": 2500,
+   "unit": "ms"
+  },
+  {
+   "key": "reward",
+   "label": "Reward magnitude",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "p_reward",
+   "label": "Reward probability",
+   "value": 0.5,
+   "unit": "",
+   "default": 1
+  },
+  {
+   "key": "omission",
+   "label": "Omission probe",
+   "value": 0,
+   "unit": "",
+   "choice": "No probe",
+   "default": 1
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "deltaUsFirst": 1,
+   "deltaCsTrained": 0.1966209,
+   "deltaUsTrained": 0.6935414,
+   "deltaCsTheory": 0.2993685,
+   "deltaUsLateMean": 0.5244166,
+   "transferTrial": 37,
+   "effectiveLambda": 0.9524604
+  },
+  "notes": [
+   "First rewarded trial (2): the still poorly predicted reward produces a prediction error of 1.000 at the reward time and 0.000 at the cue.",
+   "Partial reinforcement (p = 0.5): over the last third of rewarded trials the mean error is 0.283 at the cue (theory p·r·γ^n = 0.299) and 0.524 at the reward (theory (1 − p)·r = 0.500); a reward that is only sometimes delivered is never fully predicted.",
+   "The cue response first exceeded the reward response on trial 37."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

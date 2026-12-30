@@ -1,58 +1,167 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-017-bistable-nocue",
-  "modelId": "MODEL-017",
-  "modelName": "Wilson-Cowan Excitatory-Inhibitory Population Model",
-  "presetId": "bistable_nocue",
-  "label": "Bistable regime without a cue",
-  "description": "Same parameters with no cue: activity stays in the low state, showing that the high state is a memory of the input.",
-  "sourceKernelFile": "src/kernels/models/populations.ts",
-  "experimentId": "EXP-026",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.5,
-    "durationMs": 500,
-    "seed": 4272
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-017",
+ "modelName": "Wilson–Cowan",
+ "presetId": "bistable_nocue",
+ "label": "Bistable regime without a cue",
+ "description": "Same parameters with no cue: activity stays in the low state, showing that the high state is a memory of the input.",
+ "experimentId": "EXP-026",
+ "config": {
+  "params": {
+   "w_EE_WC": 12,
+   "w_EI_WC": 4,
+   "w_IE_WC": 13,
+   "w_II": 11,
+   "P_ext_WC": 0,
+   "Q_ext": 0,
+   "tau_E": 10,
+   "tau_I": 20,
+   "a_E": 1.2,
+   "theta_E": 2.8,
+   "a_I": 1,
+   "theta_I": 4,
+   "r_E": 1,
+   "r_I": 1
+  },
+  "initial": {
+   "E": 0.1,
+   "I": 0.05
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "E": 0.1,
-    "I": 0.05
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "w_EE_WC",
+   "label": "E → E weight",
+   "value": 12,
+   "unit": "",
+   "registryId": "PARAM-052",
+   "default": 16
   },
-  "parameters": {
-    "PARAM-052": {
-      "symbol": "w_EE_WC",
-      "value": 16.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-053": {
-      "symbol": "w_EI_WC",
-      "value": 12.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-054": {
-      "symbol": "w_IE_WC",
-      "value": 15.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-055": {
-      "symbol": "P_ext_WC",
-      "value": 1.25,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "w_EI_WC",
+   "label": "I → E weight",
+   "value": 4,
+   "unit": "",
+   "registryId": "PARAM-053",
+   "default": 12
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 200,
-    "maxDurationMs": 20000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "w_IE_WC",
+   "label": "E → I weight",
+   "value": 13,
+   "unit": "",
+   "registryId": "PARAM-054",
+   "default": 15
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "w_II",
+   "label": "I → I weight",
+   "value": 11,
+   "unit": "",
+   "default": 3
+  },
+  {
+   "key": "P_ext_WC",
+   "label": "External drive to E",
+   "value": 0,
+   "unit": "",
+   "registryId": "PARAM-055",
+   "default": 1.25
+  },
+  {
+   "key": "Q_ext",
+   "label": "External drive to I",
+   "value": 0,
+   "unit": ""
+  },
+  {
+   "key": "tau_E",
+   "label": "Excitatory time constant",
+   "value": 10,
+   "unit": "ms"
+  },
+  {
+   "key": "tau_I",
+   "label": "Inhibitory time constant",
+   "value": 20,
+   "unit": "ms"
+  },
+  {
+   "key": "a_E",
+   "label": "E sigmoid gain",
+   "value": 1.2,
+   "unit": "",
+   "default": 1.3
+  },
+  {
+   "key": "theta_E",
+   "label": "E sigmoid threshold",
+   "value": 2.8,
+   "unit": "",
+   "default": 4
+  },
+  {
+   "key": "a_I",
+   "label": "I sigmoid gain",
+   "value": 1,
+   "unit": "",
+   "default": 2
+  },
+  {
+   "key": "theta_I",
+   "label": "I sigmoid threshold",
+   "value": 4,
+   "unit": "",
+   "default": 3.7
+  },
+  {
+   "key": "r_E",
+   "label": "E refractory factor",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "r_I",
+   "label": "I refractory factor",
+   "value": 1,
+   "unit": ""
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "oscillationFrequencyHz": 0,
+   "lateAmplitudeE": 9.965866e-8,
+   "fixedPointCount": 3,
+   "stableFixedPointCount": 2,
+   "jacobianTrace": -0.1129975,
+   "jacobianDet": 0.003360552
+  },
+  "notes": [
+   "Fixed point (E* = 0.000, I* = 0.000): stable focus — trace -0.1130, det 0.00336.",
+   "Fixed point (E* = 0.178, I* = 0.063): saddle — trace 0.0069, det -0.00587.",
+   "Fixed point (E* = 0.462, I* = 0.243): stable focus — trace -0.2720, det 0.02065.",
+   "Activity settles to a steady state (E = 0.000)."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

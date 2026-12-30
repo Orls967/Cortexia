@@ -1,10 +1,130 @@
 {
-  "perturbationId": "PERT-14-RALL-IMPEDANCE-MISMATCH",
-  "targetModelId": "MODEL-010",
-  "description": "Dendritic Branch Diameter Mismatch (Attenuation vs Rall 3/2)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-14-RALL-IMPEDANCE-MISMATCH",
+ "title": "Branch point that breaks the 3/2 power rule",
+ "targetModelId": "MODEL-010",
+ "targetModelName": "Passive Cable & Rall Compartments",
+ "explanation": "Daughter branches as thick as the parent draw more current than the 3/2 rule allows, so the profile departs from the equivalent cylinder.",
+ "changedParameters": [
+  {
+   "key": "daughter_ratio",
+   "label": "Daughter / parent diameter ratio",
+   "unit": "",
+   "control": 0.63,
+   "perturbed": 1
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "lambda_cable": 250,
+   "N_comp_cable": 50,
+   "length_um": 500,
+   "tau_m": 20,
+   "R_inf": 100,
+   "E_L": -70,
+   "inject_frac": 0,
+   "input_mode": 0,
+   "tau_alpha": 1,
+   "branch_mode": 1,
+   "daughter_ratio": 0.63,
+   "daughter_L": 1
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V_1": -70
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 100,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-CRANK-NICOLSON",
+  "dtMs": 0.05,
+  "durationMs": 250,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "lambda_cable": 250,
+   "N_comp_cable": 50,
+   "length_um": 500,
+   "tau_m": 20,
+   "R_inf": 100,
+   "E_L": -70,
+   "inject_frac": 0,
+   "input_mode": 0,
+   "tau_alpha": 1,
+   "branch_mode": 1,
+   "daughter_ratio": 1,
+   "daughter_L": 1
+  },
+  "initial": {
+   "V_1": -70
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 100,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-CRANK-NICOLSON",
+  "dtMs": 0.05,
+  "durationMs": 250,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "steadyAttenuationDistal",
+   "label": "Distal / injection voltage",
+   "unit": "",
+   "control": 0.099408,
+   "perturbed": 0.069845
+  },
+  {
+   "key": "profileMaxRelErrorPct",
+   "label": "Max deviation from analytic profile",
+   "unit": "%",
+   "control": 0.080925,
+   "perturbed": 29.697
+  },
+  {
+   "key": "peakAttenuation",
+   "label": "Peak attenuation",
+   "unit": "",
+   "control": 0.099408,
+   "perturbed": 0.069845
+  },
+  {
+   "key": "timeToPeakInjectionMs",
+   "label": "Time to peak at injection site",
+   "unit": "ms",
+   "control": 245,
+   "perturbed": 245
+  },
+  {
+   "key": "timeToPeakFarEndMs",
+   "label": "Time to peak at far end",
+   "unit": "ms",
+   "control": 245,
+   "perturbed": 245
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

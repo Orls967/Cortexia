@@ -1,59 +1,171 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-024-ltp",
-  "modelId": "MODEL-024",
-  "modelName": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
-  "presetId": "ltp",
-  "label": "Pre before post (Δt = +10 ms)",
-  "description": "60 pairings potentiate the synapse.",
-  "sourceKernelFile": "src/kernels/models/plasticity.ts",
-  "experimentId": "EXP-034",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.5,
-    "durationMs": 500,
-    "seed": 4258
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-024",
+ "modelName": "Pair & Triplet STDP",
+ "presetId": "ltp",
+ "label": "Pre before post (Δt = +10 ms)",
+ "description": "60 pairings potentiate the synapse.",
+ "experimentId": "EXP-034",
+ "config": {
+  "params": {
+   "tau_plus_STDP": 16.8,
+   "tau_minus_STDP": 33.7,
+   "A_plus_STDP": 0.01,
+   "A_minus_STDP": 0.0105,
+   "bounds": 0,
+   "w_min": 0,
+   "w_max": 1,
+   "rule": 0,
+   "A3_plus": 0.0065,
+   "tau_y": 114,
+   "protocol": 0,
+   "delta_t": 10,
+   "n_pairs": 60,
+   "pair_freq": 5,
+   "rate_pre": 10,
+   "rate_post": 10
+  },
+  "initial": {
+   "w": 0.5
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "w": 0.5,
-    "x_pre": 0.0,
-    "y_post": 0.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 12500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "tau_plus_STDP",
+   "label": "Potentiation time constant",
+   "value": 16.8,
+   "unit": "ms",
+   "registryId": "PARAM-070"
   },
-  "parameters": {
-    "PARAM-070": {
-      "symbol": "tau_plus_STDP",
-      "value": 16.8,
-      "unit": "ms"
-    },
-    "PARAM-071": {
-      "symbol": "tau_minus_STDP",
-      "value": 33.7,
-      "unit": "ms"
-    },
-    "PARAM-072": {
-      "symbol": "A_plus_STDP",
-      "value": 0.01,
-      "unit": "dimensionless"
-    },
-    "PARAM-073": {
-      "symbol": "A_minus_STDP",
-      "value": 0.0105,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "tau_minus_STDP",
+   "label": "Depression time constant",
+   "value": 33.7,
+   "unit": "ms",
+   "registryId": "PARAM-071"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 5000,
-    "maxDurationMs": 20000,
-    "workerMemoryBudgetMb": 128
+  {
+   "key": "A_plus_STDP",
+   "label": "LTP amplitude",
+   "value": 0.01,
+   "unit": "",
+   "registryId": "PARAM-072"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "A_minus_STDP",
+   "label": "LTD amplitude",
+   "value": 0.0105,
+   "unit": "",
+   "registryId": "PARAM-073"
+  },
+  {
+   "key": "bounds",
+   "label": "Weight dependence",
+   "value": 0,
+   "unit": "",
+   "choice": "Additive (hard bounds)"
+  },
+  {
+   "key": "w_min",
+   "label": "Minimum weight",
+   "value": 0,
+   "unit": ""
+  },
+  {
+   "key": "w_max",
+   "label": "Maximum weight",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "rule",
+   "label": "Spike interaction rule",
+   "value": 0,
+   "unit": "",
+   "choice": "Pair-based"
+  },
+  {
+   "key": "A3_plus",
+   "label": "Triplet LTP amplitude",
+   "value": 0.0065,
+   "unit": ""
+  },
+  {
+   "key": "tau_y",
+   "label": "Slow postsynaptic trace time constant",
+   "value": 114,
+   "unit": "ms"
+  },
+  {
+   "key": "protocol",
+   "label": "Stimulation protocol",
+   "value": 0,
+   "unit": "",
+   "choice": "Spike pairing at fixed Δt"
+  },
+  {
+   "key": "delta_t",
+   "label": "Spike-time difference",
+   "value": 10,
+   "unit": "ms"
+  },
+  {
+   "key": "n_pairs",
+   "label": "Number of pairs",
+   "value": 60,
+   "unit": ""
+  },
+  {
+   "key": "pair_freq",
+   "label": "Pairing frequency",
+   "value": 5,
+   "unit": "Hz"
+  },
+  {
+   "key": "rate_pre",
+   "label": "Presynaptic Poisson rate",
+   "value": 10,
+   "unit": "Hz"
+  },
+  {
+   "key": "rate_post",
+   "label": "Postsynaptic Poisson rate",
+   "value": 10,
+   "unit": "Hz"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "weightChangePct": 65.72995,
+   "finalWeight": 0.8286498,
+   "windowMaxAbsError": 5.551115e-17,
+   "windowIntegral": -0.18585,
+   "pairsDelivered": 60
+  },
+  "notes": [
+   "60 pairings at Δt = 10 ms and 5 Hz changed the weight by 65.73% (pre before post: potentiation).",
+   "Online trace rule vs closed-form window for isolated pairs: max |error| = 5.55e-17. Window integral A₊τ₊ − A₋τ₋ = -0.1859 ms (depression-dominated for uncorrelated firing)."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

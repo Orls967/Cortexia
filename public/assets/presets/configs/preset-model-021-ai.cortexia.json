@@ -1,52 +1,127 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-021-ai",
-  "modelId": "MODEL-021",
-  "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
-  "presetId": "AI",
-  "label": "Asynchronous irregular (g = 5, η = 2)",
-  "description": "In-vivo-like balanced state.",
-  "sourceKernelFile": "src/kernels/models/networks.ts",
-  "experimentId": "EXP-030",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.2,
-    "durationMs": 500,
-    "seed": 4243
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-021",
+ "modelName": "Brunel Balanced E/I Network",
+ "presetId": "AI",
+ "label": "Asynchronous irregular (g = 5, η = 2)",
+ "description": "In-vivo-like balanced state.",
+ "experimentId": "EXP-030",
+ "config": {
+  "params": {
+   "g_Brunel": 5,
+   "eta_Brunel": 2,
+   "D_Brunel": 1.5,
+   "N": 3000,
+   "epsilon": 0.1,
+   "J_E": 0.42,
+   "tau_m": 20,
+   "V_th": 20,
+   "V_reset": 10,
+   "tau_ref": 2
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V_mean": 0.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 1000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "g_Brunel",
+   "label": "Relative inhibitory strength",
+   "value": 5,
+   "unit": "",
+   "registryId": "PARAM-063"
   },
-  "parameters": {
-    "PARAM-063": {
-      "symbol": "g_Brunel",
-      "value": 5.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-064": {
-      "symbol": "eta_Brunel",
-      "value": 2.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-065": {
-      "symbol": "D_Brunel",
-      "value": 1.5,
-      "unit": "ms"
-    }
+  {
+   "key": "eta_Brunel",
+   "label": "External drive ratio",
+   "value": 2,
+   "unit": "",
+   "registryId": "PARAM-064"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 4000,
-    "maxDurationMs": 5000,
-    "workerMemoryBudgetMb": 192
+  {
+   "key": "D_Brunel",
+   "label": "Synaptic delay",
+   "value": 1.5,
+   "unit": "ms",
+   "registryId": "PARAM-065"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "N",
+   "label": "Network size",
+   "value": 3000,
+   "unit": "neurons"
+  },
+  {
+   "key": "epsilon",
+   "label": "Connection probability",
+   "value": 0.1,
+   "unit": ""
+  },
+  {
+   "key": "J_E",
+   "label": "Excitatory PSP amplitude",
+   "value": 0.42,
+   "unit": "mV"
+  },
+  {
+   "key": "tau_m",
+   "label": "Membrane time constant",
+   "value": 20,
+   "unit": "ms"
+  },
+  {
+   "key": "V_th",
+   "label": "Threshold",
+   "value": 20,
+   "unit": "mV"
+  },
+  {
+   "key": "V_reset",
+   "label": "Reset",
+   "value": 10,
+   "unit": "mV"
+  },
+  {
+   "key": "tau_ref",
+   "label": "Refractory period",
+   "value": 2,
+   "unit": "ms"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "meanRateEHz": 45.29676,
+   "meanRateIHz": 45.37593,
+   "cvIsi": 1.087053,
+   "synchronyChi": 0.1869582,
+   "populationPeakHz": 97.65625,
+   "peakBandFraction": 0.2673855,
+   "regime": 2,
+   "weightTimesInDegreeMv": 100.8,
+   "populationFano": 40.71422,
+   "nuThrHz": 9.920635
+  },
+  "notes": [
+   "Asynchronous-irregular regime: Poisson-like firing (CV = 1.09) at 45.3 Hz with weak population synchrony (χ = 0.19). The residual fast ripple around 98 Hz is a finite-size effect of a 3,000-neuron network."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

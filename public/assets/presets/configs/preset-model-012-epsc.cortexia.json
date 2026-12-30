@@ -1,48 +1,143 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-012-epsc",
-  "modelId": "MODEL-012",
-  "modelName": "Alpha-Function Postsynaptic Conductance Model",
-  "presetId": "epsc",
-  "label": "Excitatory conductance (voltage clamp)",
-  "description": "Single spike at t₀ = 10 ms.",
-  "sourceKernelFile": "src/kernels/models/synapses.ts",
-  "experimentId": null,
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.25,
-    "durationMs": 500,
-    "seed": 4289
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-012",
+ "modelName": "Alpha-Function Conductance Synapse",
+ "presetId": "epsc",
+ "label": "Excitatory conductance (voltage clamp)",
+ "description": "Single spike at t₀ = 10 ms.",
+ "config": {
+  "params": {
+   "g_max_alpha": 2,
+   "tau_alpha": 2,
+   "E_rev": 0,
+   "delay": 0,
+   "pre_start": 10,
+   "pre_rate": 0,
+   "pre_count": 1,
+   "pre_poisson": 0,
+   "clamp_mode": 0,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
+  },
+  "initial": {
+   "z": 0,
+   "g_syn": 0
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "z": 0.0,
-    "g_syn": 0.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "g_max_alpha",
+   "label": "Peak conductance",
+   "value": 2,
+   "unit": "nS",
+   "registryId": "PARAM-040"
   },
-  "parameters": {
-    "PARAM-040": {
-      "symbol": "g_max_alpha",
-      "value": 2.0,
-      "unit": "nS"
-    },
-    "PARAM-041": {
-      "symbol": "tau_alpha",
-      "value": 2.0,
-      "unit": "ms"
-    }
+  {
+   "key": "tau_alpha",
+   "label": "Time-to-peak constant",
+   "value": 2,
+   "unit": "ms",
+   "registryId": "PARAM-041"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 4000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "E_rev",
+   "label": "Reversal potential",
+   "value": 0,
+   "unit": "mV"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "delay",
+   "label": "Synaptic delay",
+   "value": 0,
+   "unit": "ms"
+  },
+  {
+   "key": "pre_start",
+   "label": "First presynaptic spike",
+   "value": 10,
+   "unit": "ms"
+  },
+  {
+   "key": "pre_rate",
+   "label": "Presynaptic rate",
+   "value": 0,
+   "unit": "Hz"
+  },
+  {
+   "key": "pre_count",
+   "label": "Number of spikes",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "pre_poisson",
+   "label": "Train statistics",
+   "value": 0,
+   "unit": "",
+   "choice": "Regular intervals"
+  },
+  {
+   "key": "clamp_mode",
+   "label": "Recording mode",
+   "value": 0,
+   "unit": "",
+   "choice": "Voltage clamp"
+  },
+  {
+   "key": "V_hold",
+   "label": "Holding potential",
+   "value": -70,
+   "unit": "mV"
+  },
+  {
+   "key": "C_post",
+   "label": "Postsynaptic capacitance",
+   "value": 200,
+   "unit": "pF"
+  },
+  {
+   "key": "gL_post",
+   "label": "Postsynaptic leak conductance",
+   "value": 10,
+   "unit": "nS"
+  },
+  {
+   "key": "EL_post",
+   "label": "Postsynaptic resting potential",
+   "value": -70,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "peakConductanceNs": 2,
+   "timeToPeakMs": 2,
+   "peakCurrentPa": -140,
+   "peakPspMv": 0
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

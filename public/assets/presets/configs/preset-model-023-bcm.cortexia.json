@@ -1,49 +1,138 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-023-bcm",
-  "modelId": "MODEL-023",
-  "modelName": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
-  "presetId": "bcm",
-  "label": "BCM: emergent input selectivity",
-  "description": "Two inputs are active on alternate presentations; the sliding threshold makes the neuron respond to only one of them.",
-  "sourceKernelFile": "src/kernels/models/plasticity.ts",
-  "experimentId": "EXP-033",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "maxSafeDtMs": 5.0,
-    "durationMs": 500,
-    "seed": 4256
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-023",
+ "modelName": "Hebb, Oja & BCM Rate Plasticity",
+ "presetId": "bcm",
+ "label": "BCM: emergent input selectivity",
+ "description": "Two inputs are active on alternate presentations; the sliding threshold makes the neuron respond to only one of them.",
+ "experimentId": "EXP-033",
+ "config": {
+  "params": {
+   "rule": 2,
+   "alpha_Oja": 1,
+   "tau_theta_BCM": 1000,
+   "tau_w": 3000,
+   "w_max": 5,
+   "rho_in": 0.8,
+   "sigma_1": 1,
+   "sigma_2": 0.7,
+   "pattern_sep": 90,
+   "T_pres": 10,
+   "pattern_noise": 0.02
+  },
+  "initial": {
+   "w_1": 0.5,
+   "w_2": 0.2,
+   "theta_M": 1
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "w_1": 0.5,
-    "w_2": 0.2,
-    "theta_M": 1.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 1,
+  "durationMs": 50000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "rule",
+   "label": "Learning rule",
+   "value": 2,
+   "unit": "",
+   "choice": "BCM (sliding threshold)",
+   "default": 1
   },
-  "parameters": {
-    "PARAM-068": {
-      "symbol": "alpha_Oja",
-      "value": 1.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-069": {
-      "symbol": "tau_theta_BCM",
-      "value": 1000.0,
-      "unit": "ms"
-    }
+  {
+   "key": "alpha_Oja",
+   "label": "Oja normalization factor",
+   "value": 1,
+   "unit": "",
+   "registryId": "PARAM-068"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 1000,
-    "maxDurationMs": 50000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_theta_BCM",
+   "label": "BCM threshold time constant",
+   "value": 1000,
+   "unit": "ms",
+   "registryId": "PARAM-069"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "tau_w",
+   "label": "Weight time constant",
+   "value": 3000,
+   "unit": "ms",
+   "default": 500
+  },
+  {
+   "key": "w_max",
+   "label": "Weight bound",
+   "value": 5,
+   "unit": ""
+  },
+  {
+   "key": "rho_in",
+   "label": "Input correlation",
+   "value": 0.8,
+   "unit": ""
+  },
+  {
+   "key": "sigma_1",
+   "label": "Input 1 standard deviation",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "sigma_2",
+   "label": "Input 2 standard deviation",
+   "value": 0.7,
+   "unit": ""
+  },
+  {
+   "key": "pattern_sep",
+   "label": "Angle between the two patterns",
+   "value": 90,
+   "unit": "°",
+   "default": 50
+  },
+  {
+   "key": "T_pres",
+   "label": "Pattern presentation time",
+   "value": 10,
+   "unit": "ms",
+   "default": 20
+  },
+  {
+   "key": "pattern_noise",
+   "label": "Pattern noise",
+   "value": 0.02,
+   "unit": ""
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "weightNorm": 2.008838,
+   "selectivity": 1,
+   "preferredResponse": 2.037714,
+   "thetaLateMean": 2.041771,
+   "thetaLateRange": 0.6253786,
+   "saturated": 0
+  },
+  "notes": [
+   "BCM (averages over the last quarter of the run): responses y_A = 2.038, y_B = 0.000, threshold θ_M = 2.042, selectivity 1.000. The neuron became selective for one pattern; for two equiprobable patterns theory predicts y = θ_M = 2 for the preferred one."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

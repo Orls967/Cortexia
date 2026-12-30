@@ -1,10 +1,112 @@
 {
-  "perturbationId": "PERT-03-4AP-KA-BLOCK",
-  "targetModelId": "MODEL-003",
-  "description": "4-AP Block of Transient A-Type K+ Current (g_A \u00d7 0.10)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-03-4AP-KA-BLOCK",
+ "title": "4-Aminopyridine: A-type K⁺ conductance cut to 10 %",
+ "targetModelId": "MODEL-003",
+ "targetModelName": "Connor–Stevens",
+ "explanation": "4-Aminopyridine blocks A-type K⁺ channels, which normally delay the first spike and keep firing slow near threshold. In this model the cell then fires even before the current step.",
+ "changedParameters": [
+  {
+   "key": "g_A_max",
+   "label": "A-current conductance",
+   "unit": "mS/cm²",
+   "registryId": "PARAM-013",
+   "control": 47.7,
+   "perturbed": 4.77
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "g_A_max": 47.7,
+   "E_A": -75,
+   "g_Na_CS": 120,
+   "g_K_CS": 20,
+   "g_L_CS": 0.3,
+   "C_m_CS": 1
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -68
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 9.5,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 200,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "g_A_max": 4.77,
+   "E_A": -75,
+   "g_Na_CS": 120,
+   "g_K_CS": 20,
+   "g_L_CS": 0.3,
+   "C_m_CS": 1
+  },
+  "initial": {
+   "V": -68
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 9.5,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 200,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 4,
+   "perturbed": 37
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 26.57,
+   "perturbed": 185
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": 0.0000025965,
+   "perturbed": 0.085232
+  },
+  {
+   "key": "restingPotentialMv",
+   "label": "Resting potential",
+   "unit": "mV",
+   "control": -67.978,
+   "perturbed": -46.871
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

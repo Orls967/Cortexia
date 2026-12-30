@@ -1,80 +1,115 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-001-anodal",
-  "modelId": "MODEL-001",
-  "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
-  "presetId": "anodal",
-  "label": "Anodal break excitation",
-  "description": "Release from hyperpolarization triggers a rebound spike.",
-  "sourceKernelFile": "src/kernels/models/conductance.ts",
-  "experimentId": "EXP-004",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.01,
-    "maxSafeDtMs": 0.025,
-    "durationMs": 500,
-    "seed": 4207
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-001",
+ "modelName": "Hodgkin–Huxley",
+ "presetId": "anodal",
+ "label": "Anodal break excitation",
+ "description": "Release from hyperpolarization triggers a rebound spike.",
+ "experimentId": "EXP-004",
+ "config": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
+  },
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": -10,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 30,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -65.0,
-    "m": 0.05293,
-    "h": 0.59612,
-    "n": 0.31768
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 70,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "C_m",
+   "label": "Specific membrane capacitance",
+   "value": 1,
+   "unit": "µF/cm²",
+   "registryId": "PARAM-001"
   },
-  "parameters": {
-    "PARAM-001": {
-      "symbol": "C_m",
-      "value": 1.0,
-      "unit": "uF/cm^2"
-    },
-    "PARAM-002": {
-      "symbol": "g_Na_max",
-      "value": 120.0,
-      "unit": "mS/cm^2"
-    },
-    "PARAM-003": {
-      "symbol": "g_K_max",
-      "value": 36.0,
-      "unit": "mS/cm^2"
-    },
-    "PARAM-004": {
-      "symbol": "g_L",
-      "value": 0.3,
-      "unit": "mS/cm^2"
-    },
-    "PARAM-005": {
-      "symbol": "E_Na",
-      "value": 50.0,
-      "unit": "mV"
-    },
-    "PARAM-006": {
-      "symbol": "E_K",
-      "value": -77.0,
-      "unit": "mV"
-    },
-    "PARAM-007": {
-      "symbol": "E_L",
-      "value": -54.387,
-      "unit": "mV"
-    },
-    "PARAM-008": {
-      "symbol": "T_celsius",
-      "value": 6.3,
-      "unit": "degC"
-    }
+  {
+   "key": "g_Na_max",
+   "label": "Maximum sodium conductance",
+   "value": 120,
+   "unit": "mS/cm²",
+   "registryId": "PARAM-002"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 200,
-    "maxDurationMs": 2000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "g_K_max",
+   "label": "Maximum delayed-rectifier potassium conductance",
+   "value": 36,
+   "unit": "mS/cm²",
+   "registryId": "PARAM-003"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "g_L",
+   "label": "Leak conductance",
+   "value": 0.3,
+   "unit": "mS/cm²",
+   "registryId": "PARAM-004"
+  },
+  {
+   "key": "E_Na",
+   "label": "Sodium reversal potential",
+   "value": 50,
+   "unit": "mV",
+   "registryId": "PARAM-005"
+  },
+  {
+   "key": "E_K",
+   "label": "Potassium reversal potential",
+   "value": -77,
+   "unit": "mV",
+   "registryId": "PARAM-006"
+  },
+  {
+   "key": "E_L",
+   "label": "Leak reversal potential",
+   "value": -54.387,
+   "unit": "mV",
+   "registryId": "PARAM-007"
+  },
+  {
+   "key": "T_celsius",
+   "label": "Temperature",
+   "value": 6.3,
+   "unit": "°C",
+   "registryId": "PARAM-008"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 1,
+   "firingRateHz": 14.28571,
+   "firstSpikeLatencyMs": 35.72684,
+   "peakVoltageMv": 46.76585
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

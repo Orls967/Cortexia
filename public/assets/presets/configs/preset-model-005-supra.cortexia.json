@@ -1,62 +1,98 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-005-supra",
-  "modelId": "MODEL-005",
-  "modelName": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
-  "presetId": "supra",
-  "label": "Suprathreshold step (300 pA)",
-  "description": "Regular firing; compare with the closed-form rate.",
-  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
-  "experimentId": "EXP-012",
-  "numerical": {
-    "solver": "SOLVER-EXACT-LIF",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.5,
-    "durationMs": 500,
-    "seed": 4226
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-005",
+ "modelName": "Leaky Integrate-and-Fire (current-based)",
+ "presetId": "supra",
+ "label": "Suprathreshold step (300 pA)",
+ "description": "Regular firing; compare with the closed-form rate.",
+ "experimentId": "EXP-012",
+ "config": {
+  "params": {
+   "tau_m_LIF": 20,
+   "R_m_LIF": 100,
+   "V_th_LIF": -50,
+   "V_reset_LIF": -65,
+   "tau_ref_LIF": 2,
+   "E_L_LIF": -70
+  },
+  "initial": {
+   "V": -70
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 300,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -70.0
+  "solver": "SOLVER-EXACT-LIF",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "tau_m_LIF",
+   "label": "Membrane time constant",
+   "value": 20,
+   "unit": "ms",
+   "registryId": "PARAM-018"
   },
-  "parameters": {
-    "PARAM-018": {
-      "symbol": "tau_m_LIF",
-      "value": 20.0,
-      "unit": "ms"
-    },
-    "PARAM-019": {
-      "symbol": "R_m_LIF",
-      "value": 100.0,
-      "unit": "MOhm"
-    },
-    "PARAM-020": {
-      "symbol": "V_th_LIF",
-      "value": -50.0,
-      "unit": "mV"
-    },
-    "PARAM-021": {
-      "symbol": "V_reset_LIF",
-      "value": -65.0,
-      "unit": "mV"
-    },
-    "PARAM-022": {
-      "symbol": "tau_ref_LIF",
-      "value": 2.0,
-      "unit": "ms"
-    }
+  {
+   "key": "R_m_LIF",
+   "label": "Membrane input resistance",
+   "value": 100,
+   "unit": "MΩ",
+   "registryId": "PARAM-019"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 5000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "V_th_LIF",
+   "label": "Spike threshold",
+   "value": -50,
+   "unit": "mV",
+   "registryId": "PARAM-020"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "V_reset_LIF",
+   "label": "Reset potential",
+   "value": -65,
+   "unit": "mV",
+   "registryId": "PARAM-021"
+  },
+  {
+   "key": "tau_ref_LIF",
+   "label": "Absolute refractory period",
+   "value": 2,
+   "unit": "ms",
+   "registryId": "PARAM-022"
+  },
+  {
+   "key": "E_L_LIF",
+   "label": "Leak reversal potential",
+   "value": -70,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 23,
+   "firingRateHz": 49.19852,
+   "firstSpikeLatencyMs": 21.97225,
+   "cvIsi": 2.957906e-15,
+   "analyticRateHz": 49.19852,
+   "relativeErrorPct": 1.444236e-13,
+   "rheobasePa": 200
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

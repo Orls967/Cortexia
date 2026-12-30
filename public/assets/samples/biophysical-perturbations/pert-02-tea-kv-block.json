@@ -1,10 +1,122 @@
 {
-  "perturbationId": "PERT-02-TEA-KV-BLOCK",
-  "targetModelId": "MODEL-001",
-  "description": "TEA Block of Delayed-Rectifier K+ Channels (g_K \u00d7 0.15)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-02-TEA-KV-BLOCK",
+ "title": "Tetraethylammonium: K⁺ conductance cut to 15 %",
+ "targetModelId": "MODEL-001",
+ "targetModelName": "Hodgkin–Huxley",
+ "explanation": "Tetraethylammonium blocks delayed-rectifier K⁺ channels. With less K⁺ current the membrane repolarizes late.",
+ "changedParameters": [
+  {
+   "key": "g_K_max",
+   "label": "Maximum delayed-rectifier potassium conductance",
+   "unit": "mS/cm²",
+   "registryId": "PARAM-003",
+   "control": 36,
+   "perturbed": 5.4
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "pulse-train",
+   "amplitude": 15,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 100,
+   "pulseCount": 1,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 5.4,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
+  },
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "pulse-train",
+   "amplitude": 15,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 100,
+   "pulseCount": 1,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 50,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 1,
+   "perturbed": 4
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 20,
+   "perturbed": 63.968
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": null,
+   "perturbed": 0.010301
+  },
+  {
+   "key": "peakVoltageMv",
+   "label": "Peak voltage",
+   "unit": "mV",
+   "control": 40.079,
+   "perturbed": 47.36
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

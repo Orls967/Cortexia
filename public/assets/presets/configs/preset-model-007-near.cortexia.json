@@ -1,47 +1,101 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-007-near",
-  "modelId": "MODEL-007",
-  "modelName": "Quadratic Integrate-and-Fire (QIF / Theta-Neuron)",
-  "presetId": "near",
-  "label": "Just above rheobase",
-  "description": "Long latency and slow firing: the hallmark of a SNIC bifurcation.",
-  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
-  "experimentId": "EXP-014",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.05,
-    "maxSafeDtMs": 0.2,
-    "durationMs": 500,
-    "seed": 4232
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-007",
+ "modelName": "Quadratic Integrate-and-Fire",
+ "presetId": "near",
+ "label": "Just above rheobase",
+ "description": "Long latency and slow firing: the hallmark of a SNIC bifurcation.",
+ "experimentId": "EXP-014",
+ "config": {
+  "params": {
+   "a0_QIF": 0.08,
+   "V_c_QIF": -55,
+   "V_rest_QIF": -65,
+   "tau_m_QIF": 20,
+   "R_m_QIF": 100,
+   "V_peak_QIF": 30,
+   "V_reset_QIF": -65
+  },
+  "initial": {
+   "V": -65
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 21,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -65.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.05,
+  "durationMs": 3000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "a0_QIF",
+   "label": "Quadratic curvature",
+   "value": 0.08,
+   "unit": "1/mV",
+   "registryId": "PARAM-025"
   },
-  "parameters": {
-    "PARAM-025": {
-      "symbol": "a0_QIF",
-      "value": 0.08,
-      "unit": "1/mV"
-    },
-    "PARAM-026": {
-      "symbol": "V_c_QIF",
-      "value": -55.0,
-      "unit": "mV"
-    }
+  {
+   "key": "V_c_QIF",
+   "label": "Critical (unstable) voltage",
+   "value": -55,
+   "unit": "mV",
+   "registryId": "PARAM-026"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 5000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "V_rest_QIF",
+   "label": "Resting potential",
+   "value": -65,
+   "unit": "mV"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "tau_m_QIF",
+   "label": "Membrane time constant",
+   "value": 20,
+   "unit": "ms"
+  },
+  {
+   "key": "R_m_QIF",
+   "label": "Input resistance",
+   "value": 100,
+   "unit": "MΩ"
+  },
+  {
+   "key": "V_peak_QIF",
+   "label": "Spike cutoff",
+   "value": 30,
+   "unit": "mV"
+  },
+  {
+   "key": "V_reset_QIF",
+   "label": "Reset potential",
+   "value": -65,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 4,
+   "firingRateHz": 1.537154,
+   "firstSpikeLatencyMs": 650.5046,
+   "cvIsi": 0.000007310932,
+   "analyticRateHz": 1.537248,
+   "rheobasePa": 20
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

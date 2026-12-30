@@ -1,47 +1,128 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-011-poisson",
-  "modelId": "MODEL-011",
-  "modelName": "Single-Exponential Current-Based Synapse",
-  "presetId": "poisson",
-  "label": "Poisson bombardment (400 Hz)",
-  "description": "Linear, non-saturating depolarization.",
-  "sourceKernelFile": "src/kernels/models/synapses.ts",
-  "experimentId": "EXP-021",
-  "numerical": {
-    "solver": "SOLVER-EXACT-LIF",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.5,
-    "durationMs": 500,
-    "seed": 4288
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-011",
+ "modelName": "Exponential Current-Based Synapse",
+ "presetId": "poisson",
+ "label": "Poisson bombardment (400 Hz)",
+ "description": "Linear, non-saturating depolarization.",
+ "experimentId": "EXP-021",
+ "config": {
+  "params": {
+   "tau_syn_cuba": 5,
+   "w_syn_cuba": 20,
+   "delay": 1.5,
+   "pre_start": 10,
+   "pre_rate": 400,
+   "pre_count": 2000,
+   "pre_poisson": 1,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
+  },
+  "initial": {
+   "s": 0
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "s": 0.0
+  "solver": "SOLVER-EXACT-LIF",
+  "dtMs": 0.1,
+  "durationMs": 1000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "tau_syn_cuba",
+   "label": "Synaptic decay time constant",
+   "value": 5,
+   "unit": "ms",
+   "registryId": "PARAM-038"
   },
-  "parameters": {
-    "PARAM-038": {
-      "symbol": "tau_syn_cuba",
-      "value": 5.0,
-      "unit": "ms"
-    },
-    "PARAM-039": {
-      "symbol": "w_syn_cuba",
-      "value": 50.0,
-      "unit": "pA"
-    }
+  {
+   "key": "w_syn_cuba",
+   "label": "Postsynaptic current amplitude",
+   "value": 20,
+   "unit": "pA",
+   "registryId": "PARAM-039",
+   "default": 50
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 5000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "delay",
+   "label": "Axonal delay",
+   "value": 1.5,
+   "unit": "ms"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "pre_start",
+   "label": "First presynaptic spike",
+   "value": 10,
+   "unit": "ms"
+  },
+  {
+   "key": "pre_rate",
+   "label": "Presynaptic rate",
+   "value": 400,
+   "unit": "Hz",
+   "default": 0
+  },
+  {
+   "key": "pre_count",
+   "label": "Number of spikes",
+   "value": 2000,
+   "unit": "",
+   "default": 1
+  },
+  {
+   "key": "pre_poisson",
+   "label": "Train statistics",
+   "value": 1,
+   "unit": "",
+   "choice": "Poisson (seeded)",
+   "default": 0
+  },
+  {
+   "key": "C_post",
+   "label": "Postsynaptic capacitance",
+   "value": 200,
+   "unit": "pF"
+  },
+  {
+   "key": "gL_post",
+   "label": "Postsynaptic leak conductance",
+   "value": 10,
+   "unit": "nS"
+  },
+  {
+   "key": "EL_post",
+   "label": "Postsynaptic resting potential",
+   "value": -70,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "peakCurrentPa": 118.9811,
+   "peakPspMv": 5.763902,
+   "chargeTransferFc": 39117.5,
+   "analyticChargePerSpikeFc": 100,
+   "meanDepolarizationMv": 3.813045
+  },
+  "notes": [
+   "Current-based synapse: the injected current is independent of membrane potential, so responses sum linearly and never saturate at a reversal potential."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

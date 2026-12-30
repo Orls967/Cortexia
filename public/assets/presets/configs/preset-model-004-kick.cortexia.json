@@ -1,53 +1,74 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-004-kick",
-  "modelId": "MODEL-004",
-  "modelName": "FitzHugh-Nagumo Phase-Plane Excitable Model",
-  "presetId": "kick",
-  "label": "Single excursion from a kick",
-  "description": "A brief pulse sends the trajectory around the cubic nullcline once.",
-  "sourceKernelFile": "src/kernels/models/conductance.ts",
-  "experimentId": null,
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.05,
-    "maxSafeDtMs": 0.25,
-    "durationMs": 500,
-    "seed": 4218
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-004",
+ "modelName": "FitzHugh–Nagumo",
+ "presetId": "kick",
+ "label": "Single excursion from a kick",
+ "description": "A brief pulse sends the trajectory around the cubic nullcline once.",
+ "config": {
+  "params": {
+   "a_FHN": 0.7,
+   "b_FHN": 0.8,
+   "eps_FHN": 0.08
+  },
+  "initial": {
+   "v": -1.2,
+   "w": -0.625
   },
   "stimulus": {
-    "kind": "pulse-train",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "pulse-train",
+   "amplitude": 0.8,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 4,
+   "pulseIntervalMs": 100,
+   "pulseCount": 1,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "v": -1.2,
-    "w": -0.625
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.05,
+  "durationMs": 300,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "a_FHN",
+   "label": "Offset a",
+   "value": 0.7,
+   "unit": "",
+   "registryId": "PARAM-015"
   },
-  "parameters": {
-    "PARAM-015": {
-      "symbol": "a_FHN",
-      "value": 0.7,
-      "unit": "dimensionless"
-    },
-    "PARAM-016": {
-      "symbol": "b_FHN",
-      "value": 0.8,
-      "unit": "dimensionless"
-    },
-    "PARAM-017": {
-      "symbol": "eps_FHN",
-      "value": 0.08,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "b_FHN",
+   "label": "Slope b",
+   "value": 0.8,
+   "unit": "",
+   "registryId": "PARAM-016"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 1000,
-    "maxDurationMs": 5000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "eps_FHN",
+   "label": "Timescale ratio ε",
+   "value": 0.08,
+   "unit": "",
+   "registryId": "PARAM-017"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "fixedPointV": -0.272901,
+   "jacobianTrace": 0.8615251,
+   "jacobianDet": 0.0207664,
+   "lateAmplitude": 6.171952e-12
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  "notes": [
+   "Fixed point (v* = -0.273) is unstable (trace 0.862): trajectories converge to a limit cycle."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

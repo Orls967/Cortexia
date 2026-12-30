@@ -1,10 +1,125 @@
 {
-  "perturbationId": "PERT-16-HIGH-CA-STP-DEPRESSION",
-  "targetModelId": "MODEL-016",
-  "description": "High [Ca2+]_o Release Prob U Shifting Facilitation \u2192 Depression",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-16-HIGH-CA-STP-DEPRESSION",
+ "title": "High extracellular Ca²⁺: release probability from 0.1 to 0.7",
+ "targetModelId": "MODEL-016",
+ "targetModelName": "Tsodyks–Markram Short-Term Plasticity",
+ "explanation": "More Ca²⁺ entry raises release probability. The first response grows and the synapse switches from facilitation to depression.",
+ "changedParameters": [
+  {
+   "key": "U0_STP",
+   "label": "Baseline utilization",
+   "unit": "",
+   "registryId": "PARAM-049",
+   "control": 0.1,
+   "perturbed": 0.7
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "U0_STP": 0.1,
+   "tau_rec_STP": 100,
+   "tau_facil_STP": 750,
+   "g_max": 5,
+   "tau_syn": 3,
+   "train_rate": 20,
+   "train_count": 10,
+   "train_start": 50,
+   "recovery_gap": 500
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "x": 1
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 1200,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "U0_STP": 0.7,
+   "tau_rec_STP": 100,
+   "tau_facil_STP": 750,
+   "g_max": 5,
+   "tau_syn": 3,
+   "train_rate": 20,
+   "train_count": 10,
+   "train_start": 50,
+   "recovery_gap": 500
+  },
+  "initial": {
+   "x": 1
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 1200,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "pairedPulseRatio",
+   "label": "Paired-pulse ratio",
+   "unit": "",
+   "control": 1.2376,
+   "perturbed": 0.47708
+  },
+  {
+   "key": "lastNormalizedAmplitude",
+   "label": "Last / first release",
+   "unit": "",
+   "control": 1.6324,
+   "perturbed": 0.431
+  },
+  {
+   "key": "maxNormalizedAmplitude",
+   "label": "Maximum normalized release",
+   "unit": "",
+   "control": 1.6324,
+   "perturbed": 1
+  },
+  {
+   "key": "lastTrainRelease",
+   "label": "Final train release",
+   "unit": "",
+   "control": 0.31016,
+   "perturbed": 0.39221
+  },
+  {
+   "key": "steadyStateReleaseAnalytic",
+   "label": "Analytical steady-state release",
+   "unit": "",
+   "control": 0.32946,
+   "perturbed": 0.39221
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

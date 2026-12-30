@@ -1,52 +1,93 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-003-typei",
-  "modelId": "MODEL-003",
-  "modelName": "Connor-Stevens Transient A-Current Conductance Model",
-  "presetId": "typeI",
-  "label": "With A-current (low-frequency firing)",
-  "description": "A-current allows arbitrarily low firing rates near rheobase.",
-  "sourceKernelFile": "src/kernels/models/conductance.ts",
-  "experimentId": "EXP-010",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.01,
-    "maxSafeDtMs": 0.025,
-    "durationMs": 500,
-    "seed": 4214
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-003",
+ "modelName": "Connor–Stevens",
+ "presetId": "typeI",
+ "label": "With A-current (low-frequency firing)",
+ "description": "A-current allows arbitrarily low firing rates near rheobase.",
+ "experimentId": "EXP-010",
+ "config": {
+  "params": {
+   "g_A_max": 47.7,
+   "E_A": -75,
+   "g_Na_CS": 120,
+   "g_K_CS": 20,
+   "g_L_CS": 0.3,
+   "C_m_CS": 1
+  },
+  "initial": {
+   "V": -68
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 9.5,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V": -68.0,
-    "m": 0.01,
-    "h": 0.96,
-    "n": 0.15,
-    "a": 0.54,
-    "b": 0.29
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 600,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "g_A_max",
+   "label": "A-current conductance",
+   "value": 47.7,
+   "unit": "mS/cm²",
+   "registryId": "PARAM-013"
   },
-  "parameters": {
-    "PARAM-013": {
-      "symbol": "g_A_max",
-      "value": 47.7,
-      "unit": "mS/cm^2"
-    },
-    "PARAM-014": {
-      "symbol": "E_A",
-      "value": -75.0,
-      "unit": "mV"
-    }
+  {
+   "key": "E_A",
+   "label": "A-current reversal potential",
+   "value": -75,
+   "unit": "mV",
+   "registryId": "PARAM-014"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 200,
-    "maxDurationMs": 2000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "g_Na_CS",
+   "label": "Sodium conductance",
+   "value": 120,
+   "unit": "mS/cm²"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "g_K_CS",
+   "label": "Delayed-rectifier conductance",
+   "value": 20,
+   "unit": "mS/cm²"
+  },
+  {
+   "key": "g_L_CS",
+   "label": "Leak conductance",
+   "value": 0.3,
+   "unit": "mS/cm²"
+  },
+  {
+   "key": "C_m_CS",
+   "label": "Membrane capacitance",
+   "value": 1,
+   "unit": "µF/cm²"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 15,
+   "firingRateHz": 26.57043,
+   "firstSpikeLatencyMs": 47.92212,
+   "cvIsi": 0.000002495724,
+   "restingPotentialMv": -67.97812
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

@@ -1,58 +1,86 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-009-ch",
-  "modelId": "MODEL-009",
-  "modelName": "Izhikevich 2D Phenomenological Spiking Model",
-  "presetId": "CH",
-  "label": "Chattering (CH)",
-  "description": "c = −50, d = 2: repetitive high-frequency bursts.",
-  "sourceKernelFile": "src/kernels/models/integrateFire.ts",
-  "experimentId": "EXP-016",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.5,
-    "durationMs": 500,
-    "seed": 4240
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-009",
+ "modelName": "Izhikevich",
+ "presetId": "CH",
+ "label": "Chattering (CH)",
+ "description": "c = −50, d = 2: repetitive high-frequency bursts.",
+ "experimentId": "EXP-016",
+ "config": {
+  "params": {
+   "a_Izh": 0.02,
+   "b_Izh": 0.2,
+   "c_Izh": -50,
+   "d_Izh": 2
+  },
+  "initial": {
+   "v": -65,
+   "u": -13
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 10,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "v": -65.0,
-    "u": -13.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "a_Izh",
+   "label": "Recovery rate a",
+   "value": 0.02,
+   "unit": "1/ms",
+   "registryId": "PARAM-032"
   },
-  "parameters": {
-    "PARAM-032": {
-      "symbol": "a_Izh",
-      "value": 0.02,
-      "unit": "1/ms"
-    },
-    "PARAM-033": {
-      "symbol": "b_Izh",
-      "value": 0.2,
-      "unit": "dimensionless"
-    },
-    "PARAM-034": {
-      "symbol": "c_Izh",
-      "value": -65.0,
-      "unit": "mV"
-    },
-    "PARAM-035": {
-      "symbol": "d_Izh",
-      "value": 8.0,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "b_Izh",
+   "label": "Subthreshold sensitivity b",
+   "value": 0.2,
+   "unit": "",
+   "registryId": "PARAM-033"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 5000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "c_Izh",
+   "label": "Voltage reset c",
+   "value": -50,
+   "unit": "mV",
+   "registryId": "PARAM-034",
+   "default": -65
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "d_Izh",
+   "label": "Recovery jump d",
+   "value": 2,
+   "unit": "",
+   "registryId": "PARAM-035",
+   "default": 8
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "spikeCount": 42,
+   "firingRateHz": 93.20014,
+   "firstSpikeLatencyMs": 3.820854,
+   "cvIsi": 1.591474,
+   "burstCount": 8,
+   "spikesPerBurst": 5.25,
+   "adaptationRatio": 3.932591
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

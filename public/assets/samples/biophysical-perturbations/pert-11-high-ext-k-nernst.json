@@ -1,10 +1,122 @@
 {
-  "perturbationId": "PERT-11-HIGH-EXT-K-NERNST",
-  "targetModelId": "MODEL-001",
-  "description": "Elevated Extracellular [K+]_o Depolarizing E_K (+18 mV)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-11-HIGH-EXT-K-NERNST",
+ "title": "High extracellular K⁺: E_K from −77 to −60 mV",
+ "targetModelId": "MODEL-001",
+ "targetModelName": "Hodgkin–Huxley",
+ "explanation": "Raising extracellular K⁺ makes E_K less negative and depolarizes the membrane until it fires without any injected current. Leak and pump effects are not changed here.",
+ "changedParameters": [
+  {
+   "key": "E_K",
+   "label": "Potassium reversal potential",
+   "unit": "mV",
+   "registryId": "PARAM-006",
+   "control": -77,
+   "perturbed": -60
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -77,
+   "E_L": -54.387,
+   "T_celsius": 6.3
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 80,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "C_m": 1,
+   "g_Na_max": 120,
+   "g_K_max": 36,
+   "g_L": 0.3,
+   "E_Na": 50,
+   "E_K": -60,
+   "E_L": -54.387,
+   "T_celsius": 6.3
+  },
+  "initial": {
+   "V": -65,
+   "m": 0.05293,
+   "h": 0.59612,
+   "n": 0.31768
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.01,
+  "durationMs": 80,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 0,
+   "perturbed": 6
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 0,
+   "perturbed": 69.861
+  },
+  {
+   "key": "cvIsi",
+   "label": "CV of ISI",
+   "unit": "",
+   "control": null,
+   "perturbed": 0.027541
+  },
+  {
+   "key": "peakVoltageMv",
+   "label": "Peak voltage",
+   "unit": "mV",
+   "control": -64.993,
+   "perturbed": 40.801
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

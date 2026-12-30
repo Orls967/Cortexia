@@ -1,13 +1,18 @@
 {
-  "benchmarkId": "BM-004",
-  "workload": "Hodgkin\u2013Huxley Single Run (500 ms, dt=0.01)",
-  "desktopBudgetSpec": "Worker \u2264 35 ms",
-  "mobileBudgetSpec": "Worker \u2264 90 ms",
-  "referenceDistributionMs": {
-    "p50": 37.5,
-    "p95": 54.4,
-    "p99": 68.2,
-    "ciFailThresholdMs": 85.2
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-004",
+ "workload": "Hodgkin–Huxley run, 500 ms at dt 0.01 ms, RK4",
+ "desktopBudgetSpec": "Worker ≤ 35 ms",
+ "mobileBudgetSpec": "Worker ≤ 90 ms",
+ "unit": "ms",
+ "budget": 35,
+ "target": "At most 35 ms",
+ "measured": {
+  "p50": 11.93,
+  "p95": 14.48,
+  "p99": 29.54,
+  "runs": 100
+ },
+ "targetMet": true,
+ "environment": "Node v24, arm64, one thread"
 }

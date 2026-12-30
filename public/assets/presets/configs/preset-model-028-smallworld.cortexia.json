@@ -1,52 +1,138 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-028-smallworld",
-  "modelId": "MODEL-028",
-  "modelName": "Connectome Graph Diffusion & Structural-to-Functional Model",
-  "presetId": "smallworld",
-  "label": "Small-world topology",
-  "description": "Watts–Strogatz graph: high clustering with short paths.",
-  "sourceKernelFile": "src/kernels/models/connectome.ts",
-  "experimentId": null,
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.5,
-    "maxSafeDtMs": 2.0,
-    "durationMs": 500,
-    "seed": 4224
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-028",
+ "modelName": "Connectome Graph Diffusion",
+ "presetId": "smallworld",
+ "label": "Small-world topology",
+ "description": "Watts–Strogatz graph: high clustering with short paths.",
+ "config": {
+  "params": {
+   "G_Connectome": 0.65,
+   "sigma_Connectome": 0.1,
+   "tau_x": 20,
+   "graph": 2,
+   "N_nodes": 100,
+   "graph_seed": 1,
+   "delays": 0,
+   "v_cond_Connectome": 6,
+   "lesion": 0,
+   "lesion_fraction": 0.1
   },
+  "initial": {},
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "x_mean": 0.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.5,
+  "durationMs": 20000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "G_Connectome",
+   "label": "Global coupling gain",
+   "value": 0.65,
+   "unit": "",
+   "registryId": "PARAM-082"
   },
-  "parameters": {
-    "PARAM-082": {
-      "symbol": "G_Connectome",
-      "value": 0.65,
-      "unit": "dimensionless"
-    },
-    "PARAM-083": {
-      "symbol": "v_cond_Connectome",
-      "value": 6.0,
-      "unit": "m/s"
-    },
-    "PARAM-084": {
-      "symbol": "sigma_Connectome",
-      "value": 0.1,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "sigma_Connectome",
+   "label": "Regional noise amplitude",
+   "value": 0.1,
+   "unit": "",
+   "registryId": "PARAM-084"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 180,
-    "maxDurationMs": 30000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_x",
+   "label": "Regional decay time",
+   "value": 20,
+   "unit": "ms"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "graph",
+   "label": "Structural graph",
+   "value": 2,
+   "unit": "",
+   "choice": "Watts–Strogatz small world (k = 6, p = 0.1)",
+   "default": 0
+  },
+  {
+   "key": "N_nodes",
+   "label": "Number of regions",
+   "value": 100,
+   "unit": "",
+   "default": 68
+  },
+  {
+   "key": "graph_seed",
+   "label": "Graph seed",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "delays",
+   "label": "Conduction delays",
+   "value": 0,
+   "unit": "",
+   "choice": "Instantaneous coupling"
+  },
+  {
+   "key": "v_cond_Connectome",
+   "label": "Conduction velocity",
+   "value": 6,
+   "unit": "m/s",
+   "registryId": "PARAM-083"
+  },
+  {
+   "key": "lesion",
+   "label": "Lesion strategy",
+   "value": 0,
+   "unit": "",
+   "choice": "Intact network"
+  },
+  {
+   "key": "lesion_fraction",
+   "label": "Lesioned fraction",
+   "value": 0.1,
+   "unit": ""
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "scFcCorrelation": 0.6874531,
+   "fcTheoryCorrelation": 0.7287334,
+   "fcSarCorrelation": 0.7217447,
+   "globalEfficiency": 0.3454949,
+   "clustering": 0.4066587,
+   "pathLength": 3.418384,
+   "modularity": 0.6490056,
+   "smallWorldSigma": 6.962852,
+   "lesionEfficiencyRatio": 1,
+   "efficiencyAt20Random": 0.9134961,
+   "efficiencyAt20Targeted": 0.3952847,
+   "lesionLcc": 1,
+   "slowestModeMs": 57.14286
+  },
+  "notes": [
+   "Coupling graph provenance: SYNTHETIC_TOPOLOGY — Watts–Strogatz small-world graph (k = 6, rewiring p = 0.1).",
+   "Simulated FC vs the closed-form Ornstein–Uhlenbeck prediction: r = 0.729 over 9,858 samples. Structure–function correlation: simulated r(SC, FC) = 0.687, noise-free prediction 0.945.",
+   "Pairwise correlations are weak at this coupling gain, so finite-sample noise limits how closely a simulated FC matrix can match the prediction; a longer run or a larger G raises the agreement.",
+   "Functional connectivity is a statistical dependency between regional signals; it does not establish a direct anatomical connection or a causal direction.",
+   "Robustness: after removing 20% of regions the survivors keep 91% of global efficiency for random lesions and 40% for betweenness-targeted lesions. This topology depends on a few hubs: targeted attack is far more damaging than random failure."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

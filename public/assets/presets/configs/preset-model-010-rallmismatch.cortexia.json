@@ -1,48 +1,143 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-010-rallmismatch",
-  "modelId": "MODEL-010",
-  "modelName": "Passive Cable & Multi-Compartment Rall Dendritic Model",
-  "presetId": "rallMismatch",
-  "label": "Mismatched branch (thick daughters)",
-  "description": "ρ = 1.0 violates the 3/2 rule; the profile departs from the single-cylinder curve.",
-  "sourceKernelFile": "src/kernels/models/cable.ts",
-  "experimentId": "EXP-019",
-  "numerical": {
-    "solver": "SOLVER-CRANK-NICOLSON",
-    "dtMs": 0.05,
-    "maxSafeDtMs": 0.2,
-    "durationMs": 500,
-    "seed": 4203
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-010",
+ "modelName": "Passive Cable & Rall Compartments",
+ "presetId": "rallMismatch",
+ "label": "Mismatched branch (thick daughters)",
+ "description": "ρ = 1.0 violates the 3/2 rule; the profile departs from the single-cylinder curve.",
+ "experimentId": "EXP-019",
+ "config": {
+  "params": {
+   "lambda_cable": 250,
+   "N_comp_cable": 50,
+   "length_um": 500,
+   "tau_m": 20,
+   "R_inf": 100,
+   "E_L": -70,
+   "inject_frac": 0,
+   "input_mode": 0,
+   "tau_alpha": 1,
+   "branch_mode": 1,
+   "daughter_ratio": 1,
+   "daughter_L": 1
+  },
+  "initial": {
+   "V_1": -70
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 100,
+   "baseline": 0,
+   "startMs": 5,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "V_1": -70.0,
-    "V_N": -70.0
+  "solver": "SOLVER-CRANK-NICOLSON",
+  "dtMs": 0.05,
+  "durationMs": 250,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "lambda_cable",
+   "label": "Electrotonic length constant",
+   "value": 250,
+   "unit": "µm",
+   "registryId": "PARAM-036"
   },
-  "parameters": {
-    "PARAM-036": {
-      "symbol": "lambda_cable",
-      "value": 250.0,
-      "unit": "um"
-    },
-    "PARAM-037": {
-      "symbol": "N_comp_cable",
-      "value": 20.0,
-      "unit": "dimensionless"
-    }
+  {
+   "key": "N_comp_cable",
+   "label": "Number of compartments",
+   "value": 50,
+   "unit": "",
+   "registryId": "PARAM-037",
+   "default": 20
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 50,
-    "maxDurationMs": 5000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "length_um",
+   "label": "Parent cable length",
+   "value": 500,
+   "unit": "µm"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "tau_m",
+   "label": "Membrane time constant",
+   "value": 20,
+   "unit": "ms"
+  },
+  {
+   "key": "R_inf",
+   "label": "Semi-infinite input resistance",
+   "value": 100,
+   "unit": "MΩ"
+  },
+  {
+   "key": "E_L",
+   "label": "Leak reversal",
+   "value": -70,
+   "unit": "mV"
+  },
+  {
+   "key": "inject_frac",
+   "label": "Injection site (fraction of parent length)",
+   "value": 0,
+   "unit": ""
+  },
+  {
+   "key": "input_mode",
+   "label": "Input waveform",
+   "value": 0,
+   "unit": "",
+   "choice": "Stimulus waveform (electrode)"
+  },
+  {
+   "key": "tau_alpha",
+   "label": "EPSC time-to-peak",
+   "value": 1,
+   "unit": "ms"
+  },
+  {
+   "key": "branch_mode",
+   "label": "Morphology",
+   "value": 1,
+   "unit": "",
+   "choice": "Parent with two daughter branches",
+   "default": 0
+  },
+  {
+   "key": "daughter_ratio",
+   "label": "Daughter / parent diameter ratio",
+   "value": 1,
+   "unit": "",
+   "default": 0.63
+  },
+  {
+   "key": "daughter_L",
+   "label": "Daughter electrotonic length",
+   "value": 1,
+   "unit": "λ_d"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "steadyAttenuationDistal": 0.06984545,
+   "profileMaxRelErrorPct": 29.69701,
+   "peakAttenuation": 0.06984545,
+   "timeToPeakInjectionMs": 245,
+   "timeToPeakFarEndMs": 245,
+   "electrotonicLength": 3
+  },
+  "notes": [
+   "Rall 3/2 condition violated (Σ ρ^{3/2} = 2.00 ≠ 1): impedance mismatch at the branch point; the single-cylinder analytic curve no longer matches."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

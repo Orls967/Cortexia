@@ -1,49 +1,133 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-023-hebb",
-  "modelId": "MODEL-023",
-  "modelName": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
-  "presetId": "hebb",
-  "label": "Basic Hebb: runaway growth",
-  "description": "Same inputs without normalization: weights grow until they hit the hard bound.",
-  "sourceKernelFile": "src/kernels/models/plasticity.ts",
-  "experimentId": "EXP-032",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 1.0,
-    "maxSafeDtMs": 5.0,
-    "durationMs": 500,
-    "seed": 4255
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-023",
+ "modelName": "Hebb, Oja & BCM Rate Plasticity",
+ "presetId": "hebb",
+ "label": "Basic Hebb: runaway growth",
+ "description": "Same inputs without normalization: weights grow until they hit the hard bound.",
+ "experimentId": "EXP-032",
+ "config": {
+  "params": {
+   "rule": 0,
+   "alpha_Oja": 1,
+   "tau_theta_BCM": 1000,
+   "tau_w": 500,
+   "w_max": 5,
+   "rho_in": 0.8,
+   "sigma_1": 1,
+   "sigma_2": 0.7,
+   "pattern_sep": 50,
+   "T_pres": 20,
+   "pattern_noise": 0.02
+  },
+  "initial": {
+   "w_1": 0.5,
+   "w_2": 0.2,
+   "theta_M": 1
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "w_1": 0.5,
-    "w_2": 0.2,
-    "theta_M": 1.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 1,
+  "durationMs": 5000,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "rule",
+   "label": "Learning rule",
+   "value": 0,
+   "unit": "",
+   "choice": "Basic Hebb (hard-clipped)",
+   "default": 1
   },
-  "parameters": {
-    "PARAM-068": {
-      "symbol": "alpha_Oja",
-      "value": 1.0,
-      "unit": "dimensionless"
-    },
-    "PARAM-069": {
-      "symbol": "tau_theta_BCM",
-      "value": 1000.0,
-      "unit": "ms"
-    }
+  {
+   "key": "alpha_Oja",
+   "label": "Oja normalization factor",
+   "value": 1,
+   "unit": "",
+   "registryId": "PARAM-068"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 1000,
-    "maxDurationMs": 50000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_theta_BCM",
+   "label": "BCM threshold time constant",
+   "value": 1000,
+   "unit": "ms",
+   "registryId": "PARAM-069"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "tau_w",
+   "label": "Weight time constant",
+   "value": 500,
+   "unit": "ms"
+  },
+  {
+   "key": "w_max",
+   "label": "Weight bound",
+   "value": 5,
+   "unit": ""
+  },
+  {
+   "key": "rho_in",
+   "label": "Input correlation",
+   "value": 0.8,
+   "unit": ""
+  },
+  {
+   "key": "sigma_1",
+   "label": "Input 1 standard deviation",
+   "value": 1,
+   "unit": ""
+  },
+  {
+   "key": "sigma_2",
+   "label": "Input 2 standard deviation",
+   "value": 0.7,
+   "unit": ""
+  },
+  {
+   "key": "pattern_sep",
+   "label": "Angle between the two patterns",
+   "value": 50,
+   "unit": "°"
+  },
+  {
+   "key": "T_pres",
+   "label": "Pattern presentation time",
+   "value": 20,
+   "unit": "ms"
+  },
+  {
+   "key": "pattern_noise",
+   "label": "Pattern noise",
+   "value": 0.02,
+   "unit": ""
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "weightNorm": 7.071068,
+   "angleErrorDeg": 12.24124,
+   "lambda1": 1.360325,
+   "saturated": 1
+  },
+  "notes": [
+   "Basic Hebbian growth is unstable: |w| reached 7.071 and is pinned at the hard bound. The direction still follows the principal eigenvector (12.24° away) until clipping distorts it."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

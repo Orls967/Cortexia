@@ -1,13 +1,18 @@
 {
-  "benchmarkId": "BM-006",
-  "workload": "Brunel SNN (N=1,000, 100k syn, 1,000 ms)",
-  "desktopBudgetSpec": "Worker \u2264 450 ms",
-  "mobileBudgetSpec": "Worker \u2264 1,100 ms",
-  "referenceDistributionMs": {
-    "p50": 54.5,
-    "p95": 79.0,
-    "p99": 99.2,
-    "ciFailThresholdMs": 124.0
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-006",
+ "workload": "Brunel network, 1,000 neurons, 1,000 ms",
+ "desktopBudgetSpec": "Worker ≤ 450 ms",
+ "mobileBudgetSpec": "Worker ≤ 1,100 ms",
+ "unit": "ms",
+ "budget": 450,
+ "target": "At most 450 ms",
+ "measured": {
+  "p50": 236,
+  "p95": 253.1,
+  "p99": 253.1,
+  "runs": 20
+ },
+ "targetMet": true,
+ "environment": "Node v24, arm64, one thread"
 }

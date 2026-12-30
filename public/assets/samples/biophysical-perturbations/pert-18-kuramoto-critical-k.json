@@ -1,10 +1,112 @@
 {
-  "perturbationId": "PERT-18-KURAMOTO-CRITICAL-K",
-  "targetModelId": "MODEL-027",
-  "description": "Kuramoto Coupling Transition (Sub-critical K \u2192 Super-critical K)",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 1.5
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-18-KURAMOTO-CRITICAL-K",
+ "title": "Coupling from below to above the critical value",
+ "targetModelId": "MODEL-027",
+ "targetModelName": "Kuramoto Phase Oscillators",
+ "explanation": "The critical coupling is K_c = 2 rad/s here. At K = 1 the phases drift; at K = 4 a large group locks.",
+ "changedParameters": [
+  {
+   "key": "K_Kuramoto",
+   "label": "Global coupling strength",
+   "unit": "rad/s",
+   "registryId": "PARAM-079",
+   "control": 1,
+   "perturbed": 4
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "K_Kuramoto": 1,
+   "f0_Kuramoto": 10,
+   "gamma_Kuramoto": 1,
+   "N_osc": 100,
+   "topology": 0,
+   "delay_ms": 0,
+   "sigma_K": 0,
+   "freq_dist": 0
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {},
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.5,
+  "durationMs": 10000,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "K_Kuramoto": 4,
+   "f0_Kuramoto": 10,
+   "gamma_Kuramoto": 1,
+   "N_osc": 100,
+   "topology": 0,
+   "delay_ms": 0,
+   "sigma_K": 0,
+   "freq_dist": 0
+  },
+  "initial": {},
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.5,
+  "durationMs": 10000,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "orderParameterMean",
+   "label": "Mean order parameter",
+   "unit": "",
+   "control": 0.077555,
+   "perturbed": 0.69981
+  },
+  {
+   "key": "orderParameterPredicted",
+   "label": "Predicted R",
+   "unit": "",
+   "control": 0,
+   "perturbed": 0.70711
+  },
+  {
+   "key": "criticalCoupling",
+   "label": "Critical coupling K_c",
+   "unit": "rad/s",
+   "control": 2,
+   "perturbed": 2
+  },
+  {
+   "key": "finiteSizeFloor",
+   "label": "Finite-size floor",
+   "unit": "",
+   "control": 0.1,
+   "perturbed": 0.1
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

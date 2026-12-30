@@ -1,10 +1,129 @@
 {
-  "perturbationId": "PERT-05-ZD7288-HCN-BLOCK",
-  "targetModelId": "MODEL-008",
-  "description": "ZD7288 Block of Hyperpolarization-Activated I_h Sag",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-05-ZD7288-HCN-BLOCK",
+ "title": "ZD7288: loss of the subthreshold sag current",
+ "targetModelId": "MODEL-008",
+ "targetModelName": "Adaptive Exponential Integrate-and-Fire",
+ "explanation": "ZD7288 blocks HCN channels. The AdEx model has no HCN channel: its subthreshold adaptation a is used as a stand-in because it also produces a sag and a rebound.",
+ "changedParameters": [
+  {
+   "key": "a_AdEx",
+   "label": "Subthreshold adaptation",
+   "unit": "nS",
+   "registryId": "PARAM-029",
+   "control": 4,
+   "perturbed": 0
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "Delta_T_AdEx": 2,
+   "V_T_AdEx": -50.4,
+   "a_AdEx": 4,
+   "b_AdEx": 80.5,
+   "tau_w_AdEx": 144,
+   "C_m": 281,
+   "g_L": 30,
+   "E_L": -70.6,
+   "V_reset": -70.6,
+   "V_peak": 0
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "V": -70.6,
+   "w": 0
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": -300,
+   "baseline": 0,
+   "startMs": 50,
+   "durationMs": 200,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.05,
+  "durationMs": 400,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "Delta_T_AdEx": 2,
+   "V_T_AdEx": -50.4,
+   "a_AdEx": 0,
+   "b_AdEx": 80.5,
+   "tau_w_AdEx": 144,
+   "C_m": 281,
+   "g_L": 30,
+   "E_L": -70.6,
+   "V_reset": -70.6,
+   "V_peak": 0
+  },
+  "initial": {
+   "V": -70.6,
+   "w": 0
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": -300,
+   "baseline": 0,
+   "startMs": 50,
+   "durationMs": 200,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.05,
+  "durationMs": 400,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "spikeCount",
+   "label": "Spike count",
+   "unit": "spikes",
+   "control": 0,
+   "perturbed": 0
+  },
+  {
+   "key": "firingRateHz",
+   "label": "Firing rate",
+   "unit": "Hz",
+   "control": 0,
+   "perturbed": 0
+  },
+  {
+   "key": "meanAdaptationPa",
+   "label": "Mean adaptation current",
+   "unit": "pA",
+   "control": -14.744,
+   "perturbed": 0
+  },
+  {
+   "key": "rheobasePa",
+   "label": "Rheobase (sustained firing)",
+   "unit": "pA",
+   "control": 627.18,
+   "perturbed": 546
+  },
+  {
+   "key": "rheobaseNoAdaptationPa",
+   "label": "Onset current from rest",
+   "unit": "pA",
+   "control": 546,
+   "perturbed": 546
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

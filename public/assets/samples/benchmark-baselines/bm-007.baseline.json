@@ -1,13 +1,18 @@
 {
-  "benchmarkId": "BM-007",
-  "workload": "Kuramoto 68-Region Connectome (5,000 ms)",
-  "desktopBudgetSpec": "Worker \u2264 120 ms",
-  "mobileBudgetSpec": "Worker \u2264 300 ms",
-  "referenceDistributionMs": {
-    "p50": 63.0,
-    "p95": 91.3,
-    "p99": 114.7,
-    "ciFailThresholdMs": 143.4
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-007",
+ "workload": "Kuramoto, 68 oscillators, 5,000 ms at dt 0.5 ms",
+ "desktopBudgetSpec": "Worker ≤ 120 ms",
+ "mobileBudgetSpec": "Worker ≤ 300 ms",
+ "unit": "ms",
+ "budget": 120,
+ "target": "At most 120 ms",
+ "measured": {
+  "p50": 94.68,
+  "p95": 101.7,
+  "p99": 102,
+  "runs": 40
+ },
+ "targetMet": true,
+ "environment": "Node v24, arm64, one thread"
 }

@@ -1,10 +1,136 @@
 {
-  "perturbationId": "PERT-07-APV-NMDAR-BLOCK",
-  "targetModelId": "MODEL-014",
-  "description": "D-APV Block of Slow Voltage-Dependent NMDA Current",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-07-APV-NMDAR-BLOCK",
+ "title": "D-AP5 (APV): NMDA conductance removed",
+ "targetModelId": "MODEL-014",
+ "targetModelName": "NMDA Receptor with Mg²⁺ Block",
+ "explanation": "D-AP5 competes with glutamate at the NMDA receptor. The slow, voltage-dependent part of the response is lost.",
+ "changedParameters": [
+  {
+   "key": "g_NMDA",
+   "label": "NMDA peak conductance",
+   "unit": "nS",
+   "control": 3,
+   "perturbed": 0
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "tau_d_NMDA": 100,
+   "Mg_out_NMDA": 1,
+   "tau_r_NMDA": 2,
+   "g_NMDA": 3,
+   "E_NMDA": 0,
+   "pre_start": 60,
+   "pre_rate": 50,
+   "pre_count": 5,
+   "pre_poisson": 0,
+   "clamp_mode": 1,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "A_NMDA": 0,
+   "B_NMDA": 0
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 400,
+   "baseline": 0,
+   "startMs": 50,
+   "durationMs": 150,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "tau_d_NMDA": 100,
+   "Mg_out_NMDA": 1,
+   "tau_r_NMDA": 2,
+   "g_NMDA": 0,
+   "E_NMDA": 0,
+   "pre_start": 60,
+   "pre_rate": 50,
+   "pre_count": 5,
+   "pre_poisson": 0,
+   "clamp_mode": 1,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
+  },
+  "initial": {
+   "A_NMDA": 0,
+   "B_NMDA": 0
+  },
+  "stimulus": {
+   "kind": "step",
+   "amplitude": 400,
+   "baseline": 0,
+   "startMs": 50,
+   "durationMs": 150,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "peakInwardCurrentPa",
+   "label": "Peak inward current",
+   "unit": "pA",
+   "control": -111.99,
+   "perturbed": 0
+  },
+  {
+   "key": "chargeTransferFc",
+   "label": "Charge transfer",
+   "unit": "fC",
+   "control": -13252,
+   "perturbed": 0
+  },
+  {
+   "key": "unblockAtHold",
+   "label": "Unblocked fraction at baseline",
+   "unit": "",
+   "control": 0.044471,
+   "perturbed": 0.044471
+  },
+  {
+   "key": "ivMinimumVoltageMv",
+   "label": "Voltage of maximal inward current",
+   "unit": "mV",
+   "control": -27,
+   "perturbed": -100
+  },
+  {
+   "key": "ivSlopeAtMinus60",
+   "label": "Slope conductance at −60 mV",
+   "unit": "nS",
+   "control": -0.57893,
+   "perturbed": 0
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

@@ -1,42 +1,116 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-015-cc",
-  "modelId": "MODEL-015",
-  "modelName": "Electrical Gap-Junction Ohmic Coupling Model",
-  "presetId": "cc",
-  "label": "Subthreshold coupling coefficient",
-  "description": "Small step to cell 1; compare measured and analytical coupling.",
-  "sourceKernelFile": "src/kernels/models/synapses.ts",
-  "experimentId": "EXP-024",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.05,
-    "maxSafeDtMs": 0.2,
-    "durationMs": 500,
-    "seed": 4300
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-015",
+ "modelName": "Electrical Gap-Junction Coupling",
+ "presetId": "cc",
+ "label": "Subthreshold coupling coefficient",
+ "description": "Small step to cell 1; compare measured and analytical coupling.",
+ "experimentId": "EXP-024",
+ "config": {
+  "params": {
+   "g_gap": 1.5,
+   "I_cell2": 0,
+   "C_m": 200,
+   "g_L": 10,
+   "E_L": -65,
+   "Delta_T": 2,
+   "V_T": -50,
+   "V_reset": -62,
+   "tau_ref": 1,
+   "V2_init": -65
   },
+  "initial": {},
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 60,
+   "baseline": 0,
+   "startMs": 20,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "I_gap": 0.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.05,
+  "durationMs": 300,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "g_gap",
+   "label": "Gap-junction conductance",
+   "value": 1.5,
+   "unit": "nS",
+   "registryId": "PARAM-048"
   },
-  "parameters": {
-    "PARAM-048": {
-      "symbol": "g_gap",
-      "value": 1.5,
-      "unit": "nS"
-    }
+  {
+   "key": "I_cell2",
+   "label": "Constant current to cell 2",
+   "value": 0,
+   "unit": "pA"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 2000,
-    "maxDurationMs": 5000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "C_m",
+   "label": "Membrane capacitance",
+   "value": 200,
+   "unit": "pF"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "g_L",
+   "label": "Leak conductance",
+   "value": 10,
+   "unit": "nS"
+  },
+  {
+   "key": "E_L",
+   "label": "Leak reversal",
+   "value": -65,
+   "unit": "mV"
+  },
+  {
+   "key": "Delta_T",
+   "label": "Spike slope factor",
+   "value": 2,
+   "unit": "mV"
+  },
+  {
+   "key": "V_T",
+   "label": "Spike threshold",
+   "value": -50,
+   "unit": "mV"
+  },
+  {
+   "key": "V_reset",
+   "label": "Reset potential",
+   "value": -62,
+   "unit": "mV"
+  },
+  {
+   "key": "tau_ref",
+   "label": "Refractory period",
+   "value": 1,
+   "unit": "ms"
+  },
+  {
+   "key": "V2_init",
+   "label": "Initial potential of cell 2",
+   "value": -65,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "couplingCoefficientMeasured": 0.1306897,
+   "couplingCoefficientAnalytic": 0.1304348,
+   "currentConservationResidualPa": 0
+  },
+  "notes": []
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

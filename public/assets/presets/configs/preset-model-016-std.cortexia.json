@@ -1,53 +1,118 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-016-std",
-  "modelId": "MODEL-016",
-  "modelName": "Tsodyks-Markram Short-Term Synaptic Plasticity (STP)",
-  "presetId": "std",
-  "label": "Depression-dominated (L5 pyramidal → pyramidal)",
-  "description": "U₀ = 0.5, τ_rec = 800 ms, τ_facil = 20 ms.",
-  "sourceKernelFile": "src/kernels/models/synapses.ts",
-  "experimentId": "EXP-025",
-  "numerical": {
-    "solver": "SOLVER-HYBRID-SPIKE",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.5,
-    "durationMs": 500,
-    "seed": 4303
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-016",
+ "modelName": "Tsodyks–Markram Short-Term Plasticity",
+ "presetId": "std",
+ "label": "Depression-dominated (L5 pyramidal → pyramidal)",
+ "description": "U₀ = 0.5, τ_rec = 800 ms, τ_facil = 20 ms.",
+ "experimentId": "EXP-025",
+ "config": {
+  "params": {
+   "U0_STP": 0.5,
+   "tau_rec_STP": 800,
+   "tau_facil_STP": 20,
+   "g_max": 5,
+   "tau_syn": 3,
+   "train_rate": 20,
+   "train_count": 10,
+   "train_start": 50,
+   "recovery_gap": 500
+  },
+  "initial": {
+   "x": 1
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "u": 0.5,
-    "x": 1.0
+  "solver": "SOLVER-HYBRID-SPIKE",
+  "dtMs": 0.1,
+  "durationMs": 1200,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "U0_STP",
+   "label": "Baseline utilization",
+   "value": 0.5,
+   "unit": "",
+   "registryId": "PARAM-049"
   },
-  "parameters": {
-    "PARAM-049": {
-      "symbol": "U0_STP",
-      "value": 0.5,
-      "unit": "dimensionless"
-    },
-    "PARAM-050": {
-      "symbol": "tau_rec_STP",
-      "value": 800.0,
-      "unit": "ms"
-    },
-    "PARAM-051": {
-      "symbol": "tau_facil_STP",
-      "value": 20.0,
-      "unit": "ms"
-    }
+  {
+   "key": "tau_rec_STP",
+   "label": "Recovery time constant",
+   "value": 800,
+   "unit": "ms",
+   "registryId": "PARAM-050"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 4000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_facil_STP",
+   "label": "Facilitation time constant",
+   "value": 20,
+   "unit": "ms",
+   "registryId": "PARAM-051"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "g_max",
+   "label": "Maximal conductance",
+   "value": 5,
+   "unit": "nS"
+  },
+  {
+   "key": "tau_syn",
+   "label": "Conductance decay",
+   "value": 3,
+   "unit": "ms"
+  },
+  {
+   "key": "train_rate",
+   "label": "Train frequency",
+   "value": 20,
+   "unit": "Hz"
+  },
+  {
+   "key": "train_count",
+   "label": "Spikes in train",
+   "value": 10,
+   "unit": ""
+  },
+  {
+   "key": "train_start",
+   "label": "Train onset",
+   "value": 50,
+   "unit": "ms"
+  },
+  {
+   "key": "recovery_gap",
+   "label": "Recovery probe delay",
+   "value": 500,
+   "unit": "ms"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "pairedPulseRatio": 0.2994821,
+   "lastNormalizedAmplitude": 0.07927315,
+   "maxNormalizedAmplitude": 1,
+   "lastTrainRelease": 0.05945487,
+   "steadyStateReleaseAnalytic": 0.05945378,
+   "recoveryProbeRatio": 0.4747497
+  },
+  "notes": [
+   "Depression-dominated synapse: resources deplete faster than they recover, so later spikes release less."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

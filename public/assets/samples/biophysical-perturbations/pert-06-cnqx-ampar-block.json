@@ -1,10 +1,144 @@
 {
-  "perturbationId": "PERT-06-CNQX-AMPAR-BLOCK",
-  "targetModelId": "MODEL-013",
-  "description": "CNQX Antagonism of Fast AMPA Synaptic Conductance",
-  "parameterMultipliers": {
-    "primaryConductanceOrCoupling": 0.1
+ "schemaVersion": "1.1.0",
+ "format": "cortexia-perturbation",
+ "perturbationId": "PERT-06-CNQX-AMPAR-BLOCK",
+ "title": "CNQX: AMPA conductance removed",
+ "targetModelId": "MODEL-013",
+ "targetModelName": "Bi-Exponential AMPA / GABA_A Synapse",
+ "explanation": "CNQX is a competitive antagonist of AMPA and kainate receptors. Only the inhibitory potential remains.",
+ "changedParameters": [
+  {
+   "key": "g_AMPA",
+   "label": "AMPA peak conductance",
+   "unit": "nS",
+   "control": 3,
+   "perturbed": 0
+  }
+ ],
+ "controlConfig": {
+  "params": {
+   "tau_r_AMPA": 0.4,
+   "tau_d_AMPA": 2,
+   "g_AMPA": 3,
+   "E_AMPA": 0,
+   "tau_r_GABAA": 0.5,
+   "tau_d_GABAA": 8,
+   "E_GABAA": -75,
+   "g_GABA": 6,
+   "gaba_offset": 2,
+   "pre_start": 10,
+   "pre_rate": 0,
+   "pre_count": 1,
+   "pre_poisson": 0,
+   "clamp_mode": 1,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
   },
-  "epistemicNote": "Educational biophysical perturbation patch; strictly non-clinical and non-pharmacological.",
-  "schemaVersion": "1.0.0"
+  "initial": {
+   "A": 0,
+   "B": 0
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-EXACT-LIF",
+  "dtMs": 0.1,
+  "durationMs": 100,
+  "seed": 42
+ },
+ "perturbedConfig": {
+  "params": {
+   "tau_r_AMPA": 0.4,
+   "tau_d_AMPA": 2,
+   "g_AMPA": 0,
+   "E_AMPA": 0,
+   "tau_r_GABAA": 0.5,
+   "tau_d_GABAA": 8,
+   "E_GABAA": -75,
+   "g_GABA": 6,
+   "gaba_offset": 2,
+   "pre_start": 10,
+   "pre_rate": 0,
+   "pre_count": 1,
+   "pre_poisson": 0,
+   "clamp_mode": 1,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
+  },
+  "initial": {
+   "A": 0,
+   "B": 0
+  },
+  "stimulus": {
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
+  },
+  "solver": "SOLVER-EXACT-LIF",
+  "dtMs": 0.1,
+  "durationMs": 100,
+  "seed": 42
+ },
+ "metrics": [
+  {
+   "key": "peakGAmpaNs",
+   "label": "Peak AMPA conductance",
+   "unit": "nS",
+   "control": 3,
+   "perturbed": 0
+  },
+  {
+   "key": "ampaTimeToPeakMs",
+   "label": "AMPA time to peak",
+   "unit": "ms",
+   "control": 0.8,
+   "perturbed": null
+  },
+  {
+   "key": "ampaAnalyticPeakTimeMs",
+   "label": "AMPA analytical peak time",
+   "unit": "ms",
+   "control": 0.80472,
+   "perturbed": 0.80472
+  },
+  {
+   "key": "peakGGabaNs",
+   "label": "Peak GABA_A conductance",
+   "unit": "nS",
+   "control": 5.9997,
+   "perturbed": 5.9997
+  },
+  {
+   "key": "gabaTimeToPeakMs",
+   "label": "GABA_A time to peak",
+   "unit": "ms",
+   "control": 1.5,
+   "perturbed": 1.5
+  }
+ ],
+ "note": "Educational simulation with the CORTEXIA kernel. It is not a drug dose-response measurement and not clinical information."
 }

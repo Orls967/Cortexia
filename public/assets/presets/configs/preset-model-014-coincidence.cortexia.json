@@ -1,48 +1,159 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-014-coincidence",
-  "modelId": "MODEL-014",
-  "modelName": "Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse",
-  "presetId": "coincidence",
-  "label": "Coincidence detection (current clamp)",
-  "description": "Presynaptic burst paired with postsynaptic depolarization.",
-  "sourceKernelFile": "src/kernels/models/synapses.ts",
-  "experimentId": "EXP-023",
-  "numerical": {
-    "solver": "SOLVER-RK4",
-    "dtMs": 0.1,
-    "maxSafeDtMs": 0.25,
-    "durationMs": 500,
-    "seed": 4298
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-014",
+ "modelName": "NMDA Receptor with Mg²⁺ Block",
+ "presetId": "coincidence",
+ "label": "Coincidence detection (current clamp)",
+ "description": "Presynaptic burst paired with postsynaptic depolarization.",
+ "experimentId": "EXP-023",
+ "config": {
+  "params": {
+   "tau_d_NMDA": 100,
+   "Mg_out_NMDA": 1,
+   "tau_r_NMDA": 2,
+   "g_NMDA": 3,
+   "E_NMDA": 0,
+   "pre_start": 60,
+   "pre_rate": 50,
+   "pre_count": 5,
+   "pre_poisson": 0,
+   "clamp_mode": 1,
+   "V_hold": -70,
+   "C_post": 200,
+   "gL_post": 10,
+   "EL_post": -70
+  },
+  "initial": {
+   "A_NMDA": 0,
+   "B_NMDA": 0
   },
   "stimulus": {
-    "kind": "step",
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "step",
+   "amplitude": 400,
+   "baseline": 0,
+   "startMs": 50,
+   "durationMs": 150,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "A_NMDA": 0.0,
-    "B_NMDA": 0.0
+  "solver": "SOLVER-RK4",
+  "dtMs": 0.1,
+  "durationMs": 500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "tau_d_NMDA",
+   "label": "NMDA decay time",
+   "value": 100,
+   "unit": "ms",
+   "registryId": "PARAM-046"
   },
-  "parameters": {
-    "PARAM-046": {
-      "symbol": "tau_d_NMDA",
-      "value": 100.0,
-      "unit": "ms"
-    },
-    "PARAM-047": {
-      "symbol": "Mg_out_NMDA",
-      "value": 1.0,
-      "unit": "mM"
-    }
+  {
+   "key": "Mg_out_NMDA",
+   "label": "Extracellular magnesium",
+   "value": 1,
+   "unit": "mM",
+   "registryId": "PARAM-047"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 2000,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "tau_r_NMDA",
+   "label": "NMDA rise time",
+   "value": 2,
+   "unit": "ms"
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "g_NMDA",
+   "label": "NMDA peak conductance",
+   "value": 3,
+   "unit": "nS",
+   "default": 1
+  },
+  {
+   "key": "E_NMDA",
+   "label": "NMDA reversal potential",
+   "value": 0,
+   "unit": "mV"
+  },
+  {
+   "key": "pre_start",
+   "label": "First presynaptic spike",
+   "value": 60,
+   "unit": "ms",
+   "default": 10
+  },
+  {
+   "key": "pre_rate",
+   "label": "Presynaptic rate",
+   "value": 50,
+   "unit": "Hz",
+   "default": 0
+  },
+  {
+   "key": "pre_count",
+   "label": "Number of spikes",
+   "value": 5,
+   "unit": "",
+   "default": 1
+  },
+  {
+   "key": "pre_poisson",
+   "label": "Train statistics",
+   "value": 0,
+   "unit": "",
+   "choice": "Regular intervals"
+  },
+  {
+   "key": "clamp_mode",
+   "label": "Recording mode",
+   "value": 1,
+   "unit": "",
+   "choice": "Current clamp (free membrane)",
+   "default": 0
+  },
+  {
+   "key": "V_hold",
+   "label": "Holding potential",
+   "value": -70,
+   "unit": "mV"
+  },
+  {
+   "key": "C_post",
+   "label": "Postsynaptic capacitance",
+   "value": 200,
+   "unit": "pF"
+  },
+  {
+   "key": "gL_post",
+   "label": "Postsynaptic leak conductance",
+   "value": 10,
+   "unit": "nS"
+  },
+  {
+   "key": "EL_post",
+   "label": "Postsynaptic resting potential",
+   "value": -70,
+   "unit": "mV"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "peakInwardCurrentPa": -111.9922,
+   "chargeTransferFc": -13252.46,
+   "unblockAtHold": 0.04447072,
+   "ivMinimumVoltageMv": -27,
+   "ivSlopeAtMinus60": -0.578931
+  },
+  "notes": [
+   "Mg²⁺ block: 95.6% of channels are blocked at the baseline potential. The I–V relation has negative slope conductance below -27 mV."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }

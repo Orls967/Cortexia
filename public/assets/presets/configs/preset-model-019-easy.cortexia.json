@@ -1,48 +1,131 @@
 {
-  "format": "cortexia-workspace-preset",
-  "schemaVersion": "1.0.0",
-  "presetSlug": "preset-model-019-easy",
-  "modelId": "MODEL-019",
-  "modelName": "Wong-Wang Two-Population Decision Attractor Model",
-  "presetId": "easy",
-  "label": "High coherence (51.2%)",
-  "description": "Fast, reliable decision.",
-  "sourceKernelFile": "src/kernels/models/populations.ts",
-  "experimentId": "EXP-028",
-  "numerical": {
-    "solver": "SOLVER-EULER-MARUYAMA",
-    "dtMs": 0.5,
-    "maxSafeDtMs": 1.0,
-    "durationMs": 500,
-    "seed": 4277
+ "format": "cortexia-workspace-preset",
+ "schemaVersion": "1.1.0",
+ "modelId": "MODEL-019",
+ "modelName": "Wong–Wang Decision Attractor",
+ "presetId": "easy",
+ "label": "High coherence (51.2%)",
+ "description": "Fast, reliable decision.",
+ "experimentId": "EXP-028",
+ "config": {
+  "params": {
+   "J_self_WW": 0.2609,
+   "J_cross_WW": 0.0497,
+   "coherence": 51.2,
+   "mu0": 30,
+   "stim_on": 500,
+   "stim_dur": 2000,
+   "I0": 0.3255,
+   "sigma_noise": 0.02,
+   "tau_S": 100,
+   "gamma_WW": 0.641,
+   "threshold_hz": 15
+  },
+  "initial": {
+   "S_1": 0.1,
+   "S_2": 0.1
   },
   "stimulus": {
-    "kind": null,
-    "startMs": 20.0,
-    "durationMs": 200.0,
-    "amplitude": 10.0
+   "kind": "none",
+   "amplitude": 0,
+   "baseline": 0,
+   "startMs": 10,
+   "durationMs": 1000000000,
+   "pulseWidthMs": 1,
+   "pulseIntervalMs": 20,
+   "pulseCount": 2,
+   "laterPulseScale": 1,
+   "frequencyHz": 10,
+   "sigma": 0,
+   "tauMs": 5
   },
-  "initialConditions": {
-    "S_1": 0.1,
-    "S_2": 0.1
+  "solver": "SOLVER-EULER-MARUYAMA",
+  "dtMs": 0.5,
+  "durationMs": 3500,
+  "seed": 42
+ },
+ "parameters": [
+  {
+   "key": "J_self_WW",
+   "label": "Recurrent self-excitation",
+   "value": 0.2609,
+   "unit": "nA",
+   "registryId": "PARAM-059"
   },
-  "parameters": {
-    "PARAM-059": {
-      "symbol": "J_self_WW",
-      "value": 0.2609,
-      "unit": "nA"
-    },
-    "PARAM-060": {
-      "symbol": "J_cross_WW",
-      "value": 0.0497,
-      "unit": "nA"
-    }
+  {
+   "key": "J_cross_WW",
+   "label": "Cross-inhibition",
+   "value": 0.0497,
+   "unit": "nA",
+   "registryId": "PARAM-060"
   },
-  "computeEnvelope": {
-    "maxUnitsInBrowser": 50,
-    "maxDurationMs": 10000,
-    "workerMemoryBudgetMb": 64
+  {
+   "key": "coherence",
+   "label": "Stimulus coherence",
+   "value": 51.2,
+   "unit": "%",
+   "default": 6.4
   },
-  "epistemicStatus": "SYNTHETIC_SIMULATION",
-  "disclaimer": "Educational computational preset for CORTEXIA v1.0.0; non-clinical."
+  {
+   "key": "mu0",
+   "label": "Stimulus strength",
+   "value": 30,
+   "unit": "Hz"
+  },
+  {
+   "key": "stim_on",
+   "label": "Stimulus onset",
+   "value": 500,
+   "unit": "ms"
+  },
+  {
+   "key": "stim_dur",
+   "label": "Stimulus duration",
+   "value": 2000,
+   "unit": "ms"
+  },
+  {
+   "key": "I0",
+   "label": "Background input",
+   "value": 0.3255,
+   "unit": "nA"
+  },
+  {
+   "key": "sigma_noise",
+   "label": "Noise amplitude",
+   "value": 0.02,
+   "unit": "nA"
+  },
+  {
+   "key": "tau_S",
+   "label": "NMDA gating time constant",
+   "value": 100,
+   "unit": "ms"
+  },
+  {
+   "key": "gamma_WW",
+   "label": "Gating rate factor",
+   "value": 0.641,
+   "unit": ""
+  },
+  {
+   "key": "threshold_hz",
+   "label": "Decision threshold",
+   "value": 15,
+   "unit": "Hz"
+  }
+ ],
+ "result": {
+  "status": "COMPLETED",
+  "metrics": {
+   "choice": 1,
+   "reactionTimeMs": 232.5,
+   "correct": 1,
+   "persistentActivity": 1
+  },
+  "notes": [
+   "Population 1 won the competition 233 ms after stimulus onset and its activity persists after the stimulus (working-memory attractor)."
+  ]
+ },
+ "generatedBy": "scripts/assets/gen-models.mjs"
 }
