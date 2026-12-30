@@ -25,6 +25,11 @@ export default tseslint.config(
     rules: { 'no-loss-of-precision': 'off' },
   },
   {
+    // these scripts also contain functions that run inside the browser page
+    files: ['scripts/assets/{gen-bench,sheet3d}.mjs'],
+    languageOptions: { globals: globals.browser },
+  },
+  {
     files: ['scripts/**/*.mjs'],
     languageOptions: { globals: globals.node },
     rules: {

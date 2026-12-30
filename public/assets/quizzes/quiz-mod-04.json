@@ -23,7 +23,7 @@
         "MODEL-014"
       ],
       "linkedEquations": [
-        "EQ-034"
+        "EQ-044"
       ],
       "references": [
         "REF-KANDEL-2021"
@@ -42,7 +42,7 @@
       "correctIndex": 1,
       "rationale": "Action potential arrival opens P/Q- and N-type Ca2+ channels; micromolar Ca2+ binds synaptotagmin-1 C2 domains to trigger fusion.",
       "linkedEntities": [
-        "MOL-SYT1"
+        "MOL-VES-SYT1"
       ],
       "linkedEquations": [],
       "references": [
@@ -65,7 +65,7 @@
         "MODEL-016"
       ],
       "linkedEquations": [
-        "EQ-038"
+        "EQ-047"
       ],
       "references": [
         "REF-TSODYKS-1997"
@@ -87,7 +87,7 @@
         "MODEL-024"
       ],
       "linkedEquations": [
-        "EQ-065"
+        "EQ-069"
       ],
       "references": [
         "REF-BI-POO-1998"
@@ -109,7 +109,7 @@
         "MODEL-025"
       ],
       "linkedEquations": [
-        "EQ-068"
+        "EQ-073"
       ],
       "references": [
         "REF-TURRIGIANO-2008"
@@ -131,7 +131,7 @@
         "MODEL-023"
       ],
       "linkedEquations": [
-        "EQ-062"
+        "EQ-068"
       ],
       "references": [
         "REF-DAYAN-2001"

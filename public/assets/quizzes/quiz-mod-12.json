@@ -103,9 +103,7 @@
         "ANAT-NERVOUS-SYSTEM"
       ],
       "linkedEquations": [],
-      "references": [
-        "REF-SPORNS-2010"
-      ]
+      "references": []
     },
     {
       "id": "Q-MOD-12-06",
@@ -123,9 +121,7 @@
         "MODEL-028"
       ],
       "linkedEquations": [],
-      "references": [
-        "REF-SPORNS-2010"
-      ]
+      "references": []
     }
   ]
 }

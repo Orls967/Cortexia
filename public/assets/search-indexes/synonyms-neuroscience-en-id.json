@@ -15,7 +15,7 @@
     ],
     "hipokampus": [
       "ANAT-HIPPOCAMPUS",
-      "CIRC-HIPP-TRISYNAPTIC",
+      "CIRC-007",
       "CA1",
       "CA3",
       "DG"
@@ -31,19 +31,20 @@
     ],
     "plv": [
       "Phase-Locking Value",
-      "EQ-086",
+      "EQ-101",
       "MODEL-027",
-      "EXP-041"
+      "EXP-042"
     ],
     "stdp": [
       "MODEL-024",
-      "EQ-065",
-      "EXP-042",
+      "EQ-069",
+      "EXP-041",
       "plastisitas sinaptik"
     ],
     "kuramoto": [
       "MODEL-027",
-      "EQ-077",
+      "EQ-060",
+      "EXP-042",
       "sinkronisasi fase"
     ],
     "brunel": [
@@ -59,7 +60,7 @@
     ],
     "nmda": [
       "MODEL-014",
-      "MOL-REC-NMDA",
+      "MOL-REC-NMDAR",
       "Mg2+ block",
       "coincidence detector"
     ],

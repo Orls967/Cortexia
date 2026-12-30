@@ -1,8 +1,8 @@
 {
   "quizId": "QUIZ-TWIN-EXP-041",
   "moduleId": "TWIN-EXP-041",
-  "title": "Digital Twin Assessment · 68-Region Connectome PLV & Lesioning (EXP-041)",
-  "scaleFocus": "L7",
+  "title": "Digital Twin Assessment · STDP Associative Memory & Recall (EXP-041)",
+  "scaleFocus": "L5-L8",
   "passingScore": 0.7,
   "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
   "schemaVersion": "1.0.0",
@@ -10,131 +10,131 @@
     {
       "id": "Q-TWIN-EXP-041-01",
       "difficulty": "foundational",
-      "stem": "What parcellation defines the 68 cortical oscillator nodes in EXP-041?",
+      "stem": "What phenomenon allows a recurrent CA3/cortical attractor network to reconstruct an entire stored memory from a noisy 70% cue?",
       "options": [
-        "Brodmann 52",
-        "Desikan-Killiany 68 (34 LH + 34 RH)",
-        "AAL-116",
-        "Yeo-7 only"
+        "Saltatory conduction",
+        "Pattern completion via recurrent excitatory auto-associative weights",
+        "Lateral inhibition in retina",
+        "Blood-brain barrier transport"
       ],
       "correctIndex": 1,
-      "rationale": "EXP-041 couples 68 oscillators mapped 1-to-1 onto the bilateral Desikan-Killiany cortical parcels.",
+      "rationale": "Strengthened recurrent weights among co-active engram neurons pull partial or noisy states into the stored attractor basin.",
       "linkedEntities": [
-        "MODEL-027"
+        "MODEL-024"
       ],
       "linkedEquations": [
-        "EQ-077"
+        "EQ-069"
       ],
       "references": [
-        "REF-DESIKAN-2006"
+        "REF-KANDEL-2021"
       ]
     },
     {
       "id": "Q-TWIN-EXP-041-02",
       "difficulty": "foundational",
-      "stem": "Which network metric drops sharply when rich-club connector hubs (e.g., bilateral precuneus) are virtually ablated?",
+      "stem": "What happens in a classical Hopfield/auto-associative network when storage load α = P/N exceeds critical capacity (~0.138)?",
       "options": [
-        "Global Efficiency (E_glob)",
-        "Sampling frequency",
-        "Membrane capacitance",
-        "Number of RGB channels"
+        "Recall improves indefinitely",
+        "Catastrophic crosstalk causes a phase transition to spurious spin-glass states and recall collapse",
+        "Neurons stop firing permanently",
+        "Weights become imaginary"
       ],
-      "correctIndex": 0,
-      "rationale": "Connector hubs shorten topological path lengths across modules; lesioning them disproportionately impairs E_glob.",
+      "correctIndex": 1,
+      "rationale": "Interference across overlapping patterns overwhelms the signal-to-noise ratio above α_c ≈ 0.138, causing blackout.",
       "linkedEntities": [
-        "MODEL-028"
+        "MODEL-024"
       ],
-      "linkedEquations": [
-        "EQ-080"
-      ],
+      "linkedEquations": [],
       "references": [
-        "REF-SPORNS-2010"
+        "REF-DAYAN-2001"
       ]
     },
     {
       "id": "Q-TWIN-EXP-041-03",
       "difficulty": "intermediate",
-      "stem": "How do axonal conduction delays τ_ij influence whole-brain Kuramoto coupling at alpha/gamma frequencies?",
+      "stem": "How does sparsifying neural representations (coding level f ≪ 0.5, as in dentate gyrus / CA3) impact memory capacity?",
       "options": [
-        "Delays have zero impact on phase dynamics",
-        "Non-zero delays shift effective phase coupling and can induce clustered synchrony, traveling waves, or metastable states",
-        "Delays convert oscillators into static numbers",
-        "Delays always force R = 1"
+        "Reduces capacity tenfold",
+        "Greatly increases pattern storage capacity and reduces cross-pattern interference (pattern separation)",
+        "Prevents STDP from occurring",
+        "Requires infinite synapses"
       ],
       "correctIndex": 1,
-      "rationale": "Finite white-matter conduction velocities (~5–10 m/s) introduce non-negligible phase lags across long-range cortical tracts.",
+      "rationale": "Sparse orthogonalized patterns overlap minimally, allowing orders-of-magnitude more memories per synapse.",
       "linkedEntities": [
-        "MODEL-027"
+        "CIRC-007"
       ],
-      "linkedEquations": [
-        "EQ-077"
-      ],
+      "linkedEquations": [],
       "references": [
-        "REF-DECO-2011"
+        "REF-KANDEL-2021"
       ]
     },
     {
       "id": "Q-TWIN-EXP-041-04",
       "difficulty": "intermediate",
-      "stem": "Comparing peripheral node ablation vs rich-club hub ablation of equal edge count demonstrates:",
+      "stem": "Why is balanced A_- · τ_- slightly greater than A_+ · τ_+ often used in cortical STDP rules?",
       "options": [
-        "Identical global impact",
-        "Scale-free/rich-club vulnerability: targeted hub lesions disrupt inter-module integration far more than random peripheral lesions",
-        "Peripheral lesions double global efficiency",
-        "Hubs have zero structural degree"
+        "To ensure all weights diverge to +infinity",
+        "To create mild net depression for uncorrelated Poisson spikes, preventing runaway potentiation while preserving causal sequence learning",
+        "To eliminate LTD",
+        "To invert spike polarity"
       ],
       "correctIndex": 1,
-      "rationale": "Hubs carry high betweenness centrality across resting-state communities, making global integration selectively sensitive to hub damage.",
+      "rationale": "Slight integral dominance of LTD keeps spontaneous uncorrelated activity self-limiting while strongly correlated causal inputs still potentiate.",
       "linkedEntities": [
-        "MODEL-028"
+        "MODEL-024"
       ],
       "linkedEquations": [
-        "EQ-080"
+        "EQ-069"
       ],
       "references": [
-        "REF-SPORNS-2010"
+        "REF-BI-POO-1998"
       ]
     },
     {
       "id": "Q-TWIN-EXP-041-05",
       "difficulty": "advanced",
-      "stem": "How is pairwise Phase-Locking Value (PLV_ij) computed between two cortical oscillator phase trajectories θ_i(t) and θ_j(t)?",
+      "stem": "During offline NREM sleep consolidation, how does hippocampal-neocortical replay interact with STDP?",
       "options": [
-        "PLV_ij = |(1/T) Σ_t exp(i (θ_i(t) - θ_j(t)))|",
-        "PLV_ij = mean(θ_i) * mean(θ_j)",
-        "PLV_ij = max(θ_i) - min(θ_j)",
-        "PLV_ij = var(θ_i) / var(θ_j)"
+        "It erases all cortical synapses",
+        "Compressed sequential CA3/CA1 bursts repeatedly co-activate linked cortical ensembles within the ~20 ms STDP LTP window",
+        "It replaces glutamate with myelin",
+        "It disables NMDA receptors"
       ],
-      "correctIndex": 0,
-      "rationale": "PLV averages unit complex vectors of phase differences across time, yielding 1 for constant phase lag and 0 for uniform phase drift.",
+      "correctIndex": 1,
+      "rationale": "Time-compressed (~10×) replay aligns sequential spike pairs inside the millisecond window needed for NMDA-dependent STDP consolidation.",
       "linkedEntities": [
-        "MODEL-027"
+        "MODEL-024",
+        "CIRC-007"
       ],
       "linkedEquations": [
-        "EQ-086"
+        "EQ-069"
       ],
       "references": [
-        "REF-COHEN-2014"
+        "REF-KANDEL-2021"
       ]
     },
     {
       "id": "Q-TWIN-EXP-041-06",
       "difficulty": "advanced",
-      "stem": "Why must virtual lesion simulations in EXP-041 never be used to plan neurosurgery?",
+      "stem": "Which homeostatic mechanism works alongside STDP in EXP-041 to keep attractor recall basins well-formed over long learning runs?",
       "options": [
-        "They are too slow",
-        "Simplified phase oscillators ignore white-matter microstructure, neuroplastic recovery, edema, and patient-specific functional anatomy",
-        "Three.js uses right-handed coordinates",
-        "JSON files are human-readable"
+        "Synaptic scaling / heterosynaptic weight normalization",
+        "Increasing solver dt to 10 ms",
+        "Removing all inhibitory interneurons",
+        "Shutting off external cues"
       ],
-      "correctIndex": 1,
-      "rationale": "Whole-brain toy/mesoscale models illuminate network-theoretic principles but are strictly non-clinical.",
+      "correctIndex": 0,
+      "rationale": "Weight normalization and multiplicative scaling prevent winner-take-all dominance by a single over-trained engram.",
       "linkedEntities": [
-        "MODEL-028"
+        "MODEL-025",
+        "MODEL-024"
       ],
-      "linkedEquations": [],
+      "linkedEquations": [
+        "EQ-073"
+      ],
       "references": [
-        "REF-SPORNS-2010"
+        "REF-TURRIGIANO-2008"
       ]
     }
   ]

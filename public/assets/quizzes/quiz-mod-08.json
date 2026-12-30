@@ -23,7 +23,7 @@
         "MODEL-026"
       ],
       "linkedEquations": [
-        "EQ-071"
+        "EQ-074"
       ],
       "references": [
         "REF-SCHULTZ-1997"
@@ -46,7 +46,7 @@
       ],
       "linkedEquations": [],
       "references": [
-        "REF-RAICHLE-2001"
+        "REF-RAICHLE-2015"
       ]
     },
     {
@@ -65,10 +65,10 @@
         "MODEL-019"
       ],
       "linkedEquations": [
-        "EQ-048"
+        "EQ-058"
       ],
       "references": [
-        "REF-WONG-WANG-2006"
+        "REF-GERSTNER-2014"
       ]
     },
     {
@@ -108,7 +108,7 @@
       ],
       "linkedEquations": [],
       "references": [
-        "REF-RAO-BALLARD-1999"
+        "REF-FRISTON-2010"
       ]
     },
     {
@@ -128,7 +128,7 @@
       ],
       "linkedEquations": [],
       "references": [
-        "REF-WANG-2001"
+        "REF-GERSTNER-2014"
       ]
     }
   ]

@@ -44,7 +44,7 @@
       ],
       "linkedEquations": [],
       "references": [
-        "REF-KOCH-1999"
+        "REF-KANDEL-2021"
       ]
     },
     {
@@ -60,7 +60,7 @@
       "correctIndex": 1,
       "rationale": "Perisynaptic astrocytic processes rapidly clear glutamate via EAAT2/GLT-1 and shuttle glutamine back to neurons.",
       "linkedEntities": [
-        "CELL-ASTROCYTE"
+        "CELL-ASTROCYTE-PROTOPLASMIC"
       ],
       "linkedEquations": [],
       "references": [
@@ -80,11 +80,11 @@
       "correctIndex": 1,
       "rationale": "PV+ basket cells target pyramidal somata with fast GABA_A kinetics, gating spike timing and gamma oscillations.",
       "linkedEntities": [
-        "CELL-PV-BASKET"
+        "CELL-INTERNEURON-PV-BASKET"
       ],
       "linkedEquations": [],
       "references": [
-        "REF-BUZSAKI-2006"
+        "REF-KANDEL-2021"
       ]
     },
     {
@@ -123,10 +123,10 @@
         "CELL-OLIGODENDROCYTE"
       ],
       "linkedEquations": [
-        "EQ-025"
+        "EQ-007"
       ],
       "references": [
-        "REF-KOCH-1999"
+        "REF-RALL-1962"
       ]
     }
   ]

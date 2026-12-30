@@ -90,7 +90,7 @@
         "MODEL-001"
       ],
       "linkedEquations": [
-        "EQ-013"
+        "EQ-077"
       ],
       "references": [
         "REF-DAYAN-2001"
@@ -112,10 +112,10 @@
         "MODEL-010"
       ],
       "linkedEquations": [
-        "EQ-025"
+        "EQ-007"
       ],
       "references": [
-        "REF-KOCH-1999"
+        "REF-RALL-1962"
       ]
     },
     {
@@ -134,10 +134,10 @@
         "MODEL-002"
       ],
       "linkedEquations": [
-        "EQ-020"
+        "EQ-021"
       ],
       "references": [
-        "REF-IZHIKEVICH-2007"
+        "REF-GERSTNER-2014"
       ]
     }
   ]

@@ -150,7 +150,7 @@ export function ramp(t, diverging = false) {
 export function figure({ w, id, title, subtitle, note, light = false, bodyH, label }, body) {
   const T = light ? LIGHT : DARK, idW = textWidth(id, 11, true, true) + 16;
   const inline = textWidth(title, 15, false, true) < w - idW - 52;
-  let y = 34, s = `<rect x="20" y="18" width="${r(idW)}" height="22" rx="5" fill="${T.accent}" fill-opacity="0.14" stroke="${T.accent}" stroke-opacity="0.5"/>` + text(28, 33, id, { size: 11, weight: 700, mono: true, fill: T.accent });
+  let y, s = `<rect x="20" y="18" width="${r(idW)}" height="22" rx="5" fill="${T.accent}" fill-opacity="0.14" stroke="${T.accent}" stroke-opacity="0.5"/>` + text(28, 33, id, { size: 11, weight: 700, mono: true, fill: T.accent });
   if (inline) { s += text(32 + idW, 34, title, { size: 15, weight: 600, fill: T.text }); y = 56; }
   else { const p = para(20, 60, title, w - 40, { size: 15, weight: 600, fill: T.text, lead: 20 }); s += p.svg; y = p.y; }
   if (subtitle) { const p = para(20, y + 2, subtitle, w - 40, { size: 11.5, fill: T.sub, lead: 16 }); s += p.svg; y = p.y; }

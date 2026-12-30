@@ -20,7 +20,7 @@
       "correctIndex": 2,
       "rationale": "Granular Layer 4 spiny stellate and star pyramidal neurons receive primary feedforward thalamic relay axons.",
       "linkedEntities": [
-        "CIRC-CORTICAL-COLUMN"
+        "CIRC-001"
       ],
       "linkedEquations": [],
       "references": [
@@ -60,7 +60,7 @@
       "correctIndex": 1,
       "rationale": "Perforant path (EC→DG), mossy fibers (DG→CA3), and Schaffer collaterals (CA3→CA1) form the classic trisynaptic pathway.",
       "linkedEntities": [
-        "CIRC-HIPP-TRISYNAPTIC"
+        "CIRC-007"
       ],
       "linkedEquations": [],
       "references": [
@@ -83,7 +83,7 @@
         "MODEL-021"
       ],
       "linkedEquations": [
-        "EQ-055"
+        "EQ-063"
       ],
       "references": [
         "REF-BRUNEL-2000"
@@ -102,7 +102,7 @@
       "correctIndex": 1,
       "rationale": "D1 MSNs inhibit GPi/SNr (releasing thalamus from tonic inhibition), whereas D2 MSNs suppress GPe, disinhibiting STN to amplify GPi brake.",
       "linkedEntities": [
-        "CIRC-BASAL-GANGLIA"
+        "CIRC-011"
       ],
       "linkedEquations": [],
       "references": [
@@ -122,11 +122,11 @@
       "correctIndex": 1,
       "rationale": "Low subcortical acetylcholine releases CA3 recurrent auto-associative networks to replay compressed sequential engrams into CA1.",
       "linkedEntities": [
-        "CIRC-HIPP-TRISYNAPTIC"
+        "CIRC-007"
       ],
       "linkedEquations": [],
       "references": [
-        "REF-BUZSAKI-2006"
+        "REF-KANDEL-2021"
       ]
     }
   ]

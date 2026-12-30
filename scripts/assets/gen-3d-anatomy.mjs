@@ -4,10 +4,10 @@ import { createHash } from 'node:crypto';
 import { join } from 'node:path';
 import * as THREE from 'three';
 import { ASSETS, ROOT, withKernels } from './kernels.mjs';
-import { ball, box, mirror, oval, part, place, polar, ring, rod, seq, slab, triangles, tube, writeGlb } from './mesh.mjs';
+import { ball, box, light, mirror, oval, part, place, polar, ring, rod, seq, slab, triangles, tube, writeGlb } from './mesh.mjs';
 
-const OUT = join(ASSETS, 'models/studio-a'), hashes = new Map(); let total = 0, bytes = 0;
-const save = (dir, id, parts, extras) => { const f = join(OUT, dir, `${id}.glb`), n = writeGlb(f, parts, extras), h = createHash('sha1').update(readFileSync(f).subarray(readFileSync(f).readUInt32LE(12) + 28)).digest('hex'); if (hashes.has(h)) throw new Error(`${id} has the same geometry as ${hashes.get(h)}`); hashes.set(h, id); total++; bytes += n; if (triangles(parts) > 40000) console.log('large', id, triangles(parts)); };
+const OUT = join(ASSETS, 'models/studio-a'), hashes = new Map(); let total = 0, bytes = 0, low2 = 0;
+const save = (dir, id, parts, extras) => { const f = join(OUT, dir, `${id}.glb`), n = writeGlb(f, parts, extras), h = createHash('sha1').update(readFileSync(f).subarray(readFileSync(f).readUInt32LE(12) + 28)).digest('hex'); if (hashes.has(h)) throw new Error(`${id} has the same geometry as ${hashes.get(h)}`); hashes.set(h, id); if (dir === 'entities') low2 += writeGlb(join(OUT, 'entities-lod2', `${id}-lod2.glb`), light(parts), { ...extras, levelOfDetail: 2 }); total++; bytes += n; if (triangles(parts) > 40000) console.log('large', id, triangles(parts)); };
 const expect = (dir, ids) => { const have = readdirSync(join(OUT, dir)).map((f) => f.replace('.glb', '')).sort().join(); if (have !== [...ids].sort().join()) throw new Error(`${dir}: file set differs`); };
 const raw = JSON.parse(readFileSync(join(ROOT, 'registries/anatomical-entities/anatomical-entities.json'), 'utf8')), ANAT = Array.isArray(raw) ? raw : Object.values(raw).find(Array.isArray), BY = new Map(ANAT.map((a) => [a.id, a]));
 
@@ -99,4 +99,4 @@ mid('xsec-midbrain-superior-colliculus', 'Midbrain at the superior colliculus', 
 { const s = 1e-3, F = [[0, 0.9, 1.25], [-1.5, -0.6, 1.05], [1.4, -0.8, 1.15], [1.75, 1.4, 0.65], [-1.9, 1.3, 0.75]], G = (g) => g.map((q) => q.scale(s, s, s)); cut('xsec-peripheral-nerve-fascicles', 'Peripheral nerve with fascicles', [part('epineurium', '#fbcfe8', G([slab(oval(0, 0.2, 3.3, 2.9, 48), 2, 0, F.map(([x, y, r]) => oval(x, y, r, r, 28).reverse()))]), { opacity: 0.8 }), part('perineurium', '#f59e0b', G(F.map(([x, y, r]) => slab(oval(x, y, r, r, 28), 2.2, 0, [oval(x, y, r * 0.9, r * 0.9, 28).reverse()])))), part('myelin-sheaths', '#f8fafc', G(F.flatMap(([x, y, r]) => seq(Math.round(r * 16), (i) => { const a = i * 2.4, q = r * 0.8 * Math.sqrt((i + 0.5) / Math.round(r * 16)); return place(new THREE.CylinderGeometry(0.105, 0.105, 2.35, 10, 1, true), [x + q * Math.cos(a), y + q * Math.sin(a), 1.17], null, [Math.PI / 2, 0, 0]); })))), part('axons', '#22d3ee', G(F.flatMap(([x, y, r]) => seq(Math.round(r * 16), (i) => { const a = i * 2.4, q = r * 0.8 * Math.sqrt((i + 0.5) / Math.round(r * 16)); return place(new THREE.CylinderGeometry(0.06, 0.06, 2.6, 8), [x + q * Math.cos(a), y + q * Math.sin(a), 1.2], null, [Math.PI / 2, 0, 0]); })))), part('blood-vessels', '#ef4444', G([place(new THREE.CylinderGeometry(0.22, 0.22, 2.4, 12), [0.1, -1.9, 1.1], null, [Math.PI / 2, 0, 0]), place(new THREE.CylinderGeometry(0.16, 0.16, 2.4, 12), [-0.6, -2, 1.1], null, [Math.PI / 2, 0, 0])]))], 'Epineurium, perineurium, myelinated axons, vessels'); }
 expect('neuraxis-slabs', readdirSync(join(OUT, 'neuraxis-slabs')).map((f) => f.replace('.glb', '')));
 void polar; void ring; void writeFileSync;
-console.log(total, 'models,', (bytes / 1e6).toFixed(1), 'MB');
+console.log(total, 'models,', (bytes / 1e6).toFixed(1), 'MB, light versions', (low2 / 1e6).toFixed(1), 'MB');

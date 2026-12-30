@@ -40,7 +40,7 @@
       "correctIndex": 1,
       "rationale": "The Desikan-Killiany parcellation defines 34 gyral regions per hemisphere, totaling 68 bilateral cortical parcels.",
       "linkedEntities": [
-        "ANAT-CEREBRAL-CORTEX"
+        "ANAT-TELENCEPHALON"
       ],
       "linkedEquations": [],
       "references": [

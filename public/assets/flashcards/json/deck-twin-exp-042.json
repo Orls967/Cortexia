@@ -1,18 +1,18 @@
 {
   "deckId": "DECK-TWIN-EXP-042",
-  "title": "TWIN EXP-042 · Hippocampal STDP & Associative Recall Twin",
-  "cardCount": 25,
+  "title": "TWIN EXP-042 · Connectome Coupling, Delays and Phase Locking",
+  "cardCount": 20,
   "algorithm": "SM-2",
   "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
+  "educationalDisclaimer": "Spaced-repetition study deck built from the CORTEXIA registries; non-clinical.",
   "cards": [
     {
       "cardId": "FC-TWIN-EXP-042-01",
-      "front": "[EXP-042] Plasticity equation EQ-056 (Jansen-Rit Population Firing-Rate Sigmoid)?",
-      "back": "Converts net somatic membrane depolarization into mean population spike rate. | \\mathrm{Sigm}(v) = \\frac{2e_0}{1 + \\exp[r(v_0 - v)]}",
-      "hint": "Neural Mass",
-      "scale": "L5",
-      "entityId": "EQ-056",
+      "front": "What does EXP-042 test?",
+      "back": "Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.",
+      "hint": "Hypothesis",
+      "scale": "L8",
+      "entityId": "EXP-042",
       "tags": [
         "cortexia",
         "twin",
@@ -26,11 +26,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-02",
-      "front": "[EXP-042] Plasticity equation EQ-057 (Jansen-Rit Pyramidal EEG Dipole Proxy Signal)?",
-      "back": "Net pyramidal apical-soma transmembrane potential proxy proportional to local EEG/VEP. | V_{\\mathrm{EEG}}(t) = y_1(t) - y_2(t)",
-      "hint": "Neural Mass",
-      "scale": "L5",
-      "entityId": "EQ-057",
+      "front": "Which variables are changed in EXP-042?",
+      "back": "Global coupling G; Conduction velocity v (m/s)",
+      "hint": "Design",
+      "scale": "L8",
+      "entityId": "EXP-042",
       "tags": [
         "cortexia",
         "twin",
@@ -44,11 +44,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-03",
-      "front": "[EXP-042] Plasticity equation EQ-058 (Wong-Wang Competing NMDA Decision Attractor SDE)?",
-      "back": "Slow NMDA-mediated recurrent reverberation underlying perceptual decision accumulation. | \\frac{dS_i}{dt} = -\\frac{S_i}{\\tau_S} + (1 - S_i)\\gamma H(x_i), \\qquad i \\in \\{1, 2\\}",
-      "hint": "Population Models",
-      "scale": "L5",
-      "entityId": "EQ-058",
+      "front": "Which outcomes are measured in EXP-042?",
+      "back": "Kuramoto order parameter R(t); Pairwise PLV matrix; SC-to-PLV correlation r",
+      "hint": "Design",
+      "scale": "L8",
+      "entityId": "EXP-042",
       "tags": [
         "cortexia",
         "twin",
@@ -62,11 +62,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-04",
-      "front": "[EXP-042] Plasticity equation EQ-059 (Abbott-Chance Gain-Modulated Population Input-Output Function)?",
-      "back": "Smooth threshold-linear transfer function approximating a noisy LIF neuron population. | H(x_i) = \\frac{a x_i - b}{1 - \\exp[-d(a x_i - b)]}",
-      "hint": "Population Models",
-      "scale": "L5",
-      "entityId": "EQ-059",
+      "front": "What does Kuramoto Coupled Phase Oscillator Network describe?",
+      "back": "Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph.",
+      "hint": "Model",
+      "scale": "L8",
+      "entityId": "MODEL-027",
       "tags": [
         "cortexia",
         "twin",
@@ -80,9 +80,27 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-05",
-      "front": "[EXP-042] Plasticity equation EQ-060 (Kuramoto Coupled Phase Oscillator Network Equation)?",
+      "front": "What does Connectome Graph Diffusion & Structural-to-Functional Model describe?",
+      "back": "Propagates activity over a parcellated structural connectome W, predicting functional connectivity FC and lesion robustness.",
+      "hint": "Model",
+      "scale": "L8",
+      "entityId": "MODEL-028",
+      "tags": [
+        "cortexia",
+        "twin",
+        "exp-042"
+      ],
+      "sm2Default": {
+        "easeFactor": 2.5,
+        "intervalDays": 1,
+        "repetitions": 0
+      }
+    },
+    {
+      "cardId": "FC-TWIN-EXP-042-06",
+      "front": "What does the Kuramoto Coupled Phase Oscillator Network Equation state?",
       "back": "Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. | \\frac{d\\theta_i}{dt} = \\omega_i + \\frac{K}{N}\\sum_{j=1}^{N} A_{ij} \\sin\\left(\\theta_j(t - \\tau_{ij}) - \\theta_i(t)\\right) + \\sigma\\xi_i(t)",
-      "hint": "Oscillators",
+      "hint": "Equation",
       "scale": "L5",
       "entityId": "EQ-060",
       "tags": [
@@ -97,10 +115,10 @@
       }
     },
     {
-      "cardId": "FC-TWIN-EXP-042-06",
-      "front": "[EXP-042] Plasticity equation EQ-061 (Kuramoto Complex Macroscopic Order Parameter)?",
+      "cardId": "FC-TWIN-EXP-042-07",
+      "front": "What does the Kuramoto Complex Macroscopic Order Parameter state?",
       "back": "Centroid of phases on the complex unit circle quantifying global network synchronization. | R(t)\\,e^{i\\Psi(t)} = \\frac{1}{N}\\sum_{j=1}^{N} e^{i\\theta_j(t)}",
-      "hint": "Oscillators",
+      "hint": "Equation",
       "scale": "L5",
       "entityId": "EQ-061",
       "tags": [
@@ -115,10 +133,10 @@
       }
     },
     {
-      "cardId": "FC-TWIN-EXP-042-07",
-      "front": "[EXP-042] Plasticity equation EQ-062 (Kuramoto Critical Coupling and Order Parameter Bifurcation)?",
+      "cardId": "FC-TWIN-EXP-042-08",
+      "front": "What does the Kuramoto Critical Coupling and Order Parameter Bifurcation state?",
       "back": "Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. | K_c = 2\\gamma, \\qquad R_{\\infty}(K) = \\sqrt{1 - \\frac{K_c}{K}} \\quad (K \\ge K_c)",
-      "hint": "Oscillators",
+      "hint": "Equation",
       "scale": "L5",
       "entityId": "EQ-062",
       "tags": [
@@ -133,30 +151,12 @@
       }
     },
     {
-      "cardId": "FC-TWIN-EXP-042-08",
-      "front": "[EXP-042] Plasticity equation EQ-063 (Brunel Balanced Recurrent E/I Network Synaptic Drive)?",
-      "back": "Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. | R I_{\\mathrm{syn}, i}(t) = \\tau_m J_E \\sum_{j \\in \\mathcal{E}_i}\\sum_f \\delta(t - t_j^{(f)} - D) - \\tau_m g J_E \\sum_{k \\in \\mathcal{I}_i}\\sum_f \\delta(t - t_k^{(f)} - D)",
-      "hint": "Spiking Networks",
-      "scale": "L5",
-      "entityId": "EQ-063",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
       "cardId": "FC-TWIN-EXP-042-09",
-      "front": "[EXP-042] Plasticity equation EQ-064 (Balanced Network Mean and Variance of Synaptic Input)?",
-      "back": "Diffusion approximation showing how g > 4 cancels mean drift while maintaining large fluctuations. | \\mu_V = \\tau_m J_E (C_E \\nu_E - g C_I \\nu_I + C_{\\mathrm{ext}}\\nu_{\\mathrm{ext}}), \\qquad \\sigma_V^2 = \\tau_m J_E^2 (C_E \\nu_E + g^2 C_I \\nu_I + C_{\\mathrm{ext}}\\nu_{\\mathrm{ext}})",
-      "hint": "Spiking Networks",
+      "front": "What does the Normalized Symmetric Graph Laplacian Matrix state?",
+      "back": "Operator governing diffusive eigenmodes and heat propagation across a structural connectome. | \\mathbf{L}_{\\mathrm{sym}} = \\mathbf{I} - \\mathbf{D}^{-1/2}\\mathbf{W}\\mathbf{D}^{-1/2}, \\qquad D_{ii} = \\sum_{j=1}^N W_{ij}",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-064",
+      "entityId": "EQ-079",
       "tags": [
         "cortexia",
         "twin",
@@ -170,11 +170,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-10",
-      "front": "[EXP-042] Plasticity equation EQ-065 (Vogels Symmetric Inhibitory STDP (iSTDP) Weight Update)?",
-      "back": "Potentiates inhibition for near-coincident E/I spikes and depresses inhibition when E firing drops below rho_0. | \\Delta w_{ij}^{IE}(\\Delta t) = \\eta_{\\mathrm{iSTDP}}\\left(\\exp\\left(-\\frac{|\\Delta t|}{\\tau_{\\mathrm{STDP}}}\\right) - \\alpha\\right), \\qquad \\alpha = 2\\rho_0 \\tau_{\\mathrm{STDP}}",
-      "hint": "Plasticity",
+      "front": "What does the Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance state?",
+      "back": "Predicts functional covariance and correlation matrix analytically from structural connectivity W. | \\mathbf{C} = \\frac{\\sigma^2 \\tau_x}{2}(\\mathbf{I} - G\\tilde{\\mathbf{W}})^{-1}(\\mathbf{I} - G\\tilde{\\mathbf{W}}^\\top)^{-1}",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-065",
+      "entityId": "EQ-080",
       "tags": [
         "cortexia",
         "twin",
@@ -188,11 +188,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-11",
-      "front": "[EXP-042] Plasticity equation EQ-066 (Basic Rate-Based Correlation Hebbian Learning Rule)?",
-      "back": "Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. | \\tau_w \\frac{dw_{ij}}{dt} = x_j y_i",
-      "hint": "Plasticity",
+      "front": "What does the Node Degree and Weighted Node Strength state?",
+      "back": "Fundamental local connectivity centrality of brain network node i. | k_i = \\sum_{j=1}^N A_{ij}, \\qquad s_i^{\\mathrm{out}} = \\sum_{j=1}^N W_{ij}, \\qquad s_i^{\\mathrm{in}} = \\sum_{j=1}^N W_{ji}",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-066",
+      "entityId": "EQ-081",
       "tags": [
         "cortexia",
         "twin",
@@ -206,11 +206,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-12",
-      "front": "[EXP-042] Plasticity equation EQ-067 (Oja Multiplicatively Normalized Hebbian PCA Rule)?",
-      "back": "Stabilizes Hebbian learning so weight vector norm converges to 1/sqrt(alpha) along the first principal component. | \\tau_w \\frac{d\\mathbf{w}}{dt} = y\\,\\mathbf{x} - \\alpha y^2 \\mathbf{w}",
-      "hint": "Plasticity",
+      "front": "What does the Watts-Strogatz Local and Global Clustering Coefficient state?",
+      "back": "Fraction of a node's neighbors that are also directly connected to each other (cliquishness). | C_i = \\frac{2t_i}{k_i(k_i - 1)}, \\qquad t_i = \\frac{1}{2}\\sum_{j,h} A_{ij}A_{ih}A_{jh}, \\qquad C = \\frac{1}{N}\\sum_{i=1}^N C_i",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-067",
+      "entityId": "EQ-082",
       "tags": [
         "cortexia",
         "twin",
@@ -224,11 +224,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-13",
-      "front": "[EXP-042] Plasticity equation EQ-068 (Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule)?",
-      "back": "Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M). | \\tau_w \\frac{d\\mathbf{w}}{dt} = y(y - \\theta_M)\\mathbf{x}, \\qquad \\tau_\\theta \\frac{d\\theta_M}{dt} = y^2 - \\theta_M",
-      "hint": "Plasticity",
+      "front": "What does the Characteristic Path Length and Global Efficiency state?",
+      "back": "Quantifies global functional integration capacity across connected and disconnected graphs. | L = \\frac{1}{N(N-1)}\\sum_{i \\neq j} d_{ij}, \\qquad E_{\\mathrm{glob}} = \\frac{1}{N(N-1)}\\sum_{i \\neq j} \\frac{1}{d_{ij}}",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-068",
+      "entityId": "EQ-083",
       "tags": [
         "cortexia",
         "twin",
@@ -242,11 +242,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-14",
-      "front": "[EXP-042] Plasticity equation EQ-069 (Bi & Poo Pair-Based STDP Exponential Timing Window)?",
-      "back": "Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. | \\Delta w(\\Delta t) = \\begin{cases} +A_+(w)\\exp(-\\Delta t/\\tau_+), & \\Delta t = t_{\\mathrm{post}} - t_{\\mathrm{pre}} > 0 \\\\ -A_-(w)\\exp(+\\Delta t/\\tau_-), & \\Delta t < 0 \\end{cases}",
-      "hint": "Plasticity",
+      "front": "What does the Node Betweenness Centrality state?",
+      "back": "Identifies connector hubs acting as bridges along shortest communication paths. | b_i = \\frac{1}{(N-1)(N-2)}\\sum_{\\substack{s \\neq i \\neq t \\\\ s \\neq t}} \\frac{\\sigma_{st}(i)}{\\sigma_{st}}",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-069",
+      "entityId": "EQ-084",
       "tags": [
         "cortexia",
         "twin",
@@ -260,11 +260,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-15",
-      "front": "[EXP-042] Plasticity equation EQ-070 (Online Local Eligibility Trace ODEs for Pair STDP)?",
-      "back": "Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. | \\frac{dx_{\\mathrm{pre}}}{dt} = -\\frac{x_{\\mathrm{pre}}}{\\tau_+} + \\sum_f \\delta(t - t_{\\mathrm{pre}}^{(f)}), \\qquad \\frac{dy_{\\mathrm{post}}}{dt} = -\\frac{y_{\\mathrm{post}}}{\\tau_-} + \\sum_f \\delta(t - t_{\\mathrm{post}}^{(f)})",
-      "hint": "Plasticity",
+      "front": "What does the Newman-Girvan Network Modularity Q state?",
+      "back": "Measures segregation of a brain network into densely intra-connected modules relative to a null model. | Q = \\frac{1}{2m}\\sum_{i,j}\\left[W_{ij} - \\gamma_{\\mathrm{res}}\\frac{s_i s_j}{2m}\\right]\\delta(c_i, c_j)",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EQ-070",
+      "entityId": "EQ-085",
       "tags": [
         "cortexia",
         "twin",
@@ -278,11 +278,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-16",
-      "front": "[EXP-042] Objective of experiment EXP-033 (BCM Sliding-Threshold Orientation Selectivity & Bidirectional Plasticity)?",
-      "back": "Sliding modification threshold theta_M (~ <y^2>) stabilizes synaptic competition so the neuron becomes selective to a single preferred input pattern.",
-      "hint": "Model MODEL-023",
+      "front": "What does the Phase-Locking Value (PLV) state?",
+      "back": "Amplitude-independent measure of inter-site phase synchronization. | \\mathrm{PLV}_{xy} = \\left|\\frac{1}{N_t}\\sum_{n=1}^{N_t} \\exp\\left(j(\\phi_x[n] - \\phi_y[n])\\right)\\right| \\in [0, 1]",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EXP-033",
+      "entityId": "EQ-101",
       "tags": [
         "cortexia",
         "twin",
@@ -296,11 +296,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-17",
-      "front": "[EXP-042] Objective of experiment EXP-034 (Bi & Poo Pair-Based STDP Asymmetric Timing Curve Sweep)?",
-      "back": "Sweeping spike-time difference Delta_t = t_post - t_pre from -100 to +100 ms reproduces the exponential LTP (Delta_t > 0) and LTD (Delta_t < 0) window.",
-      "hint": "Model MODEL-024",
+      "front": "What does the Magnitude-Squared Spectral Coherence state?",
+      "back": "Frequency-resolved linear phase and amplitude coupling between two neural signals. | C_{xy}(f) = \\frac{|P_{xy}(f)|^2}{P_{xx}(f)\\,P_{yy}(f)} \\in [0, 1]",
+      "hint": "Equation",
       "scale": "L5",
-      "entityId": "EXP-034",
+      "entityId": "EQ-102",
       "tags": [
         "cortexia",
         "twin",
@@ -314,11 +314,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-18",
-      "front": "[EXP-042] Objective of experiment EXP-035 (Multiplicative Homeostatic Scaling Under Chronic Deprivation / Hyperdrive)?",
-      "back": "Halving afferent input rate triggers slow multiplicative upscaling of all excitatory weights to restore target firing rate while preserving relative weight ratios.",
-      "hint": "Model MODEL-025",
-      "scale": "L5",
-      "entityId": "EXP-035",
+      "front": "Why does Corpus Callosum matter in this experiment?",
+      "back": "Synchronizes and transfers sensorimotor and associative information between homotopic and heterotopic cortical areas.",
+      "hint": "Biology",
+      "scale": "L7",
+      "entityId": "ANAT-CORPUS-CALLOSUM",
       "tags": [
         "cortexia",
         "twin",
@@ -332,11 +332,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-19",
-      "front": "[EXP-042] Objective of experiment EXP-036 (Dopamine TD-RL Conditioning: US-to-CS Shift & Omission Dip)?",
-      "back": "Across Pavlovian conditioning trials, phasic RPE delta_t transfers from reward delivery (US) to the predictive cue (CS) and dips negative when expected reward is omitted.",
-      "hint": "Model MODEL-026",
-      "scale": "L5",
-      "entityId": "EXP-036",
+      "front": "Why does Thalamus matter in this experiment?",
+      "back": "Gates and transforms sensory, motor, and associative cortico-thalamo-cortical information across wakefulness and sleep.",
+      "hint": "Biology",
+      "scale": "L7",
+      "entityId": "ANAT-THALAMUS",
       "tags": [
         "cortexia",
         "twin",
@@ -350,101 +350,11 @@
     },
     {
       "cardId": "FC-TWIN-EXP-042-20",
-      "front": "[EXP-042] Objective of experiment EXP-037 (Kuramoto Synchronization Transition Across Critical Coupling K_c)?",
-      "back": "Sweeping global coupling K across K_c = 2*gamma transitions the oscillator population from incoherent drift (R ~ 0) to phase-locked coherence (R -> 1).",
-      "hint": "Model MODEL-027",
-      "scale": "L5",
-      "entityId": "EXP-037",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-21",
-      "front": "[EXP-042] Objective of experiment EXP-038 (Connectome Structural-to-Functional Correlation & Rich-Club Hub Lesion)?",
-      "back": "Targeted removal of high-betweenness rich-club connector hubs degrades global efficiency E_glob and FC modularity far faster than random node lesions.",
-      "hint": "Model MODEL-028",
-      "scale": "L5",
-      "entityId": "EXP-038",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-22",
-      "front": "[EXP-042] Objective of experiment EXP-039 (Synthetic Ground-Truth EEG Spectral & Wavelet Resolution Benchmark)?",
-      "back": "Evaluates Butterworth filtering, Welch PSD, STFT, and Morlet wavelets on a multi-component chirp + 10 Hz alpha + 40 Hz gamma burst benchmark signal.",
-      "hint": "Model MODEL-018",
-      "scale": "L5",
-      "entityId": "EXP-039",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-23",
-      "front": "[EXP-042] Objective of experiment EXP-040 (Digital Twin Exp A: Neuronal Excitability -> Synaptic Response -> Microcircuit Synchrony)?",
-      "back": "Coupled pipeline: lowering pyramidal adaptation/leak conductance increases single-cell f-I gain, elevating recurrent AMPA/GABA drive and shifting E/I microcircuit gamma power.",
-      "hint": "Model MODEL-021",
-      "scale": "L5",
-      "entityId": "EXP-040",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-24",
-      "front": "[EXP-042] Objective of experiment EXP-041 (Digital Twin Exp B: Pair STDP Plasticity -> Directed Connectivity -> Population Recall)?",
-      "back": "Coupled pipeline: STDP training under patterned stimulation strengthens recurrent CA3-like assemblies, increasing clustering coefficient and enabling cue-triggered pattern completion.",
-      "hint": "Model MODEL-024",
-      "scale": "L5",
-      "entityId": "EXP-041",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-25",
-      "front": "[EXP-042] Objective of experiment EXP-042 (Digital Twin Exp C: Connectome Coupling & Delays -> Oscillatory Phase Locking -> Signal Analytics)?",
-      "back": "Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.",
-      "hint": "Model MODEL-027",
-      "scale": "L5",
-      "entityId": "EXP-042",
+      "front": "Why does Posterior Cingulate Cortex & Precuneus (PCC) matter in this experiment?",
+      "back": "Core structural and functional connector hub of the Default Mode Network and episodic retrieval circuit.",
+      "hint": "Biology",
+      "scale": "L7",
+      "entityId": "ANAT-PCC",
       "tags": [
         "cortexia",
         "twin",

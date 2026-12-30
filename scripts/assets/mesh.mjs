@@ -1,6 +1,7 @@
 // Small mesh kit for the 3D generators: coloured named parts, common shapes and a dependency-free GLB writer.
 import { writeFileSync } from 'node:fs';
 import * as THREE from 'three';
+import { MeshoptSimplifier } from 'three/examples/jsm/libs/meshopt_simplifier.module.js';
 import { mergeGeometries, mergeVertices } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 
 const V = (p) => new THREE.Vector3(...p);
@@ -25,6 +26,14 @@ export function part(name, color, geoms, { opacity = 1, metal = 0.05, rough = 0.
   const list = (Array.isArray(geoms) ? geoms.flat(3) : [geoms]).map((g) => { const c = g.index ? g.toNonIndexed() : g.clone(); if (!c.attributes.normal) c.computeVertexNormals(); for (const k of Object.keys(c.attributes)) if (k !== 'position' && k !== 'normal') c.deleteAttribute(k); return c; });
   let g = list.length === 1 ? list[0] : mergeGeometries(list); g = mergeVertices(g, 1e-5); return { name, color, opacity, metal, rough, g };
 }
+await MeshoptSimplifier.ready;
+/** Light version of the same parts for distant views: about `keep` of the triangles, every part kept. */
+export const light = (parts, keep = 0.15, error = 0.02) => parts.map((p) => {
+  const idx = Uint32Array.from(p.g.index.array), pos = Float32Array.from(p.g.attributes.position.array), want = Math.max(36, Math.floor((idx.length * keep) / 3) * 3); if (idx.length <= want) return p;
+  // normals split vertices at sharp edges; weld by position first so the surface stays closed
+  const w = new THREE.BufferGeometry(); w.setAttribute('position', new THREE.BufferAttribute(pos, 3)); w.setIndex(new THREE.BufferAttribute(idx, 1)); const m = mergeVertices(w, 1e-6), P = Float32Array.from(m.attributes.position.array), [out] = MeshoptSimplifier.simplify(Uint32Array.from(m.index.array), P, 3, want, error, []);
+  const g = new THREE.BufferGeometry(), map = new Map(), v = [], ix = []; for (const i of out.length ? out : m.index.array) { if (!map.has(i)) { map.set(i, map.size); v.push(P[3 * i], P[3 * i + 1], P[3 * i + 2]); } ix.push(map.get(i)); } g.setAttribute('position', new THREE.Float32BufferAttribute(v, 3)); g.setIndex(ix); g.computeVertexNormals(); return { ...p, g };
+});
 export const triangles = (parts) => parts.reduce((s, p) => s + p.g.index.count / 3, 0);
 
 export function writeGlb(path, parts, extras) {

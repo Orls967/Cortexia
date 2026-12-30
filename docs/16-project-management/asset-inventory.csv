@@ -3062,20 +3062,20 @@ illustrations/datasets/dset-021.svg,11,Kartu dataset,P
 illustrations/datasets/dset-022.svg,11,Kartu dataset,P
 illustrations/digital-twin/comparisons/exp-040-baseline-vs-intervention.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/comparisons/exp-041-baseline-vs-intervention.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/comparisons/exp-042-baseline-vs-intervention.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/comparisons/exp-041-baseline-vs-intervention.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/stages/exp040-s1-cellular-excitability.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/stages/exp040-s2-synaptic-kernels.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/stages/exp040-s3-ei-microcircuit.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/stages/exp040-s4-signal-analytics.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/stages/exp040-s5-functional-context.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp041-s1-connectome-68-scaffold.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp041-s2-delay-kuramoto-oscillators.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp041-s3-spectral-plv-analytics.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp041-s4-systems-oscillation-context.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp042-s1-stdp-rule.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp042-s2-recurrent-training.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp042-s3-recall-probe-analytics.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
-illustrations/digital-twin/stages/exp042-s4-functional-context.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp042-s1-connectome-68-scaffold.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp042-s2-delay-kuramoto-oscillators.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp042-s3-spectral-plv-analytics.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp042-s4-systems-oscillation-context.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp041-s1-stdp-rule.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp041-s2-recurrent-training.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp041-s3-recall-probe-analytics.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
+illustrations/digital-twin/stages/exp041-s4-functional-context.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/twin-exp040-excitability-ping.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/twin-exp041-stdp-recall.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
 illustrations/digital-twin/twin-exp042-connectome-plv.svg,8,"Pipeline, tahap dan perbandingan Digital Twin",P
@@ -4267,8 +4267,8 @@ notebooks-ipynb/nb-model-026.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
 notebooks-ipynb/nb-model-027.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
 notebooks-ipynb/nb-model-028.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
 notebooks-ipynb/nb-twin-exp-040-excitability.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
-notebooks-ipynb/nb-twin-exp-041-connectome-plv.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
-notebooks-ipynb/nb-twin-exp-042-stdp-recall.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
+notebooks-ipynb/nb-twin-exp-042-connectome-plv.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
+notebooks-ipynb/nb-twin-exp-041-stdp-recall.ipynb,11,Unduhan Jupyter per model/Twin/analitik,P
 onboarding/gestures-touch-mobile-uces.svg,2,"Dialog bantuan ""Tur & pintasan"" per modul",P
 onboarding/shortcuts-3d-studios.svg,2,"Dialog bantuan ""Tur & pintasan"" per modul",P
 onboarding/shortcuts-comp-lab.svg,2,"Dialog bantuan ""Tur & pintasan"" per modul",P
@@ -4659,7 +4659,7 @@ quizzes/quiz-mod-11.json,12,Kuis per topik di `/learn`,P
 quizzes/quiz-mod-12.json,12,Kuis per topik di `/learn`,P
 quizzes/quiz-twin-exp-040.json,12,Kuis per topik di `/learn`,P
 quizzes/quiz-twin-exp-041.json,12,Kuis per topik di `/learn`,P
-quizzes/quiz-twin-exp-042.json,12,Kuis per topik di `/learn`,P
+quizzes/quiz-twin-exp-041.json,12,Kuis per topik di `/learn`,P
 samples/analytics-groundtruth/gt-analytic-001.json,10,Uji otomatis 26 metode + sinyal demo,R
 samples/analytics-groundtruth/gt-analytic-002.json,10,Uji otomatis 26 metode + sinyal demo,R
 samples/analytics-groundtruth/gt-analytic-003.json,10,Uji otomatis 26 metode + sinyal demo,R
@@ -5537,7 +5537,7 @@ worksheets/ws-08-knowledge-graph-reproducibility.pdf,12,Lembar praktikum SVG/PDF
 worksheets/ws-08-knowledge-graph-reproducibility.svg,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
 worksheets/ws-dt-01-exp040-excitability-synchrony.pdf,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
 worksheets/ws-dt-01-exp040-excitability-synchrony.svg,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
-worksheets/ws-dt-02-exp041-connectome-plv-delays.pdf,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
-worksheets/ws-dt-02-exp041-connectome-plv-delays.svg,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
-worksheets/ws-dt-03-exp042-stdp-sequence-recall.pdf,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
-worksheets/ws-dt-03-exp042-stdp-sequence-recall.svg,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
+worksheets/ws-dt-03-exp042-connectome-plv-delays.pdf,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
+worksheets/ws-dt-03-exp042-connectome-plv-delays.svg,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
+worksheets/ws-dt-02-exp041-stdp-sequence-recall.pdf,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P
+worksheets/ws-dt-02-exp041-stdp-sequence-recall.svg,12,Lembar praktikum SVG/PDF di `/learn` dan modul terkait,P

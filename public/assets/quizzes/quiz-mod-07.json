@@ -23,7 +23,7 @@
         "MODEL-027"
       ],
       "linkedEquations": [
-        "EQ-077"
+        "EQ-061"
       ],
       "references": [
         "REF-KURAMOTO-1984"
@@ -46,7 +46,7 @@
       ],
       "linkedEquations": [],
       "references": [
-        "REF-BUZSAKI-2006"
+        "REF-KANDEL-2021"
       ]
     },
     {
@@ -65,7 +65,7 @@
         "MODEL-018"
       ],
       "linkedEquations": [
-        "EQ-045"
+        "EQ-055"
       ],
       "references": [
         "REF-JANSEN-RIT-1995"
@@ -87,10 +87,10 @@
         "MODEL-028"
       ],
       "linkedEquations": [
-        "EQ-080"
+        "EQ-081"
       ],
       "references": [
-        "REF-SPORNS-2010"
+        "REF-BULLMORE-2009"
       ]
     },
     {
@@ -109,10 +109,10 @@
         "MODEL-028"
       ],
       "linkedEquations": [
-        "EQ-079"
+        "EQ-080"
       ],
       "references": [
-        "REF-SPORNS-2010"
+        "REF-BULLMORE-2009"
       ]
     },
     {
@@ -131,10 +131,10 @@
         "MODEL-027"
       ],
       "linkedEquations": [
-        "EQ-077"
+        "EQ-061"
       ],
       "references": [
-        "REF-DECO-2011"
+        "REF-BREAKSPEAR-2017"
       ]
     }
   ]

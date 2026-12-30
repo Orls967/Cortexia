@@ -2,7 +2,7 @@
 
 **Document ID:** `DOC-PM-006`  
 **Status:** Living document (Phase 1 QA & Deployment)  
-**Last Updated:** 2026-11-16
+**Last Updated:** 2026-12-30
 
 ---
 
@@ -37,6 +37,17 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-19 | E2E (Playwright + axe), performance benchmarks | DONE | `tests/e2e/cortexia.spec.ts` (6/6 passed), `scripts/run-benchmarks.mjs` (43.9 KB gz, 0.78 ms search) |
 | CP-20 | CI workflow + GitHub Pages deployment + live verification | DONE | `.github/workflows/ci-deploy.yml`, `https://orls967.github.io/Cortexia/` (`npm run e2e:live` 6/6 passed) |
 | CP-21 | Final completion report | DONE | `docs/16-project-management/COMPLETION_REPORT.md` |
+
+### Asset integration (branch `feat/asset-integration`, plan in `ASSET_INTEGRATION_PLAN.md`)
+
+| # | Step | Status | Evidence |
+|---|---|---|---|
+| CP-22 | Phase 0: placement table, asset index, shared viewers, audit | DONE | `scripts/asset-placements.mjs`, `npm run audit:assets` |
+| CP-23 | Phase 1a: figures, analysis tests, simulator exports, dataset previews rebuilt from kernels and registries | DONE | `scripts/assets/gen-*.mjs` |
+| CP-24 | Phase 1b: 290 3D models rebuilt (anatomy, sections, vessels, cells, organelles, molecules) with matching light versions | DONE | `scripts/assets/gen-3d-{anatomy,cells,molecules}.mjs`; view with `scripts/assets/sheet3d.mjs` |
+| CP-25 | Phase 1c: EXP-041/042 swap, quiz links, synonyms and twin decks aligned with the registries | DONE | `registries/`, `scripts/assets/gen-worksheet-pdf.mjs` |
+| CP-26 | Phase 1d: Digital Twin stage figures, engineering diagrams, mask icons | IN PROGRESS | |
+| CP-27 | Phases 2–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 

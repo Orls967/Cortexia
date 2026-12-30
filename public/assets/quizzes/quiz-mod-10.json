@@ -21,11 +21,9 @@
       "rationale": "By Nyquist-Shannon sampling theorem, f_Nyquist = fs / 2 = 125 Hz is the maximum unaliased frequency.",
       "linkedEntities": [],
       "linkedEquations": [
-        "EQ-082"
+        "EQ-089"
       ],
-      "references": [
-        "REF-COHEN-2014"
-      ]
+      "references": []
     },
     {
       "id": "Q-MOD-10-02",
@@ -41,10 +39,10 @@
       "rationale": "Segment averaging trades modest frequency resolution for much cleaner variance reduction in stochastic neural spectra.",
       "linkedEntities": [],
       "linkedEquations": [
-        "EQ-083"
+        "EQ-090"
       ],
       "references": [
-        "REF-COHEN-2014"
+        "REF-WELCH-1967"
       ]
     },
     {
@@ -61,10 +59,10 @@
       "rationale": "Instantaneous phase from the analytic signal is physically meaningful only for narrowband monocomponent oscillations.",
       "linkedEntities": [],
       "linkedEquations": [
-        "EQ-086"
+        "EQ-101"
       ],
       "references": [
-        "REF-COHEN-2014"
+        "REF-LACHAUX-1999"
       ]
     },
     {
@@ -81,10 +79,10 @@
       "rationale": "Heisenberg-Gabor uncertainty imposes a direct tradeoff: more wavelet cycles narrow spectral bandwidth while lengthening temporal support.",
       "linkedEntities": [],
       "linkedEquations": [
-        "EQ-085"
+        "EQ-092"
       ],
       "references": [
-        "REF-COHEN-2014"
+        "REF-TALLON-BAUDRY-1996"
       ]
     },
     {
@@ -101,11 +99,9 @@
       "rationale": "Applying the filter forward and backward yields zero phase delay (crucial for ERP latencies like P300), though unsuitable for strict causal real-time onset checks.",
       "linkedEntities": [],
       "linkedEquations": [
-        "EQ-084"
+        "EQ-087"
       ],
-      "references": [
-        "REF-COHEN-2014"
-      ]
+      "references": []
     },
     {
       "id": "Q-MOD-10-06",
@@ -121,10 +117,10 @@
       "rationale": "Quasi-static volume conduction creates spurious zero-phase-lag correlation; weighted Phase Lag Index (wPLI) discards zero-lag components.",
       "linkedEntities": [],
       "linkedEquations": [
-        "EQ-086"
+        "EQ-102"
       ],
       "references": [
-        "REF-COHEN-2014"
+        "REF-LACHAUX-1999"
       ]
     }
   ]

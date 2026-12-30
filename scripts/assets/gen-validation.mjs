@@ -12,7 +12,7 @@ const OFF = { kind: 'none', amplitude: 0 }, step = (a, startMs = 5) => ({ kind: 
 const ok = (m, o) => { if (o.status === 'DIVERGED' || (o.t.length < 2 && !o.spikes)) throw new Error(`${m.id}: run ended with status ${o.status}`); return o; };
 
 await withKernels(async (K) => {
-  const { configWith, presetConfig } = K, M = (n) => K.MODELS.find((m) => m.id === `MODEL-${String(n).padStart(3, '0')}`);
+  const { presetConfig } = K, M = (n) => K.MODELS.find((m) => m.id === `MODEL-${String(n).padStart(3, '0')}`);
   const { runValidation } = await K.load('/src/kernels/validation/cases.ts');
   const graphs = await K.load('/src/kernels/models/graphs.ts'), ga = await K.load('/src/kernels/analytics/graph.ts');
   const run = (n, o = {}) => { const m = M(n), { preset, ...rest } = o; const base = preset ? presetConfig(m, m.presets.find((p) => p.id === preset)) : K.defaultConfig(m); return ok(m, m.run({ ...base, ...rest, stimulus: { ...base.stimulus, ...(rest.stimulus ?? {}) }, params: { ...base.params, ...(rest.params ?? {}) } })); };

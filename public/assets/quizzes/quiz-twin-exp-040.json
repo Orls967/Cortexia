@@ -45,7 +45,7 @@
         "MODEL-001"
       ],
       "linkedEquations": [
-        "EQ-011"
+        "EQ-012"
       ],
       "references": [
         "REF-HILLE-2001"
@@ -67,7 +67,7 @@
         "MODEL-001"
       ],
       "linkedEquations": [
-        "EQ-013"
+        "EQ-020"
       ],
       "references": [
         "REF-HH-1952"
@@ -106,7 +106,7 @@
       "correctIndex": 1,
       "rationale": "Because Nav1.1 is enriched in fast-spiking GABAergic interneurons, reduced Na+ current weakens inhibitory control and elevates E/I ratio.",
       "linkedEntities": [
-        "CELL-PV-BASKET",
+        "CELL-INTERNEURON-PV-BASKET",
         "MODEL-001"
       ],
       "linkedEquations": [],

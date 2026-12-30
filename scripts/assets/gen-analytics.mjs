@@ -14,7 +14,7 @@ await withKernels(async (K) => {
   const raw = JSON.parse(readFileSync(join(ROOT, 'registries/analysis-methods/analysis-methods.json'), 'utf8')), methods = Array.isArray(raw) ? raw : raw.items;
   const fs = 256, r = random(42), sine = (n, parts, noise = 0) => R6(seq(n, (i) => parts.reduce((s, [f, a, p = 0]) => s + a * Math.sin((2 * Math.PI * f * i) / fs + p), 0) + noise * r.n()));
   const poisson = (rate, T, rr = r) => { const o = []; for (let t = rr.e(1000 / rate); t < T; t += rr.e(1000 / rate)) o.push(+t.toFixed(3)); return o; };
-  const mat = (w, n) => seq(n, (i) => Array.from(w.slice(i * n, (i + 1) * n), (v) => +v.toPrecision(6))), flat = (m) => Float64Array.from(m.flat());
+  const mat = (w, n) => seq(n, (i) => Array.from(w.slice(i * n, (i + 1) * n), (v) => +v.toPrecision(6)));
   const sw = (() => { const n = 20, w = graphs.ringLattice(n, 4).slice(); const cut = (i, j, k) => { w[i * n + j] = w[j * n + i] = 0; w[i * n + k] = w[k * n + i] = 1; }; cut(0, 1, 10); cut(5, 6, 15); cut(12, 13, 3); return { n, w }; })();
   const mod = (() => { const n = 12, w = new Float64Array(n * n); for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) { const same = Math.floor(i / 4) === Math.floor(j / 4), v = same ? 0.6 + 0.4 * r.u() : r.u() < 0.2 ? 0.2 * r.u() : 0; w[i * n + j] = w[j * n + i] = +v.toPrecision(4); } return { n, w }; })();
 
