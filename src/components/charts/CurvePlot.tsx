@@ -3,6 +3,7 @@ import type { Curve } from '../../kernels/core/types';
 import { ChartDataTableToggle, computeSeriesSummary } from '../ui/DataTableModal';
 import { formatNum, OKABE_ITO } from './palette';
 import { useCanvasWidth } from './useCanvasWidth';
+import { useChartColors } from './useChartColors';
 
 export interface CurveSeries {
   key: string;
@@ -24,6 +25,7 @@ interface CurvePlotProps {
 export function CurvePlot({ title, xLabel, yLabel, curves, height = 220 }: CurvePlotProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const canvasWidth = useCanvasWidth(canvasRef, 460);
+  const paint = useChartColors();
   const [readout, setReadout] = useState<string>('');
 
   const bounds = useMemo(() => {
@@ -54,7 +56,7 @@ export function CurvePlot({ title, xLabel, yLabel, curves, height = 220 }: Curve
     if (!ctx) return;
     ctx.scale(dpr, dpr);
 
-    ctx.fillStyle = '#090d16';
+    ctx.fillStyle = paint('var(--bg-surface-deep)');
     ctx.fillRect(0, 0, w, h);
 
     const padL = 56, padR = 16, padT = 12, padB = 34;
@@ -63,10 +65,10 @@ export function CurvePlot({ title, xLabel, yLabel, curves, height = 220 }: Curve
     const toX = (v: number) => padL + ((v - bounds.xMin) / (bounds.xMax - bounds.xMin)) * pw;
     const toY = (v: number) => padT + ph - ((v - bounds.yMin) / (bounds.yMax - bounds.yMin)) * ph;
 
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+    ctx.strokeStyle = paint('color-mix(in srgb, var(--text-muted) 14%, transparent)');
     ctx.lineWidth = 1;
     ctx.font = '10px JetBrains Mono, monospace';
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     for (let i = 0; i <= 4; i++) {
       const f = i / 4;
       const gy = padT + ph * (1 - f);
@@ -84,8 +86,8 @@ export function CurvePlot({ title, xLabel, yLabel, curves, height = 220 }: Curve
       const len = Math.min(c.curve.x.length, c.curve.y.length);
       if (len === 0) return;
       ctx.save();
-      ctx.strokeStyle = color;
-      ctx.fillStyle = color;
+      ctx.strokeStyle = paint(color);
+      ctx.fillStyle = paint(color);
       ctx.lineWidth = 1.7;
       if (c.dashed) ctx.setLineDash([5, 4]);
       if (!c.points || len < 80) {
@@ -112,7 +114,7 @@ export function CurvePlot({ title, xLabel, yLabel, curves, height = 220 }: Curve
       ctx.restore();
     });
 
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     ctx.font = '11px Inter, sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText(xLabel, padL + pw / 2, h - 5);
@@ -124,7 +126,7 @@ export function CurvePlot({ title, xLabel, yLabel, curves, height = 220 }: Curve
       ctx.fillText(yLabel, 0, 0);
       ctx.restore();
     }
-  }, [curves, bounds, height, canvasWidth, xLabel, yLabel]);
+  }, [curves, bounds, height, canvasWidth, xLabel, yLabel, paint]);
 
   const rows = useMemo(() => curves.map((c) => computeSeriesSummary(c.label, c.curve.y)), [curves]);
 

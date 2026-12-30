@@ -1,36 +1,69 @@
 {
-  "name": "CORTEXIA \u2014 Computational Neuroscience & Brain Systems Platform",
-  "short_name": "CORTEXIA",
-  "start_url": "/Cortexia/",
-  "scope": "/Cortexia/",
-  "display": "standalone",
-  "background_color": "#0a0e17",
-  "theme_color": "#38bdf8",
-  "description": "Interactive 4-studio 3D brain atlas, 28 biophysical & network simulators, neural analytics, and 774-node scientific knowledge graph.",
-  "icons": [
+ "name": "CORTEXIA: Platform Neurosains Komputasional & Sistem Otak",
+ "short_name": "CORTEXIA",
+ "lang": "id",
+ "description": "Jelajahi otak dalam 3D, jalankan 28 model neuron dan jaringan, dan analisis sinyalnya di peramban. Untuk belajar dan riset; bukan alat klinis.",
+ "id": "/Cortexia/",
+ "start_url": "/Cortexia/",
+ "scope": "/Cortexia/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#0A0E17",
+ "theme_color": "#0A0E17",
+ "categories": [
+  "education",
+  "science"
+ ],
+ "icons": [
+  {
+   "src": "/Cortexia/assets/icons/pwa/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/Cortexia/assets/icons/pwa/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/Cortexia/assets/icons/pwa/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Laboratorium Hodgkin–Huxley",
+   "url": "/Cortexia/lab/MODEL-001",
+   "icons": [
     {
-      "src": "/Cortexia/assets/icons/pwa/icon-192.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "/Cortexia/assets/icons/pwa/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png"
+     "src": "/Cortexia/assets/icons/pwa/icon-192.png",
+     "sizes": "192x192"
     }
-  ],
-  "shortcuts": [
+   ]
+  },
+  {
+   "name": "Atlas otak 3D",
+   "url": "/Cortexia/explore/anatomy",
+   "icons": [
     {
-      "name": "Hodgkin-Huxley Lab",
-      "url": "/Cortexia/lab/MODEL-001"
-    },
-    {
-      "name": "Whole-Brain 3D Atlas",
-      "url": "/Cortexia/explore/anatomy"
-    },
-    {
-      "name": "Knowledge Explorer",
-      "url": "/Cortexia/knowledge"
+     "src": "/Cortexia/assets/icons/pwa/icon-192.png",
+     "sizes": "192x192"
     }
-  ]
+   ]
+  },
+  {
+   "name": "Pustaka pengetahuan",
+   "url": "/Cortexia/knowledge",
+   "icons": [
+    {
+     "src": "/Cortexia/assets/icons/pwa/icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
 }

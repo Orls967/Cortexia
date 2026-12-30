@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { ChartDataTableToggle, computeSeriesSummary } from '../ui/DataTableModal';
 import { formatNum, OKABE_ITO, TRACE_DASH } from './palette';
 import { useCanvasWidth } from './useCanvasWidth';
+import { useChartColors } from './useChartColors';
 
 export interface TraceSeriesInput {
   key: string;
@@ -35,6 +36,7 @@ export function TraceCanvasPlot({
 }: TraceCanvasPlotProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const canvasWidth = useCanvasWidth(canvasRef, 520);
+  const paint = useChartColors();
   const [hoverIdx, setHoverIdx] = useState<number | null>(null);
 
   const bounds = useMemo(() => {
@@ -74,7 +76,7 @@ export function TraceCanvasPlot({
     if (!ctx) return;
     ctx.scale(dpr, dpr);
 
-    ctx.fillStyle = '#090d16';
+    ctx.fillStyle = paint('var(--bg-surface-deep)');
     ctx.fillRect(0, 0, w, h);
 
     const padL = 56, padR = 16, padT = 12, padB = 34;
@@ -84,10 +86,10 @@ export function TraceCanvasPlot({
     const toY = (v: number) => padT + ph - ((v - bounds.yMin) / (bounds.yMax - bounds.yMin)) * ph;
 
     // Grid
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+    ctx.strokeStyle = paint('color-mix(in srgb, var(--text-muted) 14%, transparent)');
     ctx.lineWidth = 1;
     ctx.font = '10px JetBrains Mono, monospace';
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     for (let i = 0; i <= 4; i++) {
       const f = i / 4;
       const gy = padT + ph * (1 - f);
@@ -115,7 +117,7 @@ export function TraceCanvasPlot({
     if (thresholdY !== undefined && thresholdY >= bounds.yMin && thresholdY <= bounds.yMax) {
       const ty = toY(thresholdY);
       ctx.save();
-      ctx.strokeStyle = '#F59E0B';
+      ctx.strokeStyle = paint('var(--accent-indicator-amber)');
       ctx.setLineDash([4, 4]);
       ctx.beginPath();
       ctx.moveTo(padL, ty);
@@ -131,7 +133,7 @@ export function TraceCanvasPlot({
       const len = Math.min(n, s.data.length);
       if (len < 2) return;
       ctx.save();
-      ctx.strokeStyle = s.color ?? OKABE_ITO[si % OKABE_ITO.length]!;
+      ctx.strokeStyle = paint(s.color ?? OKABE_ITO[si % OKABE_ITO.length]!);
       ctx.lineWidth = 1.6;
       if (s.dashed) ctx.setLineDash(TRACE_DASH[(si + 1) % TRACE_DASH.length]!);
       ctx.beginPath();
@@ -182,7 +184,7 @@ export function TraceCanvasPlot({
     // Hover crosshair
     if (hoverIdx !== null && hoverIdx >= 0 && hoverIdx < x.length) {
       const hx = toX(x[hoverIdx]!);
-      ctx.strokeStyle = 'rgba(241, 245, 249, 0.45)';
+      ctx.strokeStyle = paint('color-mix(in srgb, var(--text-primary) 45%, transparent)');
       ctx.lineWidth = 1;
       ctx.beginPath();
       ctx.moveTo(hx, padT);
@@ -191,7 +193,7 @@ export function TraceCanvasPlot({
     }
 
     // Axis labels
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     ctx.font = '11px Inter, sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText(xLabel, padL + pw / 2, h - 5);
@@ -203,7 +205,7 @@ export function TraceCanvasPlot({
       ctx.fillText(yLabel, 0, 0);
       ctx.restore();
     }
-  }, [x, series, bounds, height, canvasWidth, hoverIdx, thresholdY, xLabel, yLabel]);
+  }, [x, series, bounds, height, canvasWidth, hoverIdx, thresholdY, xLabel, yLabel, paint]);
 
   const summaryRows = useMemo(
     () => series.map((s) => computeSeriesSummary(s.label, s.data, s.unit)),

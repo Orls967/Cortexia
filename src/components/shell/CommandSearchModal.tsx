@@ -1,8 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
+import { entityIcon } from '../../data/entityIcons';
 import { loadIndex, type EntityIndex } from '../../data/registry';
+import { loadSearchAliases } from '../../data/searchAliases';
 import { resolveEntityRoute, searchEntities } from '../../data/routeResolver';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { AssetIcon } from '../media/AssetIcon';
+import { EmptyState } from '../ui/EmptyState';
 
 export function CommandSearchModal() {
   const open = useSelectionStore((s) => s.searchOpen);
@@ -11,6 +15,7 @@ export function CommandSearchModal() {
   const navigate = useNavigate();
 
   const [index, setIndex] = useState<EntityIndex | null>(null);
+  const [aliases, setAliases] = useState<Map<string, string[]> | null>(null);
   const [query, setQuery] = useState('');
   const [activeIdx, setActiveIdx] = useState(0);
   const inputRef = useRef<HTMLInputElement | null>(null);
@@ -18,6 +23,7 @@ export function CommandSearchModal() {
   useEffect(() => {
     if (open) {
       loadIndex().then(setIndex).catch(() => {});
+      loadSearchAliases().then(setAliases).catch(() => { /* names and definitions still work */ });
       setTimeout(() => inputRef.current?.focus(), 20);
     }
   }, [open]);
@@ -28,7 +34,7 @@ export function CommandSearchModal() {
     setOpen(false);
   };
 
-  const results = useMemo(() => (index ? searchEntities(index, query, 24) : []), [index, query]);
+  const results = useMemo(() => (index ? searchEntities(index, query, 24, aliases) : []), [index, query, aliases]);
 
   if (!open) return null;
 
@@ -66,7 +72,7 @@ export function CommandSearchModal() {
             type="search"
             className="cx-input"
             style={{ flex: 1 }}
-            placeholder="Search brain structures, cells, channels, models, equations, or prefix (anat:, model:, eq:, ref:)…"
+            placeholder="Search structures, cells, genes, models, equations, authors…"
             value={query}
             onChange={(e) => { setQuery(e.target.value); setActiveIdx(0); }}
             onKeyDown={(e) => {
@@ -95,8 +101,8 @@ export function CommandSearchModal() {
                 gap: 10,
                 padding: '7px 10px',
                 borderRadius: 6,
-                background: idx === activeIdx ? 'rgba(56, 189, 248, 0.14)' : '#0d1422',
-                border: idx === activeIdx ? '1px solid rgba(56, 189, 248, 0.45)' : '1px solid transparent',
+                background: idx === activeIdx ? 'color-mix(in srgb, var(--accent-ice-blue) 14%, transparent)' : 'var(--bg-surface-sub)',
+                border: idx === activeIdx ? '1px solid color-mix(in srgb, var(--accent-ice-blue) 45%, transparent)' : '1px solid transparent',
               }}
             >
               <button
@@ -105,6 +111,7 @@ export function CommandSearchModal() {
                 onClick={() => choose(item.id, 'inspect')}
               >
                 <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
+                  <AssetIcon path={entityIcon(item.id)} size={15} />
                   <strong style={{ fontSize: 13 }}>{item.name}</strong>
                   <span className="cx-badge tabular" style={{ fontSize: 10 }}>{item.id}</span>
                   <span className="cx-badge tabular" style={{ fontSize: 10 }}>{item.scale}</span>
@@ -119,7 +126,9 @@ export function CommandSearchModal() {
             </div>
           ))}
           {index && results.length === 0 && (
-            <div className="cx-banner">No matching scientific entity found for "{query}".</div>
+            <EmptyState image="illustrations/states/state-empty-search.svg" title={`Nothing found for “${query}”`} role="status">
+              <p>Try a shorter word, an Indonesian, Spanish or German name, a gene symbol, or a prefix such as anat: or model:.</p>
+            </EmptyState>
           )}
         </div>
       </div>

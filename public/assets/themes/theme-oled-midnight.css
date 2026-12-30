@@ -1,13 +1,33 @@
-/* CORTEXIA Theme: oled-midnight — Drop-in override for src/styles/tokens.css */
+/* CORTEXIA theme: OLED midnight. Loaded by the theme menu; overrides src/styles/tokens.css. */
 :root[data-theme="oled-midnight"] {
+  color-scheme: dark;
   --bg-canvas-primary: #000000;
   --bg-panel-elevated: #060911;
   --bg-inspector-dock: #0c1220;
+  --bg-surface-sub: #04070e;
+  --bg-surface-deep: #000000;
+  --bg-header-dock: #070b15;
+  --bg-control-input: #121a2b;
+  --bg-hover: #1a2540;
+  --border-subtle: #182135;
+  --border-strong: #2f3d57;
   --text-primary: #f8fafc;
   --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
   --accent-ice-blue: #38bdf8;
+  --accent-neural-cyan: #06b6d4;
   --accent-activity-violet: #a855f7;
   --accent-indicator-amber: #f59e0b;
+  --accent-yellow: #eab308;
   --status-valid-emerald: #10b981;
   --status-error-rose: #f43f5e;
+  --tint-blue: #bae6fd;
+  --tint-violet: #e9d5ff;
+  --tint-amber: #fde68a;
+  --tint-emerald: #6ee7b7;
+  --tint-rose: #fda4af;
+  --btn-primary: #0369a1;
+  --btn-primary-hover: #075985;
+  --btn-primary-text: #ffffff;
+  --shadow-popover: 0 12px 32px rgba(2, 6, 23, 0.72);
 }

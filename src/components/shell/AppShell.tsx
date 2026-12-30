@@ -1,22 +1,32 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { GUIDED_PATH, stepIndex } from '../../data/learningPath';
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { SCALES, SCALE_INFO } from '../../data/types';
 import { resolveEntityRoute } from '../../data/routeResolver';
 import { useJobStatusStore } from '../../stores/jobStatusStore';
+import { assetUrl } from '../../data/assets';
+import { playEvent } from '../../data/sound';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { useUiStore } from '../../stores/uiStore';
+import { AssetIcon } from '../media/AssetIcon';
 import { UCESInspectorDrawer } from '../uces/UCESInspectorDrawer';
 import { UCESTooltipPortal } from '../uces/UCESTooltipPortal';
 import { ErrorBoundary } from '../ui/ErrorBoundary';
 import { CommandSearchModal } from './CommandSearchModal';
+import { PreferencesMenu } from './PreferencesMenu';
+
+const HelpDialog = lazy(() => import('./HelpDialog'));
+const TourOverlay = lazy(() => import('./TourOverlay'));
 
 const ENVIRONMENTS = [
-  { key: 'explore', label: 'Explore', to: '/explore/observatory' },
-  { key: 'lab', label: 'Laboratory', to: '/lab' },
-  { key: 'analytics', label: 'Analytics', to: '/analytics/signals' },
-  { key: 'knowledge', label: 'Knowledge', to: '/knowledge' },
-  { key: 'research', label: 'Research', to: '/research' },
+  { key: 'explore', label: 'Explore', to: '/explore/observatory', icon: 'env-explore' },
+  { key: 'lab', label: 'Laboratory', to: '/lab', icon: 'env-lab' },
+  { key: 'analytics', label: 'Analytics', to: '/analytics/signals', icon: 'env-analytics' },
+  { key: 'knowledge', label: 'Knowledge', to: '/knowledge', icon: 'env-knowledge' },
+  { key: 'research', label: 'Research', to: '/research', icon: 'env-research' },
 ] as const;
+
+const MODULE_ICON: Record<string, string> = { 'MOD-01': 'mod-01-observatory', 'MOD-02': 'mod-02-anatomy', 'MOD-03': 'mod-03-cellular', 'MOD-04': 'mod-04-molecular', 'MOD-05': 'mod-05-synaptic', 'MOD-06': 'mod-06-connectomics', 'MOD-07': 'mod-07-physiology', 'MOD-08': 'mod-08-lab', 'MOD-09': 'mod-09-systems', 'MOD-10': 'mod-10-cognitive', 'MOD-11': 'mod-11-analytics', 'MOD-12': 'mod-12-knowledge' };
 
 const SUB_RAILS: Record<string, { label: string; to: string; tag: string }[]> = {
   explore: [
@@ -100,10 +110,16 @@ export function AppShell() {
   const notifications = useSelectionStore((s) => s.notifications);
   const dismissNotification = useSelectionStore((s) => s.dismissNotification);
 
+  const help = useUiStore((s) => s.help);
+  const tour = useUiStore((s) => s.tour);
+  const setHelp = useUiStore((s) => s.setHelp);
+
   const jobStatus = useJobStatusStore((s) => s.jobStatus);
   const progress = useJobStatusStore((s) => s.progress);
   const progressLabel = useJobStatusStore((s) => s.progressLabel);
   const cancelActiveJob = useJobStatusStore((s) => s.cancel);
+
+  useEffect(() => { if (jobStatus === 'COMPLETED') playEvent('sim-job-complete'); }, [jobStatus]);
 
   const env = currentEnv(location.pathname);
   const railLinks = SUB_RAILS[env] ?? SUB_RAILS.explore!;
@@ -142,6 +158,9 @@ export function AppShell() {
       } else if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'i') {
         e.preventDefault();
         toggleInspector();
+      } else if (!inInput && e.key === '?') {
+        e.preventDefault();
+        setHelp('keys');
       } else if (!inInput && !e.metaKey && !e.ctrlKey && e.key.toLowerCase() === 'k' && selectedId) {
         e.preventDefault();
         navigate(resolveEntityRoute(selectedId).knowledgePath);
@@ -149,7 +168,7 @@ export function AppShell() {
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [setSearchOpen, toggleInspector, selectedId, navigate]);
+  }, [setSearchOpen, setHelp, toggleInspector, selectedId, navigate]);
 
   // The drawer closes on Escape, on its backdrop and when one of its links is followed.
   useEffect(() => {
@@ -163,7 +182,7 @@ export function AppShell() {
 
   return (
     <div className="cx-shell">
-      <header className="cx-topbar">
+      <header className="cx-topbar" data-tour="topbar">
         <div className="cx-topbar-left">
           <button
             type="button"
@@ -173,10 +192,10 @@ export function AppShell() {
             aria-controls="module-rail"
             onClick={() => setMobileRailOpen((o) => !o)}
           >
-            ☰
+            <AssetIcon path="icons/ui/ui-menu.svg" size={16} />
           </button>
           <Link to="/" className="cx-brand" aria-label="CORTEXIA home">
-            <span style={{ color: 'var(--accent-ice-blue)' }}>◈</span> CORTEXIA
+            <img src={assetUrl('brand/cortexia-mark-color.svg')} alt="" width={22} height={22} /> CORTEXIA
           </Link>
           <nav className="cx-env-nav" aria-label="Work Environments">
             {ENVIRONMENTS.map((item) => (
@@ -185,7 +204,7 @@ export function AppShell() {
                 to={item.to}
                 className={() => `cx-env-link${env === item.key ? ' active' : ''}`}
               >
-                {item.label}
+                <AssetIcon path={`icons/environments/${item.icon}.svg`} size={14} /> {item.label}
               </NavLink>
             ))}
           </nav>
@@ -198,7 +217,7 @@ export function AppShell() {
             onClick={() => setSearchOpen(true)}
             aria-label="Open Global Scientific Search"
           >
-            Search <kbd className="tabular cx-kbd-hint" style={{ color: 'var(--text-secondary)', fontSize: 10 }}>⌘K</kbd>
+            <AssetIcon path="icons/ui/ui-search.svg" size={14} /> Search <kbd className="tabular cx-kbd-hint" style={{ color: 'var(--text-secondary)', fontSize: 10 }}>⌘K</kbd>
           </button>
           <button
             type="button"
@@ -206,9 +225,11 @@ export function AppShell() {
             onClick={toggleInspector}
             aria-pressed={inspectorOpen}
             aria-label="Toggle UCES Inspector"
+            data-tour="inspector"
           >
-            Inspector
+            <AssetIcon path="icons/ui/ui-inspector.svg" size={14} /> Inspector
           </button>
+          <PreferencesMenu />
         </div>
       </header>
 
@@ -258,7 +279,7 @@ export function AppShell() {
             title={desktopRailCollapsed ? 'Expand module rail' : 'Collapse module rail'}
             onClick={() => setDesktopRailCollapsed((c) => !c)}
           >
-            {desktopRailCollapsed ? '»' : '«'}
+            <AssetIcon path={`icons/ui/ui-rail-${desktopRailCollapsed ? 'expand' : 'collapse'}.svg`} size={14} />
           </button>
           <div className="cx-rail-section">{env} modules</div>
           {railLinks.map((item) => (
@@ -269,8 +290,8 @@ export function AppShell() {
               className={({ isActive }) => `cx-rail-link${isActive ? ' active' : ''}`}
               onClick={() => setMobileRailOpen(false)}
             >
-              <span>{item.label}</span>
-              <span className="tabular" style={{ fontSize: 10, color: 'var(--text-secondary)' }}>{item.tag}</span>
+              <span>{MODULE_ICON[item.tag] && <><AssetIcon path={`icons/modules/${MODULE_ICON[item.tag]}.svg`} size={15} /> </>}{item.label}</span>
+              <span className="tabular" style={{ fontSize: 10, color: 'var(--text-secondary)', whiteSpace: 'nowrap', flexShrink: 0 }}>{item.tag}</span>
             </NavLink>
           ))}
           <div className="cx-rail-section" style={{ marginTop: 10 }}>Scale Scope ({activeScale})</div>
@@ -283,7 +304,7 @@ export function AppShell() {
           </div>
         </aside>
 
-        <main className="cx-main" id="main-content">
+        <main className="cx-main" id="main-content" data-tour="viewport">
           <ErrorBoundary>
             <Outlet />
           </ErrorBoundary>
@@ -318,7 +339,7 @@ export function AppShell() {
                 <strong style={{ fontSize: 12 }}>{n.title}</strong>
                 {n.detail && <div style={{ fontSize: 11 }}>{n.detail}</div>}
               </div>
-              <button type="button" className="cx-btn" style={{ padding: '2px 6px', fontSize: 10, height: 22 }} onClick={() => dismissNotification(n.id)}>✕</button>
+              <button type="button" className="cx-btn" style={{ padding: '2px 6px', fontSize: 10, height: 22 }} onClick={() => dismissNotification(n.id)} aria-label="Dismiss"><AssetIcon path="icons/ui/ui-close.svg" size={11} /></button>
             </div>
           ))}
         </div>
@@ -326,6 +347,10 @@ export function AppShell() {
 
       <UCESTooltipPortal />
       <CommandSearchModal />
+      <Suspense fallback={null}>
+        {help !== 'closed' && <HelpDialog />}
+        {tour && <TourOverlay key={tour} id={tour} />}
+      </Suspense>
     </div>
   );
 }

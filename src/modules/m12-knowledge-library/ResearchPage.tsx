@@ -177,7 +177,7 @@ export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' }) {
               <div className="cx-card-title">Side-by-Side Comparison ({comparedRuns.length} selected)</div>
               <div className="cx-grid-auto">
                 {comparedRuns.map((r) => (
-                  <div key={r.runId} className="cx-card" style={{ background: '#0d1422', padding: 10 }}>
+                  <div key={r.runId} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10 }}>
                     <strong className="tabular" style={{ color: 'var(--accent-ice-blue)' }}>{r.runId}</strong>
                     <div style={{ fontSize: 12 }}>{r.modelName}</div>
                     <div className="tabular" style={{ fontSize: 11, color: 'var(--text-secondary)', marginTop: 4 }}>

@@ -4,6 +4,7 @@ import { assetUrl, extOf, kindOf, loadAltTexts, type AssetItem } from '../../dat
 import { resolveEntityRoute } from '../../data/routeResolver';
 import { ProvenanceBadge } from '../ui/ProvenanceBadge';
 import { TablePreview, TextPreview } from './DataPreview';
+import { AssetImage } from './AssetImage';
 import { useLoaded } from './useLoaded';
 
 const ModelViewer = lazy(() => import('./three/ModelViewer').then((m) => ({ default: m.ModelViewer })));
@@ -22,10 +23,6 @@ export function DownloadLinks({ files }: { files: string[] }) {
       ))}
     </div>
   );
-}
-
-export function AssetImage({ path, alt, className, eager }: { path: string; alt: string; className?: string; eager?: boolean }) {
-  return <img src={assetUrl(path)} alt={alt} className={className} loading={eager ? 'eager' : 'lazy'} decoding="async" />;
 }
 
 /** Shows one asset with the right viewer for its type: zoomable image, 3D model, video, audio, table, code or mini-app. */

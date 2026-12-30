@@ -8,9 +8,9 @@ import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../sto
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
 export const NETWORK_PRESETS: CameraPreset[] = [
-  { id: 'iso', label: '3D Orbit', position: [9, 6, 11], target: [0, 0, 0] },
-  { id: 'top', label: 'Dorsal', position: [0, 14, 0.2], target: [0, 0, 0] },
-  { id: 'front', label: 'Coronal', position: [0, 1, 14], target: [0, 0, 0] },
+  { id: 'iso', icon: 'icons/camera-presets/cam-d-iso.svg', label: '3D Orbit', position: [9, 6, 11], target: [0, 0, 0] },
+  { id: 'top', icon: 'icons/camera-presets/cam-d-top.svg', label: 'Dorsal', position: [0, 14, 0.2], target: [0, 0, 0] },
+  { id: 'front', icon: 'icons/camera-presets/cam-d-front.svg', label: 'Coronal', position: [0, 1, 14], target: [0, 0, 0] },
 ];
 
 const COMM_COLORS = ['#38BDF8', '#A855F7', '#10B981', '#F59E0B', '#FB7185', '#22D3EE'];

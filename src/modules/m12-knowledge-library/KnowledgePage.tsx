@@ -160,7 +160,7 @@ export function KnowledgePage({ section = 'browse' }: { section?: 'browse' | 'en
                   {record.equations.map((eqId) => {
                     const eq = eqMap?.get(eqId);
                     return (
-                      <div key={eqId} className="cx-card" style={{ background: '#090d16', padding: 10 }}>
+                      <div key={eqId} className="cx-card" style={{ background: 'var(--bg-surface-deep)', padding: 10 }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                           <strong>{eq?.name ?? eqId}</strong>
                           <Link to={`/knowledge/equations/${encodeURIComponent(eqId)}`} className="cx-badge">{eqId}</Link>
@@ -233,7 +233,7 @@ export function KnowledgePage({ section = 'browse' }: { section?: 'browse' | 'en
                 {record.references.map((rid) => {
                   const ref = refMap?.get(rid);
                   return (
-                    <div key={rid} className="cx-card" style={{ background: '#0d1422', padding: 9, fontSize: 12 }}>
+                    <div key={rid} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 9, fontSize: 12 }}>
                       <strong className="tabular">{rid}</strong> — {ref ? `${ref.authors} (${ref.year}). ${ref.title}. ${ref.venue}.` : 'Registry reference'}
                       {ref?.doi && (
                         <> · <a href={`https://doi.org/${ref.doi}`} target="_blank" rel="noreferrer">https://doi.org/{ref.doi}</a></>
@@ -297,16 +297,16 @@ export function KnowledgePage({ section = 'browse' }: { section?: 'browse' | 'en
                 return (
                   <g key={`${nb.otherId}-${idx}`} style={{ cursor: 'pointer' }} onClick={() => setKgOverrideId(nb.otherId)}>
                     <title>{`${nb.dir === 'out' ? '→' : '←'} ${nb.rel}: ${nb.otherLabel} (${nb.otherId})`}</title>
-                    <line x1={280} y1={210} x2={nx} y2={ny} stroke={nb.dir === 'out' ? '#38BDF8' : '#A855F7'} strokeWidth={1.3} strokeOpacity={0.6} />
-                    <circle cx={nx} cy={ny} r={14} fill="#151e30" stroke={nb.dir === 'out' ? '#38BDF8' : '#A855F7'} strokeWidth={1.5} />
-                    <text x={nx} y={ny + 3} textAnchor="middle" fill="#F1F5F9" fontSize={7.5}>{nb.otherScale}</text>
-                    <text x={nx} y={ny + 24} textAnchor="middle" fill="#cbd5e1" fontSize={8}>
+                    <line x1={280} y1={210} x2={nx} y2={ny} stroke={nb.dir === 'out' ? 'var(--accent-ice-blue)' : 'var(--accent-activity-violet)'} strokeWidth={1.3} strokeOpacity={0.6} />
+                    <circle cx={nx} cy={ny} r={14} fill="var(--bg-inspector-dock)" stroke={nb.dir === 'out' ? 'var(--accent-ice-blue)' : 'var(--accent-activity-violet)'} strokeWidth={1.5} />
+                    <text x={nx} y={ny + 3} textAnchor="middle" fill="var(--text-primary)" fontSize={7.5}>{nb.otherScale}</text>
+                    <text x={nx} y={ny + 24} textAnchor="middle" fill="var(--text-secondary)" fontSize={8}>
                       {lbl}
                     </text>
                   </g>
                 );
               })}
-              <circle cx={280} cy={210} r={28} fill="#0284c7" stroke="#38BDF8" strokeWidth={2.5} />
+              <circle cx={280} cy={210} r={28} fill="var(--btn-primary)" stroke="var(--accent-ice-blue)" strokeWidth={2.5} />
               <text x={280} y={214} textAnchor="middle" fill="#fff" fontSize={9} fontWeight={700}>
                 <title>{focusNode?.[1] ?? kgFocusId}</title>
                 {(focusNode?.[1] ?? kgFocusId).slice(0, 14)}
@@ -317,7 +317,7 @@ export function KnowledgePage({ section = 'browse' }: { section?: 'browse' | 'en
           <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 6, maxHeight: 420, overflowY: 'auto' }}>
             <div className="cx-card-title">Typed Edges (Click to Traverse)</div>
             {kgNeighbors.map((nb, idx) => (
-              <div key={`${nb.otherId}-${idx}`} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, padding: '6px 8px', background: '#0d1422', borderRadius: 6, fontSize: 12 }}>
+              <div key={`${nb.otherId}-${idx}`} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, padding: '6px 8px', background: 'var(--bg-surface-sub)', borderRadius: 6, fontSize: 12 }}>
                 <div>
                   <span className="cx-badge tabular" style={{ fontSize: 10, marginRight: 6 }}>{nb.dir === 'out' ? '→' : '←'} {nb.rel}</span>
                   <button type="button" style={{ background: 'none', border: 'none', padding: 0, color: 'var(--accent-ice-blue)', fontWeight: 600 }} onClick={() => setKgOverrideId(nb.otherId)}>
@@ -348,7 +348,7 @@ export function KnowledgePage({ section = 'browse' }: { section?: 'browse' | 'en
                 <strong>{eq.name}</strong>
                 <EntityRef id={eq.id} />
               </div>
-              <div style={{ background: '#090d16', padding: 8, borderRadius: 6, overflowX: 'auto' }}>
+              <div style={{ background: 'var(--bg-surface-deep)', padding: 8, borderRadius: 6, overflowX: 'auto' }}>
                 <MathFormula latex={eq.latex} display />
               </div>
               <p style={{ margin: 0, fontSize: 12, color: 'var(--text-secondary)' }}>{eq.description}</p>
@@ -435,7 +435,7 @@ export function KnowledgePage({ section = 'browse' }: { section?: 'browse' | 'en
                   </div>
                 </div>
                 {res && (
-                  <div className="tabular" style={{ fontSize: 11, background: '#0d1422', padding: 8, borderRadius: 6 }}>
+                  <div className="tabular" style={{ fontSize: 11, background: 'var(--bg-surface-sub)', padding: 8, borderRadius: 6 }}>
                     {res.checks.map((c, idx) => (
                       <div key={idx}>{c.passed ? '✓' : '✗'} {c.label}: {c.measured} ({c.criterion})</div>
                     ))}

@@ -6,18 +6,29 @@
   <url><loc>https://orls967.github.io/Cortexia/explore/cellular</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/explore/molecular</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/explore/synapses</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://orls967.github.io/Cortexia/explore/connectomics</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://orls967.github.io/Cortexia/explore/neurophysiology</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/circuits</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/physiology</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/explore/systems</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://orls967.github.io/Cortexia/explore/cognitive</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://orls967.github.io/Cortexia/lab/MODEL-001</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/explore/cognition</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/lab</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin/EXP-040</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin/EXP-041</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/lab/digital-twin/EXP-042</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/analytics</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/analytics/signals</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/analytics/spikes</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/analytics/networks</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/analytics/stats</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/analytics/import</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/knowledge</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge/graph</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge/equations</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge/datasets</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge/validation</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge/references</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/research</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/research/notebook</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/learn</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/about</loc><changefreq>monthly</changefreq></url>
 </urlset>

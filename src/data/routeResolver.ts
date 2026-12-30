@@ -52,7 +52,7 @@ const PREFIX_FILTERS: Record<string, string> = {
   exp: 'EXP-',
 };
 
-export function searchEntities(index: EntityIndex, rawQuery: string, limit = 40): IndexEntity[] {
+export function searchEntities(index: EntityIndex, rawQuery: string, limit = 40, aliases?: Map<string, string[]> | null): IndexEntity[] {
   const q = rawQuery.trim();
   if (!q) return index.list.slice(0, limit);
   const lower = q.toLowerCase();
@@ -64,6 +64,15 @@ export function searchEntities(index: EntityIndex, rawQuery: string, limit = 40)
     if (PREFIX_FILTERS[p]) {
       prefixFilter = PREFIX_FILTERS[p]!;
       term = lower.slice(colon + 1).trim();
+    }
+  }
+
+  // Words from the glossary, gene, Latin and symbol indexes. A whole word counts as much as an exact name.
+  const extra = new Map<string, number>();
+  if (term.length > 1 && aliases) {
+    for (const [word, ids] of aliases) {
+      const s = word === term ? 85 : term.length > 2 && word.startsWith(term) ? 60 : term.length > 3 && word.includes(term) ? 42 : 0;
+      if (s) for (const id of ids) extra.set(id, Math.max(s, extra.get(id) ?? 0));
     }
   }
 
@@ -84,6 +93,7 @@ export function searchEntities(index: EntityIndex, rawQuery: string, limit = 40)
     else if (e.aliases.some((a) => a.toLowerCase().includes(term))) score = 45;
     else if (idL.includes(term)) score = 40;
     else if (e.shortDefinition.toLowerCase().includes(term)) score = 20;
+    score = Math.max(score, extra.get(e.id) ?? 0);
     if (score > 0) scored.push({ entity: e, score });
   }
   scored.sort((a, b) => b.score - a.score || a.entity.name.localeCompare(b.entity.name));

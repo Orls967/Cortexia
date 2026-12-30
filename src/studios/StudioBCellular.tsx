@@ -6,10 +6,10 @@ import { withBoundsTree } from './common/bvh';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
 export const CELLULAR_PRESETS: CameraPreset[] = [
-  { id: 'overview', label: 'Overview', position: [0, 2.5, 11], target: [0, 0.5, 0] },
-  { id: 'soma', label: 'Soma & AIS', position: [3.2, 0.8, 3.8], target: [0, 0, 0] },
-  { id: 'dendrite', label: 'Apical Tuft', position: [2.5, 4.5, 4.5], target: [0, 2.8, 0] },
-  { id: 'axon', label: 'Myelinated Axon', position: [2.2, -3.5, 5.2], target: [0, -2.5, 0] },
+  { id: 'overview', icon: 'icons/camera-presets/cam-b-overview.svg', label: 'Overview', position: [0, 2.5, 11], target: [0, 0.5, 0] },
+  { id: 'soma', icon: 'icons/camera-presets/cam-b-soma.svg', label: 'Soma & AIS', position: [3.2, 0.8, 3.8], target: [0, 0, 0] },
+  { id: 'dendrite', icon: 'icons/camera-presets/cam-b-dendrite.svg', label: 'Apical Tuft', position: [2.5, 4.5, 4.5], target: [0, 2.8, 0] },
+  { id: 'axon', icon: 'icons/camera-presets/cam-b-axon.svg', label: 'Myelinated Axon', position: [2.2, -3.5, 5.2], target: [0, -2.5, 0] },
 ];
 
 export type CellMorphologyId =

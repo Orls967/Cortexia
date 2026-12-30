@@ -84,7 +84,7 @@ export function SynapticPage() {
           <div className="cx-card-title">Synaptic & Plasticity Mechanisms Across Timescales ({synapticMechs.length})</div>
           <div style={{ maxHeight: 310, overflowY: 'auto', display: 'flex', flexDirection: 'column', gap: 6 }}>
             {synapticMechs.map((m) => (
-              <div key={m.id} style={{ background: '#0d1422', padding: 8, borderRadius: 6, display: 'flex', flexDirection: 'column', gap: 4 }}>
+              <div key={m.id} style={{ background: 'var(--bg-surface-sub)', padding: 8, borderRadius: 6, display: 'flex', flexDirection: 'column', gap: 4 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                   <EntityRef id={m.id} label={m.canonicalName} />
                   <span className="cx-badge tabular" style={{ fontSize: 10 }}>{m.timescaleRange}</span>

@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { AppShell } from '../components/shell/AppShell';
+import { NotFoundPage } from '../components/shell/NotFoundPage';
 
 const LandingPage = lazy(() => import('../modules/m00-landing/LandingPage').then((m) => ({ default: m.LandingPage })));
 const ObservatoryPage = lazy(() => import('../modules/m01-observatory/ObservatoryPage').then((m) => ({ default: m.ObservatoryPage })));
@@ -69,7 +70,7 @@ export function AppRoutes() {
             <Route path="/research/notebook" element={<ResearchPage tab="notebook" />} />
             <Route path="/research/notebook/:notebookId" element={<ResearchPage tab="notebook" />} />
 
-            <Route path="*" element={<Navigate to="/" replace />} />
+            <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
       </Suspense>

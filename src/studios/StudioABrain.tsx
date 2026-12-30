@@ -8,6 +8,7 @@ import {
   BRAIN_CENTER, buildCortex, buildTube, DIVISION_COLOR, DIVISION_LAYER, getFoliaSphere, getUnitSphere, isBilateral, MM,
   PAIRED_MIDLINE_OFFSET_MM, shapeOf, toWorld, type LayerKey, type LobeId, type Mni, type Shape,
 } from './brain/brainGeometry';
+import { AssetIcon } from '../components/media/AssetIcon';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
 const C = toWorld(BRAIN_CENTER);
@@ -15,14 +16,14 @@ const TARGET: [number, number, number] = [C.x, C.y - 1.1, C.z + 0.3];
 
 // World frame: +X right, +Y superior, −Z anterior (right-handed, so left and right are not mirrored).
 export const BRAIN_CAMERA_PRESETS: CameraPreset[] = [
-  { id: 'right', label: 'Right Lat', position: [17, 1.2, C.z], target: TARGET },
-  { id: 'left', label: 'Left Lat', position: [-17, 1.2, C.z], target: TARGET },
-  { id: 'anterior', label: 'Anterior', position: [0, 1.2, C.z - 17], target: TARGET },
-  { id: 'posterior', label: 'Posterior', position: [0, 1.2, C.z + 17], target: TARGET },
-  { id: 'superior', label: 'Dorsal', position: [0, 18, C.z + 0.01], target: TARGET },
-  { id: 'inferior', label: 'Ventral', position: [0, -17, C.z + 0.01], target: TARGET },
-  { id: 'medial', label: 'Medial', position: [17, 1.2, C.z], target: TARGET },
-  { id: 'limbic', label: 'Deep Limbic', position: [9, 3.2, C.z - 8], target: [0.6, -0.2, C.z - 0.2] },
+  { id: 'right', icon: 'icons/camera-presets/cam-a-right.svg', label: 'Right Lat', position: [17, 1.2, C.z], target: TARGET },
+  { id: 'left', icon: 'icons/camera-presets/cam-a-left.svg', label: 'Left Lat', position: [-17, 1.2, C.z], target: TARGET },
+  { id: 'anterior', icon: 'icons/camera-presets/cam-a-anterior.svg', label: 'Anterior', position: [0, 1.2, C.z - 17], target: TARGET },
+  { id: 'posterior', icon: 'icons/camera-presets/cam-a-posterior.svg', label: 'Posterior', position: [0, 1.2, C.z + 17], target: TARGET },
+  { id: 'superior', icon: 'icons/camera-presets/cam-a-superior.svg', label: 'Dorsal', position: [0, 18, C.z + 0.01], target: TARGET },
+  { id: 'inferior', icon: 'icons/camera-presets/cam-a-inferior.svg', label: 'Ventral', position: [0, -17, C.z + 0.01], target: TARGET },
+  { id: 'medial', icon: 'icons/camera-presets/cam-a-medial.svg', label: 'Medial', position: [17, 1.2, C.z], target: TARGET },
+  { id: 'limbic', icon: 'icons/camera-presets/cam-a-limbic.svg', label: 'Deep Limbic', position: [9, 3.2, C.z - 8], target: [0.6, -0.2, C.z - 0.2] },
 ];
 
 const LAYERS: { key: LayerKey; label: string }[] = [
@@ -215,6 +216,8 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
         disclosure={`Procedural educational approximation: a parametric cortex with decorative folds and simple shapes placed at registry MNI centroids. Lobe borders, sizes and fibre paths are schematic. It is not an atlas mesh or an MRI reconstruction.${withoutGeometry > 0 ? ` ${withoutGeometry} registry entries (aggregate divisions and structures without a stereotaxic centroid) have no shape of their own and are selected from the hierarchy list.` : ''}`}
         height={height}
         fallback2D={fallback2D}
+        metresPerUnit={0.001 / MM}
+        anatomical
       >
         {layers.cortex && cortex.map((m) => {
           const e = lobeEmphasis(m.lobe, m.side);
@@ -299,7 +302,7 @@ export function StudioABrain({ highlightIds = [], height = 460, compact = false 
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
             {LAYERS.map((l) => (
               <button key={l.key} type="button" aria-pressed={layers[l.key]} className={`cx-btn${layers[l.key] ? ' cx-btn-primary' : ''}`} style={{ fontSize: 11, padding: '3px 8px' }} onClick={() => setLayers((prev) => ({ ...prev, [l.key]: !prev[l.key] }))}>
-                {l.label}
+                <AssetIcon path={`icons/studio-layers/layer-${l.key}.svg`} size={15} />{l.label}
               </button>
             ))}
             <button type="button" aria-pressed={isolateSelected} className={`cx-btn${isolateSelected ? ' cx-btn-primary' : ''}`} style={{ fontSize: 11, padding: '3px 8px' }} disabled={!anyEmphasis} onClick={() => setIsolateSelected((v) => !v)}>

@@ -1,35 +1,36 @@
 {
-  "tourId": "TOUR-MOD-05",
-  "targetModule": "MOD-05",
-  "languages": [
-    "en",
-    "id"
-  ],
-  "steps": [
-    {
-      "step": 1,
-      "selector": "[data-tour='topbar']",
-      "titleEn": "Welcome to Module 05",
-      "titleId": "Selamat Datang di Modul 05",
-      "bodyEn": "Navigate seamlessly across all 5 work environments or press Ctrl+K / Cmd+K.",
-      "bodyId": "Navigasi lintas 5 ruang kerja atau tekan Ctrl+K / Cmd+K untuk pencarian instan."
-    },
-    {
-      "step": 2,
-      "selector": "[data-tour='viewport']",
-      "titleEn": "Interactive Scientific Workspace",
-      "titleId": "Kanvas Ilmiah Interaktif",
-      "bodyEn": "Hover any structure or curve for Tier A preview; click to inspect equations & provenance.",
-      "bodyId": "Sorot struktur atau kurva untuk pratinjau Tier A; klik untuk membuka Inspektor UCES."
-    },
-    {
-      "step": 3,
-      "selector": "[data-tour='inspector']",
-      "titleEn": "UCES Inspector & Exports",
-      "titleId": "Inspektor UCES & Ekspor",
-      "bodyEn": "Inspect citations, download CSV/JSON/Jupyter notebooks, and verify non-clinical scope.",
-      "bodyId": "Tinjau sitasi, unduh CSV/JSON/notebook, dan periksa batasan non-klinis."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "tourId": "TOUR-MOD-05",
+ "targetModule": "MOD-05",
+ "route": "/explore/synapses",
+ "languages": [
+  "en",
+  "id"
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "selector": "[data-tour='viewport']",
+   "titleEn": "Synapses and plasticity",
+   "titleId": "Sinapsis dan plastisitas",
+   "bodyEn": "Follow transmission step by step in Studio C.",
+   "bodyId": "Ikuti transmisi langkah demi langkah di Studio C."
+  },
+  {
+   "step": 2,
+   "selector": "[data-tour='inspector']",
+   "titleEn": "What to look for",
+   "titleId": "Yang perlu diperhatikan",
+   "bodyEn": "Each stage names the mechanism and the molecules involved. Click any scientific name to open its explanation here.",
+   "bodyId": "Setiap tahap menyebut mekanisme dan molekul yang terlibat. Klik nama ilmiah apa pun untuk membuka penjelasannya di sini."
+  },
+  {
+   "step": 3,
+   "selector": "[data-tour='topbar']",
+   "titleEn": "Where to go next",
+   "titleId": "Langkah berikutnya",
+   "bodyEn": "Open the STDP model to change synaptic weights yourself.",
+   "bodyId": "Buka model STDP untuk mengubah bobot sinapsis sendiri."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

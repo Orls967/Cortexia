@@ -1,25 +1,23 @@
 {
-  "manifestId": "a11y-studios-4",
-  "title": "Spatial Accessibility Guides for Studios A, B, C & D",
-  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
-  "entryCount": 4,
-  "entries": [
-    {
-      "id": "STUDIO-A",
-      "longDescription": "Whole-Brain 3D Atlas Studio in RAS+ stereotaxic space with clipping planes, subcortical glass mode, and 2D MNI slice fallback."
-    },
-    {
-      "id": "STUDIO-B",
-      "longDescription": "Cellular & Glial 3D Morphology Studio showcasing pyramidal, interneuron, Purkinje, and glial architectures with 2D Sholl fallback."
-    },
-    {
-      "id": "STUDIO-C",
-      "longDescription": "Synaptic & Molecular 3D Studio showing ion channel pores, vesicle exocytosis, and cleft signaling with 2D kinetic curve fallback."
-    },
-    {
-      "id": "STUDIO-D",
-      "longDescription": "Connectome & Network 3D Studio mapping 68 Desikan-Killiany regions, 12 resting-state networks, and 34 stereotaxic circuits."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "manifestId": "a11y-studios-4",
+ "title": "Descriptions of the four 3D studios for screen readers",
+ "entryCount": 4,
+ "entries": [
+  {
+   "id": "STUDIO-A",
+   "longDescription": "A 3D model of the human brain. Arrow keys turn it, plus and minus zoom. Every structure can also be chosen from the hierarchy list on the page, and the 2D button shows a flat map."
+  },
+  {
+   "id": "STUDIO-B",
+   "longDescription": "A 3D model of the selected nerve or glial cell. Arrow keys turn it, plus and minus zoom. The parts of the cell are listed as buttons on the page, and the 2D button shows a flat drawing."
+  },
+  {
+   "id": "STUDIO-C",
+   "longDescription": "A 3D model of a chemical synapse with vesicles, receptors and ion channels. Arrow keys turn it, plus and minus zoom. The stages of transmission are listed as buttons on the page."
+  },
+  {
+   "id": "STUDIO-D",
+   "longDescription": "A 3D network of nodes and connections. Arrow keys turn it, plus and minus zoom. The measures of the network are listed on the page."
+  }
+ ]
 }

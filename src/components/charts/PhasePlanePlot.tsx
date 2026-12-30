@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef } from 'react';
 import type { Curve } from '../../kernels/core/types';
 import { formatNum, OKABE_ITO } from './palette';
 import { useCanvasWidth } from './useCanvasWidth';
+import { useChartColors } from './useChartColors';
 
 interface PhasePlanePlotProps {
   title: string;
@@ -16,6 +17,7 @@ interface PhasePlanePlotProps {
 export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines, height = 240 }: PhasePlanePlotProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const canvasWidth = useCanvasWidth(canvasRef, 440);
+  const paint = useChartColors();
 
   const bounds = useMemo(() => {
     let xMin = Infinity, xMax = -Infinity, yMin = Infinity, yMax = -Infinity;
@@ -47,7 +49,7 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
     if (!ctx) return;
     ctx.scale(dpr, dpr);
 
-    ctx.fillStyle = '#090d16';
+    ctx.fillStyle = paint('var(--bg-surface-deep)');
     ctx.fillRect(0, 0, w, h);
 
     const padL = 52, padR = 16, padT = 12, padB = 34;
@@ -56,9 +58,9 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
     const toX = (v: number) => padL + ((v - bounds.xMin) / (bounds.xMax - bounds.xMin)) * pw;
     const toY = (v: number) => padT + ph - ((v - bounds.yMin) / (bounds.yMax - bounds.yMin)) * ph;
 
-    ctx.strokeStyle = 'rgba(148, 163, 184, 0.14)';
+    ctx.strokeStyle = paint('color-mix(in srgb, var(--text-muted) 14%, transparent)');
     ctx.font = '10px JetBrains Mono, monospace';
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     for (let i = 0; i <= 4; i++) {
       const f = i / 4;
       const gy = padT + ph * (1 - f);
@@ -76,7 +78,7 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
       const len = Math.min(nc.curve.x.length, nc.curve.y.length);
       if (len < 2) return;
       ctx.save();
-      ctx.strokeStyle = OKABE_ITO[(idx + 1) % OKABE_ITO.length]!;
+      ctx.strokeStyle = paint(OKABE_ITO[(idx + 1) % OKABE_ITO.length]!);
       ctx.setLineDash([5, 4]);
       ctx.lineWidth = 1.4;
       ctx.beginPath();
@@ -94,7 +96,7 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
     // Trajectory
     const len = Math.min(xData.length, yData.length);
     if (len >= 2) {
-      ctx.strokeStyle = '#38BDF8';
+      ctx.strokeStyle = paint('var(--accent-ice-blue)');
       ctx.lineWidth = 1.8;
       ctx.beginPath();
       const stride = Math.max(1, Math.floor(len / 4000));
@@ -105,13 +107,13 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
       ctx.stroke();
 
       // Start (emerald) & End (amber) markers
-      ctx.fillStyle = '#10B981';
+      ctx.fillStyle = paint('var(--status-valid-emerald)');
       ctx.beginPath(); ctx.arc(toX(xData[0]!), toY(yData[0]!), 4, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = '#F59E0B';
+      ctx.fillStyle = paint('var(--accent-indicator-amber)');
       ctx.beginPath(); ctx.arc(toX(xData[len - 1]!), toY(yData[len - 1]!), 4, 0, Math.PI * 2); ctx.fill();
     }
 
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     ctx.font = '11px Inter, sans-serif';
     ctx.textAlign = 'center';
     ctx.fillText(xLabel, padL + pw / 2, h - 5);
@@ -121,7 +123,7 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
     ctx.textAlign = 'center';
     ctx.fillText(yLabel, 0, 0);
     ctx.restore();
-  }, [xData, yData, nullclines, bounds, height, canvasWidth, xLabel, yLabel]);
+  }, [xData, yData, nullclines, bounds, height, canvasWidth, xLabel, yLabel, paint]);
 
   return (
     <div className="cx-card" style={{ padding: 12 }}>
@@ -133,7 +135,7 @@ export function PhasePlanePlot({ title, xData, yData, xLabel, yLabel, nullclines
       </div>
       <canvas ref={canvasRef} style={{ width: '100%', height, display: 'block', borderRadius: 6 }} aria-label={title} />
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 8 }}>
-        <span className="cx-badge" style={{ borderColor: '#38BDF8' }}>Trajectory</span>
+        <span className="cx-badge" style={{ borderColor: 'var(--accent-ice-blue)' }}>Trajectory</span>
         {nullclines.map((nc, idx) => (
           <span key={nc.key} className="cx-badge" style={{ borderColor: OKABE_ITO[(idx + 1) % OKABE_ITO.length]! }}>
             {nc.label}

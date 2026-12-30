@@ -1,4 +1,5 @@
 import { Component, type ErrorInfo, type ReactNode } from 'react';
+import { EmptyState } from './EmptyState';
 
 interface Props {
   title?: string;
@@ -23,12 +24,11 @@ export class ErrorBoundary extends Component<Props, State> {
   render() {
     if (this.state.error) {
       return (
-        <div className="cx-card cx-banner-rose" role="alert" style={{ margin: 16 }}>
-          <h3 style={{ margin: '0 0 6px', fontSize: 15 }}>{this.props.title ?? 'Component Runtime Error'}</h3>
-          <p style={{ margin: '0 0 10px', fontSize: 13 }}>{this.state.error.message}</p>
-          <button type="button" className="cx-btn" onClick={() => this.setState({ error: null })}>
-            Reset View
-          </button>
+        <div style={{ margin: 16 }}>
+          <EmptyState image="illustrations/states/state-error-boundary.svg" title={this.props.title ?? 'This part of the page stopped working'} tone="rose" role="alert">
+            <p>{this.state.error.message}</p>
+            <button type="button" className="cx-btn" onClick={() => this.setState({ error: null })}>Try again</button>
+          </EmptyState>
         </div>
       );
     }

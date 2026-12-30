@@ -1,23 +1,27 @@
 {
-  "tourId": "TOUR-STUDIO-A",
-  "route": "/explore/anatomy",
-  "steps": [
-    {
-      "step": 1,
-      "selector": "canvas",
-      "titleEn": "Studio A — Whole-Brain 3D Atlas",
-      "titleId": "Studio A — Atlas Otak Utuh 3D",
-      "bodyEn": "Drag to orbit, scroll to zoom across scales, right-drag to pan.",
-      "bodyId": "Seret untuk orbit, gulir untuk zoom skala, seret kanan untuk pan."
-    },
-    {
-      "step": 2,
-      "selector": "[data-tour='studio-layers']",
-      "titleEn": "Layer & Clipping Controls",
-      "titleId": "Kontrol Lapisan & Potongan",
-      "bodyEn": "Toggle glass-brain transparency, DTI tracts, conformational states, or RAS+ clipping planes.",
-      "bodyId": "Aktifkan mode kaca, traktus DTI, keadaan konformasi, atau bidang potong RAS+."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "tourId": "TOUR-STUDIO-A",
+ "route": "/explore/anatomy",
+ "languages": [
+  "en",
+  "id"
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "selector": "[data-tour='studio']",
+   "titleEn": "Studio A: whole brain",
+   "titleId": "Studio A: otak utuh",
+   "bodyEn": "Drag to turn, scroll to zoom, right drag to move sideways. Arrow keys and + − do the same.",
+   "bodyId": "Seret untuk memutar, gulir untuk memperbesar, seret kanan untuk menggeser. Tombol panah dan + − melakukan hal yang sama."
+  },
+  {
+   "step": 2,
+   "selector": "[data-tour='studio-layers']",
+   "titleEn": "Views",
+   "titleId": "Sudut pandang",
+   "bodyEn": "Switch between lateral, medial and other views here. The 2D button shows the same content without 3D.",
+   "bodyId": "Ganti sudut pandang di sini. Tombol 2D menampilkan isi yang sama tanpa 3D."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

@@ -1,12 +1,12 @@
 // Colorblind-safe Okabe–Ito trace colors & Viridis / diverging colormaps (ACCESSIBILITY.md §3).
 export const OKABE_ITO = [
-  '#38BDF8', // Ice blue
-  '#F59E0B', // Amber / Orange
-  '#A855F7', // Violet
-  '#10B981', // Emerald / Bluish green
-  '#F43F5E', // Rose / Vermilion
-  '#EAB308', // Yellow
-  '#94A3B8', // Slate
+  'var(--accent-ice-blue)', // Ice blue
+  'var(--accent-indicator-amber)', // Amber / Orange
+  'var(--accent-activity-violet)', // Violet
+  'var(--status-valid-emerald)', // Emerald / Bluish green
+  'var(--status-error-rose)', // Rose / Vermilion
+  'var(--accent-yellow)', // Yellow
+  'var(--text-muted)', // Slate
 ] as const;
 
 export const TRACE_DASH: number[][] = [

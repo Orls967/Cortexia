@@ -56,7 +56,7 @@ export function CognitivePage() {
               style={{
                 textAlign: 'left',
                 borderColor: isAct ? 'var(--accent-ice-blue)' : 'var(--border-subtle)',
-                background: isAct ? 'rgba(56,189,248,0.12)' : 'var(--bg-panel-elevated)',
+                background: isAct ? 'color-mix(in srgb, var(--accent-ice-blue) 12%, transparent)' : 'var(--bg-panel-elevated)',
                 display: 'flex',
                 flexDirection: 'column',
                 gap: 6,

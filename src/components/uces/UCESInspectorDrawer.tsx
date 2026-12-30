@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { equationSection, NOTHING_NEW, withoutShown } from './explain';
 import {
@@ -10,9 +10,15 @@ import type {
   EquationEntity, ExperimentEntity, ExplanationRecord, ParameterEntity, ReferenceEntity,
 } from '../../data/types';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { classIcon } from '../../data/entityIcons';
+import { AssetIcon } from '../media/AssetIcon';
+import { EmptyState } from '../ui/EmptyState';
 import { EntityRef } from '../ui/EntityRef';
 import { MathFormula } from '../ui/MathFormula';
 import { ProvenanceBadge } from '../ui/ProvenanceBadge';
+
+// The viewer and its 3D code load only when a record is open.
+const EntityMedia = lazy(() => import('../media/EntityMedia').then((m) => ({ default: m.EntityMedia })));
 
 export function UCESInspectorDrawer() {
   const selectedId = useSelectionStore((s) => s.selectedEntityId);
@@ -107,10 +113,11 @@ export function UCESInspectorDrawer() {
           alignItems: 'center',
           justifyContent: 'space-between',
           gap: 8,
-          background: '#11192b',
+          background: 'var(--bg-header-dock)',
         }}
       >
-        <div style={{ minWidth: 0 }}>
+        {selectedId && <AssetIcon path={classIcon({ id: selectedId })} size={26} />}
+        <div style={{ minWidth: 0, flex: 1 }}>
           <div style={{ fontSize: 10, textTransform: 'uppercase', letterSpacing: '0.07em', color: 'var(--accent-ice-blue)', fontWeight: 700 }}>
             UCES Scientific Inspector
           </div>
@@ -125,16 +132,16 @@ export function UCESInspectorDrawer() {
           aria-label="Close UCES Inspector"
           onClick={() => setInspectorOpen(false)}
         >
-          ✕
+          <AssetIcon path="icons/ui/ui-close.svg" size={12} />
         </button>
       </div>
 
       <div style={{ flex: 1, overflowY: 'auto', padding: 14, display: 'flex', flexDirection: 'column', gap: 12 }}>
         {!selectedId && (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <div className="cx-banner cx-banner-cyan">
-              Click any 3D brain structure, neuron compartment, receptor, circuit node, equation, parameter, or chart element to inspect its complete scientific documentation.
-            </div>
+            <EmptyState image="illustrations/states/state-empty-inspector.svg" title="Nothing selected">
+              <p>Click a structure, a scientific name, an equation or a chart label to read its explanation here.</p>
+            </EmptyState>
             <div>
               <div style={{ fontSize: 11, fontWeight: 600, color: 'var(--text-muted)', textTransform: 'uppercase', marginBottom: 6 }}>
                 Quick Inspect Entities
@@ -157,11 +164,10 @@ export function UCESInspectorDrawer() {
         )}
 
         {selectedId && !loading && !record && !expEntry && !refEntry && (
-          <div className="cx-banner cx-banner-amber" role="status">
-            <strong>ERR_EXPLANATION_INCOMPLETE:</strong> Entity <code>{selectedId}</code>
-            {idxEntry ? ` (${idxEntry.name})` : ''} does not have a complete 12-section UCES explanation record in the Phase 0 coverage registry. Missing content is intentionally not fabricated.
-            {idxEntry && <p style={{ margin: '6px 0 0' }}>{idxEntry.shortDefinition}</p>}
-          </div>
+          <EmptyState image="illustrations/states/state-explanation-incomplete.svg" title="The record is incomplete" tone="amber" role="status">
+            <p><code>{selectedId}</code>{idxEntry ? ` (${idxEntry.name})` : ''} has no verified explanation yet, so nothing is shown in its place.</p>
+            {idxEntry && <p>{idxEntry.shortDefinition}</p>}
+          </EmptyState>
         )}
 
         {selectedId && !loading && expEntry && (
@@ -282,7 +288,7 @@ export function UCESInspectorDrawer() {
                   {record.equations.map((eqId) => {
                     const eq = eqMap?.get(eqId);
                     return (
-                      <div key={eqId} className="cx-card" style={{ padding: 8, background: '#0e1526' }}>
+                      <div key={eqId} className="cx-card" style={{ padding: 8, background: 'var(--bg-surface-sub)' }}>
                         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 4 }}>
                           <span style={{ fontSize: 12, fontWeight: 600 }}>{eq?.name ?? eqId}</span>
                           <EntityRef id={eqId} label={eqId} />
@@ -340,6 +346,7 @@ export function UCESInspectorDrawer() {
             {/* 10. Associated 3D Assets & Datasets */}
             <section>
               <SectionTitle>10. 3D Visualizations & Datasets</SectionTitle>
+              <Suspense fallback={null}><EntityMedia id={record.id} title="Visuals and files" height={260} bare /></Suspense>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
                 {(record.associatedAssets ?? []).map((aid) => (
                   <span key={aid} className="cx-badge tabular">{aid}</span>
@@ -362,7 +369,7 @@ export function UCESInspectorDrawer() {
                 {record.references.map((rid) => {
                   const r = refMap?.get(rid);
                   return (
-                    <div key={rid} style={{ fontSize: 11, color: 'var(--text-secondary)', padding: '4px 6px', background: '#0e1526', borderRadius: 4 }}>
+                    <div key={rid} style={{ fontSize: 11, color: 'var(--text-secondary)', padding: '4px 6px', background: 'var(--bg-surface-sub)', borderRadius: 4 }}>
                       <button
                         type="button"
                         style={{ background: 'none', border: 'none', padding: 0, color: 'var(--accent-ice-blue)', fontWeight: 600, fontSize: 11 }}
@@ -403,7 +410,7 @@ export function UCESInspectorDrawer() {
           style={{
             padding: '10px 14px',
             borderTop: '1px solid var(--border-subtle)',
-            background: '#11192b',
+            background: 'var(--bg-header-dock)',
             display: 'flex',
             gap: 8,
             flexWrap: 'wrap',

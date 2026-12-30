@@ -1,13 +1,33 @@
-/* CORTEXIA Theme: wcag-aaa — Drop-in override for src/styles/tokens.css */
-:root[data-theme="wcag-aaa"] {
+/* CORTEXIA theme: High contrast. Loaded by the theme menu; overrides src/styles/tokens.css. */
+:root[data-theme="high-contrast"] {
+  color-scheme: dark;
   --bg-canvas-primary: #000000;
   --bg-panel-elevated: #0a0a0a;
   --bg-inspector-dock: #141414;
+  --bg-surface-sub: #0a0a0a;
+  --bg-surface-deep: #000000;
+  --bg-header-dock: #0a0a0a;
+  --bg-control-input: #1c1c1c;
+  --bg-hover: #2b2b2b;
+  --border-subtle: #737373;
+  --border-strong: #d4d4d4;
   --text-primary: #ffffff;
   --text-secondary: #f8fafc;
+  --text-muted: #e5e7eb;
   --accent-ice-blue: #7dd3fc;
-  --accent-activity-violet: #e879f9;
+  --accent-neural-cyan: #67e8f9;
+  --accent-activity-violet: #e9b8ff;
   --accent-indicator-amber: #fde047;
+  --accent-yellow: #fef08a;
   --status-valid-emerald: #4ade80;
-  --status-error-rose: #fb7185;
+  --status-error-rose: #ffa3b1;
+  --tint-blue: #e0f2fe;
+  --tint-violet: #f3e8ff;
+  --tint-amber: #fef9c3;
+  --tint-emerald: #bbf7d0;
+  --tint-rose: #ffe4e6;
+  --btn-primary: #0c4a6e;
+  --btn-primary-hover: #075985;
+  --btn-primary-text: #ffffff;
+  --shadow-popover: 0 12px 32px rgba(2, 6, 23, 0.72);
 }

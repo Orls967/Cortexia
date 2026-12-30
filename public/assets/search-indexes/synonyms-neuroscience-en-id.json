@@ -1,73 +1,990 @@
 {
-  "schemaVersion": "1.0.0",
-  "synonyms": {
-    "hh": [
-      "MODEL-001",
-      "Hodgkin-Huxley",
-      "potensial aksi",
-      "action potential"
-    ],
-    "potensial aksi": [
-      "MODEL-001",
-      "MECH-002",
-      "action potential",
-      "spike"
-    ],
-    "hipokampus": [
-      "ANAT-HIPPOCAMPUS",
-      "CIRC-007",
-      "CA1",
-      "CA3",
-      "DG"
-    ],
-    "amigdala": [
-      "ANAT-AMYGDALA",
-      "COG-EMOTION-REG"
-    ],
-    "dmn": [
-      "Default Mode Network",
-      "rsn-dmn",
-      "precuneus"
-    ],
-    "plv": [
-      "Phase-Locking Value",
-      "EQ-101",
-      "MODEL-027",
-      "EXP-042"
-    ],
-    "stdp": [
-      "MODEL-024",
-      "EQ-069",
-      "EXP-041",
-      "plastisitas sinaptik"
-    ],
-    "kuramoto": [
-      "MODEL-027",
-      "EQ-060",
-      "EXP-042",
-      "sinkronisasi fase"
-    ],
-    "brunel": [
-      "MODEL-021",
-      "E-I spiking network",
-      "asynchronous irregular"
-    ],
-    "basal ganglia": [
-      "ANAT-BASAL-GANGLIA",
-      "subcort-caudate-lh",
-      "subcort-putamen-lh",
-      "STN"
-    ],
-    "nmda": [
-      "MODEL-014",
-      "MOL-REC-NMDAR",
-      "Mg2+ block",
-      "coincidence detector"
-    ],
-    "mielin": [
-      "CELL-OLIGODENDROCYTE",
-      "CELL-SCHWANN",
-      "saltatory conduction"
-    ]
-  }
+ "schemaVersion": "1.1.0",
+ "languages": [
+  "en",
+  "id",
+  "es",
+  "de"
+ ],
+ "synonyms": {
+  "brain": [
+   "ANAT-ENCEPHALON"
+  ],
+  "otak": [
+   "ANAT-ENCEPHALON"
+  ],
+  "encéfalo": [
+   "ANAT-ENCEPHALON"
+  ],
+  "gehirn": [
+   "ANAT-ENCEPHALON"
+  ],
+  "spinal cord": [
+   "ANAT-SPINAL-CORD"
+  ],
+  "medula spinalis": [
+   "ANAT-SPINAL-CORD"
+  ],
+  "sumsum tulang belakang": [
+   "ANAT-SPINAL-CORD"
+  ],
+  "médula espinal": [
+   "ANAT-SPINAL-CORD"
+  ],
+  "rückenmark": [
+   "ANAT-SPINAL-CORD"
+  ],
+  "cerebrum": [
+   "ANAT-TELENCEPHALON"
+  ],
+  "serebrum": [
+   "ANAT-TELENCEPHALON"
+  ],
+  "otak besar": [
+   "ANAT-TELENCEPHALON"
+  ],
+  "telencéfalo": [
+   "ANAT-TELENCEPHALON"
+  ],
+  "großhirn": [
+   "ANAT-TELENCEPHALON"
+  ],
+  "cerebellum": [
+   "ANAT-CEREBELLUM"
+  ],
+  "serebelum": [
+   "ANAT-CEREBELLUM"
+  ],
+  "otak kecil": [
+   "ANAT-CEREBELLUM"
+  ],
+  "cerebelo": [
+   "ANAT-CEREBELLUM"
+  ],
+  "kleinhirn": [
+   "ANAT-CEREBELLUM"
+  ],
+  "midbrain": [
+   "ANAT-MIDBRAIN"
+  ],
+  "mesensefalon": [
+   "ANAT-MIDBRAIN"
+  ],
+  "otak tengah": [
+   "ANAT-MIDBRAIN"
+  ],
+  "mesencéfalo": [
+   "ANAT-MIDBRAIN"
+  ],
+  "mittelhirn": [
+   "ANAT-MIDBRAIN"
+  ],
+  "hippocampus": [
+   "ANAT-HIPPOCAMPUS"
+  ],
+  "hipokampus": [
+   "ANAT-HIPPOCAMPUS",
+   "CIRC-007"
+  ],
+  "hipocampo": [
+   "ANAT-HIPPOCAMPUS"
+  ],
+  "amygdala": [
+   "ANAT-AMYGDALA"
+  ],
+  "amigdala": [
+   "ANAT-AMYGDALA"
+  ],
+  "amígdala": [
+   "ANAT-AMYGDALA"
+  ],
+  "thalamus": [
+   "ANAT-THALAMUS"
+  ],
+  "talamus": [
+   "ANAT-THALAMUS"
+  ],
+  "tálamo": [
+   "ANAT-THALAMUS"
+  ],
+  "hypothalamus": [
+   "ANAT-HYPOTHALAMUS"
+  ],
+  "hipotalamus": [
+   "ANAT-HYPOTHALAMUS"
+  ],
+  "hipotálamo": [
+   "ANAT-HYPOTHALAMUS"
+  ],
+  "basal ganglia": [
+   "ANAT-BASAL-GANGLIA"
+  ],
+  "ganglia basalis": [
+   "ANAT-BASAL-GANGLIA"
+  ],
+  "ganglios basales": [
+   "ANAT-BASAL-GANGLIA"
+  ],
+  "basalganglien": [
+   "ANAT-BASAL-GANGLIA"
+  ],
+  "corpus callosum": [
+   "ANAT-CORPUS-CALLOSUM"
+  ],
+  "korpus kalosum": [
+   "ANAT-CORPUS-CALLOSUM"
+  ],
+  "cuerpo calloso": [
+   "ANAT-CORPUS-CALLOSUM"
+  ],
+  "balken": [
+   "ANAT-CORPUS-CALLOSUM"
+  ],
+  "frontal lobe": [
+   "ANAT-FRONTAL-LOBE"
+  ],
+  "lobus frontalis": [
+   "ANAT-FRONTAL-LOBE"
+  ],
+  "lobus frontal": [
+   "ANAT-FRONTAL-LOBE"
+  ],
+  "lóbulo frontal": [
+   "ANAT-FRONTAL-LOBE"
+  ],
+  "frontallappen": [
+   "ANAT-FRONTAL-LOBE"
+  ],
+  "parietal lobe": [
+   "ANAT-PARIETAL-LOBE"
+  ],
+  "lobus parietalis": [
+   "ANAT-PARIETAL-LOBE"
+  ],
+  "lobus parietal": [
+   "ANAT-PARIETAL-LOBE"
+  ],
+  "lóbulo parietal": [
+   "ANAT-PARIETAL-LOBE"
+  ],
+  "parietallappen": [
+   "ANAT-PARIETAL-LOBE"
+  ],
+  "temporal lobe": [
+   "ANAT-TEMPORAL-LOBE"
+  ],
+  "lobus temporalis": [
+   "ANAT-TEMPORAL-LOBE"
+  ],
+  "lobus temporal": [
+   "ANAT-TEMPORAL-LOBE"
+  ],
+  "lóbulo temporal": [
+   "ANAT-TEMPORAL-LOBE"
+  ],
+  "temporallappen": [
+   "ANAT-TEMPORAL-LOBE"
+  ],
+  "occipital lobe": [
+   "ANAT-OCCIPITAL-LOBE"
+  ],
+  "lobus oksipitalis": [
+   "ANAT-OCCIPITAL-LOBE"
+  ],
+  "lobus oksipital": [
+   "ANAT-OCCIPITAL-LOBE"
+  ],
+  "lóbulo occipital": [
+   "ANAT-OCCIPITAL-LOBE"
+  ],
+  "okzipitallappen": [
+   "ANAT-OCCIPITAL-LOBE"
+  ],
+  "dorsolateral prefrontal cortex": [
+   "ANAT-DLPFC"
+  ],
+  "korteks prefrontal dorsolateral": [
+   "ANAT-DLPFC"
+  ],
+  "corteza prefrontal dorsolateral": [
+   "ANAT-DLPFC"
+  ],
+  "dorsolateraler präfrontaler kortex": [
+   "ANAT-DLPFC"
+  ],
+  "primary motor cortex": [
+   "ANAT-PRECENTRAL-GYRUS"
+  ],
+  "m1": [
+   "ANAT-PRECENTRAL-GYRUS"
+  ],
+  "korteks motorik primer": [
+   "ANAT-PRECENTRAL-GYRUS"
+  ],
+  "corteza motora primaria": [
+   "ANAT-PRECENTRAL-GYRUS"
+  ],
+  "primärer motorkortex": [
+   "ANAT-PRECENTRAL-GYRUS"
+  ],
+  "ventricles": [
+   "ANAT-VENTRICULAR-SYSTEM"
+  ],
+  "ventrikel otak": [
+   "ANAT-VENTRICULAR-SYSTEM"
+  ],
+  "ventrículos": [
+   "ANAT-VENTRICULAR-SYSTEM"
+  ],
+  "hirnventrikel": [
+   "ANAT-VENTRICULAR-SYSTEM"
+  ],
+  "meninges and blood-brain barrier": [
+   "ANAT-MENINGES-BBB"
+  ],
+  "meningen": [
+   "ANAT-MENINGES-BBB"
+  ],
+  "sawar darah-otak": [
+   "ANAT-MENINGES-BBB"
+  ],
+  "selaput otak dan sawar darah otak": [
+   "ANAT-MENINGES-BBB"
+  ],
+  "meninges y barrera hematoencefálica": [
+   "ANAT-MENINGES-BBB"
+  ],
+  "hirnhäute und blut-hirn-schranke": [
+   "ANAT-MENINGES-BBB"
+  ],
+  "pyramidal neuron": [
+   "CELL-PYRAMIDAL-L5"
+  ],
+  "sel piramidal": [
+   "CELL-PYRAMIDAL-L5"
+  ],
+  "neuron piramidal": [
+   "CELL-PYRAMIDAL-L5"
+  ],
+  "neurona piramidal": [
+   "CELL-PYRAMIDAL-L5"
+  ],
+  "pyramidenzelle": [
+   "CELL-PYRAMIDAL-L5"
+  ],
+  "basket interneuron": [
+   "CELL-INTERNEURON-PV-BASKET"
+  ],
+  "sel keranjang": [
+   "CELL-INTERNEURON-PV-BASKET"
+  ],
+  "interneuron keranjang": [
+   "CELL-INTERNEURON-PV-BASKET"
+  ],
+  "interneurona en cesta": [
+   "CELL-INTERNEURON-PV-BASKET"
+  ],
+  "korbzelle": [
+   "CELL-INTERNEURON-PV-BASKET"
+  ],
+  "purkinje cell": [
+   "CELL-PURKINJE"
+  ],
+  "sel purkinje": [
+   "CELL-PURKINJE"
+  ],
+  "célula de purkinje": [
+   "CELL-PURKINJE"
+  ],
+  "purkinje-zelle": [
+   "CELL-PURKINJE"
+  ],
+  "motor neuron": [
+   "CELL-MOTOR-ALPHA"
+  ],
+  "saraf motorik": [
+   "CELL-MOTOR-ALPHA"
+  ],
+  "neuron motorik": [
+   "CELL-MOTOR-ALPHA"
+  ],
+  "motoneurona": [
+   "CELL-MOTOR-ALPHA"
+  ],
+  "motoneuron": [
+   "CELL-MOTOR-ALPHA"
+  ],
+  "sensory neuron": [
+   "CELL-SENSORY-DRG"
+  ],
+  "saraf sensorik": [
+   "CELL-SENSORY-DRG"
+  ],
+  "neuron sensorik": [
+   "CELL-SENSORY-DRG"
+  ],
+  "neurona sensorial": [
+   "CELL-SENSORY-DRG"
+  ],
+  "sensorisches neuron": [
+   "CELL-SENSORY-DRG"
+  ],
+  "astrocyte": [
+   "CELL-ASTROCYTE-PROTOPLASMIC"
+  ],
+  "astrosit": [
+   "CELL-ASTROCYTE-PROTOPLASMIC"
+  ],
+  "astrocito": [
+   "CELL-ASTROCYTE-PROTOPLASMIC"
+  ],
+  "astrozyt": [
+   "CELL-ASTROCYTE-PROTOPLASMIC"
+  ],
+  "oligodendrocyte, myelin": [
+   "CELL-OLIGODENDROCYTE"
+  ],
+  "mielin": [
+   "CELL-OLIGODENDROCYTE",
+   "MECH-014"
+  ],
+  "oligodendrosit, mielin": [
+   "CELL-OLIGODENDROCYTE"
+  ],
+  "oligodendrocito, mielina": [
+   "CELL-OLIGODENDROCYTE"
+  ],
+  "oligodendrozyt, myelin": [
+   "CELL-OLIGODENDROCYTE"
+  ],
+  "schwann cell": [
+   "CELL-SCHWANN"
+  ],
+  "mielin tepi": [
+   "CELL-SCHWANN"
+  ],
+  "sel schwann": [
+   "CELL-SCHWANN"
+  ],
+  "célula de schwann": [
+   "CELL-SCHWANN"
+  ],
+  "schwann-zelle": [
+   "CELL-SCHWANN"
+  ],
+  "microglia": [
+   "CELL-MICROGLIA"
+  ],
+  "mikroglia": [
+   "CELL-MICROGLIA"
+  ],
+  "microglía": [
+   "CELL-MICROGLIA"
+  ],
+  "dendritic spine": [
+   "CELL-COMP-DENDRITIC-SPINE"
+  ],
+  "spina dendritik": [
+   "CELL-COMP-DENDRITIC-SPINE"
+  ],
+  "duri dendrit": [
+   "CELL-COMP-DENDRITIC-SPINE"
+  ],
+  "espina dendrítica": [
+   "CELL-COMP-DENDRITIC-SPINE"
+  ],
+  "dendritischer dorn": [
+   "CELL-COMP-DENDRITIC-SPINE"
+  ],
+  "resting membrane potential": [
+   "MECH-001"
+  ],
+  "potensial istirahat": [
+   "MECH-001"
+  ],
+  "potensial membran istirahat": [
+   "MECH-001"
+  ],
+  "potencial de membrana en reposo": [
+   "MECH-001"
+  ],
+  "ruhemembranpotenzial": [
+   "MECH-001"
+  ],
+  "action potential": [
+   "MECH-007"
+  ],
+  "spike": [
+   "MECH-007"
+  ],
+  "impuls saraf": [
+   "MECH-007"
+  ],
+  "potensial aksi": [
+   "MECH-007",
+   "MODEL-001"
+  ],
+  "potencial de acción": [
+   "MECH-007"
+  ],
+  "aktionspotenzial": [
+   "MECH-007"
+  ],
+  "refractory period": [
+   "MECH-010"
+  ],
+  "periode refrakter": [
+   "MECH-010"
+  ],
+  "período refractario": [
+   "MECH-010"
+  ],
+  "refraktärzeit": [
+   "MECH-010"
+  ],
+  "saltatory conduction": [
+   "MECH-014"
+  ],
+  "hantaran saltatorik": [
+   "MECH-014"
+  ],
+  "konduksi saltatori": [
+   "MECH-014"
+  ],
+  "conducción saltatoria": [
+   "MECH-014"
+  ],
+  "saltatorische erregungsleitung": [
+   "MECH-014"
+  ],
+  "vesicle release": [
+   "MECH-020"
+  ],
+  "eksositosis": [
+   "MECH-020"
+  ],
+  "pelepasan vesikel": [
+   "MECH-020"
+  ],
+  "liberación de vesículas": [
+   "MECH-020"
+  ],
+  "vesikelfreisetzung": [
+   "MECH-020"
+  ],
+  "excitatory postsynaptic potential": [
+   "MECH-022"
+  ],
+  "epsp": [
+   "MECH-022"
+  ],
+  "potensial pascasinaptik eksitatori": [
+   "MECH-022"
+  ],
+  "potencial postsináptico excitador": [
+   "MECH-022"
+  ],
+  "exzitatorisches postsynaptisches potenzial": [
+   "MECH-022"
+  ],
+  "inhibitory postsynaptic potential": [
+   "MECH-024"
+  ],
+  "ipsp": [
+   "MECH-024"
+  ],
+  "inhibisi": [
+   "MECH-024"
+  ],
+  "potensial pascasinaptik inhibitori": [
+   "MECH-024"
+  ],
+  "potencial postsináptico inhibidor": [
+   "MECH-024"
+  ],
+  "inhibitorisches postsynaptisches potenzial": [
+   "MECH-024"
+  ],
+  "long-term potentiation": [
+   "MECH-032"
+  ],
+  "ltp": [
+   "MECH-032"
+  ],
+  "potensiasi jangka panjang": [
+   "MECH-032"
+  ],
+  "potenciación a largo plazo": [
+   "MECH-032"
+  ],
+  "langzeitpotenzierung": [
+   "MECH-032"
+  ],
+  "long-term depression": [
+   "MECH-034"
+  ],
+  "ltd": [
+   "MECH-034"
+  ],
+  "depresi jangka panjang": [
+   "MECH-034"
+  ],
+  "depresión a largo plazo": [
+   "MECH-034"
+  ],
+  "langzeitdepression": [
+   "MECH-034"
+  ],
+  "spike-timing-dependent plasticity": [
+   "MECH-035"
+  ],
+  "stdp": [
+   "MECH-035",
+   "MODEL-024",
+   "EXP-041"
+  ],
+  "plastisitas sinaptik": [
+   "MECH-035"
+  ],
+  "plastisitas bergantung waktu spike": [
+   "MECH-035"
+  ],
+  "plasticidad dependiente del tiempo de espiga": [
+   "MECH-035"
+  ],
+  "spike-timing-abhängige plastizität": [
+   "MECH-035"
+  ],
+  "excitation-inhibition balance": [
+   "MECH-042"
+  ],
+  "e/i": [
+   "MECH-042"
+  ],
+  "keseimbangan eksitasi-inhibisi": [
+   "MECH-042"
+  ],
+  "equilibrio excitación-inhibición": [
+   "MECH-042"
+  ],
+  "erregungs-hemmungs-balance": [
+   "MECH-042"
+  ],
+  "phase synchronization": [
+   "MECH-046"
+  ],
+  "sinkronisasi fase": [
+   "MECH-046"
+  ],
+  "sincronización de fase": [
+   "MECH-046"
+  ],
+  "phasensynchronisation": [
+   "MECH-046"
+  ],
+  "neurovascular coupling, bold": [
+   "MECH-049"
+  ],
+  "fmri": [
+   "MECH-049"
+  ],
+  "kopling neurovaskular, bold": [
+   "MECH-049"
+  ],
+  "acoplamiento neurovascular, bold": [
+   "MECH-049"
+  ],
+  "neurovaskuläre kopplung, bold": [
+   "MECH-049"
+  ],
+  "glutamate": [
+   "MOL-NT-GLUTAMATE"
+  ],
+  "glutamat": [
+   "MOL-NT-GLUTAMATE"
+  ],
+  "glutamato": [
+   "MOL-NT-GLUTAMATE"
+  ],
+  "gaba": [
+   "MOL-NT-GABA"
+  ],
+  "dopamine": [
+   "MOL-NT-DOPAMINE"
+  ],
+  "dopamin": [
+   "MOL-NT-DOPAMINE"
+  ],
+  "dopamina": [
+   "MOL-NT-DOPAMINE"
+  ],
+  "serotonin": [
+   "MOL-NT-SEROTONIN"
+  ],
+  "serotonina": [
+   "MOL-NT-SEROTONIN"
+  ],
+  "acetylcholine": [
+   "MOL-NT-ACETYLCHOLINE"
+  ],
+  "asetilkolin": [
+   "MOL-NT-ACETYLCHOLINE"
+  ],
+  "acetilcolina": [
+   "MOL-NT-ACETYLCHOLINE"
+  ],
+  "acetylcholin": [
+   "MOL-NT-ACETYLCHOLINE"
+  ],
+  "nmda receptor": [
+   "MOL-REC-NMDAR"
+  ],
+  "reseptor nmda": [
+   "MOL-REC-NMDAR"
+  ],
+  "receptor nmda": [
+   "MOL-REC-NMDAR"
+  ],
+  "nmda-rezeptor": [
+   "MOL-REC-NMDAR"
+  ],
+  "ampa receptor": [
+   "MOL-REC-AMPAR"
+  ],
+  "reseptor ampa": [
+   "MOL-REC-AMPAR"
+  ],
+  "receptor ampa": [
+   "MOL-REC-AMPAR"
+  ],
+  "ampa-rezeptor": [
+   "MOL-REC-AMPAR"
+  ],
+  "working memory": [
+   "COG-WORKING-MEMORY"
+  ],
+  "memori kerja": [
+   "COG-WORKING-MEMORY"
+  ],
+  "memoria de trabajo": [
+   "COG-WORKING-MEMORY"
+  ],
+  "arbeitsgedächtnis": [
+   "COG-WORKING-MEMORY"
+  ],
+  "episodic memory": [
+   "COG-MEMORY-ENC-RET"
+  ],
+  "ingatan": [
+   "COG-MEMORY-ENC-RET"
+  ],
+  "memori episodik": [
+   "COG-MEMORY-ENC-RET"
+  ],
+  "memoria episódica": [
+   "COG-MEMORY-ENC-RET"
+  ],
+  "episodisches gedächtnis": [
+   "COG-MEMORY-ENC-RET"
+  ],
+  "attention": [
+   "COG-ATTENTION"
+  ],
+  "perhatian": [
+   "COG-ATTENTION"
+  ],
+  "atensi": [
+   "COG-ATTENTION"
+  ],
+  "atención": [
+   "COG-ATTENTION"
+  ],
+  "aufmerksamkeit": [
+   "COG-ATTENTION"
+  ],
+  "decision making": [
+   "COG-DECISION"
+  ],
+  "pengambilan keputusan": [
+   "COG-DECISION"
+  ],
+  "toma de decisiones": [
+   "COG-DECISION"
+  ],
+  "entscheidungsfindung": [
+   "COG-DECISION"
+  ],
+  "language": [
+   "COG-LANGUAGE"
+  ],
+  "bahasa": [
+   "COG-LANGUAGE"
+  ],
+  "lenguaje": [
+   "COG-LANGUAGE"
+  ],
+  "sprache": [
+   "COG-LANGUAGE"
+  ],
+  "consciousness": [
+   "COG-CONSCIOUSNESS"
+  ],
+  "kesadaran": [
+   "COG-CONSCIOUSNESS"
+  ],
+  "conciencia": [
+   "COG-CONSCIOUSNESS"
+  ],
+  "bewusstsein": [
+   "COG-CONSCIOUSNESS"
+  ],
+  "visual system": [
+   "SYS-VISUAL"
+  ],
+  "sistem visual": [
+   "SYS-VISUAL"
+  ],
+  "sistem penglihatan": [
+   "SYS-VISUAL"
+  ],
+  "sistema visual": [
+   "SYS-VISUAL"
+  ],
+  "visuelles system": [
+   "SYS-VISUAL"
+  ],
+  "auditory system": [
+   "SYS-AUDITORY"
+  ],
+  "sistem pendengaran": [
+   "SYS-AUDITORY"
+  ],
+  "sistema auditivo": [
+   "SYS-AUDITORY"
+  ],
+  "auditives system": [
+   "SYS-AUDITORY"
+  ],
+  "motor system": [
+   "SYS-MOTOR"
+  ],
+  "gerak": [
+   "SYS-MOTOR"
+  ],
+  "sistem motorik": [
+   "SYS-MOTOR"
+  ],
+  "sistema motor": [
+   "SYS-MOTOR"
+  ],
+  "motorisches system": [
+   "SYS-MOTOR"
+  ],
+  "pain system": [
+   "SYS-PAIN"
+  ],
+  "nyeri": [
+   "SYS-PAIN"
+  ],
+  "sistem nyeri": [
+   "SYS-PAIN"
+  ],
+  "sistema del dolor": [
+   "SYS-PAIN"
+  ],
+  "schmerzsystem": [
+   "SYS-PAIN"
+  ],
+  "sleep and wakefulness": [
+   "SYS-SLEEP"
+  ],
+  "tidur": [
+   "SYS-SLEEP"
+  ],
+  "tidur dan terjaga": [
+   "SYS-SLEEP"
+  ],
+  "sueño y vigilia": [
+   "SYS-SLEEP"
+  ],
+  "schlaf und wachheit": [
+   "SYS-SLEEP"
+  ],
+  "reward system": [
+   "SYS-REWARD"
+  ],
+  "imbalan": [
+   "SYS-REWARD"
+  ],
+  "sistem penghargaan": [
+   "SYS-REWARD"
+  ],
+  "sistema de recompensa": [
+   "SYS-REWARD"
+  ],
+  "belohnungssystem": [
+   "SYS-REWARD"
+  ],
+  "default mode network": [
+   "CIRC-029"
+  ],
+  "dmn": [
+   "CIRC-029"
+  ],
+  "jaringan mode default": [
+   "CIRC-029"
+  ],
+  "red neuronal por defecto": [
+   "CIRC-029"
+  ],
+  "ruhezustandsnetzwerk": [
+   "CIRC-029"
+  ],
+  "structural connectome": [
+   "CIRC-033"
+  ],
+  "konektom": [
+   "CIRC-033"
+  ],
+  "konektom struktural": [
+   "CIRC-033"
+  ],
+  "conectoma estructural": [
+   "CIRC-033"
+  ],
+  "strukturelles konnektom": [
+   "CIRC-033"
+  ],
+  "hodgkin–huxley model": [
+   "MODEL-001"
+  ],
+  "hh": [
+   "MODEL-001",
+   "EQ-011"
+  ],
+  "model hodgkin–huxley": [
+   "MODEL-001"
+  ],
+  "modelo de hodgkin–huxley": [
+   "MODEL-001"
+  ],
+  "hodgkin-huxley-modell": [
+   "MODEL-001"
+  ],
+  "balanced spiking network": [
+   "MODEL-021"
+  ],
+  "brunel": [
+   "MODEL-021"
+  ],
+  "jaringan spike seimbang": [
+   "MODEL-021"
+  ],
+  "red de espigas equilibrada": [
+   "MODEL-021"
+  ],
+  "balanciertes spiking-netzwerk": [
+   "MODEL-021"
+  ],
+  "stdp model": [
+   "MODEL-024"
+  ],
+  "model stdp": [
+   "MODEL-024"
+  ],
+  "modelo stdp": [
+   "MODEL-024"
+  ],
+  "stdp-modell": [
+   "MODEL-024"
+  ],
+  "kuramoto model": [
+   "MODEL-027"
+  ],
+  "osilator": [
+   "MODEL-027"
+  ],
+  "model kuramoto": [
+   "MODEL-027"
+  ],
+  "modelo de kuramoto": [
+   "MODEL-027"
+  ],
+  "kuramoto-modell": [
+   "MODEL-027"
+  ],
+  "power spectrum": [
+   "ANALYTIC-004"
+  ],
+  "welch": [
+   "ANALYTIC-004"
+  ],
+  "psd": [
+   "ANALYTIC-004"
+  ],
+  "spektrum daya": [
+   "ANALYTIC-004"
+  ],
+  "espectro de potencia": [
+   "ANALYTIC-004"
+  ],
+  "leistungsspektrum": [
+   "ANALYTIC-004"
+  ],
+  "event-related potential": [
+   "ANALYTIC-007"
+  ],
+  "erp": [
+   "ANALYTIC-007"
+  ],
+  "potensial terkait peristiwa": [
+   "ANALYTIC-007"
+  ],
+  "potencial relacionado con eventos": [
+   "ANALYTIC-007"
+  ],
+  "ereigniskorreliertes potenzial": [
+   "ANALYTIC-007"
+  ],
+  "inter-spike interval": [
+   "ANALYTIC-010"
+  ],
+  "isi": [
+   "ANALYTIC-010"
+  ],
+  "interval antar-spike": [
+   "ANALYTIC-010"
+  ],
+  "intervalo entre espigas": [
+   "ANALYTIC-010"
+  ],
+  "interspike-intervall": [
+   "ANALYTIC-010"
+  ],
+  "phase-locking value": [
+   "ANALYTIC-015"
+  ],
+  "plv": [
+   "ANALYTIC-015",
+   "MODEL-027",
+   "EXP-042"
+  ],
+  "nilai penguncian fase": [
+   "ANALYTIC-015"
+  ],
+  "valor de sincronía de fase": [
+   "ANALYTIC-015"
+  ],
+  "phasensynchronisationswert": [
+   "ANALYTIC-015"
+  ],
+  "kuramoto": [
+   "MODEL-027",
+   "EXP-042"
+  ],
+  "nmda": [
+   "MODEL-014",
+   "MOL-REC-NMDAR"
+  ]
+ }
 }

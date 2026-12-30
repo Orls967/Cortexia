@@ -446,7 +446,7 @@ export function AnalyticsPage() {
           </div>
           {statsResult && (
             <div className="cx-grid-2" style={{ fontSize: 12 }}>
-              <div className="cx-card" style={{ background: '#0d1422' }}>
+              <div className="cx-card" style={{ background: 'var(--bg-surface-sub)' }}>
                 <strong>Descriptive Summary</strong>
                 <div className="tabular" style={{ marginTop: 6 }}>
                   <div>X: n={statsResult.statsX.n}, mean={formatNum(statsResult.statsX.mean)} ± {formatNum(statsResult.statsX.sd)}, median={formatNum(statsResult.statsX.median)}</div>
@@ -456,7 +456,7 @@ export function AnalyticsPage() {
                 </div>
               </div>
               {statsResult.twoSample && (
-                <div className="cx-card" style={{ background: '#0d1422' }}>
+                <div className="cx-card" style={{ background: 'var(--bg-surface-sub)' }}>
                   <strong>Two-Sample & Association Tests</strong>
                   <div className="tabular" style={{ marginTop: 6 }}>
                     <div>Welch t = {formatNum(statsResult.twoSample.t)} (p = {formatNum(statsResult.twoSample.p)}, Cohen d = {formatNum(statsResult.twoSample.cohenD)})</div>

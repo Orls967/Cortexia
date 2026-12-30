@@ -5,10 +5,10 @@ import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../sto
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
 export const SYNAPSE_PRESETS: CameraPreset[] = [
-  { id: 'cleft', label: 'Synaptic Cleft', position: [0, 0.5, 9.2], target: [0, 0, 0] },
-  { id: 'presyn', label: 'Active Zone', position: [3.2, 2.8, 5.2], target: [0, 1.4, 0] },
-  { id: 'postsyn', label: 'PSD & Receptors', position: [-3.2, -1.6, 5.2], target: [0, -1.5, 0] },
-  { id: 'channel', label: 'Channel Cutaway', position: [5.2, -1.2, 4.6], target: [2.2, -1.4, 0] },
+  { id: 'cleft', icon: 'icons/camera-presets/cam-c-cleft.svg', label: 'Synaptic Cleft', position: [0, 0.5, 9.2], target: [0, 0, 0] },
+  { id: 'presyn', icon: 'icons/camera-presets/cam-c-presyn.svg', label: 'Active Zone', position: [3.2, 2.8, 5.2], target: [0, 1.4, 0] },
+  { id: 'postsyn', icon: 'icons/camera-presets/cam-c-postsyn.svg', label: 'PSD & Receptors', position: [-3.2, -1.6, 5.2], target: [0, -1.5, 0] },
+  { id: 'channel', icon: 'icons/camera-presets/cam-c-channel.svg', label: 'Channel Cutaway', position: [5.2, -1.2, 4.6], target: [2.2, -1.4, 0] },
 ];
 
 const STAGES = [

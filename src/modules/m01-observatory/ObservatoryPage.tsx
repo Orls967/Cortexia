@@ -46,7 +46,7 @@ export function ObservatoryPage() {
       <section className="cx-card" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: 14 }}>
         <div style={{ maxWidth: 900 }}>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center', marginBottom: 6, flexWrap: 'wrap' }}>
-            <span className="cx-badge tabular" style={{ color: 'var(--accent-ice-blue)', borderColor: 'rgba(56,189,248,0.45)' }}>
+            <span className="cx-badge tabular" style={{ color: 'var(--accent-ice-blue)', borderColor: 'color-mix(in srgb, var(--accent-ice-blue) 45%, transparent)' }}>
               MOD-01 · OBSERVATORY
             </span>
             <ProvenanceBadge status="ESTABLISHED" text="Scientific & Educational Platform" />
@@ -74,7 +74,7 @@ export function ObservatoryPage() {
                   <span className="cx-badge tabular" aria-hidden="true">{i + 1}</span>
                   <strong style={{ fontSize: 13 }}>{st.title}</strong>
                 </div>
-                {i === 3 && <span className="cx-badge" style={{ color: '#fde68a', marginBottom: 6, display: 'inline-block' }}>MAIN MODEL</span>}
+                {i === 3 && <span className="cx-badge" style={{ color: 'var(--tint-amber)', marginBottom: 6, display: 'inline-block' }}>MAIN MODEL</span>}
                 <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{st.why}</div>
               </Link>
             </li>
@@ -119,15 +119,15 @@ export function ObservatoryPage() {
                       cx={110}
                       cy={110}
                       r={r}
-                      fill={active ? 'rgba(56, 189, 248, 0.2)' : 'rgba(15, 23, 42, 0.55)'}
-                      stroke={active ? '#38BDF8' : '#334155'}
+                      fill={active ? 'color-mix(in srgb, var(--accent-ice-blue) 20%, transparent)' : 'rgba(15, 23, 42, 0.55)'}
+                      stroke={active ? 'var(--accent-ice-blue)' : 'var(--border-strong)'}
                       strokeWidth={active ? 2 : 1}
                     />
                   </g>
                 );
               })}
-              <text x={110} y={108} textAnchor="middle" fill="#F1F5F9" fontSize={14} fontWeight={700}>{activeScale}</text>
-              <text x={110} y={124} textAnchor="middle" fill="#38BDF8" fontSize={9}>{SCALE_INFO[activeScale].name}</text>
+              <text x={110} y={108} textAnchor="middle" fill="var(--text-primary)" fontSize={14} fontWeight={700}>{activeScale}</text>
+              <text x={110} y={124} textAnchor="middle" fill="var(--accent-ice-blue)" fontSize={9}>{SCALE_INFO[activeScale].name}</text>
             </svg>
 
             <div style={{ flex: 1, minWidth: 200, display: 'flex', flexDirection: 'column', gap: 6 }}>

@@ -1,35 +1,36 @@
 {
-  "tourId": "TOUR-MOD-08",
-  "targetModule": "MOD-08",
-  "languages": [
-    "en",
-    "id"
-  ],
-  "steps": [
-    {
-      "step": 1,
-      "selector": "[data-tour='topbar']",
-      "titleEn": "Welcome to Module 08",
-      "titleId": "Selamat Datang di Modul 08",
-      "bodyEn": "Navigate seamlessly across all 5 work environments or press Ctrl+K / Cmd+K.",
-      "bodyId": "Navigasi lintas 5 ruang kerja atau tekan Ctrl+K / Cmd+K untuk pencarian instan."
-    },
-    {
-      "step": 2,
-      "selector": "[data-tour='viewport']",
-      "titleEn": "Interactive Scientific Workspace",
-      "titleId": "Kanvas Ilmiah Interaktif",
-      "bodyEn": "Hover any structure or curve for Tier A preview; click to inspect equations & provenance.",
-      "bodyId": "Sorot struktur atau kurva untuk pratinjau Tier A; klik untuk membuka Inspektor UCES."
-    },
-    {
-      "step": 3,
-      "selector": "[data-tour='inspector']",
-      "titleEn": "UCES Inspector & Exports",
-      "titleId": "Inspektor UCES & Ekspor",
-      "bodyEn": "Inspect citations, download CSV/JSON/Jupyter notebooks, and verify non-clinical scope.",
-      "bodyId": "Tinjau sitasi, unduh CSV/JSON/notebook, dan periksa batasan non-klinis."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "tourId": "TOUR-MOD-08",
+ "targetModule": "MOD-08",
+ "route": "/lab",
+ "languages": [
+  "en",
+  "id"
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "selector": "[data-tour='viewport']",
+   "titleEn": "Computational laboratory",
+   "titleId": "Laboratorium komputasi",
+   "bodyEn": "Pick a model, choose a preset and press Run.",
+   "bodyId": "Pilih model, pilih preset, lalu tekan Run."
+  },
+  {
+   "step": 2,
+   "selector": "[data-tour='inspector']",
+   "titleEn": "What to look for",
+   "titleId": "Yang perlu diperhatikan",
+   "bodyEn": "The charts, the metrics and the validation case show whether the result is sound. Click any scientific name to open its explanation here.",
+   "bodyId": "Grafik, metrik, dan kasus validasi menunjukkan apakah hasilnya wajar. Klik nama ilmiah apa pun untuk membuka penjelasannya di sini."
+  },
+  {
+   "step": 3,
+   "selector": "[data-tour='topbar']",
+   "titleEn": "Where to go next",
+   "titleId": "Langkah berikutnya",
+   "bodyEn": "Save the run to Research to compare it with another.",
+   "bodyId": "Simpan hasil ke Research untuk dibandingkan dengan yang lain."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

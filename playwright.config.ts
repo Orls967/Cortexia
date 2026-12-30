@@ -10,6 +10,8 @@ export default defineConfig({
   use: {
     baseURL: 'http://127.0.0.1:4173/Cortexia/',
     trace: 'on-first-retry',
+    // E2E_CHANNEL=chrome uses the installed Chrome instead of the browser Playwright downloads.
+    ...(process.env.E2E_CHANNEL ? { channel: process.env.E2E_CHANNEL } : {}),
     launchOptions: {
       args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-webgl'],
     },

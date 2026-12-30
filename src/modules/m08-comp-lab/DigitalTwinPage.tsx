@@ -94,10 +94,10 @@ export function DigitalTwinPage() {
         </div>
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 10 }}>
           {(result?.stages ?? twin.stages.map((s) => ({ ...s, summary: '' }))).map((st) => (
-            <div key={st.index} className="cx-card" style={{ background: '#0d1422', padding: 10, display: 'flex', flexDirection: 'column', gap: 5 }}>
+            <div key={st.index} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10, display: 'flex', flexDirection: 'column', gap: 5 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 4 }}>
                 <span className="cx-badge tabular" style={{ fontSize: 10 }}>Stage {st.index} · {st.tier}</span>
-                <span className="cx-badge" style={{ fontSize: 10, borderColor: st.coupling === 'MECHANISTIC' ? '#10B981' : '#F59E0B', color: st.coupling === 'MECHANISTIC' ? '#6ee7b7' : '#fde68a' }}>
+                <span className="cx-badge" style={{ fontSize: 10, borderColor: st.coupling === 'MECHANISTIC' ? 'var(--status-valid-emerald)' : 'var(--accent-indicator-amber)', color: st.coupling === 'MECHANISTIC' ? 'var(--tint-emerald)' : 'var(--tint-amber)' }}>
                   {st.coupling}
                 </span>
               </div>
@@ -168,7 +168,7 @@ export function DigitalTwinPage() {
                         </td>
                         <td style={{ padding: 6 }}>{formatNum(c.baseline)} {c.unit}</td>
                         <td style={{ padding: 6, color: 'var(--accent-ice-blue)', fontWeight: 600 }}>{formatNum(c.intervention)} {c.unit}</td>
-                        <td style={{ padding: 6, color: delta >= 0 ? '#6ee7b7' : '#fda4af' }}>
+                        <td style={{ padding: 6, color: delta >= 0 ? 'var(--tint-emerald)' : 'var(--tint-rose)' }}>
                           {delta >= 0 ? '+' : ''}{formatNum(delta)} {c.unit}
                         </td>
                       </tr>

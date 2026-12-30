@@ -2,15 +2,23 @@ import { Canvas, useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
+import { EmptyState } from '../../components/ui/EmptyState';
 import { ErrorBoundary } from '../../components/ui/ErrorBoundary';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
+import { assetUrl, loadAssetJson } from '../../data/assets';
+import { AssetIcon } from '../../components/media/AssetIcon';
+import { AssetImage } from '../../components/media/AssetImage';
+import { useLoaded } from '../../components/media/useLoaded';
 import { ensureBvh } from './bvh';
+import { HudProbe, ViewportHud } from './ViewportHud';
 
 export interface CameraPreset {
   id: string;
   label: string;
   position: [number, number, number];
   target: [number, number, number];
+  /** Library icon of the view, as a path in public/assets. */
+  icon?: string;
 }
 
 function OrbitRig({
@@ -99,6 +107,10 @@ interface StudioViewportProps {
   height?: number | string;
   children: ReactNode;
   fallback2D?: ReactNode;
+  /** Real length of one world unit. Leave it out for scenes that are not to scale; they get no scale bar. */
+  metresPerUnit?: number | undefined;
+  /** Shows the anatomical axes (R/L, A/P, S/I). */
+  anatomical?: boolean;
 }
 
 export function StudioViewport({
@@ -111,6 +123,8 @@ export function StudioViewport({
   height = 460,
   children,
   fallback2D,
+  metresPerUnit,
+  anatomical = false,
 }: StudioViewportProps) {
   ensureBvh();
   const [contextLost, setContextLost] = useState(false);
@@ -119,12 +133,18 @@ export function StudioViewport({
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [showDisclosure, setShowDisclosure] = useState(false);
   const disclosureId = useId();
+  const guideId = useId();
+  const letter = /^STUDIO ([A-D])/.exec(studioTag)?.[1];
+  const { data: guides } = useLoaded(letter ? 'studio-guides' : null, () => loadAssetJson<{ entries: { id: string; longDescription: string }[] }>('accessibility/a11y-studios-4.json'));
+  const guide = guides?.entries.find((g) => g.id === `STUDIO-${letter}`)?.longDescription;
+  const hudRef = useRef<HTMLDivElement | null>(null);
+  const [cursor, setCursor] = useState<'inspect-reticle' | 'orbit' | 'pan'>('inspect-reticle');
   // In flat mode (2D schematic or lost context) the header is part of the flow so it cannot cover the fallback content.
   const flat = contextLost || mode2D;
 
   return (
     <ErrorBoundary title={`${title} 3D Viewport`}>
-      <div className="cx-studio">
+      <div className="cx-studio" data-tour="studio">
         {/* Header in normal flow: it never covers the scene or the 2D schematic. */}
         <div className="cx-studio-bar">
           <div className="cx-studio-id">
@@ -134,10 +154,10 @@ export function StudioViewport({
               {showDisclosure ? 'Hide geometry note' : 'About this geometry'}
             </button>
           </div>
-          <div className="cx-studio-presets" role="group" aria-label={`${title} camera views`}>
+          <div className="cx-studio-presets" data-tour="studio-layers" role="group" aria-label={`${title} camera views`}>
             {presets.map((p) => (
               <button key={p.id} type="button" aria-pressed={!flat && activePreset.id === p.id} className={`cx-btn${!flat && activePreset.id === p.id ? ' cx-btn-primary' : ''}`} onClick={() => { setMode2D(false); onSelectPreset(p); }}>
-                {p.label}
+                {p.icon && <AssetIcon path={p.icon} size={15} />}{p.label}
               </button>
             ))}
             {fallback2D && (
@@ -147,7 +167,11 @@ export function StudioViewport({
             )}
           </div>
         </div>
-        <p id={disclosureId} className="cx-studio-disclosure" hidden={!showDisclosure}>{disclosure}</p>
+        <div id={disclosureId} className="cx-studio-disclosure" hidden={!showDisclosure}>
+          {anatomical && showDisclosure && <AssetImage path="hud/orientation-cube-ras.svg" alt="Axes: left and right, anterior, superior" />}
+          <p>{disclosure}</p>
+        </div>
+        {guide && <p id={guideId} className="sr-only">{guide}</p>}
 
         <div
           ref={containerRef}
@@ -155,6 +179,10 @@ export function StudioViewport({
           role="region"
           aria-label={`${title} 3D Interactive Viewport`}
           className="cx-studio-stage"
+          {...(guide ? { 'aria-describedby': guideId } : {})}
+          onPointerDown={(e) => setCursor(e.button === 2 || e.shiftKey ? 'pan' : 'orbit')}
+          onPointerUp={() => setCursor('inspect-reticle')}
+          onPointerLeave={() => setCursor('inspect-reticle')}
           onKeyDown={(e) => {
             const step = (5 * Math.PI) / 180;
             if (e.key === 'ArrowLeft') { e.preventDefault(); setOrbitDelta((d) => ({ dAzimuth: -step, dPolar: 0, dZoom: 0, seq: d.seq + 1 })); }
@@ -164,15 +192,15 @@ export function StudioViewport({
             else if (e.key === '+' || e.key === '=') { e.preventDefault(); setOrbitDelta((d) => ({ dAzimuth: 0, dPolar: 0, dZoom: -0.12, seq: d.seq + 1 })); }
             else if (e.key === '-') { e.preventDefault(); setOrbitDelta((d) => ({ dAzimuth: 0, dPolar: 0, dZoom: 0.12, seq: d.seq + 1 })); }
           }}
-          style={{ height: flat ? 'auto' : height, maxHeight: flat ? height : undefined, overflowY: flat ? 'auto' : 'hidden' }}
+          style={{ height: flat ? 'auto' : height, maxHeight: flat ? height : undefined, overflowY: flat ? 'auto' : 'hidden', ...(flat ? {} : { cursor: `url("${assetUrl(`cursors/cursor-${cursor}.svg`)}") 16 16, ${cursor === 'inspect-reticle' ? 'default' : 'grabbing'}` }) }}
         >
           {flat ? (
             <div style={{ padding: 10 }}>
               {contextLost && (
-                <div className="cx-banner cx-banner-amber" style={{ marginBottom: 10, display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                  <span>3D Graphics Context Interrupted — showing accessible 2D schematic mode.</span>
+                <EmptyState image="illustrations/states/state-webgl-context-lost.svg" title="The 3D view was interrupted" tone="amber" role="status">
+                  <p>The browser took back the graphics memory. The 2D schematic below shows the same content.</p>
                   <button type="button" className="cx-btn" onClick={() => setContextLost(false)}>Restore 3D</button>
-                </div>
+                </EmptyState>
               )}
               {fallback2D ?? <div className="cx-banner">2D fallback view active.</div>}
             </div>
@@ -201,9 +229,11 @@ export function StudioViewport({
               <directionalLight position={[0, -10, -12]} intensity={0.45} color="#a855f7" />
               <hemisphereLight args={['#bae6fd', '#0f172a', 0.55]} />
               <OrbitRig preset={activePreset} orbitDelta={orbitDelta} />
+              <HudProbe hudRef={hudRef} target={activePreset.target} metresPerUnit={metresPerUnit} />
               {children}
             </Canvas>
           )}
+          {!flat && <ViewportHud hudRef={hudRef} metresPerUnit={metresPerUnit} anatomical={anatomical} />}
           {!flat && <div className="cx-studio-hint">Drag to orbit · scroll to zoom · arrow keys and +/− move the camera · hover or click a structure to explain it</div>}
         </div>
       </div>

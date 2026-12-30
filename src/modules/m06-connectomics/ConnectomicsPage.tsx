@@ -106,7 +106,7 @@ export function ConnectomicsPage() {
         <div className="cx-card-title">Canonical Neural Circuits & Pathways ({circuits.length})</div>
         <div className="cx-grid-auto">
           {circuits.map((c) => (
-            <div key={c.id} className="cx-card" style={{ background: '#0d1422', padding: 10, display: 'flex', flexDirection: 'column', gap: 5 }}>
+            <div key={c.id} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10, display: 'flex', flexDirection: 'column', gap: 5 }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                 <EntityRef id={c.id} label={c.canonicalName} />
               </div>

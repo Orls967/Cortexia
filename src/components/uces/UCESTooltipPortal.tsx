@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import { loadIndex, type EntityIndex } from '../../data/registry';
+import { entityIcon } from '../../data/entityIcons';
+import { AssetIcon } from '../media/AssetIcon';
 import { useSelectionStore } from '../../stores/selectionStore';
 
 export function UCESTooltipPortal() {
@@ -42,8 +44,8 @@ export function UCESTooltipPortal() {
         width: 320,
         maxWidth: 'calc(100vw - 24px)',
         zIndex: 80,
-        background: '#131d31',
-        border: '1px solid rgba(56, 189, 248, 0.45)',
+        background: 'var(--bg-inspector-dock)',
+        border: '1px solid color-mix(in srgb, var(--accent-ice-blue) 45%, transparent)',
         borderRadius: 8,
         padding: '10px 12px',
         boxShadow: 'var(--shadow-popover)',
@@ -51,7 +53,7 @@ export function UCESTooltipPortal() {
       }}
     >
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 8, marginBottom: 4 }}>
-        <strong style={{ fontSize: 13, color: 'var(--text-primary)', lineHeight: 1.3 }}>{name}</strong>
+        <strong style={{ fontSize: 13, color: 'var(--text-primary)', lineHeight: 1.3 }}><AssetIcon path={entityIcon(hovered.entityId)} size={14} /> {name}</strong>
         <div style={{ display: 'flex', gap: 4, flexShrink: 0 }}>
           <span className="cx-badge tabular" style={{ fontSize: 10 }}>{scale}</span>
         </div>
@@ -62,7 +64,7 @@ export function UCESTooltipPortal() {
       </div>
       <p style={{ margin: '0 0 6px', fontSize: 12, color: 'var(--text-secondary)', lineHeight: 1.45 }}>{def}</p>
       {(hovered.valueText || hovered.unit) && (
-        <div className="tabular" style={{ fontSize: 11, color: '#6ee7b7', marginBottom: 5 }}>
+        <div className="tabular" style={{ fontSize: 11, color: 'var(--tint-emerald)', marginBottom: 5 }}>
           Value: {hovered.valueText ?? hovered.unit}
         </div>
       )}

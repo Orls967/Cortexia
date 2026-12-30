@@ -1,18 +1,22 @@
+import { AssetIcon } from '../media/AssetIcon';
+
 const STYLE_MAP: Record<string, { label: string; color: string; bg: string; border: string }> = {
-  ESTABLISHED: { label: 'Established', color: '#6ee7b7', bg: 'rgba(16,185,129,0.12)', border: 'rgba(16,185,129,0.4)' },
-  ACTIVE_RESEARCH: { label: 'Active Research', color: '#bae6fd', bg: 'rgba(56,189,248,0.12)', border: 'rgba(56,189,248,0.4)' },
-  THEORETICAL_MODEL: { label: 'Theoretical Model', color: '#e9d5ff', bg: 'rgba(168,85,247,0.14)', border: 'rgba(168,85,247,0.4)' },
-  SYNTHETIC_ILLUSTRATIVE: { label: 'Synthetic / Illustrative', color: '#fde68a', bg: 'rgba(245,158,11,0.12)', border: 'rgba(245,158,11,0.4)' },
-  EMPIRICAL_STRUCTURAL: { label: 'Empirical Structural', color: '#6ee7b7', bg: 'rgba(16,185,129,0.12)', border: 'rgba(16,185,129,0.4)' },
-  ESTIMATED_FUNCTIONAL: { label: 'Estimated Functional', color: '#bae6fd', bg: 'rgba(56,189,248,0.12)', border: 'rgba(56,189,248,0.4)' },
-  SYNTHETIC_SIMULATION: { label: 'Synthetic Simulation', color: '#fde68a', bg: 'rgba(245,158,11,0.12)', border: 'rgba(245,158,11,0.4)' },
-  SYNTHETIC_TOPOLOGY: { label: 'Synthetic Topology', color: '#fde68a', bg: 'rgba(245,158,11,0.12)', border: 'rgba(245,158,11,0.4)' },
-  SYNTHETIC_BENCHMARK: { label: 'Synthetic Benchmark', color: '#fde68a', bg: 'rgba(245,158,11,0.12)', border: 'rgba(245,158,11,0.4)' },
-  ATLAS_DERIVED: { label: 'Atlas Derived', color: '#bae6fd', bg: 'rgba(6,182,212,0.12)', border: 'rgba(6,182,212,0.4)' },
-  PROCEDURAL_3D: { label: 'Procedural 3D Approx.', color: '#fde68a', bg: 'rgba(245,158,11,0.12)', border: 'rgba(245,158,11,0.4)' },
-  USER_IMPORTED_CSV: { label: 'User Imported CSV', color: '#e9d5ff', bg: 'rgba(168,85,247,0.14)', border: 'rgba(168,85,247,0.4)' },
-  USER_IMPORTED_JSON: { label: 'User Imported JSON', color: '#e9d5ff', bg: 'rgba(168,85,247,0.14)', border: 'rgba(168,85,247,0.4)' },
+  ESTABLISHED: { label: 'Established', color: 'var(--tint-emerald)', bg: 'color-mix(in srgb, var(--status-valid-emerald) 12%, transparent)', border: 'color-mix(in srgb, var(--status-valid-emerald) 40%, transparent)' },
+  ACTIVE_RESEARCH: { label: 'Active Research', color: 'var(--tint-blue)', bg: 'color-mix(in srgb, var(--accent-ice-blue) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-ice-blue) 40%, transparent)' },
+  THEORETICAL_MODEL: { label: 'Theoretical Model', color: 'var(--tint-violet)', bg: 'color-mix(in srgb, var(--accent-activity-violet) 14%, transparent)', border: 'color-mix(in srgb, var(--accent-activity-violet) 40%, transparent)' },
+  SYNTHETIC_ILLUSTRATIVE: { label: 'Synthetic / Illustrative', color: 'var(--tint-amber)', bg: 'color-mix(in srgb, var(--accent-indicator-amber) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-indicator-amber) 40%, transparent)' },
+  EMPIRICAL_STRUCTURAL: { label: 'Empirical Structural', color: 'var(--tint-emerald)', bg: 'color-mix(in srgb, var(--status-valid-emerald) 12%, transparent)', border: 'color-mix(in srgb, var(--status-valid-emerald) 40%, transparent)' },
+  ESTIMATED_FUNCTIONAL: { label: 'Estimated Functional', color: 'var(--tint-blue)', bg: 'color-mix(in srgb, var(--accent-ice-blue) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-ice-blue) 40%, transparent)' },
+  SYNTHETIC_SIMULATION: { label: 'Synthetic Simulation', color: 'var(--tint-amber)', bg: 'color-mix(in srgb, var(--accent-indicator-amber) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-indicator-amber) 40%, transparent)' },
+  SYNTHETIC_TOPOLOGY: { label: 'Synthetic Topology', color: 'var(--tint-amber)', bg: 'color-mix(in srgb, var(--accent-indicator-amber) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-indicator-amber) 40%, transparent)' },
+  SYNTHETIC_BENCHMARK: { label: 'Synthetic Benchmark', color: 'var(--tint-amber)', bg: 'color-mix(in srgb, var(--accent-indicator-amber) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-indicator-amber) 40%, transparent)' },
+  ATLAS_DERIVED: { label: 'Atlas Derived', color: 'var(--tint-blue)', bg: 'color-mix(in srgb, var(--accent-neural-cyan) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-neural-cyan) 40%, transparent)' },
+  PROCEDURAL_3D: { label: 'Procedural 3D Approx.', color: 'var(--tint-amber)', bg: 'color-mix(in srgb, var(--accent-indicator-amber) 12%, transparent)', border: 'color-mix(in srgb, var(--accent-indicator-amber) 40%, transparent)' },
+  USER_IMPORTED_CSV: { label: 'User Imported CSV', color: 'var(--tint-violet)', bg: 'color-mix(in srgb, var(--accent-activity-violet) 14%, transparent)', border: 'color-mix(in srgb, var(--accent-activity-violet) 40%, transparent)' },
+  USER_IMPORTED_JSON: { label: 'User Imported JSON', color: 'var(--tint-violet)', bg: 'color-mix(in srgb, var(--accent-activity-violet) 14%, transparent)', border: 'color-mix(in srgb, var(--accent-activity-violet) 40%, transparent)' },
 };
+
+const ICON: Record<string, string> = {'ESTABLISHED': 'established', 'ACTIVE_RESEARCH': 'active-research', 'THEORETICAL_MODEL': 'theoretical-model', 'SYNTHETIC_ILLUSTRATIVE': 'synthetic-illustrative', 'EMPIRICAL_STRUCTURAL': 'empirical-structural', 'ESTIMATED_FUNCTIONAL': 'estimated-functional', 'SYNTHETIC_SIMULATION': 'synthetic-simulation', 'SYNTHETIC_TOPOLOGY': 'synthetic-topology', 'SYNTHETIC_BENCHMARK': 'synthetic-benchmark', 'ATLAS_DERIVED': 'atlas-derived', 'PROCEDURAL_3D': 'procedural-3d', 'USER_IMPORTED_CSV': 'user-csv', 'USER_IMPORTED_JSON': 'user-json'};
 
 export function ProvenanceBadge({ status, text }: { status: string; text?: string }) {
   const s = STYLE_MAP[status] ?? {
@@ -27,6 +31,7 @@ export function ProvenanceBadge({ status, text }: { status: string; text?: strin
       style={{ color: s.color, background: s.bg, borderColor: s.border }}
       title={`Provenance / epistemic classification: ${status}`}
     >
+      {ICON[status] && <AssetIcon path={`icons/provenance/prov-${ICON[status]}.svg`} size={12} />}
       {text ?? s.label}
     </span>
   );

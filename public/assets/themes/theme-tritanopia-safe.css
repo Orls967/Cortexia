@@ -1,13 +1,33 @@
-/* CORTEXIA Theme: tritanopia-safe — Drop-in override for src/styles/tokens.css */
+/* CORTEXIA theme: Blue-yellow safe. Loaded by the theme menu; overrides src/styles/tokens.css. */
 :root[data-theme="tritanopia-safe"] {
+  color-scheme: dark;
   --bg-canvas-primary: #0a0e17;
   --bg-panel-elevated: #111827;
   --bg-inspector-dock: #151e30;
+  --bg-surface-sub: #0d1422;
+  --bg-surface-deep: #090d16;
+  --bg-header-dock: #11192b;
+  --bg-control-input: #1e293b;
+  --bg-hover: #1f2b42;
+  --border-subtle: #1e293b;
+  --border-strong: #334155;
   --text-primary: #f1f5f9;
   --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
   --accent-ice-blue: #38bdf8;
-  --accent-activity-violet: #e11d48;
+  --accent-neural-cyan: #06b6d4;
+  --accent-activity-violet: #f0526c;
   --accent-indicator-amber: #f472b6;
+  --accent-yellow: #f1f5f9;
   --status-valid-emerald: #14b8a6;
   --status-error-rose: #fb7185;
+  --tint-blue: #bae6fd;
+  --tint-violet: #fecdd3;
+  --tint-amber: #fbcfe8;
+  --tint-emerald: #99f6e4;
+  --tint-rose: #ffd0d6;
+  --btn-primary: #0369a1;
+  --btn-primary-hover: #075985;
+  --btn-primary-text: #ffffff;
+  --shadow-popover: 0 12px 32px rgba(2, 6, 23, 0.72);
 }

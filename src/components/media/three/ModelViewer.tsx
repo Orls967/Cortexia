@@ -36,6 +36,8 @@ export function ModelViewer({ path, title, note, height = 380 }: { path: string;
         activePreset={view}
         onSelectPreset={setView}
         height={height}
+        metresPerUnit={current?.object?.userData.metresPerUnit as number | undefined}
+        anatomical={path.startsWith('models/studio-a/')}
         disclosure={note ?? 'Simplified teaching geometry. Shapes, proportions and colours are schematic and are not reconstructed from a scan.'}
       >
         {current?.object && <primitive object={current.object} dispose={null} />}

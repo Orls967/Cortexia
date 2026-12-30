@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { loadPageLibrary, type AssetItem, type LibraryCollection } from '../../data/assets';
 import { ProvenanceBadge } from '../ui/ProvenanceBadge';
-import { AssetDialog, AssetImage } from './AssetViewer';
+import { AssetImage } from './AssetImage';
+import { AssetDialog } from './AssetViewer';
 import { useLoaded } from './useLoaded';
 
 const KIND_LABEL: Record<AssetItem['kind'], string> = { image: 'Image', model: '3D model', video: 'Video', audio: 'Audio', pdf: 'PDF', lottie: 'Animation', widget: 'Calculator', table: 'Data table', text: 'File', binary: 'Download' };

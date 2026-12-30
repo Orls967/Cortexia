@@ -1,23 +1,27 @@
 {
-  "tourId": "TOUR-STUDIO-C",
-  "route": "/explore/synapses",
-  "steps": [
-    {
-      "step": 1,
-      "selector": "canvas",
-      "titleEn": "Studio C — Synaptic & Molecular 3D Cleft",
-      "titleId": "Studio C — Celah Sinaptik & Molekuler 3D",
-      "bodyEn": "Drag to orbit, scroll to zoom across scales, right-drag to pan.",
-      "bodyId": "Seret untuk orbit, gulir untuk zoom skala, seret kanan untuk pan."
-    },
-    {
-      "step": 2,
-      "selector": "[data-tour='studio-layers']",
-      "titleEn": "Layer & Clipping Controls",
-      "titleId": "Kontrol Lapisan & Potongan",
-      "bodyEn": "Toggle glass-brain transparency, DTI tracts, conformational states, or RAS+ clipping planes.",
-      "bodyId": "Aktifkan mode kaca, traktus DTI, keadaan konformasi, atau bidang potong RAS+."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "tourId": "TOUR-STUDIO-C",
+ "route": "/explore/synapses",
+ "languages": [
+  "en",
+  "id"
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "selector": "[data-tour='studio']",
+   "titleEn": "Studio C: synapse and molecules",
+   "titleId": "Studio C: sinapsis dan molekul",
+   "bodyEn": "Drag to turn, scroll to zoom, right drag to move sideways. Arrow keys and + − do the same.",
+   "bodyId": "Seret untuk memutar, gulir untuk memperbesar, seret kanan untuk menggeser. Tombol panah dan + − melakukan hal yang sama."
+  },
+  {
+   "step": 2,
+   "selector": "[data-tour='studio-layers']",
+   "titleEn": "Views",
+   "titleId": "Sudut pandang",
+   "bodyEn": "Move between the terminal, the cleft and the postsynaptic side.",
+   "bodyId": "Berpindah antara terminal, celah, dan sisi pascasinaptik."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

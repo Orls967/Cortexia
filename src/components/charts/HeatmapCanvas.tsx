@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { DIVERGING_LUT, formatNum, VIRIDIS_LUT } from './palette';
 import { useCanvasWidth } from './useCanvasWidth';
+import { useChartColors } from './useChartColors';
 
 interface HeatmapCanvasProps {
   title: string;
@@ -29,6 +30,7 @@ export function HeatmapCanvas({
 }: HeatmapCanvasProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const canvasWidth = useCanvasWidth(canvasRef, 440);
+  const paint = useChartColors();
   const [hoverInfo, setHoverInfo] = useState<string>('');
 
   const { min, max } = useMemo(() => {
@@ -60,7 +62,7 @@ export function HeatmapCanvas({
     if (!ctx) return;
     ctx.scale(dpr, dpr);
 
-    ctx.fillStyle = '#090d16';
+    ctx.fillStyle = paint('var(--bg-surface-deep)');
     ctx.fillRect(0, 0, w, h);
 
     const padL = 40, padR = 54, padT = 10, padB = 24;
@@ -99,7 +101,7 @@ export function HeatmapCanvas({
       ctx.fillStyle = `rgb(${lut[idx * 3]},${lut[idx * 3 + 1]},${lut[idx * 3 + 2]})`;
       ctx.fillRect(cbX, padT + y, cbW, 1.5);
     }
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     ctx.font = '10px JetBrains Mono, monospace';
     ctx.textAlign = 'left';
     ctx.fillText(formatNum(max), cbX + cbW + 4, padT + 9);
@@ -115,7 +117,7 @@ export function HeatmapCanvas({
       ctx.fillText(yLabel, 0, 0);
       ctx.restore();
     }
-  }, [rows, cols, data, min, max, diverging, height, canvasWidth, xLabel, yLabel]);
+  }, [rows, cols, data, min, max, diverging, height, canvasWidth, xLabel, yLabel, paint]);
 
   return (
     <div className="cx-card" style={{ padding: 12 }}>

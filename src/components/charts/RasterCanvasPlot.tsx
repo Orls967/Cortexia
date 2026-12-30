@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import type { SpikeData } from '../../kernels/core/types';
 import { useCanvasWidth } from './useCanvasWidth';
+import { useChartColors } from './useChartColors';
 
 interface RasterCanvasPlotProps {
   title: string;
@@ -11,6 +12,7 @@ interface RasterCanvasPlotProps {
 export function RasterCanvasPlot({ title, spikes, height = 220 }: RasterCanvasPlotProps) {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
   const canvasWidth = useCanvasWidth(canvasRef, 520);
+  const paint = useChartColors();
 
   useEffect(() => {
     const canvas = canvasRef.current;
@@ -24,7 +26,7 @@ export function RasterCanvasPlot({ title, spikes, height = 220 }: RasterCanvasPl
     if (!ctx) return;
     ctx.scale(dpr, dpr);
 
-    ctx.fillStyle = '#090d16';
+    ctx.fillStyle = paint('var(--bg-surface-deep)');
     ctx.fillRect(0, 0, w, h);
 
     const padL = 48, padR = 12, padT = 10, padB = 26;
@@ -39,7 +41,7 @@ export function RasterCanvasPlot({ title, spikes, height = 220 }: RasterCanvasPl
     const iGroup = spikes.groups?.find((g) => g.kind === 'I');
     if (eGroup && iGroup) {
       const by = padT + (1 - eGroup.to / n) * ph;
-      ctx.strokeStyle = 'rgba(168, 85, 247, 0.35)';
+      ctx.strokeStyle = paint('color-mix(in srgb, var(--accent-activity-violet) 35%, transparent)');
       ctx.beginPath(); ctx.moveTo(padL, by); ctx.lineTo(padL + pw, by); ctx.stroke();
     }
 
@@ -48,13 +50,13 @@ export function RasterCanvasPlot({ title, spikes, height = 220 }: RasterCanvasPl
       const id = spikes.ids[k]!;
       const t = spikes.times[k]!;
       const isInh = iGroup ? id >= iGroup.from && id < iGroup.to : false;
-      ctx.fillStyle = isInh ? '#A855F7' : '#38BDF8';
+      ctx.fillStyle = paint(isInh ? 'var(--accent-activity-violet)' : 'var(--accent-ice-blue)');
       const x = padL + (t / tMax) * pw;
       const y = padT + (1 - id / n) * ph;
       ctx.fillRect(x, y, 1.8, 2);
     }
 
-    ctx.fillStyle = '#94a3b8';
+    ctx.fillStyle = paint('var(--text-muted)');
     ctx.font = '10px JetBrains Mono, monospace';
     ctx.textAlign = 'right';
     ctx.fillText(`N=${n}`, padL - 6, padT + 10);
@@ -62,7 +64,7 @@ export function RasterCanvasPlot({ title, spikes, height = 220 }: RasterCanvasPl
     ctx.textAlign = 'center';
     ctx.fillText('0 ms', padL, h - 8);
     ctx.fillText(`${Math.round(tMax)} ms`, padL + pw - 14, h - 8);
-  }, [spikes, height, canvasWidth]);
+  }, [spikes, height, canvasWidth, paint]);
 
   return (
     <div className="cx-card" style={{ padding: 12 }}>
@@ -79,7 +81,7 @@ export function RasterCanvasPlot({ title, spikes, height = 220 }: RasterCanvasPl
             <span
               key={g.name}
               className="cx-badge"
-              style={{ borderColor: g.kind === 'I' ? '#A855F7' : '#38BDF8', color: 'var(--text-primary)' }}
+              style={{ borderColor: g.kind === 'I' ? 'var(--accent-activity-violet)' : 'var(--accent-ice-blue)', color: 'var(--text-primary)' }}
             >
               {g.kind === 'I' ? '● Inhibitory' : '▲ Excitatory'}: {g.name} ({g.to - g.from})
             </span>

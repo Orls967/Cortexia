@@ -1,23 +1,27 @@
 {
-  "tourId": "TOUR-STUDIO-D",
-  "route": "/explore/connectomics",
-  "steps": [
-    {
-      "step": 1,
-      "selector": "canvas",
-      "titleEn": "Studio D — DK68 Connectome & Network 3D",
-      "titleId": "Studio D — Konektom DK68 & Jaringan 3D",
-      "bodyEn": "Drag to orbit, scroll to zoom across scales, right-drag to pan.",
-      "bodyId": "Seret untuk orbit, gulir untuk zoom skala, seret kanan untuk pan."
-    },
-    {
-      "step": 2,
-      "selector": "[data-tour='studio-layers']",
-      "titleEn": "Layer & Clipping Controls",
-      "titleId": "Kontrol Lapisan & Potongan",
-      "bodyEn": "Toggle glass-brain transparency, DTI tracts, conformational states, or RAS+ clipping planes.",
-      "bodyId": "Aktifkan mode kaca, traktus DTI, keadaan konformasi, atau bidang potong RAS+."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "tourId": "TOUR-STUDIO-D",
+ "route": "/explore/circuits",
+ "languages": [
+  "en",
+  "id"
+ ],
+ "steps": [
+  {
+   "step": 1,
+   "selector": "[data-tour='studio']",
+   "titleEn": "Studio D: networks",
+   "titleId": "Studio D: jaringan",
+   "bodyEn": "Drag to turn, scroll to zoom, right drag to move sideways. Arrow keys and + − do the same.",
+   "bodyId": "Seret untuk memutar, gulir untuk memperbesar, seret kanan untuk menggeser. Tombol panah dan + − melakukan hal yang sama."
+  },
+  {
+   "step": 2,
+   "selector": "[data-tour='studio-layers']",
+   "titleEn": "Views",
+   "titleId": "Sudut pandang",
+   "bodyEn": "See the network from the front, from above or at an angle.",
+   "bodyId": "Lihat jaringan dari depan, dari atas, atau menyerong."
+  }
+ ],
+ "schemaVersion": "1.1.0"
 }

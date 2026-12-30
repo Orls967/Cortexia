@@ -87,7 +87,7 @@ export function CellularPage() {
                   padding: '6px 8px',
                   borderRadius: 6,
                   border: active?.id === c.id ? '1px solid var(--accent-ice-blue)' : '1px solid transparent',
-                  background: active?.id === c.id ? 'rgba(56,189,248,0.14)' : '#0d1422',
+                  background: active?.id === c.id ? 'color-mix(in srgb, var(--accent-ice-blue) 14%, transparent)' : 'var(--bg-surface-sub)',
                 }}
                 onClick={() => { setChosenId(c.id); selectEntity(c.id, { scale: c.primaryScale }); }}
               >
@@ -143,7 +143,7 @@ export function CellularPage() {
               </div>
               <div className="cx-grid-2" style={{ fontSize: 12 }}>
                 {[active, compare].map((c) => (
-                  <div key={c.id} style={{ background: '#0d1422', padding: 10, borderRadius: 6 }}>
+                  <div key={c.id} style={{ background: 'var(--bg-surface-sub)', padding: 10, borderRadius: 6 }}>
                     <strong style={{ color: 'var(--accent-ice-blue)' }}>{c.canonicalName}</strong>
                     <div style={{ color: 'var(--text-muted)', marginBottom: 4 }}>{c.cellCategory} · NT: {c.primaryNeurotransmitter ?? 'None / Glial'}</div>
                     <p style={{ margin: '0 0 4px' }}>{c.morphologySummary}</p>

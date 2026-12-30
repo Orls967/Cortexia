@@ -107,7 +107,7 @@ export function MolecularPage() {
           </div>
           <div className="cx-grid-auto">
             {filtered.map((m) => (
-              <div key={m.id} className="cx-card" style={{ background: '#0d1422', padding: 11, display: 'flex', flexDirection: 'column', gap: 5 }}>
+              <div key={m.id} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 11, display: 'flex', flexDirection: 'column', gap: 5 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                   <EntityRef id={m.id} label={m.canonicalName} />
                   {m.reversalPotentialMv !== null && m.reversalPotentialMv !== undefined && (
@@ -153,13 +153,13 @@ export function MolecularPage() {
           <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
             <div className="cx-card-title">Computed Equilibrium & Resting Potentials</div>
             {[
-              { label: 'GHK Resting Membrane Potential V_m', val: vGhk, id: 'MECH-001', color: '#38BDF8' },
-              { label: 'Potassium Nernst E_K', val: eK, id: 'MOL-CH-KV1-1', color: '#A855F7' },
-              { label: 'Sodium Nernst E_Na', val: eNa, id: 'MOL-CH-NAV1-1', color: '#F59E0B' },
-              { label: 'Chloride Nernst E_Cl', val: eCl, id: 'MOL-REC-GABAA', color: '#10B981' },
-              { label: 'Calcium Nernst E_Ca', val: eCa, id: 'MOL-CH-CAV2-1', color: '#FB7185' },
+              { label: 'GHK Resting Membrane Potential V_m', val: vGhk, id: 'MECH-001', color: 'var(--accent-ice-blue)' },
+              { label: 'Potassium Nernst E_K', val: eK, id: 'MOL-CH-KV1-1', color: 'var(--accent-activity-violet)' },
+              { label: 'Sodium Nernst E_Na', val: eNa, id: 'MOL-CH-NAV1-1', color: 'var(--accent-indicator-amber)' },
+              { label: 'Chloride Nernst E_Cl', val: eCl, id: 'MOL-REC-GABAA', color: 'var(--status-valid-emerald)' },
+              { label: 'Calcium Nernst E_Ca', val: eCa, id: 'MOL-CH-CAV2-1', color: 'var(--tint-rose)' },
             ].map((row) => (
-              <div key={row.label} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 12px', background: '#0d1422', borderRadius: 6, borderLeft: `3px solid ${row.color}` }}>
+              <div key={row.label} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '10px 12px', background: 'var(--bg-surface-sub)', borderRadius: 6, borderLeft: `3px solid ${row.color}` }}>
                 <EntityRef id={row.id} label={row.label} />
                 <span className="tabular" style={{ fontSize: 18, fontWeight: 700, color: row.color }}>
                   {row.val.toFixed(2)} mV

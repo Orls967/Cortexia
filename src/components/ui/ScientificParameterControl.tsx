@@ -31,7 +31,7 @@ export function ScientificParameterControl({ spec, modelId, value, onChange }: S
 
   if (spec.options && spec.options.length > 0) {
     return (
-      <div style={{ display: 'flex', flexDirection: 'column', gap: 4, padding: '6px 0', borderBottom: '1px solid rgba(30,41,59,0.6)' }}>
+      <div style={{ display: 'flex', flexDirection: 'column', gap: 4, padding: '6px 0', borderBottom: '1px solid color-mix(in srgb, var(--bg-control-input) 60%, transparent)' }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
           <button
             type="button"
@@ -63,7 +63,7 @@ export function ScientificParameterControl({ spec, modelId, value, onChange }: S
   }
 
   return (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: 5, padding: '7px 0', borderBottom: '1px solid rgba(30,41,59,0.6)' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 5, padding: '7px 0', borderBottom: '1px solid color-mix(in srgb, var(--bg-control-input) 60%, transparent)' }}>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
         <button
           type="button"

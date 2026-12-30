@@ -87,7 +87,7 @@ export function NeuroanatomyPage() {
                     padding: '6px 8px',
                     borderRadius: 6,
                     border: isSel ? '1px solid var(--accent-ice-blue)' : '1px solid transparent',
-                    background: isSel ? 'rgba(56,189,248,0.14)' : '#0d1422',
+                    background: isSel ? 'color-mix(in srgb, var(--accent-ice-blue) 14%, transparent)' : 'var(--bg-surface-sub)',
                   }}
                   onClick={() => selectEntity(item.id, { scale: item.primaryScale })}
                 >

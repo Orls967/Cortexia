@@ -71,51 +71,51 @@ export function NeurophysiologyPage() {
             <span>Interactive Membrane Equivalent Circuit</span>
             <ProvenanceBadge status="ESTABLISHED" />
           </div>
-          <svg viewBox="0 0 420 200" style={{ width: '100%', background: '#090d16', borderRadius: 6 }} role="img" aria-label="RC Membrane Equivalent Circuit">
+          <svg viewBox="0 0 420 200" style={{ width: '100%', background: 'var(--bg-surface-deep)', borderRadius: 6 }} role="img" aria-label="RC Membrane Equivalent Circuit">
             {/* Top & Bottom Rails */}
-            <line x1={30} y1={30} x2={390} y2={30} stroke="#38BDF8" strokeWidth={2} />
-            <line x1={30} y1={170} x2={390} y2={170} stroke="#94A3B8" strokeWidth={2} />
-            <text x={210} y={20} textAnchor="middle" fill="#94A3B8" fontSize={11}>Extracellular (0 mV ref)</text>
-            <text x={210} y={190} textAnchor="middle" fill="#38BDF8" fontSize={11}>Intracellular V_m(t)</text>
+            <line x1={30} y1={30} x2={390} y2={30} stroke="var(--accent-ice-blue)" strokeWidth={2} />
+            <line x1={30} y1={170} x2={390} y2={170} stroke="var(--text-muted)" strokeWidth={2} />
+            <text x={210} y={20} textAnchor="middle" fill="var(--text-muted)" fontSize={11}>Extracellular (0 mV ref)</text>
+            <text x={210} y={190} textAnchor="middle" fill="var(--accent-ice-blue)" fontSize={11}>Intracellular V_m(t)</text>
 
             {/* C_m */}
             <g style={{ cursor: 'pointer' }} onClick={() => selectEntity('MECH-001')}>
-              <line x1={70} y1={30} x2={70} y2={88} stroke="#CBD5E1" strokeWidth={2} />
-              <line x1={52} y1={88} x2={88} y2={88} stroke="#38BDF8" strokeWidth={3} />
-              <line x1={52} y1={104} x2={88} y2={104} stroke="#38BDF8" strokeWidth={3} />
-              <line x1={70} y1={104} x2={70} y2={170} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={48} y={122} width={44} height={20} rx={4} fill="#090d16" stroke="#334155" strokeWidth={1} />
-              <text x={70} y={136} textAnchor="middle" fill="#F1F5F9" fontSize={11} fontWeight={600}>C_m</text>
+              <line x1={70} y1={30} x2={70} y2={88} stroke="var(--text-secondary)" strokeWidth={2} />
+              <line x1={52} y1={88} x2={88} y2={88} stroke="var(--accent-ice-blue)" strokeWidth={3} />
+              <line x1={52} y1={104} x2={88} y2={104} stroke="var(--accent-ice-blue)" strokeWidth={3} />
+              <line x1={70} y1={104} x2={70} y2={170} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={48} y={122} width={44} height={20} rx={4} fill="var(--bg-surface-deep)" stroke="var(--border-strong)" strokeWidth={1} />
+              <text x={70} y={136} textAnchor="middle" fill="var(--text-primary)" fontSize={11} fontWeight={600}>C_m</text>
             </g>
 
             {/* g_Na */}
             <g style={{ cursor: 'pointer' }} onClick={() => selectEntity('MOL-CH-NAV1-1')}>
-              <line x1={165} y1={30} x2={165} y2={62} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={148} y={62} width={34} height={42} rx={4} fill="#1e293b" stroke="#F59E0B" strokeWidth={2} />
-              <text x={165} y={87} textAnchor="middle" fill="#F59E0B" fontSize={11}>g_Na</text>
-              <line x1={165} y1={104} x2={165} y2={170} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={139} y={131} width={52} height={19} rx={4} fill="#090d16" stroke="#F59E0B" strokeOpacity={0.5} strokeWidth={1} />
-              <text x={165} y={144} textAnchor="middle" fill="#fcd34d" fontSize={10}>+50 mV</text>
+              <line x1={165} y1={30} x2={165} y2={62} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={148} y={62} width={34} height={42} rx={4} fill="var(--bg-control-input)" stroke="var(--accent-indicator-amber)" strokeWidth={2} />
+              <text x={165} y={87} textAnchor="middle" fill="var(--accent-indicator-amber)" fontSize={11}>g_Na</text>
+              <line x1={165} y1={104} x2={165} y2={170} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={139} y={131} width={52} height={19} rx={4} fill="var(--bg-surface-deep)" stroke="var(--accent-indicator-amber)" strokeOpacity={0.5} strokeWidth={1} />
+              <text x={165} y={144} textAnchor="middle" fill="var(--tint-amber)" fontSize={10}>+50 mV</text>
             </g>
 
             {/* g_K */}
             <g style={{ cursor: 'pointer' }} onClick={() => selectEntity('MOL-CH-KV1-1')}>
-              <line x1={260} y1={30} x2={260} y2={62} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={243} y={62} width={34} height={42} rx={4} fill="#1e293b" stroke="#A855F7" strokeWidth={2} />
-              <text x={260} y={87} textAnchor="middle" fill="#A855F7" fontSize={11}>g_K</text>
-              <line x1={260} y1={104} x2={260} y2={170} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={234} y={131} width={52} height={19} rx={4} fill="#090d16" stroke="#A855F7" strokeOpacity={0.5} strokeWidth={1} />
-              <text x={260} y={144} textAnchor="middle" fill="#d8b4fe" fontSize={10}>−77 mV</text>
+              <line x1={260} y1={30} x2={260} y2={62} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={243} y={62} width={34} height={42} rx={4} fill="var(--bg-control-input)" stroke="var(--accent-activity-violet)" strokeWidth={2} />
+              <text x={260} y={87} textAnchor="middle" fill="var(--accent-activity-violet)" fontSize={11}>g_K</text>
+              <line x1={260} y1={104} x2={260} y2={170} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={234} y={131} width={52} height={19} rx={4} fill="var(--bg-surface-deep)" stroke="var(--accent-activity-violet)" strokeOpacity={0.5} strokeWidth={1} />
+              <text x={260} y={144} textAnchor="middle" fill="var(--tint-violet)" fontSize={10}>−77 mV</text>
             </g>
 
             {/* g_L */}
             <g style={{ cursor: 'pointer' }} onClick={() => selectEntity('MOL-CH-K2P-LEAK')}>
-              <line x1={350} y1={30} x2={350} y2={62} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={333} y={62} width={34} height={42} rx={4} fill="#1e293b" stroke="#10B981" strokeWidth={2} />
-              <text x={350} y={87} textAnchor="middle" fill="#10B981" fontSize={11}>g_L</text>
-              <line x1={350} y1={104} x2={350} y2={170} stroke="#CBD5E1" strokeWidth={2} />
-              <rect x={324} y={131} width={52} height={19} rx={4} fill="#090d16" stroke="#10B981" strokeOpacity={0.5} strokeWidth={1} />
-              <text x={350} y={144} textAnchor="middle" fill="#6ee7b7" fontSize={10}>−54 mV</text>
+              <line x1={350} y1={30} x2={350} y2={62} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={333} y={62} width={34} height={42} rx={4} fill="var(--bg-control-input)" stroke="var(--status-valid-emerald)" strokeWidth={2} />
+              <text x={350} y={87} textAnchor="middle" fill="var(--status-valid-emerald)" fontSize={11}>g_L</text>
+              <line x1={350} y1={104} x2={350} y2={170} stroke="var(--text-secondary)" strokeWidth={2} />
+              <rect x={324} y={131} width={52} height={19} rx={4} fill="var(--bg-surface-deep)" stroke="var(--status-valid-emerald)" strokeOpacity={0.5} strokeWidth={1} />
+              <text x={350} y={144} textAnchor="middle" fill="var(--tint-emerald)" fontSize={10}>−54 mV</text>
             </g>
           </svg>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 6, marginTop: 8 }}>
@@ -167,7 +167,7 @@ export function NeurophysiologyPage() {
         <div className="cx-card-title">Neural Oscillation Bands & Dynamical Regimes</div>
         <div className="cx-grid-auto">
           {BANDS.map((b) => (
-            <div key={b.band} className="cx-card" style={{ background: '#0d1422', padding: 10 }}>
+            <div key={b.band} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10 }}>
               <EntityRef id={b.mechId} label={b.band} />
               <p style={{ margin: '6px 0 0', fontSize: 12, color: 'var(--text-secondary)' }}>{b.role}</p>
             </div>

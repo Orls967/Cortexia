@@ -89,12 +89,24 @@ function streamlineGroup(file: StreamlineFile): THREE.Group {
 
 export async function loadModel(path: string): Promise<THREE.Object3D> {
   const url = assetUrl(path);
-  if (path.endsWith('.streamlines.json')) return streamlineGroup(await loadAssetJson<StreamlineFile>(path));
+  if (path.endsWith('.streamlines.json')) {
+    const group = streamlineGroup(await loadAssetJson<StreamlineFile>(path));
+    group.userData.unitMetres = 1e-3;
+    return group;
+  }
   switch (extOf(path)) {
-    case 'glb': return (await gltfLoader().loadAsync(url)).scene;
+    case 'glb': {
+      const { scene, asset } = await gltfLoader().loadAsync(url);
+      scene.userData.unitMetres = unitMetres((asset as { extras?: { unit?: unknown } }).extras?.unit);
+      return scene;
+    }
     case 'stl': return plain(await new STLLoader().loadAsync(url));
     case 'ply': return plain(await new PLYLoader().loadAsync(url));
-    case 'swc': return swcGroup(parseSwc(await loadAssetText(path)));
+    case 'swc': {
+      const group = swcGroup(parseSwc(await loadAssetText(path)));
+      group.userData.unitMetres = 1e-6;
+      return group;
+    }
     case 'obj': {
       const loader = new OBJLoader();
       try {
@@ -108,6 +120,15 @@ export async function loadModel(path: string): Promise<THREE.Object3D> {
   }
 }
 
+const PREFIX: Record<string, number> = { m: 1, mm: 1e-3, µm: 1e-6, nm: 1e-9, angstrom: 1e-10 };
+
+/** Real length of one model unit, read from the note the library's generators store in each file ("metre", "1 = 100 µm"). */
+function unitMetres(note: unknown): number | undefined {
+  if (note === 'metre') return 1;
+  const m = typeof note === 'string' ? /^1 = ([\d.]+) (µm|nm|mm|m|angstrom)\b/.exec(note) : null;
+  return m ? Number(m[1]) * PREFIX[m[2]!]! : undefined;
+}
+
 /** Centres an object and scales it to a fixed radius so that every model fits the same camera views. */
 export function fitObject(object: THREE.Object3D, radius = 3): THREE.Group {
   const holder = new THREE.Group();
@@ -117,6 +138,8 @@ export function fitObject(object: THREE.Object3D, radius = 3): THREE.Group {
     const k = radius / (sphere.radius || 1);
     holder.scale.setScalar(k);
     holder.position.copy(sphere.center).multiplyScalar(-k);
+    const unit = object.userData.unitMetres as number | undefined;
+    if (unit) holder.userData.metresPerUnit = unit / k;
   }
   holder.add(object);
   return holder;

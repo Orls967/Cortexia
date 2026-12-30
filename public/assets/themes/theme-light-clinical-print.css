@@ -1,13 +1,33 @@
-/* CORTEXIA Theme: light-print — Drop-in override for src/styles/tokens.css */
+/* CORTEXIA theme: Light. Loaded by the theme menu; overrides src/styles/tokens.css. */
 :root[data-theme="light-print"] {
+  color-scheme: light;
   --bg-canvas-primary: #f8fafc;
   --bg-panel-elevated: #ffffff;
   --bg-inspector-dock: #f1f5f9;
+  --bg-surface-sub: #f1f5f9;
+  --bg-surface-deep: #ffffff;
+  --bg-header-dock: #ffffff;
+  --bg-control-input: #e8eef5;
+  --bg-hover: #dbe5ef;
+  --border-subtle: #dbe3ec;
+  --border-strong: #94a3b8;
   --text-primary: #0f172a;
   --text-secondary: #334155;
-  --accent-ice-blue: #0284c7;
+  --text-muted: #475569;
+  --accent-ice-blue: #0369a1;
+  --accent-neural-cyan: #0e7490;
   --accent-activity-violet: #7c3aed;
-  --accent-indicator-amber: #d97706;
-  --status-valid-emerald: #059669;
-  --status-error-rose: #e11d48;
+  --accent-indicator-amber: #b45309;
+  --accent-yellow: #a16207;
+  --status-valid-emerald: #047857;
+  --status-error-rose: #be123c;
+  --tint-blue: #075985;
+  --tint-violet: #5b21b6;
+  --tint-amber: #854d0e;
+  --tint-emerald: #065f46;
+  --tint-rose: #9f1239;
+  --btn-primary: #0369a1;
+  --btn-primary-hover: #075985;
+  --btn-primary-text: #ffffff;
+  --shadow-popover: 0 12px 32px rgba(15, 23, 42, 0.22);
 }

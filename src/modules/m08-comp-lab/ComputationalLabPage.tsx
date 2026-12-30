@@ -205,12 +205,12 @@ export function ComputationalLabPage() {
                     key={m.id}
                     type="button"
                     aria-current={active ? 'true' : undefined}
-                    style={{ textAlign: 'left', padding: '7px 9px', borderRadius: 6, border: active ? '1px solid var(--accent-ice-blue)' : '1px solid transparent', background: active ? 'rgba(56,189,248,0.15)' : '#0d1422' }}
+                    style={{ textAlign: 'left', padding: '7px 9px', borderRadius: 6, border: active ? '1px solid var(--accent-ice-blue)' : '1px solid transparent', background: active ? 'color-mix(in srgb, var(--accent-ice-blue) 15%, transparent)' : 'var(--bg-surface-sub)' }}
                     onClick={() => setActiveModel(m.id)}
                   >
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 6 }}>
                       <strong style={{ fontSize: 12, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }} title={m.name}>{m.name}</strong>
-                      {start ? <span className="cx-badge" style={{ fontSize: 9, flexShrink: 0, color: '#fde68a', borderColor: 'rgba(245,158,11,0.5)' }}>START</span> : <span className="tabular" style={{ fontSize: 10, color: 'var(--accent-ice-blue)', flexShrink: 0 }}>{m.id}</span>}
+                      {start ? <span className="cx-badge" style={{ fontSize: 9, flexShrink: 0, color: 'var(--tint-amber)', borderColor: 'color-mix(in srgb, var(--accent-indicator-amber) 50%, transparent)' }}>START</span> : <span className="tabular" style={{ fontSize: 10, color: 'var(--accent-ice-blue)', flexShrink: 0 }}>{m.id}</span>}
                     </div>
                     {fam && <div style={{ fontSize: 10, color: 'var(--text-muted)' }}>{fam}</div>}
                   </button>
@@ -261,7 +261,7 @@ export function ComputationalLabPage() {
               {regMeta && (
                 <p style={{ margin: 0, fontSize: 12, color: 'var(--text-secondary)' }}>{regMeta.biologicalInterpretation}</p>
               )}
-              <div style={{ background: '#090d16', padding: 10, borderRadius: 6, overflowX: 'auto' }}>
+              <div style={{ background: 'var(--bg-surface-deep)', padding: 10, borderRadius: 6, overflowX: 'auto' }}>
                 {model.equations.map((eq, i) => (
                   <MathFormula key={i} latex={eq} display />
                 ))}
@@ -307,7 +307,7 @@ export function ComputationalLabPage() {
               </div>
 
               {/* Solver, dt, Duration, Seed */}
-              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 8, background: '#0d1422', padding: 8, borderRadius: 6 }}>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: 8, background: 'var(--bg-surface-sub)', padding: 8, borderRadius: 6 }}>
                 <label style={{ fontSize: 11, display: 'flex', flexDirection: 'column', gap: 3 }}>
                   Numerical Solver
                   <select className="cx-select" value={config.solver} onChange={(e) => updateRunOption(model.id, { solver: e.target.value as SolverId })}>
@@ -332,7 +332,7 @@ export function ComputationalLabPage() {
 
               {/* Stimulus Builder */}
               {model.stimulus && (
-                <div style={{ background: '#0d1422', padding: 8, borderRadius: 6, display: 'flex', flexDirection: 'column', gap: 6 }}>
+                <div style={{ background: 'var(--bg-surface-sub)', padding: 8, borderRadius: 6, display: 'flex', flexDirection: 'column', gap: 6 }}>
                   <div style={{ fontSize: 11, fontWeight: 700, color: 'var(--accent-ice-blue)' }}>
                     Stimulus: {model.stimulus.label} ({model.stimulus.unit})
                   </div>
@@ -568,7 +568,7 @@ export function ComputationalLabPage() {
                 {ensResult && (
                   <div className="cx-grid-auto">
                     {model.metrics.map((m) => (
-                      <div key={m.key} className="cx-card" style={{ background: '#0d1422', padding: 10 }}>
+                      <div key={m.key} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10 }}>
                         <div style={{ fontSize: 11, color: 'var(--text-secondary)' }}>{m.label}</div>
                         <div className="tabular" style={{ fontSize: 15, fontWeight: 700, color: 'var(--accent-ice-blue)' }}>
                           {formatNum(ensResult.mean[m.key] ?? NaN)} ± {formatNum(ensResult.sd[m.key] ?? NaN)} {m.unit}
@@ -597,7 +597,7 @@ export function ComputationalLabPage() {
                     {model.metrics.map((m) => {
                       const val = output.metrics[m.key];
                       return (
-                        <div key={m.key} className="cx-card" style={{ background: '#0d1422', padding: 10 }}>
+                        <div key={m.key} className="cx-card" style={{ background: 'var(--bg-surface-sub)', padding: 10 }}>
                           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 4 }}>
                             <span style={{ fontSize: 11, color: 'var(--text-secondary)' }}>{m.label}</span>
                             {m.analyticId && <EntityRef id={m.analyticId} label="Def" />}
@@ -630,7 +630,7 @@ export function ComputationalLabPage() {
                 {modelValCases.map((vc) => {
                   const res = validations[vc.id];
                   return (
-                    <div key={vc.id} style={{ background: '#0d1422', padding: 10, borderRadius: 6, border: '1px solid var(--border-subtle)' }}>
+                    <div key={vc.id} style={{ background: 'var(--bg-surface-sub)', padding: 10, borderRadius: 6, border: '1px solid var(--border-subtle)' }}>
                       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
                         <div>
                           <strong style={{ fontSize: 13 }}>{vc.id}: {vc.title}</strong>
