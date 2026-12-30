@@ -1,249 +1,42 @@
 {
+  "schemaVersion": "2.0.0",
   "cognitiveEntityId": "COG-EMOTION-REG",
-  "paradigm": "Cognitive Reappraisal vs Extinction Affective Regulation Task",
-  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
-  "trialCount": 40,
+  "paradigm": "Looking at it in a new way",
+  "question": "Can we change a feeling by thinking differently?",
+  "instruction": "Read each scene. At LOOK, let the feeling come. At RETHINK, tell yourself a better story about it, for example that help is on the way. Then say how bad you feel, from 1 (not at all) to 5 (very).",
+  "finding": "On average people feel less bad when they see the scene in a new way. Prefrontal areas are more active meanwhile.",
+  "classicStudy": "Ochsner et al. (2002)",
+  "provenance": "SYNTHETIC",
+  "generator": "Trial list and answers from scripts/assets/gen-systems.mjs. The answers belong to an invented participant with typical values; no person was tested.",
+  "measure": {"type":"rating","label":"How bad it feels (1 to 5)"},
+  "conditions": [{"id":"calm","label":"Everyday scene, look"},{"id":"look","label":"Sad scene, look"},{"id":"rethink","label":"Sad scene, rethink"}],
+  "options": [{"id":"1","key":"1","label":"1"},{"id":"2","key":"2","label":"2"},{"id":"3","key":"3","label":"3"},{"id":"4","key":"4","label":"4"},{"id":"5","key":"5","label":"5"}],
+  "demoTrials": 9,
+  "trialCount": 24,
   "trials": [
-    {
-      "trial": 1,
-      "condition": "incongruent_low",
-      "rtMs": 600.5,
-      "correct": 1
-    },
-    {
-      "trial": 2,
-      "condition": "congruent_high",
-      "rtMs": 360.4,
-      "correct": 1
-    },
-    {
-      "trial": 3,
-      "condition": "incongruent_low",
-      "rtMs": 570.9,
-      "correct": 1
-    },
-    {
-      "trial": 4,
-      "condition": "congruent_high",
-      "rtMs": 483.4,
-      "correct": 1
-    },
-    {
-      "trial": 5,
-      "condition": "incongruent_low",
-      "rtMs": 664.8,
-      "correct": 1
-    },
-    {
-      "trial": 6,
-      "condition": "congruent_high",
-      "rtMs": 391.0,
-      "correct": 1
-    },
-    {
-      "trial": 7,
-      "condition": "incongruent_low",
-      "rtMs": 670.3,
-      "correct": 1
-    },
-    {
-      "trial": 8,
-      "condition": "congruent_high",
-      "rtMs": 516.9,
-      "correct": 1
-    },
-    {
-      "trial": 9,
-      "condition": "incongruent_low",
-      "rtMs": 620.1,
-      "correct": 1
-    },
-    {
-      "trial": 10,
-      "condition": "congruent_high",
-      "rtMs": 450.1,
-      "correct": 1
-    },
-    {
-      "trial": 11,
-      "condition": "incongruent_low",
-      "rtMs": 552.9,
-      "correct": 0
-    },
-    {
-      "trial": 12,
-      "condition": "congruent_high",
-      "rtMs": 371.7,
-      "correct": 0
-    },
-    {
-      "trial": 13,
-      "condition": "incongruent_low",
-      "rtMs": 517.9,
-      "correct": 1
-    },
-    {
-      "trial": 14,
-      "condition": "congruent_high",
-      "rtMs": 482.1,
-      "correct": 1
-    },
-    {
-      "trial": 15,
-      "condition": "incongruent_low",
-      "rtMs": 615.2,
-      "correct": 1
-    },
-    {
-      "trial": 16,
-      "condition": "congruent_high",
-      "rtMs": 449.6,
-      "correct": 1
-    },
-    {
-      "trial": 17,
-      "condition": "incongruent_low",
-      "rtMs": 619.8,
-      "correct": 1
-    },
-    {
-      "trial": 18,
-      "condition": "congruent_high",
-      "rtMs": 468.5,
-      "correct": 1
-    },
-    {
-      "trial": 19,
-      "condition": "incongruent_low",
-      "rtMs": 662.5,
-      "correct": 1
-    },
-    {
-      "trial": 20,
-      "condition": "congruent_high",
-      "rtMs": 382.2,
-      "correct": 1
-    },
-    {
-      "trial": 21,
-      "condition": "incongruent_low",
-      "rtMs": 692.7,
-      "correct": 1
-    },
-    {
-      "trial": 22,
-      "condition": "congruent_high",
-      "rtMs": 489.4,
-      "correct": 0
-    },
-    {
-      "trial": 23,
-      "condition": "incongruent_low",
-      "rtMs": 583.8,
-      "correct": 1
-    },
-    {
-      "trial": 24,
-      "condition": "congruent_high",
-      "rtMs": 482.3,
-      "correct": 1
-    },
-    {
-      "trial": 25,
-      "condition": "incongruent_low",
-      "rtMs": 500.0,
-      "correct": 0
-    },
-    {
-      "trial": 26,
-      "condition": "congruent_high",
-      "rtMs": 518.7,
-      "correct": 1
-    },
-    {
-      "trial": 27,
-      "condition": "incongruent_low",
-      "rtMs": 527.8,
-      "correct": 1
-    },
-    {
-      "trial": 28,
-      "condition": "congruent_high",
-      "rtMs": 455.8,
-      "correct": 1
-    },
-    {
-      "trial": 29,
-      "condition": "incongruent_low",
-      "rtMs": 590.2,
-      "correct": 0
-    },
-    {
-      "trial": 30,
-      "condition": "congruent_high",
-      "rtMs": 385.1,
-      "correct": 1
-    },
-    {
-      "trial": 31,
-      "condition": "incongruent_low",
-      "rtMs": 605.1,
-      "correct": 1
-    },
-    {
-      "trial": 32,
-      "condition": "congruent_high",
-      "rtMs": 541.2,
-      "correct": 1
-    },
-    {
-      "trial": 33,
-      "condition": "incongruent_low",
-      "rtMs": 598.1,
-      "correct": 1
-    },
-    {
-      "trial": 34,
-      "condition": "congruent_high",
-      "rtMs": 578.3,
-      "correct": 1
-    },
-    {
-      "trial": 35,
-      "condition": "incongruent_low",
-      "rtMs": 529.3,
-      "correct": 0
-    },
-    {
-      "trial": 36,
-      "condition": "congruent_high",
-      "rtMs": 508.0,
-      "correct": 1
-    },
-    {
-      "trial": 37,
-      "condition": "incongruent_low",
-      "rtMs": 534.6,
-      "correct": 1
-    },
-    {
-      "trial": 38,
-      "condition": "congruent_high",
-      "rtMs": 427.5,
-      "correct": 1
-    },
-    {
-      "trial": 39,
-      "condition": "incongruent_low",
-      "rtMs": 481.9,
-      "correct": 1
-    },
-    {
-      "trial": 40,
-      "condition": "congruent_high",
-      "rtMs": 445.2,
-      "correct": 1
-    }
-  ],
-  "schemaVersion": "1.0.0"
+    {"trial":1,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A cup stands\non a table.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":900,"choice":"2","correct":null}},
+    {"trial":2,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"A letter says:\nwe are sorry.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":900,"choice":"3","correct":null}},
+    {"trial":3,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A child has lost\ntheir dog.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":900,"choice":"4","correct":null}},
+    {"trial":4,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"Someone waits\nalone at a hospital bed.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1120,"choice":"4","correct":null}},
+    {"trial":5,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A bus stops at\na corner.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1120,"choice":"2","correct":null}},
+    {"trial":6,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"An old man eats\nalone.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1120,"choice":"3","correct":null}},
+    {"trial":7,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"Someone reads\na timetable.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1340,"choice":"2","correct":null}},
+    {"trial":8,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A house stands\nunder water.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1340,"choice":"4","correct":null}},
+    {"trial":9,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"A bird lies on\nthe road.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1340,"choice":"3","correct":null}},
+    {"trial":10,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A door is painted\nwhite.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1010,"choice":"1","correct":null}},
+    {"trial":11,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"A player misses\nthe last shot.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1010,"choice":"2","correct":null}},
+    {"trial":12,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A friend leaves\nwithout a word.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1010,"choice":"3","correct":null}},
+    {"trial":13,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"A child has lost\ntheir dog.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1230,"choice":"3","correct":null}},
+    {"trial":14,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A man buys bread.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1230,"choice":"2","correct":null}},
+    {"trial":15,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A letter says:\nwe are sorry.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1230,"choice":"4","correct":null}},
+    {"trial":16,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"Someone waits\nalone at a hospital bed.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":900,"choice":"3","correct":null}},
+    {"trial":17,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A box stands\nin a hall.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":900,"choice":"2","correct":null}},
+    {"trial":18,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"An old man eats\nalone.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":900,"choice":"4","correct":null}},
+    {"trial":19,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"A house stands\nunder water.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1120,"choice":"3","correct":null}},
+    {"trial":20,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A bird lies on\nthe road.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1120,"choice":"4","correct":null}},
+    {"trial":21,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A lamp is switched\non.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1120,"choice":"2","correct":null}},
+    {"trial":22,"condition":"calm","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"Two chairs stand\nin a room.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1340,"choice":"1","correct":null}},
+    {"trial":23,"condition":"look","screens":[{"k":"text","t":"LOOK","s":28,"c":"#38bdf8","ms":1200},{"k":"text","t":"A player misses\nthe last shot.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1340,"choice":"3","correct":null}},
+    {"trial":24,"condition":"rethink","screens":[{"k":"text","t":"RETHINK","s":28,"c":"#fbbf24","ms":1200},{"k":"text","t":"A friend leaves\nwithout a word.","s":20,"ms":3500},{"k":"text","t":"How bad do you feel?","s":22,"ms":8000,"respond":true}],"answer":null,"synthetic":{"rtMs":1340,"choice":"2","correct":null}}
+  ]
 }

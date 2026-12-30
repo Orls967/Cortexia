@@ -1,10 +1,12 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadRegistry } from '../../data/registry';
 import type { SystemEntity } from '../../data/types';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { SystemAtlas } from './SystemAtlas';
 
 const StudioABrain = lazy(() => import('../../studios/StudioABrain').then((m) => ({ default: m.StudioABrain })));
 
@@ -106,6 +108,8 @@ export function SystemsPage() {
           </Suspense>
         </div>
       )}
+      {active && <SystemAtlas system={active} />}
+      <VisualLibrary page="systems" title="Systems library" intro="Every picture, ring diagram and 3D model of this module." />
     </div>
   );
 }

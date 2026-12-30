@@ -1,249 +1,98 @@
 {
+  "schemaVersion": "2.0.0",
   "cognitiveEntityId": "COG-ATTENTION",
-  "paradigm": "Posner Spatial Cueing & Visual Search Paradigm",
-  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
-  "trialCount": 40,
+  "paradigm": "Posner cueing task",
+  "question": "Does it help to know where something will appear?",
+  "instruction": "Look at the cross. An arrow shows where the yellow dot will probably appear. It is right 8 times out of 10. Say on which side the dot is, as fast as you can.",
+  "finding": "Answers are faster when the arrow was right. Attention can move to a place before the eyes do.",
+  "classicStudy": "Posner (1980)",
+  "provenance": "SYNTHETIC",
+  "generator": "Trial list and answers from scripts/assets/gen-systems.mjs. The answers belong to an invented participant with typical values; no person was tested.",
+  "measure": {"type":"rt","label":"Reaction time (ms)"},
+  "conditions": [{"id":"valid","label":"Arrow was right"},{"id":"invalid","label":"Arrow was wrong"}],
+  "options": [{"id":"left","key":"f","label":"Left"},{"id":"right","key":"j","label":"Right"}],
+  "demoTrials": 20,
+  "trialCount": 80,
   "trials": [
-    {
-      "trial": 1,
-      "condition": "incongruent_low",
-      "rtMs": 495.5,
-      "correct": 0
-    },
-    {
-      "trial": 2,
-      "condition": "congruent_high",
-      "rtMs": 509.8,
-      "correct": 1
-    },
-    {
-      "trial": 3,
-      "condition": "incongruent_low",
-      "rtMs": 592.6,
-      "correct": 1
-    },
-    {
-      "trial": 4,
-      "condition": "congruent_high",
-      "rtMs": 509.9,
-      "correct": 1
-    },
-    {
-      "trial": 5,
-      "condition": "incongruent_low",
-      "rtMs": 496.9,
-      "correct": 0
-    },
-    {
-      "trial": 6,
-      "condition": "congruent_high",
-      "rtMs": 360.1,
-      "correct": 1
-    },
-    {
-      "trial": 7,
-      "condition": "incongruent_low",
-      "rtMs": 564.2,
-      "correct": 1
-    },
-    {
-      "trial": 8,
-      "condition": "congruent_high",
-      "rtMs": 458.2,
-      "correct": 1
-    },
-    {
-      "trial": 9,
-      "condition": "incongruent_low",
-      "rtMs": 645.1,
-      "correct": 1
-    },
-    {
-      "trial": 10,
-      "condition": "congruent_high",
-      "rtMs": 516.8,
-      "correct": 1
-    },
-    {
-      "trial": 11,
-      "condition": "incongruent_low",
-      "rtMs": 517.2,
-      "correct": 1
-    },
-    {
-      "trial": 12,
-      "condition": "congruent_high",
-      "rtMs": 426.9,
-      "correct": 1
-    },
-    {
-      "trial": 13,
-      "condition": "incongruent_low",
-      "rtMs": 494.7,
-      "correct": 1
-    },
-    {
-      "trial": 14,
-      "condition": "congruent_high",
-      "rtMs": 459.8,
-      "correct": 1
-    },
-    {
-      "trial": 15,
-      "condition": "incongruent_low",
-      "rtMs": 596.4,
-      "correct": 0
-    },
-    {
-      "trial": 16,
-      "condition": "congruent_high",
-      "rtMs": 523.0,
-      "correct": 1
-    },
-    {
-      "trial": 17,
-      "condition": "incongruent_low",
-      "rtMs": 694.3,
-      "correct": 1
-    },
-    {
-      "trial": 18,
-      "condition": "congruent_high",
-      "rtMs": 430.0,
-      "correct": 1
-    },
-    {
-      "trial": 19,
-      "condition": "incongruent_low",
-      "rtMs": 488.8,
-      "correct": 1
-    },
-    {
-      "trial": 20,
-      "condition": "congruent_high",
-      "rtMs": 474.2,
-      "correct": 1
-    },
-    {
-      "trial": 21,
-      "condition": "incongruent_low",
-      "rtMs": 646.8,
-      "correct": 1
-    },
-    {
-      "trial": 22,
-      "condition": "congruent_high",
-      "rtMs": 379.7,
-      "correct": 1
-    },
-    {
-      "trial": 23,
-      "condition": "incongruent_low",
-      "rtMs": 537.5,
-      "correct": 1
-    },
-    {
-      "trial": 24,
-      "condition": "congruent_high",
-      "rtMs": 357.0,
-      "correct": 1
-    },
-    {
-      "trial": 25,
-      "condition": "incongruent_low",
-      "rtMs": 598.4,
-      "correct": 1
-    },
-    {
-      "trial": 26,
-      "condition": "congruent_high",
-      "rtMs": 487.1,
-      "correct": 1
-    },
-    {
-      "trial": 27,
-      "condition": "incongruent_low",
-      "rtMs": 510.1,
-      "correct": 1
-    },
-    {
-      "trial": 28,
-      "condition": "congruent_high",
-      "rtMs": 459.6,
-      "correct": 1
-    },
-    {
-      "trial": 29,
-      "condition": "incongruent_low",
-      "rtMs": 549.5,
-      "correct": 0
-    },
-    {
-      "trial": 30,
-      "condition": "congruent_high",
-      "rtMs": 564.9,
-      "correct": 1
-    },
-    {
-      "trial": 31,
-      "condition": "incongruent_low",
-      "rtMs": 505.0,
-      "correct": 1
-    },
-    {
-      "trial": 32,
-      "condition": "congruent_high",
-      "rtMs": 520.7,
-      "correct": 1
-    },
-    {
-      "trial": 33,
-      "condition": "incongruent_low",
-      "rtMs": 533.7,
-      "correct": 1
-    },
-    {
-      "trial": 34,
-      "condition": "congruent_high",
-      "rtMs": 359.4,
-      "correct": 1
-    },
-    {
-      "trial": 35,
-      "condition": "incongruent_low",
-      "rtMs": 499.7,
-      "correct": 1
-    },
-    {
-      "trial": 36,
-      "condition": "congruent_high",
-      "rtMs": 439.8,
-      "correct": 1
-    },
-    {
-      "trial": 37,
-      "condition": "incongruent_low",
-      "rtMs": 551.2,
-      "correct": 1
-    },
-    {
-      "trial": 38,
-      "condition": "congruent_high",
-      "rtMs": 372.7,
-      "correct": 1
-    },
-    {
-      "trial": 39,
-      "condition": "incongruent_low",
-      "rtMs": 663.4,
-      "correct": 0
-    },
-    {
-      "trial": 40,
-      "condition": "congruent_high",
-      "rtMs": 420.0,
-      "correct": 1
-    }
-  ],
-  "schemaVersion": "1.0.0"
+    {"trial":1,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":340,"choice":"right","correct":true}},
+    {"trial":2,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":332,"choice":"right","correct":true}},
+    {"trial":3,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":325,"choice":"left","correct":true}},
+    {"trial":4,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":383,"choice":"left","correct":true}},
+    {"trial":5,"condition":"invalid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":301,"choice":"left","correct":true}},
+    {"trial":6,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":301,"choice":"right","correct":true}},
+    {"trial":7,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":267,"choice":"right","correct":true}},
+    {"trial":8,"condition":"invalid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":341,"choice":"right","correct":true}},
+    {"trial":9,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":378,"choice":"left","correct":true}},
+    {"trial":10,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":250,"choice":"left","correct":true}},
+    {"trial":11,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":373,"choice":"left","correct":true}},
+    {"trial":12,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":364,"choice":"right","correct":true}},
+    {"trial":13,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":242,"choice":"right","correct":true}},
+    {"trial":14,"condition":"invalid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":370,"choice":"left","correct":false}},
+    {"trial":15,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":389,"choice":"left","correct":true}},
+    {"trial":16,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":256,"choice":"right","correct":true}},
+    {"trial":17,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":271,"choice":"right","correct":true}},
+    {"trial":18,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":311,"choice":"left","correct":true}},
+    {"trial":19,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":278,"choice":"left","correct":true}},
+    {"trial":20,"condition":"invalid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":382,"choice":"left","correct":true}},
+    {"trial":21,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":462,"choice":"left","correct":true}},
+    {"trial":22,"condition":"invalid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":410,"choice":"left","correct":true}},
+    {"trial":23,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":284,"choice":"left","correct":true}},
+    {"trial":24,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":313,"choice":"right","correct":true}},
+    {"trial":25,"condition":"invalid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":514,"choice":"right","correct":true}},
+    {"trial":26,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":292,"choice":"right","correct":true}},
+    {"trial":27,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":353,"choice":"right","correct":true}},
+    {"trial":28,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":280,"choice":"left","correct":true}},
+    {"trial":29,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":368,"choice":"left","correct":false}},
+    {"trial":30,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":262,"choice":"left","correct":true}},
+    {"trial":31,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":322,"choice":"right","correct":true}},
+    {"trial":32,"condition":"invalid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":312,"choice":"left","correct":true}},
+    {"trial":33,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":274,"choice":"right","correct":true}},
+    {"trial":34,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":299,"choice":"left","correct":true}},
+    {"trial":35,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":343,"choice":"right","correct":true}},
+    {"trial":36,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":396,"choice":"left","correct":true}},
+    {"trial":37,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":346,"choice":"right","correct":true}},
+    {"trial":38,"condition":"invalid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":350,"choice":"right","correct":true}},
+    {"trial":39,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":230,"choice":"left","correct":true}},
+    {"trial":40,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":288,"choice":"left","correct":true}},
+    {"trial":41,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":335,"choice":"right","correct":true}},
+    {"trial":42,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":356,"choice":"right","correct":true}},
+    {"trial":43,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":269,"choice":"left","correct":true}},
+    {"trial":44,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":259,"choice":"right","correct":true}},
+    {"trial":45,"condition":"invalid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":288,"choice":"right","correct":true}},
+    {"trial":46,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":327,"choice":"right","correct":true}},
+    {"trial":47,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":282,"choice":"left","correct":true}},
+    {"trial":48,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":295,"choice":"right","correct":true}},
+    {"trial":49,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":309,"choice":"right","correct":true}},
+    {"trial":50,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":349,"choice":"left","correct":true}},
+    {"trial":51,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":307,"choice":"right","correct":true}},
+    {"trial":52,"condition":"invalid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":360,"choice":"right","correct":true}},
+    {"trial":53,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":315,"choice":"left","correct":true}},
+    {"trial":54,"condition":"invalid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":457,"choice":"left","correct":true}},
+    {"trial":55,"condition":"invalid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":331,"choice":"left","correct":true}},
+    {"trial":56,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":290,"choice":"right","correct":true}},
+    {"trial":57,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":286,"choice":"left","correct":true}},
+    {"trial":58,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":237,"choice":"left","correct":true}},
+    {"trial":59,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":330,"choice":"left","correct":true}},
+    {"trial":60,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":413,"choice":"left","correct":true}},
+    {"trial":61,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":337,"choice":"left","correct":true}},
+    {"trial":62,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":246,"choice":"right","correct":true}},
+    {"trial":63,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":424,"choice":"right","correct":true}},
+    {"trial":64,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":439,"choice":"right","correct":true}},
+    {"trial":65,"condition":"invalid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":395,"choice":"right","correct":true}},
+    {"trial":66,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":305,"choice":"left","correct":true}},
+    {"trial":67,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":318,"choice":"left","correct":true}},
+    {"trial":68,"condition":"valid","screens":[{"k":"fix","ms":500},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":509,"choice":"right","correct":true}},
+    {"trial":69,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":297,"choice":"left","correct":true}},
+    {"trial":70,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":276,"choice":"right","correct":true}},
+    {"trial":71,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":218,"choice":"right","correct":true}},
+    {"trial":72,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":360,"choice":"left","correct":true}},
+    {"trial":73,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":320,"choice":"left","correct":true}},
+    {"trial":74,"condition":"valid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":404,"choice":"right","correct":true}},
+    {"trial":75,"condition":"valid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":264,"choice":"right","correct":true}},
+    {"trial":76,"condition":"invalid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":1,"ms":1200,"respond":true}],"answer":"right","synthetic":{"rtMs":267,"choice":"right","correct":true}},
+    {"trial":77,"condition":"invalid","screens":[{"k":"fix","ms":400},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":429,"choice":"left","correct":true}},
+    {"trial":78,"condition":"valid","screens":[{"k":"fix","ms":600},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":303,"choice":"left","correct":true}},
+    {"trial":79,"condition":"valid","screens":[{"k":"fix","ms":700},{"k":"cue","dir":-1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":253,"choice":"left","correct":true}},
+    {"trial":80,"condition":"invalid","screens":[{"k":"fix","ms":800},{"k":"cue","dir":1,"ms":300},{"k":"target","dir":-1,"ms":1200,"respond":true}],"answer":"left","synthetic":{"rtMs":322,"choice":"left","correct":true}}
+  ]
 }

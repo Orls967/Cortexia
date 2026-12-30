@@ -54,7 +54,8 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-31 | Phase 6: molecule and mechanism figures, transmitter panels, state viewer, shader viewer, screen effects, Studio C cut | DONE | `gen-molecule-cards.mjs` (after `gen-3d-molecules.mjs`). Fixed: STDP plot on the synapse page used old curve and parameter names. |
 | CP-32 | Phase 7: 34 circuits, 68 areas, 12 resting-state networks and 16 connectome matrices rebuilt; circuit atlas, matrix picker and Studio D areas, networks, signals and lesion markers | DONE | `gen-circuits.mjs`, then `gen-networks.mjs` (both after `gen-3d-anatomy.mjs`). Fixed: Studio D showed left and right mirrored; the old connectome matrices were random numbers. |
 | CP-33 | Phase 8: mechanisms, experiments, solver, model and parameter pictures from the kernels; 12 calculators; physiology page with rhythms, sounds and EEG layouts; Lab guide, experiment shelf, setup import, replay and comparison; Digital Twin figures | DONE | `gen-mechanisms`, `gen-experiments`, `gen-numerics`, `gen-lab-cards`, `gen-eeg`, `gen-widgets`, `gen-twin-pipelines`. New stimuli in the kernel: chirp, burst-train, poisson. Fixed: a direct link to `/lab/MODEL-xxx` ran the wrong model; action potential stages pointed to the wrong mechanisms. |
-| CP-34 | Phases 9–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-34 | Phase 9: 17 system pathways in 2D, 3D and as ring diagrams; regions behind 11 mental functions; 11 classic tasks with trial lists and a player on the Cognition page | DONE | `gen-circuits.mjs systems`, `gen-circuits.mjs cognition`, `gen-systems.mjs`. Typical task results are synthetic and labelled so. |
+| CP-35 | Phases 10–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 
@@ -82,9 +83,9 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-34 (asset integration, Phase 9)
+## Resume point for CP-35 (asset integration, Phase 10)
 
-Phases 0–8 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
+Phases 0–9 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
 
 **Still open from earlier phases:**
 - `social/subroutes` (12), `social/showcase-*` (4) and `pwa/screenshots` (6) are mock-ups; replace them with real screenshots after the final build. `social/github-social-preview.png` has overlapping text.

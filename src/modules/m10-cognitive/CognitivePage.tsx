@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadIndex, loadExplanation } from '../../data/registry';
 import type { ExplanationRecord, IndexEntity } from '../../data/types';
 import { useSelectionStore } from '../../stores/selectionStore';
+import { ConceptAtlas } from './ConceptAtlas';
 
 export function CognitivePage() {
   const { conceptId } = useParams();
@@ -112,6 +114,8 @@ export function CognitivePage() {
           </div>
         </div>
       )}
+      {active && <ConceptAtlas id={active.id} name={active.name} />}
+      <VisualLibrary page="cognition" title="Cognition library" intro="Every picture, experiment and trial list of this module." />
     </div>
   );
 }

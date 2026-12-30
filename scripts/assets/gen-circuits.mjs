@@ -1,9 +1,11 @@
 // Circuits: graph files, wiring diagrams, pictures in the brain and 3D models of the 34 circuits, all from content-circuits.mjs.
-// Usage: node scripts/assets/gen-circuits.mjs    (after gen-3d-anatomy.mjs)
+// The same drawings serve the 17 systems and the regions behind 11 mental functions, from content-systems.mjs.
+// Usage: node scripts/assets/gen-circuits.mjs [systems|cognition]    (after gen-3d-anatomy.mjs)
 import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import * as THREE from 'three';
-import { CIRCUITS, LAYERS } from './content-circuits.mjs';
+import { CIRCUITS as ALL_CIRCUITS, LAYERS } from './content-circuits.mjs';
+import { COGNITION, SYSTEMS } from './content-systems.mjs';
 import { ASSETS, ROOT, withKernels } from './kernels.mjs';
 import { ball, box, light, part, ring, rod, seq, tube, writeGlb } from './mesh.mjs';
 import { line } from './plates.mjs';
@@ -11,6 +13,8 @@ import { Canvas3, outline, readGlb } from './raster.mjs';
 import { DARK as T, figure, para, r, text, wrap } from './svg.mjs';
 
 const list = (f) => { const j = JSON.parse(readFileSync(join(ROOT, 'registries', f), 'utf8')); return Array.isArray(j) ? j : Object.values(j).find(Array.isArray); };
+const SET = process.argv[2] ?? 'circuits', CIRCUITS = { circuits: ALL_CIRCUITS, systems: SYSTEMS, cognition: COGNITION }[SET], PICTURES = { circuits: 'illustrations/circuits', systems: 'illustrations/systems', cognition: 'illustrations/cognition' }[SET], MODELS3D = { circuits: 'models/studio-d/circuits-3d', systems: 'models/studio-a/systems-3d' }[SET];
+if (!CIRCUITS) throw new Error(`unknown set: ${SET}`);
 const REG = new Map(list('circuits-pathways/circuits-and-pathways.json').map((c) => [c.id, c])), MNI = new Map(list('anatomical-entities/anatomical-entities.json').map((a) => [a.id, a.mniCentroidMm]));
 const OPS = { '+>': ['excites', '#38bdf8'], '-|': ['inhibits', '#fb7185'], 'm>': ['modulates', '#f59e0b'], '==': ['same axon or cell, no synapse', '#94a3b8'], '~~': ['active or linked together', '#34d399'] };
 const dist = (a, b) => Math.hypot(...a.map((v, i) => v - b[i]));
@@ -23,7 +27,7 @@ for (const c of CIRCUITS) {
 
 /* ---- graph files ---- */
 const slow = /Dopamine|Serotonin|Noradrenaline|Orexin/;
-for (const c of CIRCUITS) {
+for (const c of SET === 'circuits' ? CIRCUITS : []) {
   const g = REG.get(c.id), length = (e) => { const a = c.by.get(e.from).pos, b = c.by.get(e.to).pos; return c.local ? dist(a, b) / 1000 : dist(a, b) * 1.3; };
   const delay = (e) => (e.op === '~~' ? null : +((e.op === '==' ? 0 : 1) + length(e) / (c.local ? 0.5 : slow.test(e.nt ?? '') ? 1 : 10)).toFixed(2));
   const o = { schemaVersion: '1.1.0', artifactType: 'CORTEXIA_CIRCUIT_GRAPH', circuitId: c.id, name: g.canonicalName, title: c.title, description: c.say, category: g.circuitCategory, primaryScale: g.primaryScale, connectivityProvenance: g.connectivityProvenance, dominantNeurotransmitters: g.dominantNeurotransmitters,
@@ -46,7 +50,7 @@ const key = (c, x, y) => { let s = '', at = x; for (const op of Object.keys(OPS)
 
 /* ---- wiring diagrams ---- */
 const BW = 124, BH = 46;
-for (const c of CIRCUITS) {
+for (const c of SET === 'circuits' ? CIRCUITS : []) {
   const cols = Math.max(...c.nodes.map((n) => n.at[0])), rows = Math.max(...c.nodes.map((n) => n.at[1])), X0 = 24 + BW / 2, sx = Math.min(142, (712 - BW) / Math.max(1, cols)), off = (712 - BW - cols * sx) / 2, sy = 92, at = (n) => [X0 + off + n.at[0] * sx, 40 + n.at[1] * sy], H = 80 + rows * sy;
   const hits = (p, n, m = 4) => { const [x, y] = at(n); return Math.abs(p[0] - x) < BW / 2 + m && Math.abs(p[1] - y) < BH / 2 + m; }, used = [], tags = [];
   const route = (e) => { const a = c.by.get(e.from), b = c.by.get(e.to), both = c.edges.some((q) => q.from === e.to && q.to === e.from); let best = null;
@@ -80,8 +84,8 @@ await withKernels(async (K) => {
   const ghost = B.buildCortex(0.2).map((l) => clean(l.geometry)), brainParts = ['anat-cerebellum', 'anat-pons', 'anat-medulla-oblongata', 'anat-midbrain'].flatMap((id) => readGlb(readFileSync(join(ENT, `${id}.glb`))).filter((p) => p.name === id)), brain = brainParts.map((p) => geo(p.tris)), cord = tube([[0, -42, -50], [0, -46, -62], [0, -46, -80], [0, -46, -96]].map(mm), 0.0062, { seg: 14, sides: 10 });
   const [CTX] = light([part('context-cortex', '#cbd5e1', ghost, { opacity: 0.09 })], 0.3, 0.05), [CBS] = light([part('context-cerebellum-brainstem', '#94a3b8', brain, { opacity: 0.14 })], 0.12, 0.05), CORD = part('context-spinal-cord', '#94a3b8', cord, { opacity: 0.18 }), shrunk = new Map(), slim = (key, make) => { if (!shrunk.has(key)) shrunk.set(key, light([make()], 0.3, 0.03)[0]); return shrunk.get(key); };
   const needsCord = (c) => c.nodes.some((n) => n.pos[2] < SPINE); let bytes = 0;
-  for (const c of CIRCUITS) {
-    const f = join(ASSETS, `models/studio-d/circuits-3d/${c.id.toLowerCase()}.glb`), parts = [], pos = new Map();
+  for (const c of MODELS3D ? CIRCUITS : []) {
+    const f = join(ASSETS, `${MODELS3D}/${c.id.toLowerCase()}.glb`), parts = [], pos = new Map();
     const U = c.local ? 0.00001 : 1; // local circuits: 1 µm drawn as 0.01 mm so that both kinds have a similar size
     for (const n of c.nodes) pos.set(n.key, c.local ? [n.pos[0] * U, (1000 - n.pos[1]) * U, (n.i % 3 - 1) * 0.0012] : mm(n.pos));
     const span = Math.max(...c.nodes.flatMap((a) => c.nodes.map((b) => dist(pos.get(a.key), pos.get(b.key))))), R = c.local ? 0.00075 : Math.min(0.0034, Math.max(0.0011, span * 0.05)), tr = R * 0.24;
@@ -93,26 +97,26 @@ await withKernels(async (K) => {
       parts.push(part(`link-${i + 1}-${e.from.toLowerCase()}-${e.to.toLowerCase()}`, color, g)); });
     if (c.local) { const tone = ['#334155', '#475569']; LAYERS.forEach(([l, a, b], i) => parts.push(part(`layer-${l.replace('/', '-')}`, tone[i % 2], box([0, (1000 - (a + b) / 2) * U, -0.0045], [0.0088, (b - a) * U * 0.985, 0.0004]), { opacity: 0.55 }))); }
     else if (span > 0.055) { parts.push(CTX, CBS); if (needsCord(c)) parts.push(CORD); }
-    bytes += writeGlb(f, parts, { circuitId: c.id, title: c.title, unit: c.local ? '1 = 100 mm' : 'metre', coordinates: c.local ? 'schematic: x across the column, y up; 1 µm drawn as 0.01 mm' : 'x right, y up, z back; origin at the anterior commissure (MNI)', provenance: 'Schematic, drawn from content-circuits.mjs', nodes: c.nodes.map((n) => `${n.i + 1} ${n.label}`) });
+    bytes += writeGlb(f, parts, { circuitId: c.id, title: c.title, unit: c.local ? '1 = 100 mm' : 'metre', coordinates: c.local ? 'schematic: x across the column, y up; 1 µm drawn as 0.01 mm' : 'x right, y up, z back; origin at the anterior commissure (MNI)', provenance: `Schematic, drawn from ${SET === 'circuits' ? 'content-circuits.mjs' : 'content-systems.mjs'}`, nodes: c.nodes.map((n) => `${n.i + 1} ${n.label}`) });
   }
 
   /* pictures: circuits inside the brain */
   const tri = (g) => { const q = g.index ? g.toNonIndexed() : g; return Float32Array.from(q.attributes.position.array); }, ctxTris = [...B.buildCortex(0.55).map((l) => ({ t: tri(clean(l.geometry)), lobe: l.lobe, side: l.side }))];
-  const VIEW = { side: (p) => [-p[2], -p[1], p[0]], front: (p) => [p[0], -p[1], p[2]] };
+  const VIEW = { side: (p) => [-p[2], -p[1], p[0]], front: (p) => [p[0], -p[1], p[2]], left: (p) => [p[2], -p[1], -p[0]] };
   const draw = (tris, f, [x0, y0, w], W, H, map = (i) => i) => { const cv = new Canvas3(W, H), k = W / w; tris.forEach((t, i) => { const q = new Float32Array(t.length); for (let j = 0; j < t.length; j += 3) { const [x, y, z] = f([t[j], t[j + 1], t[j + 2]]); q[j] = (x - x0) * k; q[j + 1] = (y - y0) * k; q[j + 2] = z; } cv.draw(q, map(i)); }); return cv; };
-  const full = { side: [-0.108, -0.084, 0.186, 0.19], front: [-0.078, -0.084, 0.156, 0.19] };
+  const full = { side: [-0.108, -0.084, 0.186, 0.19], front: [-0.078, -0.084, 0.156, 0.19], left: [-0.078, -0.084, 0.186, 0.19] };
   const silhouette = (view, bx, W, H, k, ox, oy, withCord, opt = {}) => { // outline of the brain, cerebellum and brainstem inside a window
     const f = VIEW[view], cv = draw(ctxTris.map((c) => c.t), f, bx, W, H), cb = draw(brainParts.map((p) => p.tris), f, bx, W, H), cd = withCord ? draw([tri(cord)], f, bx, W, H) : null, o = (test, fill, op, st = '#475569') => `<path d="${outline(W, H, test, { k, ox, oy, smooth: 2 })}" fill="${fill}" fill-opacity="${op}" stroke="${st}" stroke-width="${opt.sw ?? 1}"/>`;
     return (cd ? o((i) => cd.id[i] >= 0, '#334155', 0.6) : '') + o((i) => cb.id[i] >= 0, '#334155', 0.75) + o((i) => cv.id[i] >= 0, '#1e293b', 0.8); };
   for (const c of CIRCUITS.filter((q) => !q.local)) {
-    const f = VIEW[c.view], pts = c.nodes.map((n) => f(mm(n.pos))), fb = [...full[c.view]]; const cordy = needsCord(c); if (cordy) fb[3] = 0.19; const PW = 430; let bx = fb;
+    const f = VIEW[c.view], pts = c.nodes.map((n) => f(mm(n.pos))), fb = [...full[c.view]]; const cordy = needsCord(c); fb[3] = cordy || SET === 'circuits' ? 0.19 : 0.148; const PW = 430; let bx = fb;
     if (c.zoom) { const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]), shp = c.nodes.map((n) => solidOf(c, n)).filter(Boolean); for (const s of shp) for (let i = 0; i < s.length; i += 9) { const q = f([s[i], s[i + 1], s[i + 2]]); xs.push(q[0]); ys.push(q[1]); } const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2, sz = Math.max(Math.max(...xs) - Math.min(...xs), (Math.max(...ys) - Math.min(...ys)) * 1.05, 0.02) * 1.24; bx = [cx - sz / 2, cy - (sz * 0.92) / 2, sz, sz * 0.92]; if (sz > fb[2] * 0.85) bx = fb; }
     const zoomed = bx !== fb, PH = Math.round((PW * bx[3]) / bx[2]), W = 330, H = Math.round((W * bx[3]) / bx[2]), k = PW / W, sc = PW / bx[2], at = pts.map(([x, y]) => [(x - bx[0]) * sc, (y - bx[1]) * sc]);
     // Labels must not hide each other: push close markers apart and keep a thin line to the true place.
     const show = at.map((p) => [...p]); for (let it = 0; it < 200; it++) for (let i = 0; i < show.length; i++) for (let j = 0; j < i; j++) { const dx = show[i][0] - show[j][0], dy = show[i][1] - show[j][1], d = Math.hypot(dx, dy) || 0.01, need = 44; if (d < need) { const m = (need - d) / 2 / d, ux = d < 0.1 ? 1 : dx, uy = d < 0.1 ? i - j : dy; show[i][0] += ux * m; show[i][1] += uy * m; show[j][0] -= ux * m; show[j][1] -= uy * m; } }
     for (const p of show) { p[0] = Math.max(14, Math.min(PW - 14, p[0])); p[1] = Math.max(14, Math.min(PH - 14, p[1])); }
     const names = c.nodes.map((n, i) => [HUES[i % HUES.length], n.label]), rowsH = names.reduce((h, [, l]) => h + wrap(l, 13, 214, false, false).length * 17 + 7, 0), bodyH = Math.max(PH + 14, rowsH + (zoomed ? 190 : 40) + 20) + 30;
-    writeFileSync(join(ASSETS, `illustrations/circuits/${c.id.toLowerCase()}.svg`), figure({ w: 760, id: c.id, title: c.title, subtitle: c.say, bodyH, note: `${c.view === 'side' ? 'Seen from the right side, front on the right' : 'Seen from behind, left is left'}. Places follow the brain model of this site; the lines are simplified.`, label: `${c.title}. ${c.say}` }, ({ y }) => {
+    writeFileSync(join(ASSETS, `${PICTURES}/${c.id.toLowerCase()}.svg`), figure({ w: 760, id: c.id, title: c.title, subtitle: c.say, bodyH, note: `${{ side: 'Seen from the right side, front on the right', left: 'Seen from the left side, front on the left', front: 'Seen from behind, left is left' }[c.view]}. Places follow the brain model of this site; the lines are simplified.`, label: `${c.title}. ${c.say}` }, ({ y }) => {
       const id = `clip-${c.id.toLowerCase()}`, oy = y + 4, ox = 20; let s = `<defs><clipPath id="${id}"><rect x="${ox}" y="${oy}" width="${PW}" height="${PH}" rx="10"/></clipPath></defs><rect x="${ox}" y="${oy}" width="${PW}" height="${PH}" rx="10" fill="#0c1322"/><g clip-path="url(#${id})">${silhouette(c.view, bx, W, H, k, ox, oy, cordy)}`;
       const solids = c.nodes.map((n) => solidOf(c, n)); solids.forEach((t, i) => { if (!t) return; const cv = draw([t], f, bx, W, H); s += `<path d="${outline(W, H, (j) => cv.id[j] >= 0, { k, ox, oy, smooth: 2, minCells: 3 })}" fill="${HUES[i % HUES.length]}" fill-opacity=".28" stroke="${HUES[i % HUES.length]}" stroke-opacity=".7"/>`; });
       at.forEach((p, i) => { if (Math.hypot(p[0] - show[i][0], p[1] - show[i][1]) > 6) s += line(`M${r(ox + p[0])} ${r(oy + p[1])}L${r(ox + show[i][0])} ${r(oy + show[i][1])}`, '#64748b', 1, 'stroke-dasharray="2 3"') + `<circle cx="${r(ox + p[0])}" cy="${r(oy + p[1])}" r="2.6" fill="${HUES[i % HUES.length]}"/>`; });
@@ -125,7 +129,7 @@ await withKernels(async (K) => {
   /* pictures: circuits inside one cortical column */
   for (const c of CIRCUITS.filter((q) => q.local)) {
     const PW = 440, D = 2450, PH = 400, sx = (x) => 20 + 62 + ((x + 420) / 840) * (PW - 72), names = c.nodes, H = PH + 40;
-    writeFileSync(join(ASSETS, `illustrations/circuits/${c.id.toLowerCase()}.svg`), figure({ w: 760, id: c.id, title: c.title, subtitle: c.say, bodyH: H, note: 'Slice through the cortex, surface at the top. Depths are typical for human cortex; the cells are enlarged.', label: `${c.title}. ${c.say}` }, ({ y }) => {
+    writeFileSync(join(ASSETS, `${PICTURES}/${c.id.toLowerCase()}.svg`), figure({ w: 760, id: c.id, title: c.title, subtitle: c.say, bodyH: H, note: 'Slice through the cortex, surface at the top. Depths are typical for human cortex; the cells are enlarged.', label: `${c.title}. ${c.say}` }, ({ y }) => {
       const sy = (d) => y + 4 + (d / D) * PH, at = names.map((n) => [sx(n.pos[0]), sy(n.pos[1])]); let s = '';
       LAYERS.forEach(([l, a, b], i) => { s += `<rect x="20" y="${r(sy(a))}" width="${PW}" height="${r(sy(b) - sy(a))}" fill="${i % 2 ? '#111c30' : '#0c1322'}"/>${text(30, (sy(a) + sy(b)) / 2 + 4, `Layer ${l}`, { size: 11.5, fill: T.muted })}`; }); s += `<rect x="20" y="${r(sy(2000))}" width="${PW}" height="${r(sy(D) - sy(2000))}" fill="#1a1f2e"/>${text(30, sy(2230) + 4, 'White matter', { size: 11.5, fill: T.muted })}`;
       names.forEach((n, i) => { const [x, yy] = at[i], h = HUES[i % HUES.length], kind = CELL(n); if (kind === 'cone' && !/TUFT/.test(n.key)) s += line(`M${r(x)} ${r(yy - 10)}V${r(Math.max(sy(70), yy - (n.pos[1] > 900 ? 190 : 80)))}M${r(x)} ${r(Math.max(sy(70), yy - (n.pos[1] > 900 ? 190 : 80)))}l-15 -9M${r(x)} ${r(Math.max(sy(70), yy - (n.pos[1] > 900 ? 190 : 80)))}l15 -9M${r(x - 7)} ${r(yy + 8)}l-15 9M${r(x + 7)} ${r(yy + 8)}l15 9`, h, 1.8, 'stroke-opacity=".6"'); if (/TUFT/.test(n.key)) s += line(`M${r(x)} ${r(yy + 4)}l-34 -12M${r(x)} ${r(yy + 4)}l34 -12M${r(x)} ${r(yy + 4)}l-14 -14M${r(x)} ${r(yy + 4)}l14 -14`, h, 2.2); if (kind === 'ball') s += seq(6, (q) => line(`M${r(x + 11 * Math.cos(q * 1.05 + 0.4))} ${r(yy + 11 * Math.sin(q * 1.05 + 0.4))}L${r(x + 24 * Math.cos(q * 1.05 + 0.4))} ${r(yy + 24 * Math.sin(q * 1.05 + 0.4))}`, h, 1.5, 'stroke-opacity=".55"')).join(''); });
@@ -136,4 +140,4 @@ await withKernels(async (K) => {
   }
   console.log('3D', Math.round(bytes / 1024), 'KB');
 });
-for (const [d, n] of [['illustrations/circuits', 34], ['wiring/circuits', 34], ['samples/circuits-graph', 34], ['models/studio-d/circuits-3d', 34]]) console.log(d, readdirSync(join(ASSETS, d)).filter((f) => f.includes('circ-')).length, 'of', n);
+if (SET === 'circuits') for (const [d, n] of [['illustrations/circuits', 34], ['wiring/circuits', 34], ['samples/circuits-graph', 34], ['models/studio-d/circuits-3d', 34]]) console.log(d, readdirSync(join(ASSETS, d)).filter((f) => f.includes('circ-')).length, 'of', n);

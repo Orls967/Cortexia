@@ -1,249 +1,58 @@
 {
+  "schemaVersion": "2.0.0",
   "cognitiveEntityId": "COG-LEARNING",
-  "paradigm": "Two-Step Probabilistic Bandit & Classical Conditioning (TD-RPE)",
-  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
+  "paradigm": "Two boxes with a switch",
+  "question": "How do we learn from success and failure?",
+  "instruction": "Choose a box. One box gives a point more often than the other. Beware: this can change.",
+  "finding": "Choices follow the better box after a few wins. After the switch people need several disappointments before they change.",
+  "classicStudy": "Cools et al. (2002)",
+  "provenance": "SYNTHETIC",
+  "generator": "Trial list and answers from scripts/assets/gen-systems.mjs. The answers belong to an invented participant with typical values; no person was tested. Synthetic answers come from a Q-learning model: learning rate 0.4, choice sharpness 5. The better box pays 80% of the time, the other 20%. They swap after trial 20.",
+  "measure": {"type":"correct","label":"Better box chosen (%)"},
+  "conditions": [{"id":"start","label":"Trials 1–10"},{"id":"learnt","label":"Trials 11–20"},{"id":"switch","label":"Trials 21–30"},{"id":"again","label":"Trials 31–40"}],
+  "options": [{"id":"left","key":"f","label":"Left"},{"id":"right","key":"j","label":"Right"}],
+  "demoTrials": 40,
   "trialCount": 40,
   "trials": [
-    {
-      "trial": 1,
-      "condition": "incongruent_low",
-      "rtMs": 529.9,
-      "correct": 1
-    },
-    {
-      "trial": 2,
-      "condition": "congruent_high",
-      "rtMs": 517.3,
-      "correct": 1
-    },
-    {
-      "trial": 3,
-      "condition": "incongruent_low",
-      "rtMs": 562.4,
-      "correct": 0
-    },
-    {
-      "trial": 4,
-      "condition": "congruent_high",
-      "rtMs": 498.0,
-      "correct": 1
-    },
-    {
-      "trial": 5,
-      "condition": "incongruent_low",
-      "rtMs": 499.5,
-      "correct": 1
-    },
-    {
-      "trial": 6,
-      "condition": "congruent_high",
-      "rtMs": 470.5,
-      "correct": 1
-    },
-    {
-      "trial": 7,
-      "condition": "incongruent_low",
-      "rtMs": 387.6,
-      "correct": 1
-    },
-    {
-      "trial": 8,
-      "condition": "congruent_high",
-      "rtMs": 496.4,
-      "correct": 1
-    },
-    {
-      "trial": 9,
-      "condition": "incongruent_low",
-      "rtMs": 601.6,
-      "correct": 1
-    },
-    {
-      "trial": 10,
-      "condition": "congruent_high",
-      "rtMs": 500.0,
-      "correct": 1
-    },
-    {
-      "trial": 11,
-      "condition": "incongruent_low",
-      "rtMs": 563.4,
-      "correct": 1
-    },
-    {
-      "trial": 12,
-      "condition": "congruent_high",
-      "rtMs": 596.1,
-      "correct": 1
-    },
-    {
-      "trial": 13,
-      "condition": "incongruent_low",
-      "rtMs": 711.4,
-      "correct": 1
-    },
-    {
-      "trial": 14,
-      "condition": "congruent_high",
-      "rtMs": 423.2,
-      "correct": 1
-    },
-    {
-      "trial": 15,
-      "condition": "incongruent_low",
-      "rtMs": 477.1,
-      "correct": 1
-    },
-    {
-      "trial": 16,
-      "condition": "congruent_high",
-      "rtMs": 430.3,
-      "correct": 1
-    },
-    {
-      "trial": 17,
-      "condition": "incongruent_low",
-      "rtMs": 634.4,
-      "correct": 1
-    },
-    {
-      "trial": 18,
-      "condition": "congruent_high",
-      "rtMs": 617.2,
-      "correct": 1
-    },
-    {
-      "trial": 19,
-      "condition": "incongruent_low",
-      "rtMs": 557.2,
-      "correct": 1
-    },
-    {
-      "trial": 20,
-      "condition": "congruent_high",
-      "rtMs": 481.8,
-      "correct": 1
-    },
-    {
-      "trial": 21,
-      "condition": "incongruent_low",
-      "rtMs": 650.2,
-      "correct": 1
-    },
-    {
-      "trial": 22,
-      "condition": "congruent_high",
-      "rtMs": 557.7,
-      "correct": 1
-    },
-    {
-      "trial": 23,
-      "condition": "incongruent_low",
-      "rtMs": 520.8,
-      "correct": 0
-    },
-    {
-      "trial": 24,
-      "condition": "congruent_high",
-      "rtMs": 518.6,
-      "correct": 1
-    },
-    {
-      "trial": 25,
-      "condition": "incongruent_low",
-      "rtMs": 535.7,
-      "correct": 1
-    },
-    {
-      "trial": 26,
-      "condition": "congruent_high",
-      "rtMs": 499.6,
-      "correct": 1
-    },
-    {
-      "trial": 27,
-      "condition": "incongruent_low",
-      "rtMs": 504.3,
-      "correct": 1
-    },
-    {
-      "trial": 28,
-      "condition": "congruent_high",
-      "rtMs": 446.6,
-      "correct": 1
-    },
-    {
-      "trial": 29,
-      "condition": "incongruent_low",
-      "rtMs": 569.8,
-      "correct": 1
-    },
-    {
-      "trial": 30,
-      "condition": "congruent_high",
-      "rtMs": 439.5,
-      "correct": 1
-    },
-    {
-      "trial": 31,
-      "condition": "incongruent_low",
-      "rtMs": 614.3,
-      "correct": 1
-    },
-    {
-      "trial": 32,
-      "condition": "congruent_high",
-      "rtMs": 463.5,
-      "correct": 1
-    },
-    {
-      "trial": 33,
-      "condition": "incongruent_low",
-      "rtMs": 612.7,
-      "correct": 1
-    },
-    {
-      "trial": 34,
-      "condition": "congruent_high",
-      "rtMs": 474.7,
-      "correct": 1
-    },
-    {
-      "trial": 35,
-      "condition": "incongruent_low",
-      "rtMs": 521.3,
-      "correct": 1
-    },
-    {
-      "trial": 36,
-      "condition": "congruent_high",
-      "rtMs": 410.0,
-      "correct": 1
-    },
-    {
-      "trial": 37,
-      "condition": "incongruent_low",
-      "rtMs": 607.5,
-      "correct": 1
-    },
-    {
-      "trial": 38,
-      "condition": "congruent_high",
-      "rtMs": 460.6,
-      "correct": 1
-    },
-    {
-      "trial": 39,
-      "condition": "incongruent_low",
-      "rtMs": 483.1,
-      "correct": 1
-    },
-    {
-      "trial": 40,
-      "condition": "congruent_high",
-      "rtMs": 574.3,
-      "correct": 1
-    }
-  ],
-  "schemaVersion": "1.0.0"
+    {"trial":1,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":484,"choice":"left","correct":true}},
+    {"trial":2,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":421,"choice":"left","correct":true}},
+    {"trial":3,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":0,"right":1},"synthetic":{"rtMs":592,"choice":"left","correct":true}},
+    {"trial":4,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":594,"choice":"right","correct":false}},
+    {"trial":5,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":448,"choice":"right","correct":false}},
+    {"trial":6,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":511,"choice":"left","correct":true}},
+    {"trial":7,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":450,"choice":"left","correct":true}},
+    {"trial":8,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":497,"choice":"left","correct":true}},
+    {"trial":9,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":450,"choice":"left","correct":true}},
+    {"trial":10,"condition":"start","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":457,"choice":"left","correct":true}},
+    {"trial":11,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":0,"right":0},"synthetic":{"rtMs":570,"choice":"left","correct":true}},
+    {"trial":12,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":574,"choice":"left","correct":true}},
+    {"trial":13,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":0,"right":0},"synthetic":{"rtMs":519,"choice":"left","correct":true}},
+    {"trial":14,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":0,"right":0},"synthetic":{"rtMs":585,"choice":"right","correct":false}},
+    {"trial":15,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":558,"choice":"left","correct":true}},
+    {"trial":16,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":0,"right":0},"synthetic":{"rtMs":428,"choice":"left","correct":true}},
+    {"trial":17,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":483,"choice":"right","correct":false}},
+    {"trial":18,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":446,"choice":"left","correct":true}},
+    {"trial":19,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":0,"right":0},"synthetic":{"rtMs":547,"choice":"left","correct":true}},
+    {"trial":20,"condition":"learnt","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"left","rewards":{"left":1,"right":0},"synthetic":{"rtMs":574,"choice":"left","correct":true}},
+    {"trial":21,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":569,"choice":"left","correct":false}},
+    {"trial":22,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":581,"choice":"left","correct":false}},
+    {"trial":23,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":469,"choice":"right","correct":true}},
+    {"trial":24,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":430,"choice":"left","correct":false}},
+    {"trial":25,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":0},"synthetic":{"rtMs":521,"choice":"right","correct":true}},
+    {"trial":26,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":538,"choice":"right","correct":true}},
+    {"trial":27,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":519,"choice":"right","correct":true}},
+    {"trial":28,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":578,"choice":"right","correct":true}},
+    {"trial":29,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":496,"choice":"right","correct":true}},
+    {"trial":30,"condition":"switch","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":524,"choice":"right","correct":true}},
+    {"trial":31,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":477,"choice":"right","correct":true}},
+    {"trial":32,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":502,"choice":"right","correct":true}},
+    {"trial":33,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":0},"synthetic":{"rtMs":566,"choice":"right","correct":true}},
+    {"trial":34,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":0},"synthetic":{"rtMs":568,"choice":"right","correct":true}},
+    {"trial":35,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":433,"choice":"right","correct":true}},
+    {"trial":36,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":586,"choice":"right","correct":true}},
+    {"trial":37,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":0},"synthetic":{"rtMs":459,"choice":"right","correct":true}},
+    {"trial":38,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":443,"choice":"right","correct":true}},
+    {"trial":39,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":0},"synthetic":{"rtMs":473,"choice":"right","correct":true}},
+    {"trial":40,"condition":"again","screens":[{"k":"arms","ms":4000,"respond":true},{"k":"outcome","ms":700,"win":true}],"answer":"right","rewards":{"left":0,"right":1},"synthetic":{"rtMs":492,"choice":"right","correct":true}}
+  ]
 }

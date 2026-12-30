@@ -902,3 +902,10 @@ label {
 /* Beside a taller neighbour the scrolling panel takes the height of the row instead of leaving a gap. */
 @media (min-width: 1101px) { .cx-grid-2 > .cx-fill { max-height: none; height: 0; min-height: max(540px, 100%); } }
 .cx-plate.wide { max-width: 1100px; }
+
+/* Short experiments on the Cognition page. The screen stays dark in every theme, as in the laboratory. */
+.cx-task { display: flex; flex-direction: column; gap: 10px; max-width: 760px; outline: none; }
+.cx-task-frame { position: relative; aspect-ratio: 8 / 5; max-width: 560px; background: #05080f; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden; }
+.cx-task-screen { display: block; width: 100%; height: 100%; font-family: inherit; }
+.cx-task-start { position: absolute; inset: 0; display: grid; place-items: center; }
+.cx-task kbd { margin-left: 6px; padding: 0 5px; border: 1px solid currentColor; border-radius: 4px; font-size: 11px; opacity: 0.75; }

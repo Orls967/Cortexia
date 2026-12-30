@@ -1,249 +1,54 @@
 {
+  "schemaVersion": "2.0.0",
   "cognitiveEntityId": "COG-MEMORY-ENC-RET",
-  "paradigm": "Subsequent-Memory Study\u2013Test Recognition Paradigm",
-  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
-  "trialCount": 40,
+  "paradigm": "Which words did you see?",
+  "question": "What stays after one short look?",
+  "instruction": "First read 12 words. Then you see 24 words with a question mark. Was each word in the first list?",
+  "finding": "Most words are recognized, but some new ones feel familiar too. Words with more activity in the hippocampus during reading are remembered better.",
+  "classicStudy": "Wagner et al. (1998)",
+  "provenance": "SYNTHETIC",
+  "generator": "Trial list and answers from scripts/assets/gen-systems.mjs. The answers belong to an invented participant with typical values; no person was tested.",
+  "measure": {"type":"choice","option":"old","label":"Answered \"seen before\" (%)"},
+  "conditions": [{"id":"old","label":"Word was in the list"},{"id":"new","label":"Word was new"}],
+  "options": [{"id":"old","key":"f","label":"Seen before"},{"id":"new","key":"j","label":"New"}],
+  "demoTrials": 36,
+  "trialCount": 36,
   "trials": [
-    {
-      "trial": 1,
-      "condition": "incongruent_low",
-      "rtMs": 482.3,
-      "correct": 1
-    },
-    {
-      "trial": 2,
-      "condition": "congruent_high",
-      "rtMs": 422.7,
-      "correct": 1
-    },
-    {
-      "trial": 3,
-      "condition": "incongruent_low",
-      "rtMs": 566.4,
-      "correct": 1
-    },
-    {
-      "trial": 4,
-      "condition": "congruent_high",
-      "rtMs": 356.6,
-      "correct": 1
-    },
-    {
-      "trial": 5,
-      "condition": "incongruent_low",
-      "rtMs": 679.0,
-      "correct": 1
-    },
-    {
-      "trial": 6,
-      "condition": "congruent_high",
-      "rtMs": 498.5,
-      "correct": 0
-    },
-    {
-      "trial": 7,
-      "condition": "incongruent_low",
-      "rtMs": 612.6,
-      "correct": 0
-    },
-    {
-      "trial": 8,
-      "condition": "congruent_high",
-      "rtMs": 352.4,
-      "correct": 0
-    },
-    {
-      "trial": 9,
-      "condition": "incongruent_low",
-      "rtMs": 640.1,
-      "correct": 1
-    },
-    {
-      "trial": 10,
-      "condition": "congruent_high",
-      "rtMs": 514.9,
-      "correct": 1
-    },
-    {
-      "trial": 11,
-      "condition": "incongruent_low",
-      "rtMs": 557.9,
-      "correct": 1
-    },
-    {
-      "trial": 12,
-      "condition": "congruent_high",
-      "rtMs": 451.9,
-      "correct": 1
-    },
-    {
-      "trial": 13,
-      "condition": "incongruent_low",
-      "rtMs": 584.3,
-      "correct": 1
-    },
-    {
-      "trial": 14,
-      "condition": "congruent_high",
-      "rtMs": 443.1,
-      "correct": 1
-    },
-    {
-      "trial": 15,
-      "condition": "incongruent_low",
-      "rtMs": 552.7,
-      "correct": 1
-    },
-    {
-      "trial": 16,
-      "condition": "congruent_high",
-      "rtMs": 412.3,
-      "correct": 1
-    },
-    {
-      "trial": 17,
-      "condition": "incongruent_low",
-      "rtMs": 564.9,
-      "correct": 1
-    },
-    {
-      "trial": 18,
-      "condition": "congruent_high",
-      "rtMs": 350.3,
-      "correct": 1
-    },
-    {
-      "trial": 19,
-      "condition": "incongruent_low",
-      "rtMs": 565.5,
-      "correct": 1
-    },
-    {
-      "trial": 20,
-      "condition": "congruent_high",
-      "rtMs": 478.9,
-      "correct": 1
-    },
-    {
-      "trial": 21,
-      "condition": "incongruent_low",
-      "rtMs": 522.6,
-      "correct": 1
-    },
-    {
-      "trial": 22,
-      "condition": "congruent_high",
-      "rtMs": 327.5,
-      "correct": 1
-    },
-    {
-      "trial": 23,
-      "condition": "incongruent_low",
-      "rtMs": 549.8,
-      "correct": 1
-    },
-    {
-      "trial": 24,
-      "condition": "congruent_high",
-      "rtMs": 566.2,
-      "correct": 0
-    },
-    {
-      "trial": 25,
-      "condition": "incongruent_low",
-      "rtMs": 650.9,
-      "correct": 1
-    },
-    {
-      "trial": 26,
-      "condition": "congruent_high",
-      "rtMs": 467.0,
-      "correct": 1
-    },
-    {
-      "trial": 27,
-      "condition": "incongruent_low",
-      "rtMs": 534.1,
-      "correct": 1
-    },
-    {
-      "trial": 28,
-      "condition": "congruent_high",
-      "rtMs": 490.8,
-      "correct": 1
-    },
-    {
-      "trial": 29,
-      "condition": "incongruent_low",
-      "rtMs": 584.5,
-      "correct": 1
-    },
-    {
-      "trial": 30,
-      "condition": "congruent_high",
-      "rtMs": 491.0,
-      "correct": 1
-    },
-    {
-      "trial": 31,
-      "condition": "incongruent_low",
-      "rtMs": 590.1,
-      "correct": 1
-    },
-    {
-      "trial": 32,
-      "condition": "congruent_high",
-      "rtMs": 552.1,
-      "correct": 1
-    },
-    {
-      "trial": 33,
-      "condition": "incongruent_low",
-      "rtMs": 537.2,
-      "correct": 0
-    },
-    {
-      "trial": 34,
-      "condition": "congruent_high",
-      "rtMs": 508.6,
-      "correct": 1
-    },
-    {
-      "trial": 35,
-      "condition": "incongruent_low",
-      "rtMs": 651.6,
-      "correct": 1
-    },
-    {
-      "trial": 36,
-      "condition": "congruent_high",
-      "rtMs": 469.9,
-      "correct": 1
-    },
-    {
-      "trial": 37,
-      "condition": "incongruent_low",
-      "rtMs": 593.4,
-      "correct": 0
-    },
-    {
-      "trial": 38,
-      "condition": "congruent_high",
-      "rtMs": 564.3,
-      "correct": 1
-    },
-    {
-      "trial": 39,
-      "condition": "incongruent_low",
-      "rtMs": 498.6,
-      "correct": 1
-    },
-    {
-      "trial": 40,
-      "condition": "congruent_high",
-      "rtMs": 471.6,
-      "correct": 1
-    }
-  ],
-  "schemaVersion": "1.0.0"
+    {"trial":1,"condition":"study","screens":[{"k":"text","t":"pillow","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":2,"condition":"study","screens":[{"k":"text","t":"anchor","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":3,"condition":"study","screens":[{"k":"text","t":"whistle","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":4,"condition":"study","screens":[{"k":"text","t":"candle","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":5,"condition":"study","screens":[{"k":"text","t":"pepper","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":6,"condition":"study","screens":[{"k":"text","t":"forest","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":7,"condition":"study","screens":[{"k":"text","t":"violin","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":8,"condition":"study","screens":[{"k":"text","t":"castle","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":9,"condition":"study","screens":[{"k":"text","t":"garden","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":10,"condition":"study","screens":[{"k":"text","t":"hammer","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":11,"condition":"study","screens":[{"k":"text","t":"apple","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":12,"condition":"study","screens":[{"k":"text","t":"button","ms":1500},{"k":"blank","ms":300}],"answer":null,"synthetic":null},
+    {"trial":13,"condition":"new","screens":[{"k":"text","t":"ladder?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":951,"choice":"old","correct":false}},
+    {"trial":14,"condition":"old","screens":[{"k":"text","t":"hammer?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":682,"choice":"old","correct":true}},
+    {"trial":15,"condition":"new","screens":[{"k":"text","t":"carpet?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":714,"choice":"new","correct":true}},
+    {"trial":16,"condition":"new","screens":[{"k":"text","t":"island?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":752,"choice":"new","correct":true}},
+    {"trial":17,"condition":"new","screens":[{"k":"text","t":"lemon?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":876,"choice":"new","correct":true}},
+    {"trial":18,"condition":"old","screens":[{"k":"text","t":"button?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":862,"choice":"new","correct":false}},
+    {"trial":19,"condition":"old","screens":[{"k":"text","t":"pepper?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":648,"choice":"old","correct":true}},
+    {"trial":20,"condition":"old","screens":[{"k":"text","t":"garden?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":795,"choice":"old","correct":true}},
+    {"trial":21,"condition":"old","screens":[{"k":"text","t":"whistle?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":1098,"choice":"old","correct":true}},
+    {"trial":22,"condition":"old","screens":[{"k":"text","t":"candle?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":738,"choice":"old","correct":true}},
+    {"trial":23,"condition":"new","screens":[{"k":"text","t":"spoon?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":814,"choice":"new","correct":true}},
+    {"trial":24,"condition":"old","screens":[{"k":"text","t":"forest?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":597,"choice":"old","correct":true}},
+    {"trial":25,"condition":"old","screens":[{"k":"text","t":"anchor?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":971,"choice":"old","correct":true}},
+    {"trial":26,"condition":"new","screens":[{"k":"text","t":"bridge?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":844,"choice":"new","correct":true}},
+    {"trial":27,"condition":"new","screens":[{"k":"text","t":"tiger?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":784,"choice":"new","correct":true}},
+    {"trial":28,"condition":"new","screens":[{"k":"text","t":"rocket?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":1071,"choice":"new","correct":true}},
+    {"trial":29,"condition":"new","screens":[{"k":"text","t":"pencil?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":1210,"choice":"new","correct":true}},
+    {"trial":30,"condition":"new","screens":[{"k":"text","t":"mirror?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":1000,"choice":"new","correct":true}},
+    {"trial":31,"condition":"old","screens":[{"k":"text","t":"violin?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":766,"choice":"new","correct":false}},
+    {"trial":32,"condition":"old","screens":[{"k":"text","t":"pillow?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":826,"choice":"old","correct":true}},
+    {"trial":33,"condition":"new","screens":[{"k":"text","t":"blanket?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":911,"choice":"new","correct":true}},
+    {"trial":34,"condition":"new","screens":[{"k":"text","t":"window?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"new","synthetic":{"rtMs":659,"choice":"old","correct":false}},
+    {"trial":35,"condition":"old","screens":[{"k":"text","t":"apple?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":907,"choice":"old","correct":true}},
+    {"trial":36,"condition":"old","screens":[{"k":"text","t":"castle?","c":"#fbbf24","ms":5000,"respond":true}],"answer":"old","synthetic":{"rtMs":711,"choice":"old","correct":true}}
+  ]
 }

@@ -1,249 +1,58 @@
 {
+  "schemaVersion": "2.0.0",
   "cognitiveEntityId": "COG-LANGUAGE",
-  "paradigm": "Dual-Stream Phonological Repetition vs Semantic Judgment Task",
-  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
+  "paradigm": "Word or not?",
+  "question": "How quickly do we find a word in our memory?",
+  "instruction": "Is it an English word? Answer as fast as you can.",
+  "finding": "Words we meet often are recognized fastest. Made-up words take longest, because the whole memory for words has to say no.",
+  "classicStudy": "Meyer & Schvaneveldt (1971)",
+  "provenance": "SYNTHETIC",
+  "generator": "Trial list and answers from scripts/assets/gen-systems.mjs. The answers belong to an invented participant with typical values; no person was tested.",
+  "measure": {"type":"rt","label":"Reaction time (ms)"},
+  "conditions": [{"id":"frequent","label":"Frequent word"},{"id":"rare","label":"Rare word"},{"id":"pseudo","label":"Made-up word"}],
+  "options": [{"id":"word","key":"f","label":"A word"},{"id":"none","key":"j","label":"Not a word"}],
+  "demoTrials": 20,
   "trialCount": 40,
   "trials": [
-    {
-      "trial": 1,
-      "condition": "incongruent_low",
-      "rtMs": 509.1,
-      "correct": 1
-    },
-    {
-      "trial": 2,
-      "condition": "congruent_high",
-      "rtMs": 487.9,
-      "correct": 1
-    },
-    {
-      "trial": 3,
-      "condition": "incongruent_low",
-      "rtMs": 580.0,
-      "correct": 1
-    },
-    {
-      "trial": 4,
-      "condition": "congruent_high",
-      "rtMs": 472.6,
-      "correct": 1
-    },
-    {
-      "trial": 5,
-      "condition": "incongruent_low",
-      "rtMs": 584.1,
-      "correct": 1
-    },
-    {
-      "trial": 6,
-      "condition": "congruent_high",
-      "rtMs": 448.6,
-      "correct": 1
-    },
-    {
-      "trial": 7,
-      "condition": "incongruent_low",
-      "rtMs": 644.0,
-      "correct": 1
-    },
-    {
-      "trial": 8,
-      "condition": "congruent_high",
-      "rtMs": 444.5,
-      "correct": 1
-    },
-    {
-      "trial": 9,
-      "condition": "incongruent_low",
-      "rtMs": 538.8,
-      "correct": 0
-    },
-    {
-      "trial": 10,
-      "condition": "congruent_high",
-      "rtMs": 551.9,
-      "correct": 1
-    },
-    {
-      "trial": 11,
-      "condition": "incongruent_low",
-      "rtMs": 526.2,
-      "correct": 1
-    },
-    {
-      "trial": 12,
-      "condition": "congruent_high",
-      "rtMs": 426.1,
-      "correct": 1
-    },
-    {
-      "trial": 13,
-      "condition": "incongruent_low",
-      "rtMs": 638.8,
-      "correct": 1
-    },
-    {
-      "trial": 14,
-      "condition": "congruent_high",
-      "rtMs": 438.4,
-      "correct": 1
-    },
-    {
-      "trial": 15,
-      "condition": "incongruent_low",
-      "rtMs": 489.4,
-      "correct": 1
-    },
-    {
-      "trial": 16,
-      "condition": "congruent_high",
-      "rtMs": 512.7,
-      "correct": 1
-    },
-    {
-      "trial": 17,
-      "condition": "incongruent_low",
-      "rtMs": 529.7,
-      "correct": 0
-    },
-    {
-      "trial": 18,
-      "condition": "congruent_high",
-      "rtMs": 403.1,
-      "correct": 1
-    },
-    {
-      "trial": 19,
-      "condition": "incongruent_low",
-      "rtMs": 514.6,
-      "correct": 1
-    },
-    {
-      "trial": 20,
-      "condition": "congruent_high",
-      "rtMs": 414.2,
-      "correct": 1
-    },
-    {
-      "trial": 21,
-      "condition": "incongruent_low",
-      "rtMs": 586.8,
-      "correct": 1
-    },
-    {
-      "trial": 22,
-      "condition": "congruent_high",
-      "rtMs": 497.6,
-      "correct": 1
-    },
-    {
-      "trial": 23,
-      "condition": "incongruent_low",
-      "rtMs": 485.0,
-      "correct": 1
-    },
-    {
-      "trial": 24,
-      "condition": "congruent_high",
-      "rtMs": 328.2,
-      "correct": 1
-    },
-    {
-      "trial": 25,
-      "condition": "incongruent_low",
-      "rtMs": 561.1,
-      "correct": 0
-    },
-    {
-      "trial": 26,
-      "condition": "congruent_high",
-      "rtMs": 441.5,
-      "correct": 1
-    },
-    {
-      "trial": 27,
-      "condition": "incongruent_low",
-      "rtMs": 602.0,
-      "correct": 0
-    },
-    {
-      "trial": 28,
-      "condition": "congruent_high",
-      "rtMs": 430.1,
-      "correct": 1
-    },
-    {
-      "trial": 29,
-      "condition": "incongruent_low",
-      "rtMs": 561.6,
-      "correct": 1
-    },
-    {
-      "trial": 30,
-      "condition": "congruent_high",
-      "rtMs": 532.3,
-      "correct": 1
-    },
-    {
-      "trial": 31,
-      "condition": "incongruent_low",
-      "rtMs": 443.7,
-      "correct": 1
-    },
-    {
-      "trial": 32,
-      "condition": "congruent_high",
-      "rtMs": 463.6,
-      "correct": 1
-    },
-    {
-      "trial": 33,
-      "condition": "incongruent_low",
-      "rtMs": 557.8,
-      "correct": 1
-    },
-    {
-      "trial": 34,
-      "condition": "congruent_high",
-      "rtMs": 447.9,
-      "correct": 1
-    },
-    {
-      "trial": 35,
-      "condition": "incongruent_low",
-      "rtMs": 611.0,
-      "correct": 1
-    },
-    {
-      "trial": 36,
-      "condition": "congruent_high",
-      "rtMs": 513.5,
-      "correct": 1
-    },
-    {
-      "trial": 37,
-      "condition": "incongruent_low",
-      "rtMs": 506.9,
-      "correct": 1
-    },
-    {
-      "trial": 38,
-      "condition": "congruent_high",
-      "rtMs": 483.0,
-      "correct": 1
-    },
-    {
-      "trial": 39,
-      "condition": "incongruent_low",
-      "rtMs": 647.2,
-      "correct": 1
-    },
-    {
-      "trial": 40,
-      "condition": "congruent_high",
-      "rtMs": 393.3,
-      "correct": 1
-    }
-  ],
-  "schemaVersion": "1.0.0"
+    {"trial":1,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"mave","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":822,"choice":"word","correct":false}},
+    {"trial":2,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"gavel","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":621,"choice":"word","correct":true}},
+    {"trial":3,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"house","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":746,"choice":"word","correct":true}},
+    {"trial":4,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"blint","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":912,"choice":"none","correct":true}},
+    {"trial":5,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"thimble","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":719,"choice":"word","correct":true}},
+    {"trial":6,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"water","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":418,"choice":"word","correct":true}},
+    {"trial":7,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"plamer","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":794,"choice":"none","correct":true}},
+    {"trial":8,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"torgle","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":682,"choice":"none","correct":true}},
+    {"trial":9,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"snorb","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":714,"choice":"none","correct":true}},
+    {"trial":10,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"fendle","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":770,"choice":"none","correct":true}},
+    {"trial":11,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"quarry","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":877,"choice":"word","correct":true}},
+    {"trial":12,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"night","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":612,"choice":"word","correct":true}},
+    {"trial":13,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"hand","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":456,"choice":"word","correct":true}},
+    {"trial":14,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"grisk","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":609,"choice":"none","correct":true}},
+    {"trial":15,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"otter","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":492,"choice":"word","correct":true}},
+    {"trial":16,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"wolper","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":749,"choice":"none","correct":true}},
+    {"trial":17,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"clorth","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":698,"choice":"none","correct":true}},
+    {"trial":18,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"money","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":657,"choice":"word","correct":true}},
+    {"trial":19,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"sleet","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":567,"choice":"word","correct":true}},
+    {"trial":20,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"dreat","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":1021,"choice":"none","correct":true}},
+    {"trial":21,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"school","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":528,"choice":"word","correct":true}},
+    {"trial":22,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"ledger","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":772,"choice":"word","correct":true}},
+    {"trial":23,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"nuster","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":668,"choice":"none","correct":true}},
+    {"trial":24,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"brafe","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":624,"choice":"none","correct":true}},
+    {"trial":25,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"timple","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":550,"choice":"none","correct":true}},
+    {"trial":26,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"mother","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":552,"choice":"word","correct":true}},
+    {"trial":27,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"gorfin","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":653,"choice":"none","correct":true}},
+    {"trial":28,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"trowel","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":536,"choice":"word","correct":true}},
+    {"trial":29,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"vickle","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":513,"choice":"none","correct":true}},
+    {"trial":30,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"time","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":579,"choice":"word","correct":true}},
+    {"trial":31,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"slane","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":859,"choice":"none","correct":true}},
+    {"trial":32,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"bramble","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":681,"choice":"none","correct":false}},
+    {"trial":33,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"prouse","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":592,"choice":"none","correct":true}},
+    {"trial":34,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"hinster","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":573,"choice":"none","correct":true}},
+    {"trial":35,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"gazelle","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":649,"choice":"word","correct":true}},
+    {"trial":36,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"street","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":482,"choice":"word","correct":true}},
+    {"trial":37,"condition":"frequent","screens":[{"k":"fix","ms":500},{"k":"text","t":"friend","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":506,"choice":"word","correct":true}},
+    {"trial":38,"condition":"rare","screens":[{"k":"fix","ms":500},{"k":"text","t":"flint","ms":2500,"respond":true}],"answer":"word","synthetic":{"rtMs":595,"choice":"word","correct":true}},
+    {"trial":39,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"skoad","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":639,"choice":"none","correct":true}},
+    {"trial":40,"condition":"pseudo","screens":[{"k":"fix","ms":500},{"k":"text","t":"mirp","ms":2500,"respond":true}],"answer":"none","synthetic":{"rtMs":731,"choice":"none","correct":true}}
+  ]
 }

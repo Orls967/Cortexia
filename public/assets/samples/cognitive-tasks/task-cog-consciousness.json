@@ -1,249 +1,78 @@
 {
+  "schemaVersion": "2.0.0",
   "cognitiveEntityId": "COG-CONSCIOUSNESS",
-  "paradigm": "Visual Masking & Attentional Blink Global Ignition Paradigm",
-  "provenance": "SYNTHETIC_BEHAVIORAL_BENCHMARK",
-  "trialCount": 40,
+  "paradigm": "Masking task",
+  "question": "How long must a picture last before we notice it?",
+  "instruction": "A digit appears for one moment and is then covered by other signs. Was it below or above 5? Guess if you did not see it.",
+  "finding": "Below about 50 ms most people only guess. A little longer and the digit suddenly becomes visible.",
+  "classicStudy": "Del Cul, Baillet & Dehaene (2007)",
+  "provenance": "SYNTHETIC",
+  "generator": "Trial list and answers from scripts/assets/gen-systems.mjs. The answers belong to an invented participant with typical values; no person was tested.",
+  "measure": {"type":"correct","label":"Correct answers (%)"},
+  "conditions": [{"id":"gap17","label":"17 ms"},{"id":"gap33","label":"33 ms"},{"id":"gap50","label":"50 ms"},{"id":"gap67","label":"67 ms"},{"id":"gap100","label":"100 ms"}],
+  "options": [{"id":"small","key":"f","label":"Below 5"},{"id":"large","key":"j","label":"Above 5"}],
+  "demoTrials": 20,
+  "trialCount": 60,
   "trials": [
-    {
-      "trial": 1,
-      "condition": "incongruent_low",
-      "rtMs": 547.7,
-      "correct": 1
-    },
-    {
-      "trial": 2,
-      "condition": "congruent_high",
-      "rtMs": 499.2,
-      "correct": 1
-    },
-    {
-      "trial": 3,
-      "condition": "incongruent_low",
-      "rtMs": 607.9,
-      "correct": 1
-    },
-    {
-      "trial": 4,
-      "condition": "congruent_high",
-      "rtMs": 372.1,
-      "correct": 1
-    },
-    {
-      "trial": 5,
-      "condition": "incongruent_low",
-      "rtMs": 607.9,
-      "correct": 1
-    },
-    {
-      "trial": 6,
-      "condition": "congruent_high",
-      "rtMs": 467.2,
-      "correct": 1
-    },
-    {
-      "trial": 7,
-      "condition": "incongruent_low",
-      "rtMs": 557.1,
-      "correct": 1
-    },
-    {
-      "trial": 8,
-      "condition": "congruent_high",
-      "rtMs": 476.5,
-      "correct": 1
-    },
-    {
-      "trial": 9,
-      "condition": "incongruent_low",
-      "rtMs": 518.5,
-      "correct": 1
-    },
-    {
-      "trial": 10,
-      "condition": "congruent_high",
-      "rtMs": 406.5,
-      "correct": 1
-    },
-    {
-      "trial": 11,
-      "condition": "incongruent_low",
-      "rtMs": 604.9,
-      "correct": 1
-    },
-    {
-      "trial": 12,
-      "condition": "congruent_high",
-      "rtMs": 419.8,
-      "correct": 1
-    },
-    {
-      "trial": 13,
-      "condition": "incongruent_low",
-      "rtMs": 551.2,
-      "correct": 1
-    },
-    {
-      "trial": 14,
-      "condition": "congruent_high",
-      "rtMs": 388.6,
-      "correct": 1
-    },
-    {
-      "trial": 15,
-      "condition": "incongruent_low",
-      "rtMs": 562.8,
-      "correct": 1
-    },
-    {
-      "trial": 16,
-      "condition": "congruent_high",
-      "rtMs": 480.1,
-      "correct": 1
-    },
-    {
-      "trial": 17,
-      "condition": "incongruent_low",
-      "rtMs": 553.8,
-      "correct": 1
-    },
-    {
-      "trial": 18,
-      "condition": "congruent_high",
-      "rtMs": 478.1,
-      "correct": 0
-    },
-    {
-      "trial": 19,
-      "condition": "incongruent_low",
-      "rtMs": 526.8,
-      "correct": 1
-    },
-    {
-      "trial": 20,
-      "condition": "congruent_high",
-      "rtMs": 450.4,
-      "correct": 1
-    },
-    {
-      "trial": 21,
-      "condition": "incongruent_low",
-      "rtMs": 625.6,
-      "correct": 1
-    },
-    {
-      "trial": 22,
-      "condition": "congruent_high",
-      "rtMs": 430.4,
-      "correct": 1
-    },
-    {
-      "trial": 23,
-      "condition": "incongruent_low",
-      "rtMs": 560.6,
-      "correct": 0
-    },
-    {
-      "trial": 24,
-      "condition": "congruent_high",
-      "rtMs": 463.1,
-      "correct": 1
-    },
-    {
-      "trial": 25,
-      "condition": "incongruent_low",
-      "rtMs": 682.8,
-      "correct": 1
-    },
-    {
-      "trial": 26,
-      "condition": "congruent_high",
-      "rtMs": 423.3,
-      "correct": 1
-    },
-    {
-      "trial": 27,
-      "condition": "incongruent_low",
-      "rtMs": 626.9,
-      "correct": 1
-    },
-    {
-      "trial": 28,
-      "condition": "congruent_high",
-      "rtMs": 439.9,
-      "correct": 1
-    },
-    {
-      "trial": 29,
-      "condition": "incongruent_low",
-      "rtMs": 575.3,
-      "correct": 1
-    },
-    {
-      "trial": 30,
-      "condition": "congruent_high",
-      "rtMs": 480.9,
-      "correct": 1
-    },
-    {
-      "trial": 31,
-      "condition": "incongruent_low",
-      "rtMs": 598.6,
-      "correct": 1
-    },
-    {
-      "trial": 32,
-      "condition": "congruent_high",
-      "rtMs": 489.3,
-      "correct": 1
-    },
-    {
-      "trial": 33,
-      "condition": "incongruent_low",
-      "rtMs": 494.8,
-      "correct": 0
-    },
-    {
-      "trial": 34,
-      "condition": "congruent_high",
-      "rtMs": 406.4,
-      "correct": 1
-    },
-    {
-      "trial": 35,
-      "condition": "incongruent_low",
-      "rtMs": 606.2,
-      "correct": 1
-    },
-    {
-      "trial": 36,
-      "condition": "congruent_high",
-      "rtMs": 504.1,
-      "correct": 1
-    },
-    {
-      "trial": 37,
-      "condition": "incongruent_low",
-      "rtMs": 626.5,
-      "correct": 1
-    },
-    {
-      "trial": 38,
-      "condition": "congruent_high",
-      "rtMs": 493.4,
-      "correct": 1
-    },
-    {
-      "trial": 39,
-      "condition": "incongruent_low",
-      "rtMs": 511.4,
-      "correct": 1
-    },
-    {
-      "trial": 40,
-      "condition": "congruent_high",
-      "rtMs": 403.3,
-      "correct": 1
-    }
-  ],
-  "schemaVersion": "1.0.0"
+    {"trial":1,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":717,"choice":"small","correct":true}},
+    {"trial":2,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":942,"choice":"large","correct":true}},
+    {"trial":3,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":685,"choice":"large","correct":true}},
+    {"trial":4,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":573,"choice":"large","correct":true}},
+    {"trial":5,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":840,"choice":"small","correct":true}},
+    {"trial":6,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":1070,"choice":"small","correct":true}},
+    {"trial":7,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":529,"choice":"small","correct":true}},
+    {"trial":8,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":858,"choice":"large","correct":true}},
+    {"trial":9,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":565,"choice":"large","correct":true}},
+    {"trial":10,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":1021,"choice":"large","correct":false}},
+    {"trial":11,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":772,"choice":"large","correct":true}},
+    {"trial":12,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":703,"choice":"small","correct":true}},
+    {"trial":13,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":825,"choice":"small","correct":false}},
+    {"trial":14,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":868,"choice":"large","correct":false}},
+    {"trial":15,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":774,"choice":"small","correct":false}},
+    {"trial":16,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":805,"choice":"large","correct":true}},
+    {"trial":17,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":731,"choice":"small","correct":true}},
+    {"trial":18,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":542,"choice":"large","correct":true}},
+    {"trial":19,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":1154,"choice":"small","correct":true}},
+    {"trial":20,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":620,"choice":"large","correct":false}},
+    {"trial":21,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":657,"choice":"small","correct":true}},
+    {"trial":22,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":582,"choice":"large","correct":true}},
+    {"trial":23,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":859,"choice":"small","correct":true}},
+    {"trial":24,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":906,"choice":"large","correct":true}},
+    {"trial":25,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":738,"choice":"small","correct":true}},
+    {"trial":26,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":631,"choice":"large","correct":true}},
+    {"trial":27,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":721,"choice":"small","correct":true}},
+    {"trial":28,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":954,"choice":"small","correct":false}},
+    {"trial":29,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":971,"choice":"large","correct":true}},
+    {"trial":30,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":767,"choice":"small","correct":true}},
+    {"trial":31,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":1140,"choice":"large","correct":false}},
+    {"trial":32,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":678,"choice":"large","correct":true}},
+    {"trial":33,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":835,"choice":"small","correct":false}},
+    {"trial":34,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":475,"choice":"small","correct":true}},
+    {"trial":35,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":693,"choice":"small","correct":true}},
+    {"trial":36,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":629,"choice":"large","correct":true}},
+    {"trial":37,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":795,"choice":"small","correct":false}},
+    {"trial":38,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":746,"choice":"large","correct":false}},
+    {"trial":39,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":587,"choice":"small","correct":true}},
+    {"trial":40,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":776,"choice":"small","correct":false}},
+    {"trial":41,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":803,"choice":"large","correct":true}},
+    {"trial":42,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":632,"choice":"large","correct":true}},
+    {"trial":43,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":895,"choice":"large","correct":true}},
+    {"trial":44,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":681,"choice":"small","correct":true}},
+    {"trial":45,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":664,"choice":"large","correct":false}},
+    {"trial":46,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":609,"choice":"large","correct":true}},
+    {"trial":47,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":1008,"choice":"large","correct":true}},
+    {"trial":48,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":720,"choice":"small","correct":true}},
+    {"trial":49,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":747,"choice":"small","correct":true}},
+    {"trial":50,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":763,"choice":"large","correct":false}},
+    {"trial":51,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":628,"choice":"large","correct":false}},
+    {"trial":52,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"9","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":884,"choice":"large","correct":true}},
+    {"trial":53,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"7","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":4,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":873,"choice":"large","correct":true}},
+    {"trial":54,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"3","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":1,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":653,"choice":"small","correct":true}},
+    {"trial":55,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":708,"choice":"small","correct":false}},
+    {"trial":56,"condition":"gap50","screens":[{"k":"fix","ms":500},{"k":"text","t":"8","ms":17},{"k":"blank","ms":33},{"k":"mask","seed":6,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":946,"choice":"large","correct":true}},
+    {"trial":57,"condition":"gap67","screens":[{"k":"fix","ms":500},{"k":"text","t":"2","ms":17},{"k":"blank","ms":50},{"k":"mask","seed":2,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":603,"choice":"small","correct":true}},
+    {"trial":58,"condition":"gap17","screens":[{"k":"fix","ms":500},{"k":"text","t":"1","ms":17},{"k":"mask","seed":0,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":805,"choice":"small","correct":true}},
+    {"trial":59,"condition":"gap33","screens":[{"k":"fix","ms":500},{"k":"text","t":"4","ms":17},{"k":"blank","ms":16},{"k":"mask","seed":3,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"small","synthetic":{"rtMs":673,"choice":"small","correct":true}},
+    {"trial":60,"condition":"gap100","screens":[{"k":"fix","ms":500},{"k":"text","t":"6","ms":17},{"k":"blank","ms":83},{"k":"mask","seed":5,"ms":250},{"k":"text","t":"Below or above 5?","s":22,"ms":3000,"respond":true}],"answer":"large","synthetic":{"rtMs":515,"choice":"large","correct":true}}
+  ]
 }
