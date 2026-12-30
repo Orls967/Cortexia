@@ -51,7 +51,8 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-28 | Phase 3: Landing and Observatory, 26 recorded videos | DONE | `scripts/assets/gen-videos.mjs` (model videos), `gen-screens.mjs videos` (studio recordings, needs a build). 178 unit, 10 e2e. |
 | CP-29 | Phase 4: Neuroanatomy atlas, Studio A maps, vessels and fibres | DONE | Plates, surface maps and slices are generated from the Studio A geometry: `gen-cortex-maps.mjs`, `gen-atlas-plates.mjs` (run after `gen-3d-anatomy.mjs`). |
 | CP-30 | Phase 5: cell shapes, cell cards, Studio B, guided tours, appearance picker | DONE | Order of generators: `gen-morphologies.mjs`, `gen-3d-cells.mjs`, `gen-cell-cards.mjs`, `gen-datasets.mjs`. Tours, lights and cuts: `gen-studio-config.mjs`. |
-| CP-31 | Phases 6–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-31 | Phase 6: molecule and mechanism figures, transmitter panels, state viewer, shader viewer, screen effects, Studio C cut | DONE | `gen-molecule-cards.mjs` (after `gen-3d-molecules.mjs`). Fixed: STDP plot on the synapse page used old curve and parameter names. |
+| CP-32 | Phases 7–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 
@@ -79,9 +80,9 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-31 (asset integration, Phase 6)
+## Resume point for CP-32 (asset integration, Phase 7)
 
-Phases 0–5 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
+Phases 0–6 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
 
 **Still open from earlier phases:**
 - `social/subroutes` (12), `social/showcase-*` (4) and `pwa/screenshots` (6) are mock-ups; replace them with real screenshots after the final build. `social/github-social-preview.png` has overlapping text.

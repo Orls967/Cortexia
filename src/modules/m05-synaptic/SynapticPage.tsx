@@ -7,6 +7,8 @@ import { loadRegistry } from '../../data/registry';
 import type { MechanismEntity } from '../../data/types';
 import { configWith } from '../../kernels/core/config';
 import { getModel } from '../../kernels/models';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
+import { SynapseAtlas } from './SynapseAtlas';
 import { useSelectionStore } from '../../stores/selectionStore';
 
 const StudioCSynaptic = lazy(() => import('../../studios/StudioCSynaptic').then((m) => ({ default: m.StudioCSynaptic })));
@@ -34,8 +36,8 @@ export function SynapticPage() {
   // Live STDP window curve directly computed by MODEL-024
   const stdpWindow = useMemo(() => {
     const m = getModel('MODEL-024');
-    const out = m.run(configWith(m, { params: { A_plus: aPlus, A_minus: aMinus } }));
-    return out.curves.stdp_window ?? { x: new Float64Array(0), y: new Float64Array(0) };
+    const out = m.run(configWith(m, { params: { A_plus_STDP: aPlus, A_minus_STDP: aMinus } }));
+    return [{ key: 'window_analytic', label: 'Closed form' }, { key: 'window_sim', label: 'Simulated pairs', points: true }].flatMap((c) => { const curve = out.curves[c.key]; return curve ? [{ ...c, curve }] : []; });
   }, [aPlus, aMinus]);
 
   return (
@@ -74,8 +76,8 @@ export function SynapticPage() {
           <CurvePlot
             title="Δw(Δt) STDP Window"
             xLabel="Δt = t_post − t_pre (ms)"
-            yLabel="Δw / w_max"
-            curves={[{ key: 'stdp', label: 'STDP Window', curve: stdpWindow }]}
+            yLabel="Δw"
+            curves={stdpWindow}
             height={200}
           />
         </div>
@@ -104,6 +106,8 @@ export function SynapticPage() {
           </div>
         </div>
       </div>
+      <SynapseAtlas mechanisms={mechanisms} />
+      <VisualLibrary page="synapses" title="Synapse library" intro="Every plate, sequence, model, texture and shader of this module." />
     </div>
   );
 }

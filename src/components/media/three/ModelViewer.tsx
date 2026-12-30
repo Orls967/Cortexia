@@ -3,6 +3,7 @@ import type * as THREE from 'three';
 import { StudioViewport, type CameraPreset } from '../../../studios/common/StudioViewport';
 import { applyStyle, GROUNDS, LIGHTS, STYLES } from './appearance';
 import { EnvironmentLight, Ground } from './SceneExtras';
+import { EFFECTS, ScreenEffect } from './ScreenEffect';
 import { disposeObject, fitObject, loadModel } from './loadModel';
 
 const VIEWS: CameraPreset[] = [
@@ -32,6 +33,7 @@ export function ModelViewer({ path, title, note, height = 380 }: { path: string;
   const [light, setLight] = useState('');
   const [surround, setSurround] = useState(false);
   const [ground, setGround] = useState('');
+  const [effect, setEffect] = useState('');
 
   useEffect(() => {
     if (!object || !style) return;
@@ -57,6 +59,7 @@ export function ModelViewer({ path, title, note, height = 380 }: { path: string;
         {object && <primitive object={object} dispose={null} />}
         {light && <EnvironmentLight file={light} visible={surround} />}
         {ground && <Ground file={ground} />}
+        {effect && <ScreenEffect id={effect} />}
       </StudioViewport>
       <details className="cx-appearance">
         <summary>Appearance</summary>
@@ -77,6 +80,12 @@ export function ModelViewer({ path, title, note, height = 380 }: { path: string;
             <select className="cx-select" value={ground} onChange={(e) => setGround(e.target.value)}>
               <option value="">None</option>
               {GROUNDS.map(([f, name]) => <option key={f} value={f}>{name}</option>)}
+            </select>
+          </label>
+          <label>Screen effect
+            <select className="cx-select" value={effect} onChange={(e) => setEffect(e.target.value)}>
+              <option value="">None</option>
+              {EFFECTS.map(([i, name]) => <option key={i} value={i}>{name}</option>)}
             </select>
           </label>
           {light && <label className="cx-check"><input type="checkbox" checked={surround} onChange={(e) => setSurround(e.target.checked)} /> Show the surroundings</label>}

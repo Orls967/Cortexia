@@ -5,19 +5,24 @@ import { MathFormula } from '../../components/ui/MathFormula';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadRegistry } from '../../data/registry';
 import type { MolecularEntity } from '../../data/types';
+import { EntityMedia } from '../../components/media/EntityMedia';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
+import { MoleculeAtlas, TransmitterPanel, type TransmitterSystem } from './MoleculeAtlas';
 import { useSelectionStore } from '../../stores/selectionStore';
 
 const StudioCSynaptic = lazy(() => import('../../studios/StudioCSynaptic').then((m) => ({ default: m.StudioCSynaptic })));
 
-const NT_SYSTEMS = [
-  { id: 'MOL-NT-GLUTAMATE', name: 'Glutamate', role: 'Primary fast excitatory transmitter', receptors: ['MOL-REC-AMPAR', 'MOL-REC-NMDAR', 'MOL-REC-KAINATE', 'MOL-REC-MGLUR1-5'], clearance: 'MOL-TRANS-EAAT2' },
-  { id: 'MOL-NT-GABA', name: 'GABA', role: 'Primary fast & slow inhibitory transmitter', receptors: ['MOL-REC-GABAA', 'MOL-REC-GABAB'], clearance: 'MOL-TRANS-GAT1' },
-  { id: 'MOL-NT-DOPAMINE', name: 'Dopamine', role: 'Reward prediction error, motor & executive gain', receptors: ['MOL-REC-DRD1', 'MOL-REC-DRD2'], clearance: 'MOL-TRANS-MONOAMINE' },
-  { id: 'MOL-NT-SEROTONIN', name: 'Serotonin (5-HT)', role: 'Affective, arousal & sensory gain modulation', receptors: ['MOL-REC-5HT1A-2A', 'MOL-REC-5HT3'], clearance: 'MOL-TRANS-MONOAMINE' },
-  { id: 'MOL-NT-ACETYLCHOLINE', name: 'Acetylcholine (ACh)', role: 'Attention, cortical plasticity & neuromuscular junction', receptors: ['MOL-REC-NACHR-A7', 'MOL-REC-MUSCARINIC-M1'], clearance: 'MOL-VES-ACHE' },
-  { id: 'MOL-NT-NOREPINEPHRINE', name: 'Norepinephrine', role: 'LC arousal, vigilance & signal-to-noise modulation', receptors: ['MOL-REC-ADRENERGIC-B1'], clearance: 'MOL-TRANS-MONOAMINE' },
-  { id: 'MOL-NT-HISTAMINE', name: 'Histamine', role: 'Tuberomammillary wakefulness stabilization', receptors: ['MOL-REC-MOR-OREXIN'], clearance: 'MOL-TRANS-MONOAMINE' },
-  { id: 'MOL-PEP-ENDORPHIN-ENK', name: 'Neuropeptides (Orexin / Opioids / BDNF)', role: 'Slow neuromodulation, nociception & trophic plasticity', receptors: ['MOL-PEP-OREXIN', 'MOL-PEP-BDNF'], clearance: 'MOL-VES-SNARE' },
+const NT_SYSTEMS: TransmitterSystem[] = [
+  { id: 'MOL-NT-GLUTAMATE', name: 'Glutamate', role: 'The main fast excitatory transmitter.', receptors: ['MOL-REC-AMPAR', 'MOL-REC-NMDAR', 'MOL-REC-KAINATE', 'MOL-REC-MGLUR1-5', 'MOL-REC-MGLUR2-3'], clearance: 'MOL-TRANS-EAAT2', map: 'glutamate', pathway: 'glutamate-glutamine', formula: 'glutamate' },
+  { id: 'MOL-NT-GABA', name: 'GABA', role: 'The main inhibitory transmitter, fast and slow.', receptors: ['MOL-REC-GABAA', 'MOL-REC-GABAB'], clearance: 'MOL-TRANS-GAT1', map: 'gaba', pathway: 'gaba-shunt', formula: 'gaba' },
+  { id: 'MOL-NT-DOPAMINE', name: 'Dopamine', role: 'Reward prediction, movement and working memory.', receptors: ['MOL-REC-DRD1', 'MOL-REC-DRD2'], clearance: 'MOL-TRANS-MONOAMINE', map: 'dopamine', pathway: 'dopamine-catechol', formula: 'dopamine' },
+  { id: 'MOL-NT-SEROTONIN', name: 'Serotonin (5-HT)', role: 'Mood, sleep, and how strongly we respond to what we sense.', receptors: ['MOL-REC-5HT1A-2A', 'MOL-REC-5HT3'], clearance: 'MOL-TRANS-MONOAMINE', map: 'serotonin', pathway: 'serotonin-tryptophan', formula: 'serotonin' },
+  { id: 'MOL-NT-ACETYLCHOLINE', name: 'Acetylcholine', role: 'Attention, plasticity of the cortex, and every voluntary muscle.', receptors: ['MOL-REC-NACHR-A7', 'MOL-REC-MUSCARINIC-M1'], clearance: 'MOL-VES-ACHE', map: 'acetylcholine', pathway: 'acetylcholine-chat', formula: 'acetylcholine' },
+  { id: 'MOL-NT-NOREPINEPHRINE', name: 'Noradrenaline', role: 'Alertness and the balance between signal and noise.', receptors: ['MOL-REC-ADRENERGIC-B1'], clearance: 'MOL-TRANS-MONOAMINE', map: 'norepinephrine', pathway: 'norepinephrine-lc', formula: 'norepinephrine' },
+  { id: 'MOL-NT-HISTAMINE', name: 'Histamine', role: 'Keeps the cortex awake.', receptors: [], other: 'Receptors: H1 to H4', clearance: 'histamine N-methyltransferase', map: 'histamine', pathway: 'histamine-hdc', formula: 'histamine' },
+  { id: 'MOL-NT-GLYCINE-ATP', name: 'Glycine and 2-AG', role: 'Glycine inhibits in the spinal cord. 2-AG travels backwards across the synapse.', receptors: ['MOL-REC-GLYCINE', 'MOL-REC-CB1', 'MOL-REC-P2X7'], clearance: 'glycine transporters and MAG lipase', map: 'gaba', pathway: 'glycine-endocannabinoid', formula: 'glycine' },
+  { id: 'MOL-PEP-ENDORPHIN-ENK', name: 'Opioid peptides', role: 'Dampen pain and shape reward.', receptors: ['MOL-REC-MOR-OREXIN'], clearance: 'enzymes that cut peptides', map: 'neuropeptides', formula: 'endorphin-enkephalin' },
+  { id: 'MOL-PEP-OREXIN', name: 'Orexin', role: 'Keeps wakefulness stable.', receptors: ['MOL-REC-MOR-OREXIN'], clearance: 'enzymes that cut peptides', map: 'neuropeptides', formula: 'orexin-peptide' },
 ];
 
 export function MolecularPage() {
@@ -26,6 +31,7 @@ export function MolecularPage() {
   const [tab, setTab] = useState<'catalog' | 'nernst' | 'transmitters' | 'studio'>('catalog');
   const [category, setCategory] = useState('ALL');
   const [query, setQuery] = useState('');
+  const [shown, setShown] = useState<string | null>(null);
 
   // Interactive Nernst / GHK parameters
   const [tempC, setTempC] = useState(37);
@@ -60,6 +66,9 @@ export function MolecularPage() {
     });
   }, [molecules, category, query]);
 
+  // The molecule whose pictures are open: the reader's choice, else the one in the address, else AMPA.
+  const molecule = molecules.find((m) => m.id === (shown ?? entityId)) ?? molecules.find((m) => m.id === 'MOL-REC-AMPAR');
+
   // Nernst & GHK calculations (RT/F in mV)
   const rtfMv = (8.31446 * (tempC + 273.15) / 96485.33) * 1000;
   const eK = rtfMv * Math.log(kOut / kIn);
@@ -88,7 +97,7 @@ export function MolecularPage() {
         {([
           ['catalog', '1. Ion Channels & Receptors (65)'],
           ['nernst', '2. Nernst & GHK Equilibrium Calculator'],
-          ['transmitters', '3. Eight Neurotransmitter Systems'],
+          ['transmitters', '3. Transmitters'],
           ['studio', '4. Studio C Channel & Receptor Cutaway'],
         ] as const).map(([k, lbl]) => (
           <button key={k} type="button" className={`cx-btn${tab === k ? ' cx-btn-primary' : ''}`} onClick={() => setTab(k)}>
@@ -97,6 +106,12 @@ export function MolecularPage() {
         ))}
       </div>
 
+      {tab === 'catalog' && molecule && (
+        <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+          <div className="cx-card-title"><h2 style={{ margin: 0, fontSize: 16 }}>{molecule.canonicalName}</h2><EntityRef id={molecule.id} label="Full entry" /></div>
+          <EntityMedia key={molecule.id} id={molecule.id} title="" bare height={380} />
+        </div>
+      )}
       {tab === 'catalog' && (
         <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
@@ -118,6 +133,7 @@ export function MolecularPage() {
                   {m.molecularCategory} {m.geneOrSubunitSymbols.length ? `· ${m.geneOrSubunitSymbols.join(', ')}` : ''}
                 </div>
                 <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{m.biophysicalMechanism}</div>
+                <button type="button" className={`cx-btn cx-btn-sm${m.id === molecule?.id ? ' cx-btn-primary' : ''}`} style={{ alignSelf: 'start', marginTop: 'auto' }} aria-pressed={m.id === molecule?.id} onClick={() => { setShown(m.id); document.getElementById('main-content')?.scrollTo?.({ top: 0 }); window.scrollTo({ top: 0 }); }}>Pictures and 3D</button>
               </div>
             ))}
           </div>
@@ -170,28 +186,15 @@ export function MolecularPage() {
         </div>
       )}
 
-      {tab === 'transmitters' && (
-        <div className="cx-grid-2">
-          {NT_SYSTEMS.map((nt) => (
-            <div key={nt.id} className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                <EntityRef id={nt.id} label={nt.name} />
-                <EntityRef id={nt.clearance} label={`Clearance: ${nt.clearance}`} />
-              </div>
-              <p style={{ margin: 0, fontSize: 12, color: 'var(--text-secondary)' }}>{nt.role}</p>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: 4 }}>
-                {nt.receptors.map((r) => <EntityRef key={r} id={r} />)}
-              </div>
-            </div>
-          ))}
-        </div>
-      )}
+      {tab === 'transmitters' && <TransmitterPanel systems={NT_SYSTEMS} />}
 
       {tab === 'studio' && (
         <Suspense fallback={<div className="cx-banner">Loading Studio C…</div>}>
           <StudioCSynaptic initialMode="channels" height={450} />
         </Suspense>
       )}
+      {tab === 'studio' && <MoleculeAtlas />}
+      <VisualLibrary page="molecular" title="Molecular library" intro="Every card, diagram and 3D model of this module." />
     </div>
   );
 }

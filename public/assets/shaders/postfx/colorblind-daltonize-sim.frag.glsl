@@ -1,5 +1,5 @@
 #version 300 es
-// CORTEXIA Post-FX Shader: Real-Time GPU Deuteranopia/Protanopia/Tritanopia Daltonizer
+// CORTEXIA Post-FX Shader: Simulation of colour vision without red, green or blue cones
 precision highp float;
 in vec2 vUv;
 uniform sampler2D uSceneTex;

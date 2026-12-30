@@ -1,6 +1,9 @@
-import { useFrame } from '@react-three/fiber';
-import { useMemo, useRef, useState } from 'react';
+import { useFrame, useThree } from '@react-three/fiber';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
+import { useLoaded } from '../components/media/useLoaded';
+import { assetUrl, loadAssetJson } from '../data/assets';
+import type { StudioClip } from './common/tour';
 import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../stores/selectionStore';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
@@ -16,8 +19,6 @@ const STAGES = [
   '2. Presynaptic Ca²⁺ Influx (CaV2.1)',
   '3. SNARE & Synaptotagmin Fusion',
   '4. Cleft Neurotransmitter Diffusion',
-  '5. AMPA / NMDA Receptor Opening',
-  '6. EAAT2 Reuptake & CaMKII / LTP',
 ];
 
 function ReceptorBundle({
@@ -52,6 +53,29 @@ function ReceptorBundle({
       })}
     </group>
   );
+}
+
+type Transmitter = 'glutamate' | 'gaba' | 'dopamine';
+const TRANSMITTERS: Record<Transmitter, { id: string; name: string; color: string; open: string; end: string; say: string }> = {
+  glutamate: { id: 'MOL-NT-GLUTAMATE', name: 'Glutamate', color: '#38BDF8', open: '5. AMPA / NMDA receptors open', end: '6. EAAT2 takes glutamate up; CaMKII can start LTP', say: 'The main excitatory transmitter crosses a cleft of about 20 nm.' },
+  gaba: { id: 'MOL-NT-GABA', name: 'GABA', color: '#A855F7', open: '5. GABA-A receptors open for chloride', end: '6. GAT transporters take GABA up', say: 'The main inhibitory transmitter crosses a cleft of about 20 nm.' },
+  dopamine: { id: 'MOL-NT-DOPAMINE', name: 'Dopamine', color: '#F59E0B', open: '5. No channel opens: dopamine receptors use G proteins', end: '6. DAT takes dopamine back into the nerve ending', say: 'Dopamine also acts on receptors outside the cleft. None of its receptors is a channel.' },
+};
+
+/** A small picture that always faces the reader: ions and vesicle contents. */
+function Sprite({ file, at, size = 0.5, bob = 0 }: { file: string; at: [number, number, number]; size?: number; bob?: number }) {
+  const ref = useRef<THREE.Sprite | null>(null);
+  const { data: map } = useLoaded(`sprite-${file}`, () => new THREE.TextureLoader().loadAsync(assetUrl(`textures/${file}.png`)).then((t) => { t.colorSpace = THREE.SRGBColorSpace; return t; }));
+  useFrame(({ clock }) => { if (ref.current && bob) ref.current.position.y = at[1] + bob * ((clock.getElapsedTime() * 0.6 + at[0]) % 1); });
+  return map ? <sprite ref={ref} position={at} scale={[size, size, size]} raycast={() => null}><spriteMaterial map={map} transparent depthWrite={false} toneMapped={false} /></sprite> : null;
+}
+
+/** Cuts the whole scene at one plane. */
+function SceneCut({ normal, constant }: { normal: [number, number, number]; constant: number }) {
+  const get = useThree((s) => s.get);
+  const [x, y, z] = normal;
+  useEffect(() => { const { gl } = get(), old = gl.clippingPlanes; gl.clippingPlanes = [new THREE.Plane(new THREE.Vector3(x, y, z), constant)]; return () => { gl.clippingPlanes = old; }; }, [get, x, y, z, constant]);
+  return null;
 }
 
 function DiffusingTransmitters({ stage, color }: { stage: number; color: string }) {
@@ -104,7 +128,7 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
   const [mode, setMode] = useState<'chemical' | 'electrical' | 'channels'>(initialMode);
   const [stage, setStage] = useState(3);
   const [depolarized, setDepolarized] = useState(false);
-  const [transmitter, setTransmitter] = useState<'glutamate' | 'gaba'>('glutamate');
+  const [transmitter, setTransmitter] = useState<Transmitter>('glutamate');
   const [preset, setPreset] = useState<CameraPreset>(SYNAPSE_PRESETS[0]!);
 
   const selectEntity = useSelectionStore((s) => s.selectEntity);
@@ -122,8 +146,9 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
     },
   });
 
-  const ntId = transmitter === 'glutamate' ? 'MOL-NT-GLUTAMATE' : 'MOL-NT-GABA';
-  const ntColor = transmitter === 'glutamate' ? '#38BDF8' : '#A855F7';
+  const nt = TRANSMITTERS[transmitter];
+  const [cut, setCut] = useState(false);
+  const { data: clip } = useLoaded(cut ? 'clip-synaptic-bisect' : null, () => loadAssetJson<StudioClip>('config/studios/clip-synaptic-bisect.json'));
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
@@ -225,9 +250,15 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
               <meshStandardMaterial color={stage >= 5 ? '#F59E0B' : '#64748B'} emissive={stage >= 5 ? '#F59E0B' : '#000000'} emissiveIntensity={0.5} />
             </mesh>
 
-            <group {...hoverBind(ntId, transmitter === 'glutamate' ? 'Glutamate Neurotransmitter' : 'GABA Neurotransmitter', 'Primary fast excitatory (glutamate) or inhibitory (GABA) transmitter diffusing across the ~20 nm cleft.')}>
-              <DiffusingTransmitters stage={stage} color={ntColor} />
+            <group {...hoverBind(nt.id, nt.name, nt.say)}>
+              <DiffusingTransmitters stage={stage} color={nt.color} />
             </group>
+            {[-0.9, 0, 0.9].map((x, i) => (stage >= 2 && i === 1 ? null : <Sprite key={x} file={`particle-sprites/sprite-vesicle-${transmitter}`} at={[x, 1.75, 0.34]} size={0.34} />))}
+            {stage >= 3 && <Sprite file={`sprites/sprite-nt-${transmitter}`} at={[0.9, 0.2, 0.9]} size={0.6} />}
+            {stage >= 1 && [-2.1, 2.1].map((x) => <group key={x}><Sprite file="particle-sprites/sprite-ion-ca-2plus" at={[x, 1.2, 0.75]} size={0.4} bob={0.7} /><Sprite file="sprites/sprite-ion-ca" at={[x, 0.75, 0.9]} size={0.5} /></group>)}
+            {!depolarized && <Sprite file="sprites/sprite-ion-mg" at={[0, -0.6, 0.45]} size={0.46} />}
+            {stage >= 4 && transmitter === 'glutamate' && <group><Sprite file="particle-sprites/sprite-ion-na-plus" at={[-1.15, -0.4, 0.6]} size={0.36} bob={-0.8} /><Sprite file="sprites/sprite-ion-na" at={[-1.15, -0.35, 0.8]} size={0.46} /></group>}
+            {stage >= 4 && transmitter === 'gaba' && <group><Sprite file="particle-sprites/sprite-ion-cl-minus" at={[1.15, -0.4, 0.6]} size={0.36} bob={-0.8} /><Sprite file="sprites/sprite-ion-cl" at={[1.15, -0.35, 0.8]} size={0.46} /></group>}
           </group>
         )}
 
@@ -300,6 +331,16 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
             </group>
           </group>
         )}
+        {mode === 'channels' && (
+          <group>
+            <Sprite file="particle-sprites/sprite-ion-na-plus" at={[-1.8, 1, 0.2]} size={0.42} bob={-1.8} />
+            <Sprite file="sprites/sprite-ion-na" at={[-1.8, 1.25, 0.2]} size={0.6} />
+            <Sprite file="particle-sprites/sprite-ion-k-plus" at={[0, -1, 0.2]} size={0.42} bob={1.8} />
+            <Sprite file="sprites/sprite-ion-k" at={[0, 1.25, 0.2]} size={0.6} />
+            <Sprite file="particle-sprites/sprite-atp-energy-orb" at={[1.8, -1, 0.2]} size={0.55} />
+          </group>
+        )}
+        {clip && <SceneCut normal={clip.planeNormal} constant={clip.planeConstant} />}
       </StudioViewport>
 
       {/* Studio C Interactive Controls */}
@@ -310,15 +351,13 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
               {m === 'chemical' ? 'Chemical Synapse' : m === 'electrical' ? 'Electrical Gap Junction' : 'NaV / KV Channel Cutaway'}
             </button>
           ))}
+          <button type="button" aria-pressed={cut} className={`cx-btn${cut ? ' cx-btn-primary' : ''}`} onClick={() => setCut((c) => !c)}>Cut in half</button>
         </div>
         {mode === 'chemical' && (
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
-            <button type="button" className={`cx-btn${transmitter === 'glutamate' ? ' cx-btn-primary' : ''}`} onClick={() => setTransmitter('glutamate')}>
-              Glutamate (Excitatory)
-            </button>
-            <button type="button" className={`cx-btn${transmitter === 'gaba' ? ' cx-btn-primary' : ''}`} onClick={() => setTransmitter('gaba')}>
-              GABA (Inhibitory)
-            </button>
+            {(Object.keys(TRANSMITTERS) as Transmitter[]).map((t) => (
+              <button key={t} type="button" aria-pressed={transmitter === t} className={`cx-btn${transmitter === t ? ' cx-btn-primary' : ''}`} onClick={() => setTransmitter(t)}>{TRANSMITTERS[t].name}</button>
+            ))}
             <button type="button" className={`cx-btn${depolarized ? ' cx-btn-primary' : ''}`} onClick={() => setDepolarized((d) => !d)}>
               {depolarized ? 'Mg²⁺ Block Expelled (Depolarized)' : 'Mg²⁺ Pore Blocked (Resting)'}
             </button>
@@ -330,7 +369,7 @@ export function StudioCSynaptic({ initialMode = 'chemical', height = 430 }: Stud
         <div className="cx-card" style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
           <strong style={{ fontSize: 12 }}>Transmission Stage:</strong>
           <input type="range" min={0} max={5} step={1} value={stage} onChange={(e) => setStage(Number(e.target.value))} style={{ flex: 1, minWidth: 160 }} aria-label="Synaptic transmission stage" />
-          <span className="cx-badge" style={{ color: 'var(--accent-ice-blue)' }}>{STAGES[stage]}</span>
+          <span className="cx-badge" style={{ color: 'var(--accent-ice-blue)' }}>{stage === 4 ? nt.open : stage === 5 ? nt.end : STAGES[stage]}</span>
         </div>
       )}
     </div>
