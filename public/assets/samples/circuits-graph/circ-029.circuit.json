@@ -1,75 +1,117 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-029",
   "name": "Default Mode Network (DMN: PCC/Precuneus, vmPFC, Angular Gyrus, Hippocampus)",
+  "title": "Default mode network",
+  "description": "These areas are active together when we rest, remember or imagine. The lines show activity that rises and falls together, not single nerve fibres.",
   "category": "LARGE_SCALE_BRAIN_NETWORK",
   "primaryScale": "L8",
+  "connectivityProvenance": "ESTIMATED_FUNCTIONAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "PCC",
       "entityId": "ANAT-PCC",
+      "label": "Posterior cingulate cortex",
       "mniMm": [
-        0.0,
-        -52.0,
-        28.0
+        4,
+        -52,
+        28
       ]
     },
     {
       "index": 1,
+      "key": "VM",
       "entityId": "ANAT-OFC-VMPFC",
+      "label": "Medial prefrontal cortex",
       "mniMm": [
-        12.0,
-        42.0,
-        -14.0
+        6,
+        48,
+        -6
       ]
     },
     {
       "index": 2,
+      "key": "AG",
       "entityId": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "label": "Angular gyrus",
       "mniMm": [
-        -46.0,
-        -54.0,
-        38.0
+        46,
+        -62,
+        34
       ]
     },
     {
       "index": 3,
+      "key": "HIP",
       "entityId": "ANAT-HIPPOCAMPAL-FORMATION",
+      "label": "Hippocampus",
       "mniMm": [
-        26.0,
-        -20.0,
-        -14.0
+        26,
+        -20,
+        -14
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-PCC",
-      "target": "ANAT-OFC-VMPFC",
-      "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 17.28
+      "source": "PCC",
+      "target": "VM",
+      "type": "undirected",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Strongest pair of the network",
+      "estimatedDelayMs": null
     },
     {
-      "source": "ANAT-OFC-VMPFC",
-      "target": "ANAT-ANGULAR-SUPRAMARGINAL",
-      "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 20.6
+      "source": "PCC",
+      "target": "AG",
+      "type": "undirected",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Memory and meaning",
+      "estimatedDelayMs": null
     },
     {
-      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
-      "target": "ANAT-HIPPOCAMPAL-FORMATION",
-      "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 15.85
+      "source": "PCC",
+      "target": "HIP",
+      "type": "undirected",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Remembering",
+      "estimatedDelayMs": null
+    },
+    {
+      "source": "AG",
+      "target": "VM",
+      "type": "undirected",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Stories and other people",
+      "estimatedDelayMs": null
+    },
+    {
+      "source": "VM",
+      "target": "HIP",
+      "type": "undirected",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Imagining the future",
+      "estimatedDelayMs": null
     }
   ],
   "references": [
     "REF-RAICHLE-2015"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

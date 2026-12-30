@@ -6,7 +6,11 @@ import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { loadRegistry } from '../../data/registry';
 import type { CircuitEntity } from '../../data/types';
 import { smallWorldness, summarizeGraph } from '../../kernels/analytics/graph';
-import { generateGraph, syntheticConnectome68 } from '../../kernels/models/graphs';
+import { AssetImage } from '../../components/media/AssetImage';
+import { useLoaded } from '../../components/media/useLoaded';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
+import { CircuitAtlas } from './CircuitAtlas';
+import { loadMatrix, MATRICES } from './matrices';
 import { useSelectionStore } from '../../stores/selectionStore';
 
 const StudioDNetwork = lazy(() => import('../../studios/StudioDNetwork').then((m) => ({ default: m.StudioDNetwork })));
@@ -14,7 +18,9 @@ const StudioDNetwork = lazy(() => import('../../studios/StudioDNetwork').then((m
 export function ConnectomicsPage() {
   const { entityId } = useParams();
   const [circuits, setCircuits] = useState<CircuitEntity[]>([]);
-  const [layer, setLayer] = useState<'dk68' | 'smallworld' | 'scalefree'>('dk68');
+  const [layer, setLayer] = useState('dk68');
+  const { data: matrix, error } = useLoaded(layer, () => loadMatrix(MATRICES.find((m) => m.id === layer)!));
+  const info = MATRICES.find((m) => m.id === layer)!;
   const selectEntity = useSelectionStore((s) => s.selectEntity);
 
   useEffect(() => {
@@ -25,16 +31,10 @@ export function ConnectomicsPage() {
     if (entityId) selectEntity(entityId, { openInspector: true, scale: 'L5' });
   }, [entityId, selectEntity]);
 
-  const activeGraph = useMemo(() => {
-    if (layer === 'dk68') return syntheticConnectome68(42, 0.25);
-    if (layer === 'smallworld') return generateGraph(2, 48, 42);
-    return generateGraph(4, 48, 42);
-  }, [layer]);
-
+  const activeGraph = matrix?.graph ?? null;
   const metrics = useMemo(() => {
-    const s = summarizeGraph(activeGraph.weights, activeGraph.n, 1);
-    const sw = smallWorldness(activeGraph.weights, activeGraph.n, 1, 8);
-    return { ...s, sigma: sw.sigma };
+    if (!activeGraph) return null;
+    return { ...summarizeGraph(activeGraph.weights, activeGraph.n, 1), sigma: smallWorldness(activeGraph.weights, activeGraph.n, 1, 8).sigma };
   }, [activeGraph]);
 
   return (
@@ -55,21 +55,31 @@ export function ConnectomicsPage() {
       </div>
 
       {/* Graph Topology Layer Selector */}
-      <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
-        <button type="button" className={`cx-btn${layer === 'dk68' ? ' cx-btn-primary' : ''}`} onClick={() => setLayer('dk68')}>
-          68-Region DK Synthetic Connectome (L8)
-        </button>
-        <button type="button" className={`cx-btn${layer === 'smallworld' ? ' cx-btn-primary' : ''}`} onClick={() => setLayer('smallworld')}>
-          Watts–Strogatz Small-World (N=48)
-        </button>
-        <button type="button" className={`cx-btn${layer === 'scalefree' ? ' cx-btn-primary' : ''}`} onClick={() => setLayer('scalefree')}>
-          Barabási–Albert Scale-Free Hubs (N=48)
-        </button>
-      </div>
+      <section className="cx-card cx-atlas" aria-labelledby="matrix-title">
+        <div className="cx-studio-selects">
+          <label id="matrix-title">Network
+            <select className="cx-select" value={layer} onChange={(e) => setLayer(e.target.value)}>
+              {[...new Set(MATRICES.map((m) => m.group))].map((g) => <optgroup key={g} label={g}>{MATRICES.filter((m) => m.group === g).map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}</optgroup>)}
+            </select>
+          </label>
+        </div>
+        <p className="cx-note" aria-live="polite" style={{ margin: 0 }}>{info.say}{matrix?.thinned ? ' The 3D view and the numbers below use the strongest 25 % of the pairs.' : ''}{info.links === 'sc' ? ' The 3D view and the numbers below show the connectome itself.' : ''}</p>
+        <details className="cx-details">
+          <summary>Compare 16 matrices</summary>
+          <div className="cx-mx-grid">
+            {MATRICES.filter((m) => m.path?.startsWith('samples/connectome-benchmarks/')).map((m) => (
+              <button key={m.id} type="button" aria-pressed={m.id === layer} className="cx-mx" onClick={() => setLayer(m.id)}>
+                <AssetImage path={`previews/connectome-benchmarks/mat-${m.id}.png`} alt="" /><span>{m.name}</span>
+              </button>
+            ))}
+          </div>
+        </details>
+      </section>
 
+      {error && <div className="cx-banner cx-banner-rose">{error}</div>}
       {/* Graph Metrics Row */}
       <div className="cx-kpi-grid">
-        {[
+        {metrics && [
           ['Nodes / Edges', `${metrics.nodes} / ${metrics.edges}`],
           ['Density', metrics.density.toFixed(3)],
           ['Mean Clustering C', metrics.clustering.toFixed(3)],
@@ -87,19 +97,23 @@ export function ConnectomicsPage() {
 
       <div className="cx-grid-2">
         <Suspense fallback={<div className="cx-banner">Loading Studio D Network…</div>}>
-          <StudioDNetwork mode="connectome68" externalGraph={layer === 'dk68' ? null : activeGraph} height={380} />
+          <StudioDNetwork mode="connectome68" externalGraph={layer === 'dk68' ? null : activeGraph} height={380} dashed={info.dashed ?? false} />
         </Suspense>
-        <HeatmapCanvas
-          title={`Adjacency Matrix (${activeGraph.n}×${activeGraph.n})`}
-          rows={activeGraph.n}
-          cols={activeGraph.n}
-          data={activeGraph.weights}
-          xLabel="Source Node"
-          yLabel="Target Node"
-          {...(activeGraph.labels ? { rowLabels: activeGraph.labels, colLabels: activeGraph.labels } : {})}
-          height={380}
-        />
+        {matrix && (
+          <HeatmapCanvas
+            title={`${matrix.info.name} (${matrix.n}×${matrix.n})`}
+            rows={matrix.n}
+            cols={matrix.n}
+            data={matrix.full}
+            xLabel={info.group === 'Influence' || layer === 'syn' || layer === 'ec' ? 'Receives' : 'Node'}
+            yLabel={info.group === 'Influence' || layer === 'syn' || layer === 'ec' ? 'Sends' : 'Node'}
+            {...(matrix.labels ? { rowLabels: matrix.labels, colLabels: matrix.labels } : {})}
+            height={380}
+          />
+        )}
       </div>
+
+      <CircuitAtlas circuits={circuits} start={entityId} />
 
       {/* Circuits & Pathways Registry */}
       <div className="cx-card">
@@ -119,6 +133,7 @@ export function ConnectomicsPage() {
           ))}
         </div>
       </div>
+      <VisualLibrary page="circuits" title="Circuit library" intro="Every diagram, matrix, map and 3D model of this module." />
     </div>
   );
 }

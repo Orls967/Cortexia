@@ -1,92 +1,129 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-027",
   "name": "Vestibulo-Ocular Reflex (VOR) Three-Neuron Arc & Floccular Loop",
+  "title": "Steady gaze while the head turns",
+  "description": "When the head turns, three nerve cells move the eyes the other way in about 10 milliseconds. The cerebellum keeps the reflex accurate.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA",
     "Acetylcholine"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "CN8",
       "entityId": "ANAT-CN-VIII",
+      "label": "Balance nerve",
       "mniMm": [
-        18.0,
-        -36.0,
-        -36.0
+        18,
+        -36,
+        -36
       ]
     },
     {
       "index": 1,
+      "key": "VN",
       "entityId": "ANAT-VESTIBULAR-NUCLEI",
+      "label": "Vestibular nuclei",
       "mniMm": [
-        10.0,
-        -40.0,
-        -36.0
+        10,
+        -40,
+        -36
       ]
     },
     {
       "index": 2,
-      "entityId": "ANAT-CN-VI",
+      "key": "FL",
+      "entityId": "ANAT-FLOCCULONODULAR-LOBE",
+      "label": "Flocculus of the cerebellum",
       "mniMm": [
-        4.0,
-        -32.0,
-        -34.0
+        20,
+        -48,
+        -42
       ]
     },
     {
       "index": 3,
-      "entityId": "ANAT-CN-III",
+      "key": "VI",
+      "entityId": "ANAT-CN-VI",
+      "label": "Abducens nucleus, other side",
       "mniMm": [
-        4.0,
-        -18.0,
-        -16.0
+        -4,
+        -32,
+        -34
       ]
     },
     {
       "index": 4,
-      "entityId": "ANAT-FLOCCULONODULAR-LOBE",
+      "key": "III",
+      "entityId": "ANAT-CN-III",
+      "label": "Oculomotor nucleus",
       "mniMm": [
-        20.0,
-        -48.0,
-        -42.0
+        4,
+        -18,
+        -16
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-CN-VIII",
-      "target": "ANAT-VESTIBULAR-NUCLEI",
-      "sign": -1,
+      "source": "CN8",
+      "target": "VN",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "pathway": "Head movement",
+      "estimatedDelayMs": 2.16
     },
     {
-      "source": "ANAT-VESTIBULAR-NUCLEI",
-      "target": "ANAT-CN-VI",
-      "sign": -1,
+      "source": "CN8",
+      "target": "FL",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.7
+      "pathway": "Mossy fibres",
+      "estimatedDelayMs": 2.76
     },
     {
-      "source": "ANAT-CN-VI",
-      "target": "ANAT-CN-III",
-      "sign": -1,
+      "source": "VN",
+      "target": "VI",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 3.8
+      "pathway": "Crosses to the other side",
+      "estimatedDelayMs": 3.11
     },
     {
-      "source": "ANAT-CN-III",
-      "target": "ANAT-FLOCCULONODULAR-LOBE",
-      "sign": -1,
+      "source": "VI",
+      "target": "III",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.13
+      "pathway": "Medial longitudinal fasciculus",
+      "estimatedDelayMs": 4.14
+    },
+    {
+      "source": "FL",
+      "target": "VN",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Purkinje cells adjust the strength",
+      "estimatedDelayMs": 2.84
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

@@ -1,123 +1,159 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-024",
   "name": "Anterolateral Spinothalamic Pain & Temperature Pathway",
+  "title": "Pain and temperature",
+  "description": "This path crosses in the spinal cord at the level where it enters. One part tells where it hurts, another part how unpleasant it is.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "Substance P"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "DRG",
       "entityId": "ANAT-DRG",
+      "label": "Dorsal root ganglion, left",
       "mniMm": [
-        -29.2,
-        21.5,
-        -1.1
+        -14,
+        -48,
+        -84
       ]
     },
     {
       "index": 1,
+      "key": "DH",
       "entityId": "ANAT-SPINAL-DORSAL-HORN",
+      "label": "Dorsal horn, left",
       "mniMm": [
-        -27.4,
-        -24.8,
-        12.4
+        -4,
+        -49,
+        -82
       ]
     },
     {
       "index": 2,
+      "key": "STT",
       "entityId": "ANAT-SPINOTHALAMIC-TRACT",
+      "label": "Spinothalamic tract, right",
       "mniMm": [
-        7.8,
-        -40.9,
-        18.0
+        5,
+        -44,
+        -62
       ]
     },
     {
       "index": 3,
+      "key": "TH",
       "entityId": "ANAT-THALAMUS-VPL",
+      "label": "Thalamus, right",
       "mniMm": [
-        18.0,
-        -20.0,
-        6.0
+        18,
+        -20,
+        6
       ]
     },
     {
       "index": 4,
+      "key": "S1",
       "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "label": "Touch cortex (S1)",
       "mniMm": [
-        -42.0,
-        -28.0,
-        54.0
+        42,
+        -28,
+        54
       ]
     },
     {
       "index": 5,
+      "key": "INS",
       "entityId": "ANAT-INSULAR-LOBE",
+      "label": "Insula",
       "mniMm": [
-        38.0,
-        6.0,
-        2.0
+        38,
+        6,
+        2
       ]
     },
     {
       "index": 6,
+      "key": "ACC",
       "entityId": "ANAT-ACC",
+      "label": "Anterior cingulate cortex",
       "mniMm": [
-        0.0,
-        26.0,
-        24.0
+        4,
+        26,
+        24
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-DRG",
-      "target": "ANAT-SPINAL-DORSAL-HORN",
+      "source": "DRG",
+      "target": "DH",
+      "type": "excitatory",
       "sign": 1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 8.04
+      "neurotransmitter": "Glutamate, substance P",
+      "pathway": "Thin fibres, slow",
+      "estimatedDelayMs": 2.33
     },
     {
-      "source": "ANAT-SPINAL-DORSAL-HORN",
-      "target": "ANAT-SPINOTHALAMIC-TRACT",
-      "sign": 1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.52
+      "source": "DH",
+      "target": "STT",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "The second axon crosses and climbs",
+      "estimatedDelayMs": 2.92
     },
     {
-      "source": "ANAT-SPINOTHALAMIC-TRACT",
-      "target": "ANAT-THALAMUS-VPL",
+      "source": "STT",
+      "target": "TH",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 4.36
+      "pathway": "Several nuclei of the thalamus",
+      "estimatedDelayMs": 10.53
     },
     {
-      "source": "ANAT-THALAMUS-VPL",
-      "target": "ANAT-POSTCENTRAL-GYRUS",
+      "source": "TH",
+      "target": "S1",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 12.88
+      "pathway": "Where and how strong",
+      "estimatedDelayMs": 8.05
     },
     {
-      "source": "ANAT-POSTCENTRAL-GYRUS",
-      "target": "ANAT-INSULAR-LOBE",
+      "source": "TH",
+      "target": "INS",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 16.88
+      "pathway": "State of the body",
+      "estimatedDelayMs": 5.3
     },
     {
-      "source": "ANAT-INSULAR-LOBE",
-      "target": "ANAT-ACC",
+      "source": "TH",
+      "target": "ACC",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 8.04
+      "pathway": "How unpleasant",
+      "estimatedDelayMs": 7.67
     }
   ],
   "references": [
     "REF-BASBAUM-2009"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

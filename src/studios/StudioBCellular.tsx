@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { AssetImage } from '../components/media/AssetImage';
 import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../stores/selectionStore';
 import { withBoundsTree } from './common/bvh';
+import { Sprite } from './common/parts';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
 
 export const CELLULAR_PRESETS: CameraPreset[] = [
@@ -62,6 +63,7 @@ function ApPulse({ myelinated, playing, speed }: { myelinated: boolean; playing:
         <sphereGeometry args={[0.32, 16, 12]} />
         <meshBasicMaterial color="#f59e0b" transparent opacity={0.28} depthWrite={false} />
       </mesh>
+      <Sprite file="sprites/sprite-ap-glow" at={[0, 0, 0]} size={1.5} />
     </group>
   );
 }

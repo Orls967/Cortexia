@@ -1,92 +1,169 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-022",
   "name": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
+  "title": "Hearing",
+  "description": "Both ears are compared after only two synapses. The difference in time and loudness tells where a sound comes from.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "Glycine",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "COC",
       "entityId": "ANAT-COCHLEA-ORGAN-CORTI",
+      "label": "Cochlea, hair cells",
       "mniMm": [
-        28.0,
-        -32.0,
-        -36.0
+        28,
+        -32,
+        -36
       ]
     },
     {
       "index": 1,
+      "key": "AN",
       "entityId": "ANAT-CN-VIII",
+      "label": "Hearing nerve",
       "mniMm": [
-        18.0,
-        -36.0,
-        -36.0
+        18,
+        -36,
+        -36
       ]
     },
     {
       "index": 2,
-      "entityId": "ANAT-INFERIOR-COLLICULUS",
+      "key": "CN",
+      "entityId": "ANAT-MEDULLA-OBLONGATA",
+      "label": "Cochlear nucleus",
       "mniMm": [
-        6.0,
-        -34.0,
-        -10.0
+        12,
+        -40,
+        -38
       ]
     },
     {
       "index": 3,
-      "entityId": "ANAT-MGN",
+      "key": "SOC",
+      "entityId": "ANAT-PONS",
+      "label": "Superior olive",
       "mniMm": [
-        16.0,
-        -26.0,
-        -4.0
+        7,
+        -34,
+        -32
       ]
     },
     {
       "index": 4,
-      "entityId": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "key": "IC",
+      "entityId": "ANAT-INFERIOR-COLLICULUS",
+      "label": "Inferior colliculus",
       "mniMm": [
-        -54.0,
-        -22.0,
-        6.0
+        6,
+        -34,
+        -10
+      ]
+    },
+    {
+      "index": 5,
+      "key": "MGN",
+      "entityId": "ANAT-MGN",
+      "label": "Thalamus (MGN)",
+      "mniMm": [
+        16,
+        -26,
+        -4
+      ]
+    },
+    {
+      "index": 6,
+      "key": "A1",
+      "entityId": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "label": "Auditory cortex (A1)",
+      "mniMm": [
+        54,
+        -22,
+        8
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-COCHLEA-ORGAN-CORTI",
-      "target": "ANAT-CN-VIII",
-      "sign": -1,
+      "source": "COC",
+      "target": "AN",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.8
+      "pathway": "Inner hair cells",
+      "estimatedDelayMs": 2.4
     },
     {
-      "source": "ANAT-CN-VIII",
-      "target": "ANAT-INFERIOR-COLLICULUS",
-      "sign": -1,
+      "source": "AN",
+      "target": "CN",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 4.78
+      "pathway": "One tone, one place",
+      "estimatedDelayMs": 1.97
     },
     {
-      "source": "ANAT-INFERIOR-COLLICULUS",
-      "target": "ANAT-MGN",
-      "sign": -1,
+      "source": "CN",
+      "target": "SOC",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 2.36
+      "pathway": "From both ears",
+      "estimatedDelayMs": 2.28
     },
     {
-      "source": "ANAT-MGN",
-      "target": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
-      "sign": -1,
+      "source": "CN",
+      "target": "IC",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 11.8
+      "pathway": "Direct route to the other side",
+      "estimatedDelayMs": 4.8
+    },
+    {
+      "source": "SOC",
+      "target": "IC",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Lateral lemniscus",
+      "estimatedDelayMs": 3.86
+    },
+    {
+      "source": "IC",
+      "target": "MGN",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Midbrain to thalamus",
+      "estimatedDelayMs": 2.84
+    },
+    {
+      "source": "MGN",
+      "target": "A1",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Acoustic radiation",
+      "estimatedDelayMs": 6.21
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

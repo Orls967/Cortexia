@@ -1,76 +1,118 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-016",
   "name": "Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC)",
+  "title": "Dopamine and reward",
+  "description": "Dopamine cells in the midbrain fire more when a reward is better than expected. Their signal reaches the nucleus accumbens and the prefrontal cortex and drives learning.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Dopamine",
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "VTA",
       "entityId": "ANAT-VTA",
+      "label": "Ventral tegmental area",
       "mniMm": [
-        4.0,
-        -16.0,
-        -12.0
+        4,
+        -16,
+        -12
       ]
     },
     {
       "index": 1,
+      "key": "NAC",
       "entityId": "ANAT-NUCLEUS-ACCUMBENS",
+      "label": "Nucleus accumbens",
       "mniMm": [
-        10.0,
-        12.0,
-        -8.0
+        10,
+        12,
+        -8
       ]
     },
     {
       "index": 2,
+      "key": "VM",
       "entityId": "ANAT-OFC-VMPFC",
+      "label": "Ventromedial prefrontal cortex",
       "mniMm": [
-        12.0,
-        42.0,
-        -14.0
+        12,
+        42,
+        -14
       ]
     },
     {
       "index": 3,
+      "key": "DL",
       "entityId": "ANAT-DLPFC",
+      "label": "Dorsolateral prefrontal cortex",
       "mniMm": [
-        -42.0,
-        34.0,
-        28.0
+        42,
+        34,
+        28
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-VTA",
-      "target": "ANAT-NUCLEUS-ACCUMBENS",
-      "sign": -1,
+      "source": "VTA",
+      "target": "NAC",
+      "type": "modulatory",
+      "sign": 0,
       "neurotransmitter": "Dopamine",
-      "estimatedDelayMs": 4.82
+      "pathway": "Mesolimbic path",
+      "estimatedDelayMs": 38.59
     },
     {
-      "source": "ANAT-NUCLEUS-ACCUMBENS",
-      "target": "ANAT-OFC-VMPFC",
-      "sign": -1,
+      "source": "VTA",
+      "target": "VM",
+      "type": "modulatory",
+      "sign": 0,
       "neurotransmitter": "Dopamine",
-      "estimatedDelayMs": 5.11
+      "pathway": "Mesocortical path",
+      "estimatedDelayMs": 77.16
     },
     {
-      "source": "ANAT-OFC-VMPFC",
-      "target": "ANAT-DLPFC",
-      "sign": -1,
+      "source": "VTA",
+      "target": "DL",
+      "type": "modulatory",
+      "sign": 0,
       "neurotransmitter": "Dopamine",
-      "estimatedDelayMs": 11.48
+      "pathway": "Mesocortical path",
+      "estimatedDelayMs": 97.8
+    },
+    {
+      "source": "VM",
+      "target": "NAC",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Expected value",
+      "estimatedDelayMs": 4.99
+    },
+    {
+      "source": "NAC",
+      "target": "VTA",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Feedback to the dopamine cells",
+      "estimatedDelayMs": 4.76
     }
   ],
   "references": [
     "REF-SCHULTZ-1997"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

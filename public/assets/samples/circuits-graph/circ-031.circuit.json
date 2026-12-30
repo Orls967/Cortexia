@@ -1,76 +1,100 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-031",
   "name": "Dorsal and Ventral Attention Networks (FEF-IPS vs TPJ-VFC-Insula)",
+  "title": "Two attention networks",
+  "description": "The upper network directs attention on purpose. The lower network, stronger on the right side, interrupts when something unexpected happens.",
   "category": "LARGE_SCALE_BRAIN_NETWORK",
   "primaryScale": "L8",
+  "connectivityProvenance": "ESTIMATED_FUNCTIONAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "Acetylcholine",
     "Norepinephrine"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "FEF",
       "entityId": "ANAT-FEF-IPS",
+      "label": "Frontal eye field",
       "mniMm": [
-        -30.0,
-        -6.0,
-        50.0
+        30,
+        -6,
+        50
       ]
     },
     {
       "index": 1,
+      "key": "SPL",
       "entityId": "ANAT-PARIETAL-LOBE",
+      "label": "Superior parietal cortex",
       "mniMm": [
-        30.0,
-        -45.0,
-        48.0
+        26,
+        -60,
+        54
       ]
     },
     {
       "index": 2,
+      "key": "TPJ",
       "entityId": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "label": "Temporoparietal junction, right",
       "mniMm": [
-        -46.0,
-        -54.0,
-        38.0
+        54,
+        -46,
+        26
       ]
     },
     {
       "index": 3,
+      "key": "INS",
       "entityId": "ANAT-INSULAR-LOBE",
+      "label": "Insula and lower frontal cortex",
       "mniMm": [
-        38.0,
-        6.0,
-        2.0
+        40,
+        16,
+        2
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-FEF-IPS",
-      "target": "ANAT-PARIETAL-LOBE",
+      "source": "FEF",
+      "target": "SPL",
+      "type": "undirected",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 11.93
+      "neurotransmitter": null,
+      "pathway": "Upper network: attention on purpose",
+      "estimatedDelayMs": null
     },
     {
-      "source": "ANAT-PARIETAL-LOBE",
-      "target": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "source": "TPJ",
+      "target": "INS",
+      "type": "undirected",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 12.86
+      "neurotransmitter": null,
+      "pathway": "Lower network: unexpected events",
+      "estimatedDelayMs": null
     },
     {
-      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
-      "target": "ANAT-INSULAR-LOBE",
+      "source": "TPJ",
+      "target": "SPL",
+      "type": "undirected",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 18.22
+      "neurotransmitter": null,
+      "pathway": "An event redirects attention",
+      "estimatedDelayMs": null
     }
   ],
   "references": [
     "REF-CORBETTA-SHULMAN-2002"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

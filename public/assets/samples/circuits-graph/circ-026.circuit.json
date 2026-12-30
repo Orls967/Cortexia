@@ -1,123 +1,168 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-026",
   "name": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+  "title": "Voluntary movement",
+  "description": "One axon runs from the motor cortex to the spinal cord, up to one metre. Most fibres cross in the lower medulla.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "Acetylcholine"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "M1",
       "entityId": "ANAT-PRECENTRAL-GYRUS",
+      "label": "Motor cortex (M1), left",
       "mniMm": [
-        -36.0,
-        -18.0,
-        56.0
+        -36,
+        -18,
+        56
       ]
     },
     {
       "index": 1,
+      "key": "IC",
       "entityId": "ANAT-INTERNAL-CAPSULE",
+      "label": "Internal capsule",
       "mniMm": [
-        20.0,
-        -8.0,
-        8.0
+        -20,
+        -8,
+        8
       ]
     },
     {
       "index": 2,
+      "key": "MID",
       "entityId": "ANAT-MIDBRAIN",
+      "label": "Midbrain, cerebral peduncle",
       "mniMm": [
-        0.0,
-        -22.0,
-        -10.0
+        -10,
+        -16,
+        -12
       ]
     },
     {
       "index": 3,
+      "key": "PYR",
       "entityId": "ANAT-MEDULLA-OBLONGATA",
+      "label": "Medulla, pyramid",
       "mniMm": [
-        0.0,
-        -42.0,
-        -46.0
+        -3,
+        -34,
+        -48
       ]
     },
     {
       "index": 4,
+      "key": "CST",
       "entityId": "ANAT-CORTICOSPINAL-TRACT",
+      "label": "Lateral corticospinal tract, right",
       "mniMm": [
-        33.7,
-        5.6,
-        -16.5
+        5,
+        -47,
+        -66
       ]
     },
     {
       "index": 5,
+      "key": "VH",
       "entityId": "ANAT-SPINAL-VENTRAL-HORN",
+      "label": "Interneurons of the ventral horn",
       "mniMm": [
-        9.0,
-        40.5,
-        -6.1
+        4,
+        -45,
+        -80
       ]
     },
     {
       "index": 6,
+      "key": "MN",
       "entityId": "CELL-MOTOR-ALPHA",
+      "label": "Motor neuron",
       "mniMm": [
-        -26.7,
-        26.0,
-        8.2
+        7,
+        -43,
+        -84
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-PRECENTRAL-GYRUS",
-      "target": "ANAT-INTERNAL-CAPSULE",
+      "source": "M1",
+      "target": "IC",
+      "type": "same_axon_or_cell",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 12.41
+      "neurotransmitter": null,
+      "pathway": "Axons of layer 5 cells",
+      "estimatedDelayMs": 6.7
     },
     {
-      "source": "ANAT-INTERNAL-CAPSULE",
-      "target": "ANAT-MIDBRAIN",
+      "source": "IC",
+      "target": "MID",
+      "type": "same_axon_or_cell",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 5.06
+      "neurotransmitter": null,
+      "pathway": "Between thalamus and putamen",
+      "estimatedDelayMs": 3.09
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-MEDULLA-OBLONGATA",
+      "source": "MID",
+      "target": "PYR",
+      "type": "same_axon_or_cell",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.86
+      "neurotransmitter": null,
+      "pathway": "Through the pons",
+      "estimatedDelayMs": 5.31
     },
     {
-      "source": "ANAT-MEDULLA-OBLONGATA",
-      "target": "ANAT-CORTICOSPINAL-TRACT",
+      "source": "PYR",
+      "target": "CST",
+      "type": "same_axon_or_cell",
       "sign": 0,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 10.89
+      "neurotransmitter": null,
+      "pathway": "About 85 to 90 % cross here",
+      "estimatedDelayMs": 3.07
     },
     {
-      "source": "ANAT-CORTICOSPINAL-TRACT",
-      "target": "ANAT-SPINAL-VENTRAL-HORN",
-      "sign": 0,
+      "source": "CST",
+      "target": "VH",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.33
+      "pathway": "Most fibres end here",
+      "estimatedDelayMs": 2.84
     },
     {
-      "source": "ANAT-SPINAL-VENTRAL-HORN",
-      "target": "CELL-MOTOR-ALPHA",
-      "sign": 0,
+      "source": "CST",
+      "target": "MN",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.85
+      "pathway": "Direct contact, mainly for the fingers",
+      "estimatedDelayMs": 3.41
+    },
+    {
+      "source": "VH",
+      "target": "MN",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Some of these cells inhibit instead",
+      "estimatedDelayMs": 1.7
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

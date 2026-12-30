@@ -1,90 +1,118 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-023",
   "name": "Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway",
+  "title": "Fine touch and body position",
+  "description": "Three nerve cells carry touch from the skin to the cortex. The path crosses in the medulla, so the right brain feels the left hand.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "DRG",
       "entityId": "ANAT-DRG",
+      "label": "Dorsal root ganglion, left",
       "mniMm": [
-        -33.8,
-        4.4,
-        15.3
+        -14,
+        -48,
+        -84
       ]
     },
     {
       "index": 1,
+      "key": "DC",
       "entityId": "ANAT-SPINAL-CORD",
+      "label": "Dorsal columns, left",
       "mniMm": [
-        0.0,
-        -46.0,
-        -75.0
+        -2,
+        -49,
+        -72
       ]
     },
     {
       "index": 2,
+      "key": "MED",
       "entityId": "ANAT-MEDULLA-OBLONGATA",
+      "label": "Medulla: gracile and cuneate nuclei",
       "mniMm": [
-        0.0,
-        -42.0,
-        -46.0
+        -4,
+        -45,
+        -48
       ]
     },
     {
       "index": 3,
+      "key": "VPL",
       "entityId": "ANAT-THALAMUS-VPL",
+      "label": "Thalamus (VPL), right",
       "mniMm": [
-        18.0,
-        -20.0,
-        6.0
+        18,
+        -20,
+        6
       ]
     },
     {
       "index": 4,
+      "key": "S1",
       "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "label": "Touch cortex (S1), right",
       "mniMm": [
-        -42.0,
-        -28.0,
-        54.0
+        42,
+        -28,
+        54
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-DRG",
-      "target": "ANAT-SPINAL-CORD",
-      "sign": 1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 18.13
+      "source": "DRG",
+      "target": "DC",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "The first axon climbs without a synapse",
+      "estimatedDelayMs": 2.21
     },
     {
-      "source": "ANAT-SPINAL-CORD",
-      "target": "ANAT-MEDULLA-OBLONGATA",
+      "source": "DC",
+      "target": "MED",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 4.88
+      "pathway": "First synapse",
+      "estimatedDelayMs": 4.17
     },
     {
-      "source": "ANAT-MEDULLA-OBLONGATA",
-      "target": "ANAT-THALAMUS-VPL",
+      "source": "MED",
+      "target": "VPL",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 9.88
+      "pathway": "Crosses here, then medial lemniscus",
+      "estimatedDelayMs": 9.25
     },
     {
-      "source": "ANAT-THALAMUS-VPL",
-      "target": "ANAT-POSTCENTRAL-GYRUS",
+      "source": "VPL",
+      "target": "S1",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 12.88
+      "pathway": "Body map",
+      "estimatedDelayMs": 8.05
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

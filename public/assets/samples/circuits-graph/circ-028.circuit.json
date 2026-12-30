@@ -1,91 +1,137 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-028",
   "name": "Dorsal & Ventral Dual-Stream Language Network (STG <-> Arcuate/Uncinate <-> IFG)",
+  "title": "Language network",
+  "description": "Two routes join the temporal and frontal language areas, mostly on the left. The upper route turns sounds into speech movements, the lower route handles meaning.",
   "category": "LARGE_SCALE_BRAIN_NETWORK",
   "primaryScale": "L8",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "STG",
       "entityId": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+      "label": "Superior temporal gyrus",
       "mniMm": [
-        -54.0,
-        -22.0,
-        6.0
+        -54,
+        -22,
+        6
       ]
     },
     {
       "index": 1,
+      "key": "AF",
       "entityId": "ANAT-ARCUATE-FASCICULUS",
+      "label": "Arcuate fasciculus",
       "mniMm": [
-        -38.0,
-        -24.0,
-        26.0
+        -38,
+        -24,
+        26
       ]
     },
     {
       "index": 2,
+      "key": "SMG",
       "entityId": "ANAT-ANGULAR-SUPRAMARGINAL",
+      "label": "Inferior parietal cortex",
       "mniMm": [
-        -46.0,
-        -54.0,
-        38.0
+        -46,
+        -54,
+        38
       ]
     },
     {
       "index": 3,
-      "entityId": "ANAT-IFG-BROCA",
+      "key": "UF",
+      "entityId": "ANAT-UNCINATE-FASCICULUS",
+      "label": "Uncinate fasciculus",
       "mniMm": [
-        -48.0,
-        20.0,
-        14.0
+        -30,
+        12,
+        -14
       ]
     },
     {
       "index": 4,
-      "entityId": "ANAT-UNCINATE-FASCICULUS",
+      "key": "IFG",
+      "entityId": "ANAT-IFG-BROCA",
+      "label": "Broca area",
       "mniMm": [
-        30.0,
-        12.0,
-        -14.0
+        -48,
+        20,
+        14
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
-      "target": "ANAT-ARCUATE-FASCICULUS",
-      "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 4.28
+      "source": "STG",
+      "target": "AF",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Upper route",
+      "estimatedDelayMs": 3.34
     },
     {
-      "source": "ANAT-ARCUATE-FASCICULUS",
-      "target": "ANAT-ANGULAR-SUPRAMARGINAL",
-      "sign": -1,
+      "source": "AF",
+      "target": "SMG",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 5.55
+      "pathway": "Indirect part",
+      "estimatedDelayMs": 5.33
     },
     {
-      "source": "ANAT-ANGULAR-SUPRAMARGINAL",
-      "target": "ANAT-IFG-BROCA",
-      "sign": -1,
+      "source": "AF",
+      "target": "IFG",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 12.97
+      "pathway": "Direct part",
+      "estimatedDelayMs": 7.07
     },
     {
-      "source": "ANAT-IFG-BROCA",
-      "target": "ANAT-UNCINATE-FASCICULUS",
-      "sign": -1,
+      "source": "SMG",
+      "target": "IFG",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 13.88
+      "pathway": "Speech sounds in short-term memory",
+      "estimatedDelayMs": 11.12
+    },
+    {
+      "source": "STG",
+      "target": "UF",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Lower route, by way of the front temporal lobe",
+      "estimatedDelayMs": 6
+    },
+    {
+      "source": "UF",
+      "target": "IFG",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Meaning",
+      "estimatedDelayMs": 5.45
     }
   ],
   "references": [
     "REF-HICKOK-POEPPEL-2007"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

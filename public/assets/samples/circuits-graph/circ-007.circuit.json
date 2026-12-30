@@ -1,92 +1,129 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-007",
   "name": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
+  "title": "Hippocampal loop",
+  "description": "Information enters from the entorhinal cortex and passes three synapses: dentate gyrus, CA3 and CA1. It then returns to the cortex. The loop is needed to store new episodes.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "EC",
       "entityId": "ANAT-ENTORHINAL-CORTEX",
+      "label": "Entorhinal cortex",
       "mniMm": [
-        22.0,
-        -10.0,
-        -26.0
+        22,
+        -10,
+        -26
       ]
     },
     {
       "index": 1,
+      "key": "DG",
       "entityId": "ANAT-DENTATE-GYRUS",
+      "label": "Dentate gyrus",
       "mniMm": [
-        25.0,
-        -19.0,
-        -15.0
+        25,
+        -19,
+        -15
       ]
     },
     {
       "index": 2,
+      "key": "CA3",
       "entityId": "ANAT-HIPPOCAMPUS-CA3",
+      "label": "CA3",
       "mniMm": [
-        24.0,
-        -18.0,
-        -13.0
+        24,
+        -18,
+        -13
       ]
     },
     {
       "index": 3,
+      "key": "CA1",
       "entityId": "ANAT-HIPPOCAMPUS-CA1",
+      "label": "CA1",
       "mniMm": [
-        27.0,
-        -23.0,
-        -14.0
+        27,
+        -23,
+        -14
       ]
     },
     {
       "index": 4,
+      "key": "SUB",
       "entityId": "ANAT-SUBICULUM",
+      "label": "Subiculum",
       "mniMm": [
-        23.0,
-        -25.0,
-        -16.0
+        23,
+        -25,
+        -16
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-ENTORHINAL-CORTEX",
-      "target": "ANAT-DENTATE-GYRUS",
-      "sign": -1,
+      "source": "EC",
+      "target": "DG",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 2.42
+      "pathway": "Perforant path",
+      "estimatedDelayMs": 2.89
     },
     {
-      "source": "ANAT-DENTATE-GYRUS",
-      "target": "ANAT-HIPPOCAMPUS-CA3",
-      "sign": -1,
+      "source": "DG",
+      "target": "CA3",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "pathway": "Mossy fibres",
+      "estimatedDelayMs": 1.32
     },
     {
-      "source": "ANAT-HIPPOCAMPUS-CA3",
-      "target": "ANAT-HIPPOCAMPUS-CA1",
-      "sign": -1,
+      "source": "CA3",
+      "target": "CA1",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "pathway": "Schaffer collaterals",
+      "estimatedDelayMs": 1.77
     },
     {
-      "source": "ANAT-HIPPOCAMPUS-CA1",
-      "target": "ANAT-SUBICULUM",
-      "sign": -1,
+      "source": "CA1",
+      "target": "SUB",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "pathway": "Main output",
+      "estimatedDelayMs": 1.64
+    },
+    {
+      "source": "SUB",
+      "target": "EC",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Back to the cortex",
+      "estimatedDelayMs": 3.35
     }
   ],
   "references": [
     "REF-SQUIRE-2004",
     "REF-BLISS-LOMO-1973"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

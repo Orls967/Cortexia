@@ -1,93 +1,130 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-025",
   "name": "Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway",
+  "title": "The brain turns pain down",
+  "description": "The brainstem can weaken pain signals in the spinal cord. Opioid medicines act on the same path.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Endorphins",
     "Serotonin",
     "Norepinephrine",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "ACC",
       "entityId": "ANAT-ACC",
+      "label": "Anterior cingulate cortex",
       "mniMm": [
-        0.0,
-        26.0,
-        24.0
+        4,
+        26,
+        24
       ]
     },
     {
       "index": 1,
+      "key": "PAG",
       "entityId": "ANAT-PAG",
+      "label": "Periaqueductal grey",
       "mniMm": [
-        0.0,
-        -28.0,
-        -8.0
+        0,
+        -28,
+        -8
       ]
     },
     {
       "index": 2,
+      "key": "RVM",
       "entityId": "ANAT-RAPHE-NUCLEI",
+      "label": "Raphe nuclei of the medulla",
       "mniMm": [
-        0.0,
-        -28.0,
-        -18.0
+        0,
+        -38,
+        -42
       ]
     },
     {
       "index": 3,
+      "key": "LC",
       "entityId": "ANAT-LOCUS-COERULEUS",
+      "label": "Locus coeruleus",
       "mniMm": [
-        4.0,
-        -36.0,
-        -24.0
+        4,
+        -36,
+        -24
       ]
     },
     {
       "index": 4,
+      "key": "DH",
       "entityId": "ANAT-SPINAL-DORSAL-HORN",
+      "label": "Dorsal horn of the spinal cord",
       "mniMm": [
-        28.7,
-        22.5,
-        15.4
+        4,
+        -49,
+        -82
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-ACC",
-      "target": "ANAT-PAG",
-      "sign": -1,
-      "neurotransmitter": "Endorphins",
-      "estimatedDelayMs": 10.46
+      "source": "ACC",
+      "target": "PAG",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Expectation, stress, attention",
+      "estimatedDelayMs": 9.18
     },
     {
-      "source": "ANAT-PAG",
-      "target": "ANAT-RAPHE-NUCLEI",
-      "sign": -1,
-      "neurotransmitter": "Endorphins",
-      "estimatedDelayMs": 1.67
+      "source": "PAG",
+      "target": "RVM",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Opioids release this path from inhibition",
+      "estimatedDelayMs": 5.61
     },
     {
-      "source": "ANAT-RAPHE-NUCLEI",
-      "target": "ANAT-LOCUS-COERULEUS",
-      "sign": -1,
-      "neurotransmitter": "Endorphins",
-      "estimatedDelayMs": 1.8
+      "source": "PAG",
+      "target": "LC",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Second route",
+      "estimatedDelayMs": 3.38
     },
     {
-      "source": "ANAT-LOCUS-COERULEUS",
-      "target": "ANAT-SPINAL-DORSAL-HORN",
+      "source": "RVM",
+      "target": "DH",
+      "type": "modulatory",
+      "sign": 0,
+      "neurotransmitter": "Serotonin",
+      "pathway": "Weakens or strengthens pain, depending on the receptor",
+      "estimatedDelayMs": 55.18
+    },
+    {
+      "source": "LC",
+      "target": "DH",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Endorphins",
-      "estimatedDelayMs": 12.46
+      "neurotransmitter": "Noradrenaline",
+      "pathway": "Weakens pain through α2 receptors",
+      "estimatedDelayMs": 78.27
     }
   ],
   "references": [
     "REF-BASBAUM-2009"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

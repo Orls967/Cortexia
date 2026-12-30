@@ -1,91 +1,137 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-014",
   "name": "Cerebellar Cortico-Nuclear-Olivary Microzone Loop",
+  "title": "Cerebellar loop",
+  "description": "Mossy fibres carry the context and climbing fibres report errors. Both meet at the Purkinje cells, which inhibit the deep nuclei and so correct movements.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "PN",
       "entityId": "ANAT-PONS",
+      "label": "Pons, nuclei",
       "mniMm": [
-        0.0,
-        -28.0,
-        -28.0
+        8,
+        -28,
+        -32
       ]
     },
     {
       "index": 1,
+      "key": "CX",
       "entityId": "ANAT-CEREBELLAR-CORTEX",
+      "label": "Cerebellar cortex, Purkinje cells",
       "mniMm": [
-        24.0,
-        -62.0,
-        -30.0
+        24,
+        -62,
+        -30
       ]
     },
     {
       "index": 2,
+      "key": "DN",
       "entityId": "ANAT-DENTATE-NUCLEUS",
+      "label": "Dentate nucleus",
       "mniMm": [
-        16.0,
-        -56.0,
-        -34.0
+        16,
+        -56,
+        -34
       ]
     },
     {
       "index": 3,
+      "key": "RN",
       "entityId": "ANAT-RED-NUCLEUS",
+      "label": "Red nucleus",
       "mniMm": [
-        6.0,
-        -20.0,
-        -8.0
+        6,
+        -20,
+        -8
       ]
     },
     {
       "index": 4,
+      "key": "IO",
       "entityId": "ANAT-INFERIOR-OLIVE",
+      "label": "Inferior olive",
       "mniMm": [
-        6.0,
-        -38.0,
-        -46.0
+        6,
+        -38,
+        -46
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-PONS",
-      "target": "ANAT-CEREBELLAR-CORTEX",
-      "sign": -1,
+      "source": "PN",
+      "target": "CX",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.94
+      "pathway": "Mossy fibres, then granule cells",
+      "estimatedDelayMs": 5.89
     },
     {
-      "source": "ANAT-CEREBELLAR-CORTEX",
-      "target": "ANAT-DENTATE-NUCLEUS",
-      "sign": -1,
+      "source": "IO",
+      "target": "CX",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.8
+      "pathway": "Climbing fibres",
+      "estimatedDelayMs": 5.42
     },
     {
-      "source": "ANAT-DENTATE-NUCLEUS",
-      "target": "ANAT-RED-NUCLEUS",
+      "source": "CX",
+      "target": "DN",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.59
+      "neurotransmitter": "GABA",
+      "pathway": "Purkinje cell axons",
+      "estimatedDelayMs": 2.4
     },
     {
-      "source": "ANAT-RED-NUCLEUS",
-      "target": "ANAT-INFERIOR-OLIVE",
-      "sign": -1,
+      "source": "DN",
+      "target": "RN",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.01
+      "pathway": "Superior cerebellar peduncle",
+      "estimatedDelayMs": 6.92
+    },
+    {
+      "source": "RN",
+      "target": "IO",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Central tegmental tract",
+      "estimatedDelayMs": 6.47
+    },
+    {
+      "source": "DN",
+      "target": "IO",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Damps the error signal",
+      "estimatedDelayMs": 4.1
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

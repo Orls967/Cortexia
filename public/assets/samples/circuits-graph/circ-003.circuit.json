@@ -1,44 +1,67 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-003",
   "name": "Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket)",
+  "title": "Gamma rhythm loop",
+  "description": "Pyramidal cells excite basket cells, and these silence the pyramidal cells. When the inhibition fades the cycle starts again, 30 to 80 times per second.",
   "category": "LOCAL_MICROCIRCUIT_MOTIF",
   "primaryScale": "L5",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "PYR",
       "entityId": "CELL-PYRAMIDAL-L23",
-      "mniMm": [
-        22.0,
-        -32.0,
-        17.0
+      "label": "Pyramidal cells",
+      "positionUm": [
+        -150,
+        650
       ]
     },
     {
       "index": 1,
+      "key": "PV",
       "entityId": "CELL-INTERNEURON-PV-BASKET",
-      "mniMm": [
-        32.4,
-        12.6,
-        7.3
+      "label": "Basket cells (PV)",
+      "positionUm": [
+        170,
+        650
       ]
     }
   ],
   "edges": [
     {
-      "source": "CELL-PYRAMIDAL-L23",
-      "target": "CELL-INTERNEURON-PV-BASKET",
-      "sign": -1,
+      "source": "PYR",
+      "target": "PV",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.8
+      "pathway": "Excitation starts each cycle",
+      "estimatedDelayMs": 1.64
+    },
+    {
+      "source": "PV",
+      "target": "PYR",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Inhibition fades with a time constant of about 5 to 10 ms",
+      "estimatedDelayMs": 1.64
     }
   ],
   "references": [
     "REF-BUZSAKI-2012",
     "REF-WILSON-COWAN-1972"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

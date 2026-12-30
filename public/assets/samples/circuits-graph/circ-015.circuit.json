@@ -1,91 +1,139 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-015",
   "name": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+  "title": "Fear and extinction",
+  "description": "The lateral amygdala learns which signals predict danger and starts defence through the central nucleus. The prefrontal cortex can quiet this path through small inhibitory cell groups.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "TH",
       "entityId": "ANAT-THALAMUS",
+      "label": "Thalamus",
       "mniMm": [
-        12.0,
-        -18.0,
-        8.0
+        12,
+        -18,
+        8
       ]
     },
     {
       "index": 1,
+      "key": "BLA",
       "entityId": "ANAT-AMYGDALA-BLA",
+      "label": "Amygdala, basolateral",
       "mniMm": [
-        25.0,
-        -4.0,
-        -20.0
+        25,
+        -4,
+        -20
       ]
     },
     {
       "index": 2,
+      "key": "PFC",
       "entityId": "ANAT-OFC-VMPFC",
+      "label": "Ventromedial prefrontal cortex",
       "mniMm": [
-        12.0,
-        42.0,
-        -14.0
+        12,
+        42,
+        -14
       ]
     },
     {
       "index": 3,
-      "entityId": "ANAT-AMYGDALA-CEA",
+      "key": "ITC",
+      "entityId": "ANAT-AMYGDALA",
+      "label": "Intercalated cells",
       "mniMm": [
-        20.0,
-        -3.0,
-        -15.0
+        22,
+        -2,
+        -16
       ]
     },
     {
       "index": 4,
-      "entityId": "ANAT-PAG",
+      "key": "CEA",
+      "entityId": "ANAT-AMYGDALA-CEA",
+      "label": "Amygdala, central nucleus",
       "mniMm": [
-        0.0,
-        -28.0,
-        -8.0
+        20,
+        -3,
+        -15
+      ]
+    },
+    {
+      "index": 5,
+      "key": "PAG",
+      "entityId": "ANAT-PAG",
+      "label": "Periaqueductal grey",
+      "mniMm": [
+        0,
+        -28,
+        -8
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-AMYGDALA-BLA",
-      "sign": -1,
+      "source": "TH",
+      "target": "BLA",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 5.65
+      "pathway": "Sounds and sights",
+      "estimatedDelayMs": 5.41
     },
     {
-      "source": "ANAT-AMYGDALA-BLA",
-      "target": "ANAT-OFC-VMPFC",
-      "sign": -1,
+      "source": "BLA",
+      "target": "CEA",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 8.03
+      "pathway": "Learned danger",
+      "estimatedDelayMs": 1.93
     },
     {
-      "source": "ANAT-OFC-VMPFC",
-      "target": "ANAT-AMYGDALA-CEA",
-      "sign": -1,
+      "source": "PFC",
+      "target": "ITC",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.62
+      "pathway": "Safety learned later",
+      "estimatedDelayMs": 6.87
     },
     {
-      "source": "ANAT-AMYGDALA-CEA",
-      "target": "ANAT-PAG",
+      "source": "ITC",
+      "target": "CEA",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 5.46
+      "neurotransmitter": "GABA",
+      "pathway": "Stops the fear output",
+      "estimatedDelayMs": 1.32
+    },
+    {
+      "source": "CEA",
+      "target": "PAG",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Releases freezing by inhibiting inhibitory cells",
+      "estimatedDelayMs": 5.26
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

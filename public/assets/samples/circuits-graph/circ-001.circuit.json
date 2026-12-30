@@ -1,59 +1,160 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-001",
   "name": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
+  "title": "Cortical column",
+  "description": "Signals from the thalamus arrive in layer 4, go up to layers 2 and 3, then down to layers 5 and 6. Layer 6 answers the thalamus.",
   "category": "LOCAL_MICROCIRCUIT_MOTIF",
   "primaryScale": "L5",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "TH",
       "entityId": "ANAT-THALAMUS",
-      "mniMm": [
-        12.0,
-        -18.0,
-        8.0
+      "label": "Thalamus",
+      "positionUm": [
+        -260,
+        2300
       ]
     },
     {
       "index": 1,
-      "entityId": "ANAT-NEOCORTEX-L456",
-      "mniMm": [
-        13.3,
-        38.7,
-        13.1
+      "key": "L23",
+      "entityId": "ANAT-NEOCORTEX-L23",
+      "label": "Pyramidal cells, layers 2/3",
+      "positionUm": [
+        60,
+        430
       ]
     },
     {
       "index": 2,
-      "entityId": "ANAT-NEOCORTEX-L23",
-      "mniMm": [
-        -23.6,
-        30.2,
-        18.0
+      "key": "L4",
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "label": "Excitatory cells, layer 4",
+      "positionUm": [
+        -90,
+        850
+      ]
+    },
+    {
+      "index": 3,
+      "key": "L5",
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "label": "Pyramidal cells, layer 5",
+      "positionUm": [
+        130,
+        1250
+      ]
+    },
+    {
+      "index": 4,
+      "key": "L6",
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "label": "Pyramidal cells, layer 6",
+      "positionUm": [
+        -20,
+        1700
+      ]
+    },
+    {
+      "index": 5,
+      "key": "PV",
+      "entityId": "CELL-INTERNEURON-PV-BASKET",
+      "label": "Basket cell, layer 4",
+      "positionUm": [
+        -290,
+        800
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-NEOCORTEX-L456",
-      "sign": -1,
+      "source": "TH",
+      "target": "L4",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 9.49
+      "pathway": "Main thalamic input",
+      "estimatedDelayMs": 3.92
     },
     {
-      "source": "ANAT-NEOCORTEX-L456",
-      "target": "ANAT-NEOCORTEX-L23",
-      "sign": -1,
+      "source": "TH",
+      "target": "PV",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.36
+      "pathway": "Feedforward inhibition starts here",
+      "estimatedDelayMs": 4
+    },
+    {
+      "source": "PV",
+      "target": "L4",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Ends the response quickly",
+      "estimatedDelayMs": 1.41
+    },
+    {
+      "source": "L4",
+      "target": "L23",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Upward path",
+      "estimatedDelayMs": 1.89
+    },
+    {
+      "source": "L23",
+      "target": "L5",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Downward path",
+      "estimatedDelayMs": 2.65
+    },
+    {
+      "source": "L5",
+      "target": "L6",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "To the deepest layer",
+      "estimatedDelayMs": 1.95
+    },
+    {
+      "source": "L6",
+      "target": "L4",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Adjusts the input layer",
+      "estimatedDelayMs": 2.71
+    },
+    {
+      "source": "L6",
+      "target": "TH",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Feedback to the thalamus",
+      "estimatedDelayMs": 2.29
     }
   ],
   "references": [
     "REF-DOUGLAS-MARTIN-2004"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

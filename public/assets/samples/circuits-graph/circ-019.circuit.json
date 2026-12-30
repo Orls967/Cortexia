@@ -1,74 +1,107 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-019",
   "name": "Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1)",
+  "title": "From the eye to the visual cortex",
+  "description": "Nerve fibres from the retina reach the thalamus. The thalamus relays the picture to the first visual area, point by point.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "RET",
       "entityId": "ANAT-RETINA",
+      "label": "Retina",
       "mniMm": [
-        24.0,
-        56.0,
-        -14.0
+        24,
+        56,
+        -14
       ]
     },
     {
       "index": 1,
+      "key": "CN2",
       "entityId": "ANAT-CN-II",
+      "label": "Optic nerve and tract",
       "mniMm": [
-        8.0,
-        8.0,
-        -16.0
+        8,
+        8,
+        -16
       ]
     },
     {
       "index": 2,
+      "key": "LGN",
       "entityId": "ANAT-LGN",
+      "label": "Thalamus (LGN)",
       "mniMm": [
-        22.0,
-        -24.0,
-        -2.0
+        22,
+        -24,
+        -2
       ]
     },
     {
       "index": 3,
+      "key": "V1",
       "entityId": "ANAT-CALCARINE-SULCUS",
+      "label": "First visual area (V1)",
       "mniMm": [
-        12.0,
-        -84.0,
-        4.0
+        12,
+        -84,
+        4
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-RETINA",
-      "target": "ANAT-CN-II",
-      "sign": 1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 8.44
+      "source": "RET",
+      "target": "CN2",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Axons of the ganglion cells",
+      "estimatedDelayMs": 6.58
     },
     {
-      "source": "ANAT-CN-II",
-      "target": "ANAT-LGN",
+      "source": "CN2",
+      "target": "LGN",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.27
+      "pathway": "Half of the fibres cross",
+      "estimatedDelayMs": 5.89
     },
     {
-      "source": "ANAT-LGN",
-      "target": "ANAT-CALCARINE-SULCUS",
+      "source": "LGN",
+      "target": "V1",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 10.19
+      "pathway": "Optic radiation",
+      "estimatedDelayMs": 8.95
+    },
+    {
+      "source": "V1",
+      "target": "LGN",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Feedback from layer 6",
+      "estimatedDelayMs": 8.95
     }
   ],
   "references": [
     "REF-FELLEMAN-VANESSEN-1991"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

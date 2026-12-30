@@ -10,7 +10,9 @@
         -52,
         -44,
         6
-      ]
+      ],
+      "label": "Banks of the superior temporal sulcus",
+      "role": "Voices, faces in motion and the actions of others"
     },
     {
       "id": "lh-caudalanteriorcingulate",
@@ -21,7 +23,9 @@
         -6,
         18,
         28
-      ]
+      ],
+      "label": "Anterior cingulate cortex, back part",
+      "role": "Detects conflicts and errors, drives effort"
     },
     {
       "id": "lh-caudalmiddlefrontal",
@@ -32,7 +36,9 @@
         -38,
         10,
         48
-      ]
+      ],
+      "label": "Middle frontal gyrus, back part",
+      "role": "Eye movements and planning of actions"
     },
     {
       "id": "lh-cuneus",
@@ -43,7 +49,9 @@
         -8,
         -80,
         20
-      ]
+      ],
+      "label": "Cuneus",
+      "role": "Early vision of the lower half of the visual field"
     },
     {
       "id": "lh-entorhinal",
@@ -54,7 +62,9 @@
         -24,
         -8,
         -32
-      ]
+      ],
+      "label": "Entorhinal cortex",
+      "role": "Gate to the hippocampus, holds grid cells"
     },
     {
       "id": "lh-fusiform",
@@ -65,7 +75,9 @@
         -34,
         -44,
         -20
-      ]
+      ],
+      "label": "Fusiform gyrus",
+      "role": "Faces, words and bodies"
     },
     {
       "id": "lh-inferiorparietal",
@@ -76,7 +88,9 @@
         -44,
         -64,
         30
-      ]
+      ],
+      "label": "Inferior parietal cortex",
+      "role": "Meaning, numbers and attention"
     },
     {
       "id": "lh-inferiortemporal",
@@ -87,7 +101,9 @@
         -50,
         -32,
         -24
-      ]
+      ],
+      "label": "Inferior temporal gyrus",
+      "role": "Recognition of objects"
     },
     {
       "id": "lh-isthmuscingulate",
@@ -98,7 +114,9 @@
         -8,
         -46,
         14
-      ]
+      ],
+      "label": "Isthmus of the cingulate gyrus",
+      "role": "Scenes and orientation in space"
     },
     {
       "id": "lh-lateraloccipital",
@@ -109,7 +127,9 @@
         -32,
         -86,
         2
-      ]
+      ],
+      "label": "Lateral occipital cortex",
+      "role": "Shape of objects"
     },
     {
       "id": "lh-lateralorbitofrontal",
@@ -120,7 +140,9 @@
         -26,
         34,
         -14
-      ]
+      ],
+      "label": "Lateral orbitofrontal cortex",
+      "role": "Compares values, changes choices"
     },
     {
       "id": "lh-lingual",
@@ -131,7 +153,9 @@
         -14,
         -68,
         -4
-      ]
+      ],
+      "label": "Lingual gyrus",
+      "role": "Early vision of the upper half of the visual field, colour"
     },
     {
       "id": "lh-medialorbitofrontal",
@@ -142,7 +166,9 @@
         -6,
         40,
         -16
-      ]
+      ],
+      "label": "Medial orbitofrontal cortex",
+      "role": "Value of rewards"
     },
     {
       "id": "lh-middletemporal",
@@ -153,7 +179,9 @@
         -58,
         -26,
         -12
-      ]
+      ],
+      "label": "Middle temporal gyrus",
+      "role": "Meaning of words"
     },
     {
       "id": "lh-parahippocampal",
@@ -164,7 +192,9 @@
         -24,
         -30,
         -16
-      ]
+      ],
+      "label": "Parahippocampal gyrus",
+      "role": "Places and context of memories"
     },
     {
       "id": "lh-paracentral",
@@ -175,7 +205,9 @@
         -8,
         -28,
         58
-      ]
+      ],
+      "label": "Paracentral lobule",
+      "role": "Movement and touch of the leg and foot"
     },
     {
       "id": "lh-parsopercularis",
@@ -186,7 +218,9 @@
         -48,
         14,
         14
-      ]
+      ],
+      "label": "Pars opercularis",
+      "role": "Speech production, part of the Broca area"
     },
     {
       "id": "lh-parsorbitalis",
@@ -197,7 +231,9 @@
         -44,
         34,
         -8
-      ]
+      ],
+      "label": "Pars orbitalis",
+      "role": "Meaning of words"
     },
     {
       "id": "lh-parstriangularis",
@@ -208,7 +244,9 @@
         -48,
         28,
         6
-      ]
+      ],
+      "label": "Pars triangularis",
+      "role": "Choosing words, part of the Broca area"
     },
     {
       "id": "lh-pericalcarine",
@@ -219,7 +257,9 @@
         -12,
         -80,
         6
-      ]
+      ],
+      "label": "Pericalcarine cortex",
+      "role": "First visual area (V1)"
     },
     {
       "id": "lh-postcentral",
@@ -230,7 +270,9 @@
         -42,
         -26,
         52
-      ]
+      ],
+      "label": "Postcentral gyrus",
+      "role": "Touch and body position (S1)"
     },
     {
       "id": "lh-posteriorcingulate",
@@ -241,7 +283,9 @@
         -6,
         -22,
         36
-      ]
+      ],
+      "label": "Posterior cingulate cortex",
+      "role": "Hub of the default mode network, memory"
     },
     {
       "id": "lh-precentral",
@@ -252,7 +296,9 @@
         -38,
         -10,
         52
-      ]
+      ],
+      "label": "Precentral gyrus",
+      "role": "Voluntary movement (M1)"
     },
     {
       "id": "lh-precuneus",
@@ -263,7 +309,9 @@
         -10,
         -58,
         40
-      ]
+      ],
+      "label": "Precuneus",
+      "role": "Images in the mind, sense of self"
     },
     {
       "id": "lh-rostralanteriorcingulate",
@@ -274,7 +322,9 @@
         -6,
         36,
         6
-      ]
+      ],
+      "label": "Anterior cingulate cortex, front part",
+      "role": "Regulates emotions"
     },
     {
       "id": "lh-rostralmiddlefrontal",
@@ -285,7 +335,9 @@
         -34,
         44,
         20
-      ]
+      ],
+      "label": "Middle frontal gyrus, front part",
+      "role": "Working memory and planning"
     },
     {
       "id": "lh-superiorfrontal",
@@ -296,7 +348,9 @@
         -14,
         28,
         50
-      ]
+      ],
+      "label": "Superior frontal gyrus",
+      "role": "Goals, start of actions"
     },
     {
       "id": "lh-superiorparietal",
@@ -307,7 +361,9 @@
         -24,
         -60,
         56
-      ]
+      ],
+      "label": "Superior parietal cortex",
+      "role": "Position in space, reaching"
     },
     {
       "id": "lh-superiortemporal",
@@ -318,7 +374,9 @@
         -56,
         -14,
         -2
-      ]
+      ],
+      "label": "Superior temporal gyrus",
+      "role": "Hearing and understanding of speech"
     },
     {
       "id": "lh-supramarginal",
@@ -329,7 +387,9 @@
         -54,
         -38,
         32
-      ]
+      ],
+      "label": "Supramarginal gyrus",
+      "role": "Sounds of speech, use of tools"
     },
     {
       "id": "lh-frontalpole",
@@ -340,7 +400,9 @@
         -10,
         62,
         -6
-      ]
+      ],
+      "label": "Frontal pole",
+      "role": "Plans that wait for later"
     },
     {
       "id": "lh-temporalpole",
@@ -351,7 +413,9 @@
         -36,
         12,
         -34
-      ]
+      ],
+      "label": "Temporal pole",
+      "role": "Knowledge about people, emotions"
     },
     {
       "id": "lh-transversetemporal",
@@ -362,7 +426,9 @@
         -46,
         -22,
         10
-      ]
+      ],
+      "label": "Transverse temporal gyrus",
+      "role": "First auditory area (A1)"
     },
     {
       "id": "lh-insula",
@@ -373,7 +439,9 @@
         -36,
         2,
         4
-      ]
+      ],
+      "label": "Insula",
+      "role": "State of the body, taste, salience"
     },
     {
       "id": "rh-bankssts",
@@ -384,7 +452,9 @@
         52,
         -44,
         6
-      ]
+      ],
+      "label": "Banks of the superior temporal sulcus",
+      "role": "Voices, faces in motion and the actions of others"
     },
     {
       "id": "rh-caudalanteriorcingulate",
@@ -395,7 +465,9 @@
         6,
         18,
         28
-      ]
+      ],
+      "label": "Anterior cingulate cortex, back part",
+      "role": "Detects conflicts and errors, drives effort"
     },
     {
       "id": "rh-caudalmiddlefrontal",
@@ -406,7 +478,9 @@
         38,
         10,
         48
-      ]
+      ],
+      "label": "Middle frontal gyrus, back part",
+      "role": "Eye movements and planning of actions"
     },
     {
       "id": "rh-cuneus",
@@ -417,7 +491,9 @@
         8,
         -80,
         20
-      ]
+      ],
+      "label": "Cuneus",
+      "role": "Early vision of the lower half of the visual field"
     },
     {
       "id": "rh-entorhinal",
@@ -428,7 +504,9 @@
         24,
         -8,
         -32
-      ]
+      ],
+      "label": "Entorhinal cortex",
+      "role": "Gate to the hippocampus, holds grid cells"
     },
     {
       "id": "rh-fusiform",
@@ -439,7 +517,9 @@
         34,
         -44,
         -20
-      ]
+      ],
+      "label": "Fusiform gyrus",
+      "role": "Faces, words and bodies"
     },
     {
       "id": "rh-inferiorparietal",
@@ -450,7 +530,9 @@
         44,
         -64,
         30
-      ]
+      ],
+      "label": "Inferior parietal cortex",
+      "role": "Meaning, numbers and attention"
     },
     {
       "id": "rh-inferiortemporal",
@@ -461,7 +543,9 @@
         50,
         -32,
         -24
-      ]
+      ],
+      "label": "Inferior temporal gyrus",
+      "role": "Recognition of objects"
     },
     {
       "id": "rh-isthmuscingulate",
@@ -472,7 +556,9 @@
         8,
         -46,
         14
-      ]
+      ],
+      "label": "Isthmus of the cingulate gyrus",
+      "role": "Scenes and orientation in space"
     },
     {
       "id": "rh-lateraloccipital",
@@ -483,7 +569,9 @@
         32,
         -86,
         2
-      ]
+      ],
+      "label": "Lateral occipital cortex",
+      "role": "Shape of objects"
     },
     {
       "id": "rh-lateralorbitofrontal",
@@ -494,7 +582,9 @@
         26,
         34,
         -14
-      ]
+      ],
+      "label": "Lateral orbitofrontal cortex",
+      "role": "Compares values, changes choices"
     },
     {
       "id": "rh-lingual",
@@ -505,7 +595,9 @@
         14,
         -68,
         -4
-      ]
+      ],
+      "label": "Lingual gyrus",
+      "role": "Early vision of the upper half of the visual field, colour"
     },
     {
       "id": "rh-medialorbitofrontal",
@@ -516,7 +608,9 @@
         6,
         40,
         -16
-      ]
+      ],
+      "label": "Medial orbitofrontal cortex",
+      "role": "Value of rewards"
     },
     {
       "id": "rh-middletemporal",
@@ -527,7 +621,9 @@
         58,
         -26,
         -12
-      ]
+      ],
+      "label": "Middle temporal gyrus",
+      "role": "Meaning of words"
     },
     {
       "id": "rh-parahippocampal",
@@ -538,7 +634,9 @@
         24,
         -30,
         -16
-      ]
+      ],
+      "label": "Parahippocampal gyrus",
+      "role": "Places and context of memories"
     },
     {
       "id": "rh-paracentral",
@@ -549,7 +647,9 @@
         8,
         -28,
         58
-      ]
+      ],
+      "label": "Paracentral lobule",
+      "role": "Movement and touch of the leg and foot"
     },
     {
       "id": "rh-parsopercularis",
@@ -560,7 +660,9 @@
         48,
         14,
         14
-      ]
+      ],
+      "label": "Pars opercularis",
+      "role": "Speech production, part of the Broca area"
     },
     {
       "id": "rh-parsorbitalis",
@@ -571,7 +673,9 @@
         44,
         34,
         -8
-      ]
+      ],
+      "label": "Pars orbitalis",
+      "role": "Meaning of words"
     },
     {
       "id": "rh-parstriangularis",
@@ -582,7 +686,9 @@
         48,
         28,
         6
-      ]
+      ],
+      "label": "Pars triangularis",
+      "role": "Choosing words, part of the Broca area"
     },
     {
       "id": "rh-pericalcarine",
@@ -593,7 +699,9 @@
         12,
         -80,
         6
-      ]
+      ],
+      "label": "Pericalcarine cortex",
+      "role": "First visual area (V1)"
     },
     {
       "id": "rh-postcentral",
@@ -604,7 +712,9 @@
         42,
         -26,
         52
-      ]
+      ],
+      "label": "Postcentral gyrus",
+      "role": "Touch and body position (S1)"
     },
     {
       "id": "rh-posteriorcingulate",
@@ -615,7 +725,9 @@
         6,
         -22,
         36
-      ]
+      ],
+      "label": "Posterior cingulate cortex",
+      "role": "Hub of the default mode network, memory"
     },
     {
       "id": "rh-precentral",
@@ -626,7 +738,9 @@
         38,
         -10,
         52
-      ]
+      ],
+      "label": "Precentral gyrus",
+      "role": "Voluntary movement (M1)"
     },
     {
       "id": "rh-precuneus",
@@ -637,7 +751,9 @@
         10,
         -58,
         40
-      ]
+      ],
+      "label": "Precuneus",
+      "role": "Images in the mind, sense of self"
     },
     {
       "id": "rh-rostralanteriorcingulate",
@@ -648,7 +764,9 @@
         6,
         36,
         6
-      ]
+      ],
+      "label": "Anterior cingulate cortex, front part",
+      "role": "Regulates emotions"
     },
     {
       "id": "rh-rostralmiddlefrontal",
@@ -659,7 +777,9 @@
         34,
         44,
         20
-      ]
+      ],
+      "label": "Middle frontal gyrus, front part",
+      "role": "Working memory and planning"
     },
     {
       "id": "rh-superiorfrontal",
@@ -670,7 +790,9 @@
         14,
         28,
         50
-      ]
+      ],
+      "label": "Superior frontal gyrus",
+      "role": "Goals, start of actions"
     },
     {
       "id": "rh-superiorparietal",
@@ -681,7 +803,9 @@
         24,
         -60,
         56
-      ]
+      ],
+      "label": "Superior parietal cortex",
+      "role": "Position in space, reaching"
     },
     {
       "id": "rh-superiortemporal",
@@ -692,7 +816,9 @@
         56,
         -14,
         -2
-      ]
+      ],
+      "label": "Superior temporal gyrus",
+      "role": "Hearing and understanding of speech"
     },
     {
       "id": "rh-supramarginal",
@@ -703,7 +829,9 @@
         54,
         -38,
         32
-      ]
+      ],
+      "label": "Supramarginal gyrus",
+      "role": "Sounds of speech, use of tools"
     },
     {
       "id": "rh-frontalpole",
@@ -714,7 +842,9 @@
         10,
         62,
         -6
-      ]
+      ],
+      "label": "Frontal pole",
+      "role": "Plans that wait for later"
     },
     {
       "id": "rh-temporalpole",
@@ -725,7 +855,9 @@
         36,
         12,
         -34
-      ]
+      ],
+      "label": "Temporal pole",
+      "role": "Knowledge about people, emotions"
     },
     {
       "id": "rh-transversetemporal",
@@ -736,7 +868,9 @@
         46,
         -22,
         10
-      ]
+      ],
+      "label": "Transverse temporal gyrus",
+      "role": "First auditory area (A1)"
     },
     {
       "id": "rh-insula",
@@ -747,69 +881,217 @@
         36,
         2,
         4
-      ]
+      ],
+      "label": "Insula",
+      "role": "State of the body, taste, salience"
     }
   ],
   "rsns": [
-    [
-      "rsn-dmn-default-mode",
-      "Default Mode Network (DMN)",
-      "mPFC · PCC/Precuneus · Angular Gyrus · Hippocampus"
-    ],
-    [
-      "rsn-sn-salience",
-      "Salience Network (SN)",
-      "Anterior Insula · dACC · Amygdala · Ventral Striatum"
-    ],
-    [
-      "rsn-fpn-central-executive",
-      "Frontoparietal Control Network (FPN)",
-      "dlPFC · Posterior Parietal Cortex · Intraparietal Sulcus"
-    ],
-    [
-      "rsn-dan-dorsal-attention",
-      "Dorsal Attention Network (DAN)",
-      "Frontal Eye Fields (FEF) · Superior Parietal Lobule"
-    ],
-    [
-      "rsn-van-ventral-attention",
-      "Ventral Attention Network (VAN)",
-      "Right TPJ · Ventral Frontal Cortex (VFC)"
-    ],
-    [
-      "rsn-smn-sensorimotor",
-      "Sensorimotor Network (SMN)",
-      "Precentral M1 · Postcentral S1 · SMA · Cerebellum"
-    ],
-    [
-      "rsn-vis-visual",
-      "Visual Cortical Network (VIS)",
-      "Calcarine V1 · Extrastriate V2–V5/MT · Fusiform"
-    ],
-    [
-      "rsn-aud-auditory",
-      "Auditory Perisylvian Network (AUD)",
-      "Heschl Gyrus A1 · Planum Temporale · Superior Temporal"
-    ],
-    [
-      "rsn-lim-limbic-affective",
-      "Limbic Affective Network (LIM)",
-      "Orbitofrontal · Temporal Pole · Amygdala · Subgenual ACC"
-    ],
-    [
-      "rsn-lang-perisylvian",
-      "Language Perisylvian Network (LANG)",
-      "Broca IFG (BA44/45) · Wernicke STG (BA22) · Arcuate"
-    ],
-    [
-      "rsn-ctc-cerebello-thalamo",
-      "Cerebello-Thalamo-Cortical Loop (CTC)",
-      "Cerebellar Cortex · Dentate · VL Thalamus · M1/PFC"
-    ],
-    [
-      "rsn-rew-mesolimbic-reward",
-      "Mesolimbic Reward Network (REW)",
-      "VTA · Nucleus Accumbens · Ventral Pallidum · vmPFC"
-    ]
+    {
+      "id": "rsn-dmn-default-mode",
+      "title": "Default mode network",
+      "color": "#f43f5e",
+      "summary": "Active when we rest, remember or think about other people.",
+      "parcels": [
+        "lh-inferiorparietal",
+        "lh-isthmuscingulate",
+        "lh-medialorbitofrontal",
+        "lh-middletemporal",
+        "lh-posteriorcingulate",
+        "lh-precuneus",
+        "lh-rostralanteriorcingulate",
+        "rh-inferiorparietal",
+        "rh-isthmuscingulate",
+        "rh-medialorbitofrontal",
+        "rh-middletemporal",
+        "rh-posteriorcingulate",
+        "rh-precuneus",
+        "rh-rostralanteriorcingulate"
+      ],
+      "deepStructures": [
+        "ANAT-HIPPOCAMPUS"
+      ]
+    },
+    {
+      "id": "rsn-sn-salience",
+      "title": "Salience network",
+      "color": "#e879f9",
+      "summary": "Notices what matters and switches between networks.",
+      "parcels": [
+        "lh-caudalanteriorcingulate",
+        "lh-insula",
+        "rh-caudalanteriorcingulate",
+        "rh-insula"
+      ],
+      "deepStructures": [
+        "ANAT-AMYGDALA",
+        "ANAT-NUCLEUS-ACCUMBENS"
+      ]
+    },
+    {
+      "id": "rsn-fpn-central-executive",
+      "title": "Executive control network",
+      "color": "#fb923c",
+      "summary": "Holds goals and rules in mind.",
+      "parcels": [
+        "lh-inferiorparietal",
+        "lh-parstriangularis",
+        "lh-rostralmiddlefrontal",
+        "rh-inferiorparietal",
+        "rh-parstriangularis",
+        "rh-rostralmiddlefrontal"
+      ],
+      "deepStructures": [
+        "ANAT-CAUDATE-NUCLEUS"
+      ]
+    },
+    {
+      "id": "rsn-dan-dorsal-attention",
+      "title": "Dorsal attention network",
+      "color": "#f59e0b",
+      "summary": "Directs attention on purpose.",
+      "parcels": [
+        "lh-caudalmiddlefrontal",
+        "lh-superiorparietal",
+        "rh-caudalmiddlefrontal",
+        "rh-superiorparietal"
+      ],
+      "deepStructures": [
+        "ANAT-SUPERIOR-COLLICULUS"
+      ]
+    },
+    {
+      "id": "rsn-van-ventral-attention",
+      "title": "Ventral attention network",
+      "color": "#fde047",
+      "summary": "Interrupts when something unexpected happens. Stronger on the right side.",
+      "parcels": [
+        "rh-parsopercularis",
+        "rh-supramarginal"
+      ],
+      "deepStructures": []
+    },
+    {
+      "id": "rsn-smn-sensorimotor",
+      "title": "Sensorimotor network",
+      "color": "#10b981",
+      "summary": "Movement and touch.",
+      "parcels": [
+        "lh-paracentral",
+        "lh-postcentral",
+        "lh-precentral",
+        "rh-paracentral",
+        "rh-postcentral",
+        "rh-precentral"
+      ],
+      "deepStructures": [
+        "ANAT-PUTAMEN",
+        "ANAT-CEREBELLUM"
+      ]
+    },
+    {
+      "id": "rsn-vis-visual",
+      "title": "Visual network",
+      "color": "#38bdf8",
+      "summary": "Seeing: edges, motion, colour and form.",
+      "parcels": [
+        "lh-cuneus",
+        "lh-fusiform",
+        "lh-lateraloccipital",
+        "lh-lingual",
+        "lh-pericalcarine",
+        "rh-cuneus",
+        "rh-fusiform",
+        "rh-lateraloccipital",
+        "rh-lingual",
+        "rh-pericalcarine"
+      ],
+      "deepStructures": [
+        "ANAT-LGN"
+      ]
+    },
+    {
+      "id": "rsn-aud-auditory",
+      "title": "Auditory network",
+      "color": "#22d3ee",
+      "summary": "Hearing: tones, voices and music.",
+      "parcels": [
+        "lh-superiortemporal",
+        "lh-transversetemporal",
+        "rh-superiortemporal",
+        "rh-transversetemporal"
+      ],
+      "deepStructures": [
+        "ANAT-MGN"
+      ]
+    },
+    {
+      "id": "rsn-lim-limbic-affective",
+      "title": "Limbic network",
+      "color": "#a3e635",
+      "summary": "Emotion, value and smell.",
+      "parcels": [
+        "lh-entorhinal",
+        "lh-lateralorbitofrontal",
+        "lh-medialorbitofrontal",
+        "lh-temporalpole",
+        "rh-entorhinal",
+        "rh-lateralorbitofrontal",
+        "rh-medialorbitofrontal",
+        "rh-temporalpole"
+      ],
+      "deepStructures": [
+        "ANAT-AMYGDALA"
+      ]
+    },
+    {
+      "id": "rsn-lang-perisylvian",
+      "title": "Language network",
+      "color": "#fbbf24",
+      "summary": "Speaking and understanding. In most people on the left side.",
+      "parcels": [
+        "lh-bankssts",
+        "lh-parsopercularis",
+        "lh-parstriangularis",
+        "lh-superiortemporal",
+        "lh-supramarginal"
+      ],
+      "deepStructures": []
+    },
+    {
+      "id": "rsn-ctc-cerebello-thalamo",
+      "title": "Cerebellum and cortex loop",
+      "color": "#a78bfa",
+      "summary": "Corrects and times movements and thoughts.",
+      "parcels": [
+        "lh-precentral",
+        "lh-rostralmiddlefrontal",
+        "rh-precentral",
+        "rh-rostralmiddlefrontal"
+      ],
+      "deepStructures": [
+        "ANAT-CEREBELLAR-CORTEX",
+        "ANAT-DENTATE-NUCLEUS",
+        "ANAT-THALAMUS-VL",
+        "ANAT-RED-NUCLEUS"
+      ]
+    },
+    {
+      "id": "rsn-rew-mesolimbic-reward",
+      "title": "Reward network",
+      "color": "#34d399",
+      "summary": "Learns from rewards that are better or worse than expected.",
+      "parcels": [
+        "lh-medialorbitofrontal",
+        "lh-rostralanteriorcingulate",
+        "rh-medialorbitofrontal",
+        "rh-rostralanteriorcingulate"
+      ],
+      "deepStructures": [
+        "ANAT-VTA",
+        "ANAT-NUCLEUS-ACCUMBENS",
+        "ANAT-NUCLEUS-BASALIS"
+      ]
+    }
   ]
 }

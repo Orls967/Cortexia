@@ -1,59 +1,95 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-005",
   "name": "Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite)",
+  "title": "Disinhibition",
+  "description": "VIP cells inhibit the cells that inhibit. While they are active, pyramidal cells listen more to input on their dendrites.",
   "category": "LOCAL_MICROCIRCUIT_MOTIF",
   "primaryScale": "L5",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "GABA",
     "Acetylcholine"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
-      "entityId": "CELL-INTERNEURON-VIP",
-      "mniMm": [
-        -5.5,
-        -41.5,
-        -11.2
+      "key": "IN",
+      "entityId": null,
+      "label": "Input from other areas",
+      "positionUm": [
+        -300,
+        120
       ]
     },
     {
       "index": 1,
-      "entityId": "CELL-INTERNEURON-SST",
-      "mniMm": [
-        28.8,
-        -22.4,
-        -17.9
+      "key": "VIP",
+      "entityId": "CELL-INTERNEURON-VIP",
+      "label": "VIP cell",
+      "positionUm": [
+        -190,
+        380
       ]
     },
     {
       "index": 2,
+      "key": "SST",
+      "entityId": "CELL-INTERNEURON-SST",
+      "label": "Martinotti cell (SST)",
+      "positionUm": [
+        20,
+        900
+      ]
+    },
+    {
+      "index": 3,
+      "key": "PYR",
       "entityId": "CELL-PYRAMIDAL-L23",
-      "mniMm": [
-        27.9,
-        24.0,
-        -13.3
+      "label": "Pyramidal cell",
+      "positionUm": [
+        210,
+        560
       ]
     }
   ],
   "edges": [
     {
-      "source": "CELL-INTERNEURON-VIP",
-      "target": "CELL-INTERNEURON-SST",
-      "sign": -1,
-      "neurotransmitter": "GABA",
-      "estimatedDelayMs": 6.64
+      "source": "IN",
+      "target": "VIP",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "For example from frontal areas",
+      "estimatedDelayMs": 1.56
     },
     {
-      "source": "CELL-INTERNEURON-SST",
-      "target": "CELL-PYRAMIDAL-L23",
+      "source": "VIP",
+      "target": "SST",
+      "type": "inhibitory",
       "sign": -1,
       "neurotransmitter": "GABA",
-      "estimatedDelayMs": 7.77
+      "pathway": "Silences the inhibitor",
+      "estimatedDelayMs": 2.12
+    },
+    {
+      "source": "SST",
+      "target": "PYR",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "This brake becomes weaker",
+      "estimatedDelayMs": 1.78
     }
   ],
   "references": [
     "REF-DOUGLAS-MARTIN-2004"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

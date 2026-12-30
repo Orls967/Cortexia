@@ -1,59 +1,106 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-010",
   "name": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
+  "title": "Thalamus and cortex loop",
+  "description": "Thalamus and cortex excite each other. Both also excite the reticular nucleus, a thin shell that inhibits the thalamus. The loop makes sleep spindles.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
-      "entityId": "ANAT-THALAMUS",
+      "key": "CX",
+      "entityId": "ANAT-NEOCORTEX-L456",
+      "label": "Cortex, layers 4 to 6",
       "mniMm": [
-        12.0,
-        -18.0,
-        8.0
+        38,
+        -28,
+        54
       ]
     },
     {
       "index": 1,
+      "key": "TRN",
       "entityId": "ANAT-TRN",
+      "label": "Reticular nucleus (TRN)",
       "mniMm": [
-        20.0,
-        -16.0,
-        8.0
+        20,
+        -16,
+        8
       ]
     },
     {
       "index": 2,
-      "entityId": "ANAT-NEOCORTEX-L456",
+      "key": "TC",
+      "entityId": "ANAT-THALAMUS",
+      "label": "Relay cells of the thalamus",
       "mniMm": [
-        0.4,
-        -42.0,
-        12.8
+        12,
+        -18,
+        8
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-TRN",
-      "sign": -1,
+      "source": "TC",
+      "target": "CX",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "pathway": "Relays the senses",
+      "estimatedDelayMs": 7.99
     },
     {
-      "source": "ANAT-TRN",
-      "target": "ANAT-NEOCORTEX-L456",
-      "sign": -1,
+      "source": "CX",
+      "target": "TC",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 5.49
+      "pathway": "Feedback from layer 6",
+      "estimatedDelayMs": 7.99
+    },
+    {
+      "source": "TC",
+      "target": "TRN",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Side branches",
+      "estimatedDelayMs": 2.07
+    },
+    {
+      "source": "CX",
+      "target": "TRN",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Side branches",
+      "estimatedDelayMs": 7.61
+    },
+    {
+      "source": "TRN",
+      "target": "TC",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Rhythmic inhibition",
+      "estimatedDelayMs": 2.07
     }
   ],
   "references": [
     "REF-JANSEN-RIT-1995"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

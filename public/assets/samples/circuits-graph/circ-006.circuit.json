@@ -1,59 +1,114 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-006",
   "name": "Lateral Surround Inhibition Motif",
+  "title": "Lateral inhibition",
+  "description": "An active column excites inhibitory cells that reach into the neighbouring columns. The difference between the centre and its surroundings becomes sharper.",
   "category": "LOCAL_MICROCIRCUIT_MOTIF",
   "primaryScale": "L5",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "A",
       "entityId": "CELL-PYRAMIDAL-L23",
-      "mniMm": [
-        -19.1,
-        -34.8,
-        18.0
+      "label": "Active column",
+      "positionUm": [
+        0,
+        620
       ]
     },
     {
       "index": 1,
+      "key": "PV1",
       "entityId": "CELL-INTERNEURON-PV-BASKET",
-      "mniMm": [
-        18.5,
-        -35.2,
-        11.6
+      "label": "Basket cell, left",
+      "positionUm": [
+        -160,
+        760
       ]
     },
     {
       "index": 2,
+      "key": "PV2",
+      "entityId": "CELL-INTERNEURON-PV-BASKET",
+      "label": "Basket cell, right",
+      "positionUm": [
+        160,
+        760
+      ]
+    },
+    {
+      "index": 3,
+      "key": "B1",
       "entityId": "ANAT-POSTCENTRAL-GYRUS",
-      "mniMm": [
-        -42.0,
-        -28.0,
-        54.0
+      "label": "Neighbouring column, left",
+      "positionUm": [
+        -320,
+        620
+      ]
+    },
+    {
+      "index": 4,
+      "key": "B2",
+      "entityId": "ANAT-POSTCENTRAL-GYRUS",
+      "label": "Neighbouring column, right",
+      "positionUm": [
+        320,
+        620
       ]
     }
   ],
   "edges": [
     {
-      "source": "CELL-PYRAMIDAL-L23",
-      "target": "CELL-INTERNEURON-PV-BASKET",
-      "sign": -1,
+      "source": "A",
+      "target": "PV1",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.36
+      "pathway": "Side branches of the axon",
+      "estimatedDelayMs": 1.43
     },
     {
-      "source": "CELL-INTERNEURON-PV-BASKET",
-      "target": "ANAT-POSTCENTRAL-GYRUS",
-      "sign": -1,
+      "source": "A",
+      "target": "PV2",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 12.37
+      "pathway": "Side branches of the axon",
+      "estimatedDelayMs": 1.43
+    },
+    {
+      "source": "PV1",
+      "target": "B1",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Suppresses the neighbour",
+      "estimatedDelayMs": 1.43
+    },
+    {
+      "source": "PV2",
+      "target": "B2",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Suppresses the neighbour",
+      "estimatedDelayMs": 1.43
     }
   ],
   "references": [
     "REF-KANDEL-2021"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

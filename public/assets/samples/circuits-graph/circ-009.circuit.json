@@ -1,106 +1,147 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-009",
   "name": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
+  "title": "Papez circuit",
+  "description": "A loop on the inner side of the brain links the hippocampus with the mammillary bodies, the front of the thalamus and the cingulate cortex. Damage along it disturbs memory for events.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "SUB",
       "entityId": "ANAT-SUBICULUM",
+      "label": "Subiculum",
       "mniMm": [
-        23.0,
-        -25.0,
-        -16.0
+        23,
+        -25,
+        -16
       ]
     },
     {
       "index": 1,
+      "key": "FX",
       "entityId": "ANAT-FORNIX",
+      "label": "Fornix (fibre bundle)",
       "mniMm": [
-        4.0,
-        -8.0,
-        10.0
+        4,
+        -8,
+        10
       ]
     },
     {
       "index": 2,
+      "key": "MB",
       "entityId": "ANAT-MAMMILLARY-BODIES",
+      "label": "Mammillary bodies",
       "mniMm": [
-        4.0,
-        -10.0,
-        -14.0
+        4,
+        -10,
+        -14
       ]
     },
     {
       "index": 3,
+      "key": "AT",
       "entityId": "ANAT-THALAMUS",
+      "label": "Thalamus, front nuclei",
       "mniMm": [
-        12.0,
-        -18.0,
-        8.0
+        6,
+        -6,
+        10
       ]
     },
     {
       "index": 4,
+      "key": "CG",
       "entityId": "ANAT-CINGULATE-GYRUS",
+      "label": "Cingulate cortex",
       "mniMm": [
-        0.0,
-        10.0,
-        32.0
+        5,
+        -10,
+        36
       ]
     },
     {
       "index": 5,
+      "key": "EC",
       "entityId": "ANAT-ENTORHINAL-CORTEX",
+      "label": "Entorhinal cortex",
       "mniMm": [
-        22.0,
-        -10.0,
-        -26.0
+        22,
+        -10,
+        -26
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-SUBICULUM",
-      "target": "ANAT-FORNIX",
-      "sign": 1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.07
+      "source": "SUB",
+      "target": "FX",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Axons leave the hippocampus",
+      "estimatedDelayMs": 4.73
     },
     {
-      "source": "ANAT-FORNIX",
-      "target": "ANAT-MAMMILLARY-BODIES",
+      "source": "FX",
+      "target": "MB",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 4.01
+      "pathway": "Fornix fibres end here",
+      "estimatedDelayMs": 4.13
     },
     {
-      "source": "ANAT-MAMMILLARY-BODIES",
-      "target": "ANAT-THALAMUS",
+      "source": "MB",
+      "target": "AT",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 4.12
+      "pathway": "Mammillothalamic tract",
+      "estimatedDelayMs": 4.17
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-CINGULATE-GYRUS",
+      "source": "AT",
+      "target": "CG",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.46
+      "pathway": "Through the internal capsule",
+      "estimatedDelayMs": 4.42
     },
     {
-      "source": "ANAT-CINGULATE-GYRUS",
-      "target": "ANAT-ENTORHINAL-CORTEX",
+      "source": "CG",
+      "target": "EC",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 10.86
+      "pathway": "Cingulum bundle",
+      "estimatedDelayMs": 9.36
+    },
+    {
+      "source": "EC",
+      "target": "SUB",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Back into the hippocampus",
+      "estimatedDelayMs": 3.35
     }
   ],
   "references": [
     "REF-SQUIRE-2004"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

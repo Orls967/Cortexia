@@ -1,8 +1,13 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-018",
   "name": "Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin)",
+  "title": "Switch between sleep and waking",
+  "description": "Sleep cells and wake cells inhibit each other, so the brain is either asleep or awake and rarely in between. Orexin holds the switch in the waking position.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "GABA",
     "Norepinephrine",
@@ -10,53 +15,115 @@
     "Histamine",
     "Orexin"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "VLPO",
       "entityId": "ANAT-HYPOTHALAMUS",
+      "label": "Preoptic area, sleep cells",
       "mniMm": [
-        4.0,
-        -4.0,
-        -10.0
+        5,
+        4,
+        -12
       ]
     },
     {
       "index": 1,
+      "key": "LC",
       "entityId": "ANAT-LOCUS-COERULEUS",
+      "label": "Locus coeruleus",
       "mniMm": [
-        4.0,
-        -36.0,
-        -24.0
+        4,
+        -36,
+        -24
       ]
     },
     {
       "index": 2,
+      "key": "RN",
       "entityId": "ANAT-RAPHE-NUCLEI",
+      "label": "Raphe nuclei",
       "mniMm": [
-        0.0,
-        -28.0,
-        -18.0
+        0,
+        -28,
+        -18
+      ]
+    },
+    {
+      "index": 3,
+      "key": "ORX",
+      "entityId": "ANAT-HYPOTHALAMUS",
+      "label": "Orexin cells",
+      "mniMm": [
+        6,
+        -8,
+        -9
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-HYPOTHALAMUS",
-      "target": "ANAT-LOCUS-COERULEUS",
+      "source": "VLPO",
+      "target": "LC",
+      "type": "inhibitory",
       "sign": -1,
       "neurotransmitter": "GABA",
-      "estimatedDelayMs": 5.82
+      "pathway": "Active during sleep",
+      "estimatedDelayMs": 6.43
     },
     {
-      "source": "ANAT-LOCUS-COERULEUS",
-      "target": "ANAT-RAPHE-NUCLEI",
+      "source": "VLPO",
+      "target": "RN",
+      "type": "inhibitory",
       "sign": -1,
       "neurotransmitter": "GABA",
-      "estimatedDelayMs": 1.8
+      "pathway": "Active during sleep",
+      "estimatedDelayMs": 5.28
+    },
+    {
+      "source": "LC",
+      "target": "VLPO",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "Noradrenaline",
+      "pathway": "Active while awake",
+      "estimatedDelayMs": 55.31
+    },
+    {
+      "source": "RN",
+      "target": "VLPO",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "Serotonin",
+      "pathway": "Active while awake",
+      "estimatedDelayMs": 43.82
+    },
+    {
+      "source": "ORX",
+      "target": "LC",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Orexin",
+      "pathway": "Stabilizes waking",
+      "estimatedDelayMs": 42.38
+    },
+    {
+      "source": "ORX",
+      "target": "RN",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Orexin",
+      "pathway": "Stabilizes waking",
+      "estimatedDelayMs": 30.56
     }
   ],
   "references": [
     "REF-SCAMMELL-2017"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

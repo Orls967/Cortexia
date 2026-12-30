@@ -1,108 +1,169 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-012",
   "name": "Basal Ganglia Indirect ('No-Go') Suppressor Loop",
+  "title": "Indirect path: hold back",
+  "description": "A longer route through the outer globus pallidus and the subthalamic nucleus strengthens the brake on the thalamus. Unwanted movements stay suppressed.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA",
     "Dopamine"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "M1",
       "entityId": "ANAT-PRECENTRAL-GYRUS",
+      "label": "Motor cortex",
       "mniMm": [
-        -36.0,
-        -18.0,
-        56.0
+        36,
+        -18,
+        56
       ]
     },
     {
       "index": 1,
+      "key": "PUT",
       "entityId": "ANAT-PUTAMEN",
+      "label": "Putamen, D2 cells",
       "mniMm": [
-        26.0,
-        2.0,
-        2.0
+        26,
+        2,
+        2
       ]
     },
     {
       "index": 2,
-      "entityId": "ANAT-GPE",
+      "key": "SNC",
+      "entityId": "ANAT-SUBSTANTIA-NIGRA",
+      "label": "Substantia nigra (SNc)",
       "mniMm": [
-        20.0,
-        -2.0,
-        0.0
+        10,
+        -18,
+        -11
       ]
     },
     {
       "index": 3,
-      "entityId": "ANAT-STN",
+      "key": "GPE",
+      "entityId": "ANAT-GPE",
+      "label": "Globus pallidus, outer part",
       "mniMm": [
-        12.0,
-        -13.0,
-        -6.0
+        20,
+        -2,
+        0
       ]
     },
     {
       "index": 4,
-      "entityId": "ANAT-GPI",
+      "key": "STN",
+      "entityId": "ANAT-STN",
+      "label": "Subthalamic nucleus",
       "mniMm": [
-        16.0,
-        -4.0,
-        -2.0
+        12,
+        -13,
+        -6
       ]
     },
     {
       "index": 5,
-      "entityId": "ANAT-THALAMUS-VL",
+      "key": "GPI",
+      "entityId": "ANAT-GPI",
+      "label": "Globus pallidus, inner part",
       "mniMm": [
-        14.0,
-        -12.0,
-        10.0
+        16,
+        -4,
+        -2
+      ]
+    },
+    {
+      "index": 6,
+      "key": "VL",
+      "entityId": "ANAT-THALAMUS-VL",
+      "label": "Motor thalamus (VL)",
+      "mniMm": [
+        14,
+        -12,
+        10
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-PRECENTRAL-GYRUS",
-      "target": "ANAT-PUTAMEN",
-      "sign": -1,
+      "source": "M1",
+      "target": "PUT",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 14.1
+      "pathway": "Plan for a movement",
+      "estimatedDelayMs": 8.6
     },
     {
-      "source": "ANAT-PUTAMEN",
-      "target": "ANAT-GPE",
-      "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "source": "SNC",
+      "target": "PUT",
+      "type": "modulatory",
+      "sign": 0,
+      "neurotransmitter": "Dopamine",
+      "pathway": "Weakens the indirect path through D2 receptors",
+      "estimatedDelayMs": 38.34
     },
     {
-      "source": "ANAT-GPE",
-      "target": "ANAT-STN",
+      "source": "PUT",
+      "target": "GPE",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 2.48
+      "neurotransmitter": "GABA",
+      "pathway": "Silences the outer part",
+      "estimatedDelayMs": 1.97
     },
     {
-      "source": "ANAT-STN",
-      "target": "ANAT-GPI",
+      "source": "GPE",
+      "target": "STN",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.77
+      "neurotransmitter": "GABA",
+      "pathway": "Less inhibition here",
+      "estimatedDelayMs": 2.93
     },
     {
-      "source": "ANAT-GPI",
-      "target": "ANAT-THALAMUS-VL",
-      "sign": -1,
+      "source": "STN",
+      "target": "GPI",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 2.43
+      "pathway": "Drives the brake",
+      "estimatedDelayMs": 2.38
+    },
+    {
+      "source": "GPI",
+      "target": "VL",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Holds the thalamus back",
+      "estimatedDelayMs": 2.89
+    },
+    {
+      "source": "VL",
+      "target": "M1",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Less support for the movement",
+      "estimatedDelayMs": 7.67
     }
   ],
   "references": [
     "REF-ALEXANDER-1986"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

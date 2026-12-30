@@ -1,74 +1,127 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-021",
   "name": "Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT)",
+  "title": "What: ventral stream",
+  "description": "Areas along the lower side of the brain recognize form and colour, then faces and objects, wherever they appear.",
   "category": "LONG_RANGE_WHITE_MATTER_TRACT",
   "primaryScale": "L7",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "V1",
       "entityId": "ANAT-CALCARINE-SULCUS",
+      "label": "First visual area (V1)",
       "mniMm": [
-        12.0,
-        -84.0,
-        4.0
+        12,
+        -84,
+        4
       ]
     },
     {
       "index": 1,
+      "key": "V2",
       "entityId": "ANAT-OCCIPITAL-LOBE",
+      "label": "Second visual area (V2)",
       "mniMm": [
-        18.0,
-        -82.0,
-        8.0
+        16,
+        -90,
+        -4
       ]
     },
     {
       "index": 2,
-      "entityId": "ANAT-FUSIFORM-GYRUS",
+      "key": "V4",
+      "entityId": "ANAT-OCCIPITAL-LOBE",
+      "label": "Colour and form (V4)",
       "mniMm": [
-        38.0,
-        -52.0,
-        -18.0
+        28,
+        -74,
+        -10
       ]
     },
     {
       "index": 3,
-      "entityId": "ANAT-TEMPORAL-LOBE",
+      "key": "FUS",
+      "entityId": "ANAT-FUSIFORM-GYRUS",
+      "label": "Fusiform gyrus",
       "mniMm": [
-        48.0,
-        -18.0,
-        -12.0
+        38,
+        -52,
+        -18
+      ]
+    },
+    {
+      "index": 4,
+      "key": "IT",
+      "entityId": "ANAT-TEMPORAL-LOBE",
+      "label": "Lower temporal cortex",
+      "mniMm": [
+        50,
+        -22,
+        -24
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-CALCARINE-SULCUS",
-      "target": "ANAT-OCCIPITAL-LOBE",
+      "source": "V1",
+      "target": "V2",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 1.5
+      "pathway": "Edges",
+      "estimatedDelayMs": 2.4
     },
     {
-      "source": "ANAT-OCCIPITAL-LOBE",
-      "target": "ANAT-FUSIFORM-GYRUS",
+      "source": "V2",
+      "target": "V4",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.41
+      "pathway": "Contours and colour",
+      "estimatedDelayMs": 3.71
     },
     {
-      "source": "ANAT-FUSIFORM-GYRUS",
-      "target": "ANAT-TEMPORAL-LOBE",
+      "source": "V4",
+      "target": "FUS",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 5.99
+      "pathway": "Parts of objects",
+      "estimatedDelayMs": 4.31
+    },
+    {
+      "source": "FUS",
+      "target": "IT",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Faces and objects",
+      "estimatedDelayMs": 5.27
+    },
+    {
+      "source": "IT",
+      "target": "V4",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Feedback: what is expected",
+      "estimatedDelayMs": 8.56
     }
   ],
   "references": [
     "REF-FELLEMAN-VANESSEN-1991"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

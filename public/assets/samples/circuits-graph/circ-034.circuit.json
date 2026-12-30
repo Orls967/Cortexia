@@ -1,44 +1,95 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-034",
   "name": "Synthetic Watts-Strogatz & Brunel In-Silico Benchmark Topology",
+  "title": "Random network for simulations",
+  "description": "An invented network for experiments on the computer: 80 % excitatory and 20 % inhibitory cells, connected at random. It shows how rhythm and irregular firing arise.",
   "category": "LARGE_SCALE_BRAIN_NETWORK",
   "primaryScale": "L8",
+  "connectivityProvenance": "SYNTHETIC_SIMULATION",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
-      "entityId": "ANAT-NEOCORTEX-L23",
-      "mniMm": [
-        -5.3,
-        -41.5,
-        -0.8
+      "key": "IN",
+      "entityId": null,
+      "label": "Random input",
+      "positionUm": [
+        -330,
+        900
       ]
     },
     {
       "index": 1,
+      "key": "E",
+      "entityId": "ANAT-NEOCORTEX-L23",
+      "label": "Excitatory cells, 80 %",
+      "positionUm": [
+        -80,
+        600
+      ]
+    },
+    {
+      "index": 2,
+      "key": "I",
       "entityId": "ANAT-NEOCORTEX-L456",
-      "mniMm": [
-        28.8,
-        -22.3,
-        -13.7
+      "label": "Inhibitory cells, 20 %",
+      "positionUm": [
+        160,
+        1150
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-NEOCORTEX-L23",
-      "target": "ANAT-NEOCORTEX-L456",
+      "source": "IN",
+      "target": "E",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Poisson spikes",
+      "pathway": "Background",
+      "estimatedDelayMs": 1.78
+    },
+    {
+      "source": "IN",
+      "target": "I",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Poisson spikes",
+      "pathway": "Background",
+      "estimatedDelayMs": 2.1
+    },
+    {
+      "source": "E",
+      "target": "I",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Excitatory weight J",
+      "pathway": "Each cell gets input from 10 % of the others",
+      "estimatedDelayMs": 2.2
+    },
+    {
+      "source": "I",
+      "target": "E",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.87
+      "neurotransmitter": "Inhibitory weight −gJ",
+      "pathway": "Stronger than excitation when g > 4",
+      "estimatedDelayMs": 2.2
     }
   ],
   "references": [
     "REF-WATTS-STROGATZ-1998",
     "REF-BRUNEL-2000"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

@@ -1,59 +1,85 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-002",
   "name": "Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal)",
+  "title": "Feedforward inhibition",
+  "description": "The same input excites a pyramidal cell and a basket cell. The basket cell inhibits the pyramidal cell a few milliseconds later, so only well-timed input makes it fire.",
   "category": "LOCAL_MICROCIRCUIT_MOTIF",
   "primaryScale": "L5",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "IN",
       "entityId": "ANAT-THALAMUS",
-      "mniMm": [
-        12.0,
-        -18.0,
-        8.0
+      "label": "Input from the thalamus",
+      "positionUm": [
+        -250,
+        2200
       ]
     },
     {
       "index": 1,
+      "key": "PV",
       "entityId": "CELL-INTERNEURON-PV-BASKET",
-      "mniMm": [
-        25.2,
-        28.2,
-        -17.6
+      "label": "Basket cell (PV)",
+      "positionUm": [
+        -170,
+        620
       ]
     },
     {
       "index": 2,
+      "key": "PYR",
       "entityId": "CELL-PYRAMIDAL-L23",
-      "mniMm": [
-        -11.2,
-        39.7,
-        -9.4
+      "label": "Pyramidal cell",
+      "positionUm": [
+        120,
+        700
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-THALAMUS",
-      "target": "CELL-INTERNEURON-PV-BASKET",
-      "sign": -1,
+      "source": "IN",
+      "target": "PYR",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 9.07
+      "pathway": "Direct excitation",
+      "estimatedDelayMs": 4.09
     },
     {
-      "source": "CELL-INTERNEURON-PV-BASKET",
-      "target": "CELL-PYRAMIDAL-L23",
-      "sign": -1,
+      "source": "IN",
+      "target": "PV",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 6.51
+      "pathway": "Fast and strong",
+      "estimatedDelayMs": 4.16
+    },
+    {
+      "source": "PV",
+      "target": "PYR",
+      "type": "inhibitory",
+      "sign": -1,
+      "neurotransmitter": "GABA",
+      "pathway": "Inhibits the cell body after 1 to 3 ms",
+      "estimatedDelayMs": 1.6
     }
   ],
   "references": [
     "REF-DOUGLAS-MARTIN-2004"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

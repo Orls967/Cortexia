@@ -2,7 +2,8 @@ import { useFrame, useThree } from '@react-three/fiber';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { useLoaded } from '../components/media/useLoaded';
-import { assetUrl, loadAssetJson } from '../data/assets';
+import { loadAssetJson } from '../data/assets';
+import { Sprite } from './common/parts';
 import type { StudioClip } from './common/tour';
 import { clearHoverTarget, scheduleHoverTarget, useSelectionStore } from '../stores/selectionStore';
 import { StudioViewport, type CameraPreset } from './common/StudioViewport';
@@ -61,14 +62,6 @@ const TRANSMITTERS: Record<Transmitter, { id: string; name: string; color: strin
   gaba: { id: 'MOL-NT-GABA', name: 'GABA', color: '#A855F7', open: '5. GABA-A receptors open for chloride', end: '6. GAT transporters take GABA up', say: 'The main inhibitory transmitter crosses a cleft of about 20 nm.' },
   dopamine: { id: 'MOL-NT-DOPAMINE', name: 'Dopamine', color: '#F59E0B', open: '5. No channel opens: dopamine receptors use G proteins', end: '6. DAT takes dopamine back into the nerve ending', say: 'Dopamine also acts on receptors outside the cleft. None of its receptors is a channel.' },
 };
-
-/** A small picture that always faces the reader: ions and vesicle contents. */
-function Sprite({ file, at, size = 0.5, bob = 0 }: { file: string; at: [number, number, number]; size?: number; bob?: number }) {
-  const ref = useRef<THREE.Sprite | null>(null);
-  const { data: map } = useLoaded(`sprite-${file}`, () => new THREE.TextureLoader().loadAsync(assetUrl(`textures/${file}.png`)).then((t) => { t.colorSpace = THREE.SRGBColorSpace; return t; }));
-  useFrame(({ clock }) => { if (ref.current && bob) ref.current.position.y = at[1] + bob * ((clock.getElapsedTime() * 0.6 + at[0]) % 1); });
-  return map ? <sprite ref={ref} position={at} scale={[size, size, size]} raycast={() => null}><spriteMaterial map={map} transparent depthWrite={false} toneMapped={false} /></sprite> : null;
-}
 
 /** Cuts the whole scene at one plane. */
 function SceneCut({ normal, constant }: { normal: [number, number, number]; constant: number }) {

@@ -1,59 +1,85 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-004",
   "name": "Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft)",
+  "title": "Inhibition of the far dendrites",
+  "description": "When a layer 5 pyramidal cell fires repeatedly, Martinotti cells become more and more active. They inhibit its dendrites in layer 1.",
   "category": "LOCAL_MICROCIRCUIT_MOTIF",
   "primaryScale": "L5",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate",
     "GABA"
   ],
+  "units": {
+    "position": "micrometre: x across, depth below the cortical surface",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line) divided by 0.5 m/s. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "PYR",
       "entityId": "CELL-PYRAMIDAL-L5",
-      "mniMm": [
-        9.1,
-        -40.5,
-        -5.0
+      "label": "Pyramidal cell, layer 5",
+      "positionUm": [
+        -120,
+        1250
       ]
     },
     {
       "index": 1,
+      "key": "SST",
       "entityId": "CELL-INTERNEURON-SST",
-      "mniMm": [
-        33.7,
-        -5.4,
-        9.2
+      "label": "Martinotti cell (SST)",
+      "positionUm": [
+        190,
+        1000
       ]
     },
     {
       "index": 2,
+      "key": "TUFT",
       "entityId": "ANAT-NEOCORTEX-L23",
-      "mniMm": [
-        17.2,
-        36.2,
-        17.6
+      "label": "Its dendrites in layer 1",
+      "positionUm": [
+        -120,
+        90
       ]
     }
   ],
   "edges": [
     {
-      "source": "CELL-PYRAMIDAL-L5",
-      "target": "CELL-INTERNEURON-SST",
-      "sign": -1,
+      "source": "PYR",
+      "target": "SST",
+      "type": "excitatory",
+      "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.53
+      "pathway": "Grows stronger with repeated spikes",
+      "estimatedDelayMs": 1.8
     },
     {
-      "source": "CELL-INTERNEURON-SST",
-      "target": "ANAT-NEOCORTEX-L23",
+      "source": "SST",
+      "target": "TUFT",
+      "type": "inhibitory",
       "sign": -1,
-      "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 7.59
+      "neurotransmitter": "GABA",
+      "pathway": "Weakens calcium and NMDA spikes",
+      "estimatedDelayMs": 2.92
+    },
+    {
+      "source": "TUFT",
+      "target": "PYR",
+      "type": "same_axon_or_cell",
+      "sign": 0,
+      "neurotransmitter": null,
+      "pathway": "Same cell: current runs down the main dendrite",
+      "estimatedDelayMs": 2.32
     }
   ],
   "references": [
     "REF-TSODYKS-1997"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }

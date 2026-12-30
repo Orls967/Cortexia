@@ -1,42 +1,78 @@
 {
+  "schemaVersion": "1.1.0",
+  "artifactType": "CORTEXIA_CIRCUIT_GRAPH",
   "circuitId": "CIRC-008",
   "name": "Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft)",
+  "title": "Direct path to CA1",
+  "description": "Layer 3 of the entorhinal cortex reaches CA1 without the detour through the dentate gyrus and CA3. CA1 can compare what is happening now with what CA3 recalls.",
   "category": "REGIONAL_CANONICAL_CIRCUIT",
   "primaryScale": "L6",
+  "connectivityProvenance": "EMPIRICAL_STRUCTURAL",
   "dominantNeurotransmitters": [
     "Glutamate"
   ],
+  "units": {
+    "position": "millimetre: MNI x right, y front, z up",
+    "delay": "millisecond"
+  },
+  "delayMethod": "Estimate: 1 ms per synapse plus path length (straight line × 1.3) divided by 10 m/s, or 1 m/s for modulating fibres. Not measured.",
   "nodes": [
     {
       "index": 0,
+      "key": "EC",
       "entityId": "ANAT-ENTORHINAL-CORTEX",
+      "label": "Entorhinal cortex, layer 3",
       "mniMm": [
-        22.0,
-        -10.0,
-        -26.0
+        22,
+        -10,
+        -26
       ]
     },
     {
       "index": 1,
-      "entityId": "ANAT-HIPPOCAMPUS-CA1",
+      "key": "CA3",
+      "entityId": "ANAT-HIPPOCAMPUS-CA3",
+      "label": "CA3",
       "mniMm": [
-        27.0,
-        -23.0,
-        -14.0
+        24,
+        -18,
+        -13
+      ]
+    },
+    {
+      "index": 2,
+      "key": "CA1",
+      "entityId": "ANAT-HIPPOCAMPUS-CA1",
+      "label": "CA1",
+      "mniMm": [
+        27,
+        -23,
+        -14
       ]
     }
   ],
   "edges": [
     {
-      "source": "ANAT-ENTORHINAL-CORTEX",
-      "target": "ANAT-HIPPOCAMPUS-CA1",
+      "source": "EC",
+      "target": "CA1",
+      "type": "excitatory",
       "sign": 1,
       "neurotransmitter": "Glutamate",
-      "estimatedDelayMs": 3.06
+      "pathway": "Temporoammonic path, to the outermost dendrites",
+      "estimatedDelayMs": 3.39
+    },
+    {
+      "source": "CA3",
+      "target": "CA1",
+      "type": "excitatory",
+      "sign": 1,
+      "neurotransmitter": "Glutamate",
+      "pathway": "Schaffer collaterals, for comparison",
+      "estimatedDelayMs": 1.77
     }
   ],
   "references": [
     "REF-SQUIRE-2004"
   ],
-  "schemaVersion": "1.0.0"
+  "license": "MIT"
 }
