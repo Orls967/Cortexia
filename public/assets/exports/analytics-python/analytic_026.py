@@ -1,34 +1,42 @@
-"""CORTEXIA v1.0.0 — SciPy/NumPy Reference Verification Script
-Method: ANALYTIC-026 — Akaike & Bayesian Information Criterion (AIC / BIC) Model Selection
-Category: STATISTICAL_INFERENCE | Equation: EQ-108
-Input: Competing fitted models {M_1, M_2, ...} with parameter counts k_i, sample size n, and log-likelihoods
-Output: AIC, finite-sample AICc, BIC, Delta_AIC, and Akaike model weights
+"""ANALYTIC-026: Akaike & Bayesian Information Criterion (AIC / BIC) Model Selection.
+
+Recomputes the method with NumPy/SciPy on the test data of the CORTEXIA library
+and compares the result with the values from the app's own TypeScript kernel.
+
+Usage: python analytic_026.py [gt-analytic-026.json]
 """
-from __future__ import annotations
+import json
+import sys
+from pathlib import Path
+
 import numpy as np
-from scipy import signal, stats
 
 
-def reference_run(seed: int = 42) -> dict:
-    rng = np.random.default_rng(seed)
-    fs = 250.0
-    t = np.arange(0.0, 4.0, 1.0 / fs)
-    x = np.sin(2.0 * np.pi * 10.0 * t) + 0.35 * np.sin(2.0 * np.pi * 24.0 * t) + rng.normal(0.0, 0.25, t.size)
+def compute(d):
+    x, y = np.array(d["x"]), np.array(d["y"])
+    n, aic, bic = x.size, [], []
+    for degree in (1, 2, 3):
+        sse = np.sum((y - np.polyval(np.polyfit(x, y, degree), x)) ** 2)
+        ll, k = -0.5 * n * (np.log(2 * np.pi * sse / n) + 1), degree + 2  # coefficients plus the noise variance
+        aic.append(2 * k - 2 * ll)
+        bic.append(k * np.log(n) - 2 * ll)
+    w = np.exp(-0.5 * (np.array(aic) - min(aic)))
+    return {"aic": aic, "bic": bic, "akaikeWeights": w / w.sum(), "bestDegree": int(np.argmin(bic)) + 1}
 
-    sos = signal.butter(4, [8.0, 12.0], btype="bandpass", fs=fs, output="sos")
-    y = signal.sosfiltfilt(sos, x)
-    freqs, psd = signal.welch(x, fs=fs, nperseg=256)
-    peak_hz = float(freqs[int(np.argmax(psd))])
-    z_stat = float(stats.zscore(y).std())
 
-    return {
-        "methodId": "ANALYTIC-026",
-        "equationId": "EQ-108",
-        "peakFreqHz": round(peak_hz, 3),
-        "filteredRms": round(float(np.sqrt(np.mean(y ** 2))), 4),
-        "zStd": round(z_stat, 4),
-    }
+def main():
+    default = Path(__file__).resolve().parents[2] / "samples" / "analytics-groundtruth" / "gt-analytic-026.json"
+    case = json.loads(Path(sys.argv[1] if len(sys.argv) > 1 else default).read_text())
+    result, failed = compute(case["input"]), 0
+    for key, want in case["expected"].items():
+        got, ref = np.asarray(result[key], float), np.asarray(want["value"], float)
+        scale = max(np.abs(ref).max(), 1e-6)
+        ok = got.shape == ref.shape and np.abs(got - ref).max() <= want["relativeTolerance"] * scale
+        failed += not ok
+        shown = f"{got:.6g} (app: {ref:.6g})" if got.ndim == 0 else f"{got.size} values, largest difference {np.abs(got - ref).max():.2g}"
+        print(f"{'ok  ' if ok else 'FAIL'} {key}: {shown}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    print(reference_run())
+    sys.exit(main())

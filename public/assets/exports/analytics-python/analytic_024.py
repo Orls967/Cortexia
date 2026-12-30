@@ -1,34 +1,44 @@
-"""CORTEXIA v1.0.0 — SciPy/NumPy Reference Verification Script
-Method: ANALYTIC-024 — Two-Sample Permutation Test & Benjamini-Hochberg FDR Correction
-Category: STATISTICAL_INFERENCE | Equation: EQ-106
-Input: Two sample groups (A, B) or vector of m hypothesis p-values, target q_FDR (0.05)
-Output: Exact/Monte-Carlo permutation p-value, BH critical thresholds, and FDR-adjusted q-values
+"""ANALYTIC-024: Two-Sample Permutation Test & Benjamini-Hochberg FDR Correction.
+
+Recomputes the method with NumPy/SciPy on the test data of the CORTEXIA library
+and compares the result with the values from the app's own TypeScript kernel.
+
+Usage: python analytic_024.py [gt-analytic-024.json]
 """
-from __future__ import annotations
+import json
+import sys
+from pathlib import Path
+
 import numpy as np
-from scipy import signal, stats
+from scipy import stats
 
 
-def reference_run(seed: int = 42) -> dict:
-    rng = np.random.default_rng(seed)
-    fs = 250.0
-    t = np.arange(0.0, 4.0, 1.0 / fs)
-    x = np.sin(2.0 * np.pi * 10.0 * t) + 0.35 * np.sin(2.0 * np.pi * 24.0 * t) + rng.normal(0.0, 0.25, t.size)
+def compute(d):
+    a, b = np.array(d["groupA"]), np.array(d["groupB"])
+    rng = np.random.default_rng(42)
+    pool, n, obs = np.concatenate([a, b]), a.size, a.mean() - b.mean()
+    perm = np.array([(lambda s: s[:n].mean() - s[n:].mean())(rng.permutation(pool)) for _ in range(20000)])
+    p = np.array(d["pValues"])
+    order = np.argsort(p)
+    q = np.minimum.accumulate((p[order] * p.size / np.arange(1, p.size + 1))[::-1])[::-1]
+    adjusted = np.empty_like(q)
+    adjusted[order] = np.minimum(q, 1)
+    return {"meanDifference": obs, "permutationP": (np.sum(np.abs(perm) >= abs(obs) - 1e-12) + 1) / 20001, "welchT": stats.ttest_ind(a, b, equal_var=False)[0], "adjustedP": adjusted, "discoveries": int(np.sum(adjusted <= 0.05))}
 
-    sos = signal.butter(4, [8.0, 12.0], btype="bandpass", fs=fs, output="sos")
-    y = signal.sosfiltfilt(sos, x)
-    freqs, psd = signal.welch(x, fs=fs, nperseg=256)
-    peak_hz = float(freqs[int(np.argmax(psd))])
-    z_stat = float(stats.zscore(y).std())
 
-    return {
-        "methodId": "ANALYTIC-024",
-        "equationId": "EQ-106",
-        "peakFreqHz": round(peak_hz, 3),
-        "filteredRms": round(float(np.sqrt(np.mean(y ** 2))), 4),
-        "zStd": round(z_stat, 4),
-    }
+def main():
+    default = Path(__file__).resolve().parents[2] / "samples" / "analytics-groundtruth" / "gt-analytic-024.json"
+    case = json.loads(Path(sys.argv[1] if len(sys.argv) > 1 else default).read_text())
+    result, failed = compute(case["input"]), 0
+    for key, want in case["expected"].items():
+        got, ref = np.asarray(result[key], float), np.asarray(want["value"], float)
+        scale = max(np.abs(ref).max(), 1e-6)
+        ok = got.shape == ref.shape and np.abs(got - ref).max() <= want["relativeTolerance"] * scale
+        failed += not ok
+        shown = f"{got:.6g} (app: {ref:.6g})" if got.ndim == 0 else f"{got.size} values, largest difference {np.abs(got - ref).max():.2g}"
+        print(f"{'ok  ' if ok else 'FAIL'} {key}: {shown}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    print(reference_run())
+    sys.exit(main())

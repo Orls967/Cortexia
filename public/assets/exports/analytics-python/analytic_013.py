@@ -1,34 +1,39 @@
-"""CORTEXIA v1.0.0 — SciPy/NumPy Reference Verification Script
-Method: ANALYTIC-013 — Spike-Triggered Average (STA) Linear Filter Estimation
-Category: SPIKE_TRAIN_ANALYTICS | Equation: EQ-098
-Input: Continuous stimulus waveform s(t) and spike times {t^(f)}, pre-spike lag window [0, tau_max]
-Output: Average pre-spike stimulus waveform STA(tau)
+"""ANALYTIC-013: Spike-Triggered Average (STA) Linear Filter Estimation.
+
+Recomputes the method with NumPy/SciPy on the test data of the CORTEXIA library
+and compares the result with the values from the app's own TypeScript kernel.
+
+Usage: python analytic_013.py [gt-analytic-013.json]
 """
-from __future__ import annotations
+import json
+import sys
+from pathlib import Path
+
 import numpy as np
-from scipy import signal, stats
 
 
-def reference_run(seed: int = 42) -> dict:
-    rng = np.random.default_rng(seed)
-    fs = 250.0
-    t = np.arange(0.0, 4.0, 1.0 / fs)
-    x = np.sin(2.0 * np.pi * 10.0 * t) + 0.35 * np.sin(2.0 * np.pi * 24.0 * t) + rng.normal(0.0, 0.25, t.size)
+def compute(d):
+    s, fs = np.array(d["stimulus"]), d["samplingRateHz"]
+    n = round(d["windowMs"] * fs / 1000)
+    idx = np.floor(np.array(d["spikeTimesMs"]) * fs / 1000 + 0.5).astype(int)
+    idx = idx[(idx >= n) & (idx < s.size)]
+    sta = np.mean([s[i - n:i + 1][::-1] for i in idx], axis=0)
+    return {"sta": sta, "peakLagMs": np.argmax(sta) * 1000 / fs, "spikesUsed": idx.size}
 
-    sos = signal.butter(4, [8.0, 12.0], btype="bandpass", fs=fs, output="sos")
-    y = signal.sosfiltfilt(sos, x)
-    freqs, psd = signal.welch(x, fs=fs, nperseg=256)
-    peak_hz = float(freqs[int(np.argmax(psd))])
-    z_stat = float(stats.zscore(y).std())
 
-    return {
-        "methodId": "ANALYTIC-013",
-        "equationId": "EQ-098",
-        "peakFreqHz": round(peak_hz, 3),
-        "filteredRms": round(float(np.sqrt(np.mean(y ** 2))), 4),
-        "zStd": round(z_stat, 4),
-    }
+def main():
+    default = Path(__file__).resolve().parents[2] / "samples" / "analytics-groundtruth" / "gt-analytic-013.json"
+    case = json.loads(Path(sys.argv[1] if len(sys.argv) > 1 else default).read_text())
+    result, failed = compute(case["input"]), 0
+    for key, want in case["expected"].items():
+        got, ref = np.asarray(result[key], float), np.asarray(want["value"], float)
+        scale = max(np.abs(ref).max(), 1e-6)
+        ok = got.shape == ref.shape and np.abs(got - ref).max() <= want["relativeTolerance"] * scale
+        failed += not ok
+        shown = f"{got:.6g} (app: {ref:.6g})" if got.ndim == 0 else f"{got.size} values, largest difference {np.abs(got - ref).max():.2g}"
+        print(f"{'ok  ' if ok else 'FAIL'} {key}: {shown}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    print(reference_run())
+    sys.exit(main())

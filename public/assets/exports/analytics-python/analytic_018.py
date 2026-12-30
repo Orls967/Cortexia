@@ -1,34 +1,58 @@
-"""CORTEXIA v1.0.0 — SciPy/NumPy Reference Verification Script
-Method: ANALYTIC-018 — Characteristic Path Length, Global Efficiency & Small-Worldness (sigma_SW)
-Category: NETWORK_SCIENCE | Equation: EQ-083
-Input: Adjacency matrix A_ij / W_ij and M=20 degree-preserving Maslov-Sneppen null graphs
-Output: Characteristic path length L, global efficiency E_glob, normalized gamma=C/C_rand, lambda=L/L_rand, and sigma_SW
+"""ANALYTIC-018: Characteristic Path Length, Global Efficiency & Small-Worldness (sigma_SW).
+
+Recomputes the method with NumPy/SciPy on the test data of the CORTEXIA library
+and compares the result with the values from the app's own TypeScript kernel.
+
+Usage: python analytic_018.py [gt-analytic-018.json]
 """
-from __future__ import annotations
+import json
+import sys
+from pathlib import Path
+
 import numpy as np
-from scipy import signal, stats
+from scipy.sparse.csgraph import shortest_path
 
 
-def reference_run(seed: int = 42) -> dict:
-    rng = np.random.default_rng(seed)
-    fs = 250.0
-    t = np.arange(0.0, 4.0, 1.0 / fs)
-    x = np.sin(2.0 * np.pi * 10.0 * t) + 0.35 * np.sin(2.0 * np.pi * 24.0 * t) + rng.normal(0.0, 0.25, t.size)
+def compute(d):
+    a = (np.array(d["weights"]) != 0).astype(float)
+    n, off = len(a), ~np.eye(len(a), dtype=bool)
 
-    sos = signal.butter(4, [8.0, 12.0], btype="bandpass", fs=fs, output="sos")
-    y = signal.sosfiltfilt(sos, x)
-    freqs, psd = signal.welch(x, fs=fs, nperseg=256)
-    peak_hz = float(freqs[int(np.argmax(psd))])
-    z_stat = float(stats.zscore(y).std())
+    def measures(m):
+        k, tri = m.sum(axis=1), np.diag(m @ m @ m)
+        dist = shortest_path(m, unweighted=True)[off]
+        return np.mean(np.divide(tri, k * (k - 1), out=np.zeros(n), where=k > 1)), dist[np.isfinite(dist)].mean(), np.mean(1 / dist)
 
-    return {
-        "methodId": "ANALYTIC-018",
-        "equationId": "EQ-083",
-        "peakFreqHz": round(peak_hz, 3),
-        "filteredRms": round(float(np.sqrt(np.mean(y ** 2))), 4),
-        "zStd": round(z_stat, 4),
-    }
+    c, length, eff = measures(a)
+    rng, cs, ls = np.random.default_rng(1), [], []
+    for _ in range(40):
+        r = a.copy()
+        for _ in range(10 * int(a.sum() / 2)):  # degree-preserving edge swaps
+            edges = np.argwhere(np.triu(r))
+            (p, q), (s, t) = edges[rng.choice(len(edges), 2, replace=False)]
+            if rng.random() < 0.5:
+                s, t = t, s
+            if len({p, q, s, t}) == 4 and not r[p, t] and not r[s, q]:
+                r[p, q] = r[q, p] = r[s, t] = r[t, s] = 0
+                r[p, t] = r[t, p] = r[s, q] = r[q, s] = 1
+        cr, lr, _ = measures(r)
+        cs.append(cr)
+        ls.append(lr)
+    return {"pathLength": length, "globalEfficiency": eff, "smallWorldSigma": (c / np.mean(cs)) / (length / np.mean(ls))}
+
+
+def main():
+    default = Path(__file__).resolve().parents[2] / "samples" / "analytics-groundtruth" / "gt-analytic-018.json"
+    case = json.loads(Path(sys.argv[1] if len(sys.argv) > 1 else default).read_text())
+    result, failed = compute(case["input"]), 0
+    for key, want in case["expected"].items():
+        got, ref = np.asarray(result[key], float), np.asarray(want["value"], float)
+        scale = max(np.abs(ref).max(), 1e-6)
+        ok = got.shape == ref.shape and np.abs(got - ref).max() <= want["relativeTolerance"] * scale
+        failed += not ok
+        shown = f"{got:.6g} (app: {ref:.6g})" if got.ndim == 0 else f"{got.size} values, largest difference {np.abs(got - ref).max():.2g}"
+        print(f"{'ok  ' if ok else 'FAIL'} {key}: {shown}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    print(reference_run())
+    sys.exit(main())

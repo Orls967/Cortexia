@@ -1,34 +1,37 @@
-"""CORTEXIA v1.0.0 — SciPy/NumPy Reference Verification Script
-Method: ANALYTIC-016 — Node Degree, In/Out Strength & Density Distribution
-Category: NETWORK_SCIENCE | Equation: EQ-081
-Input: Directed or undirected adjacency matrix A_ij / W_ij (N x N)
-Output: Per-node degree k_i, in/out strength s_i, graph density, and degree distribution P(k)
+"""ANALYTIC-016: Node Degree, In/Out Strength & Density Distribution.
+
+Recomputes the method with NumPy/SciPy on the test data of the CORTEXIA library
+and compares the result with the values from the app's own TypeScript kernel.
+
+Usage: python analytic_016.py [gt-analytic-016.json]
 """
-from __future__ import annotations
+import json
+import sys
+from pathlib import Path
+
 import numpy as np
-from scipy import signal, stats
 
 
-def reference_run(seed: int = 42) -> dict:
-    rng = np.random.default_rng(seed)
-    fs = 250.0
-    t = np.arange(0.0, 4.0, 1.0 / fs)
-    x = np.sin(2.0 * np.pi * 10.0 * t) + 0.35 * np.sin(2.0 * np.pi * 24.0 * t) + rng.normal(0.0, 0.25, t.size)
+def compute(d):
+    w = np.array(d["weights"])
+    a, n = w != 0, len(w)
+    # Entry [i, j] is the connection from node j to node i.
+    return {"inDegree": a.sum(axis=1), "outDegree": a.sum(axis=0), "inStrength": w.sum(axis=1), "density": a.sum() / (n * (n - 1))}
 
-    sos = signal.butter(4, [8.0, 12.0], btype="bandpass", fs=fs, output="sos")
-    y = signal.sosfiltfilt(sos, x)
-    freqs, psd = signal.welch(x, fs=fs, nperseg=256)
-    peak_hz = float(freqs[int(np.argmax(psd))])
-    z_stat = float(stats.zscore(y).std())
 
-    return {
-        "methodId": "ANALYTIC-016",
-        "equationId": "EQ-081",
-        "peakFreqHz": round(peak_hz, 3),
-        "filteredRms": round(float(np.sqrt(np.mean(y ** 2))), 4),
-        "zStd": round(z_stat, 4),
-    }
+def main():
+    default = Path(__file__).resolve().parents[2] / "samples" / "analytics-groundtruth" / "gt-analytic-016.json"
+    case = json.loads(Path(sys.argv[1] if len(sys.argv) > 1 else default).read_text())
+    result, failed = compute(case["input"]), 0
+    for key, want in case["expected"].items():
+        got, ref = np.asarray(result[key], float), np.asarray(want["value"], float)
+        scale = max(np.abs(ref).max(), 1e-6)
+        ok = got.shape == ref.shape and np.abs(got - ref).max() <= want["relativeTolerance"] * scale
+        failed += not ok
+        shown = f"{got:.6g} (app: {ref:.6g})" if got.ndim == 0 else f"{got.size} values, largest difference {np.abs(got - ref).max():.2g}"
+        print(f"{'ok  ' if ok else 'FAIL'} {key}: {shown}")
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
-    print(reference_run())
+    sys.exit(main())
