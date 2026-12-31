@@ -46,6 +46,7 @@ This log records foundational architectural, scientific, numerical, UX, and depl
 ### ADR-004 — Five Work Environments Integrating Twelve Modules
 - **Context:** Twelve flat top-level navigation tabs degrade learnability and hide cross-scale workflows.
 - **Decision:** Organize the primary shell around 5 Work Environments (`Explore`, `Laboratory`, `Analytics`, `Knowledge`, `Research`) while exposing all 12 domain modules as navigable lenses and deep links inside those environments.
+- **Consequences:** Since December 2026 a sixth environment, `Learn`, holds lessons, quizzes, flashcards, problems and worksheets for the same 12 modules.
 
 ### ADR-006 — Off-Main-Thread Simulation & Benchmark-Gated Rust/WASM
 - **Context:** Stiff ODE integration (Hodgkin–Huxley at `dt = 0.01 ms`), 1000+ neuron SNNs, and multichannel STFT/wavelet transforms would drop Three.js below 60 fps if run on the UI thread.

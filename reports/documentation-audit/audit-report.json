@@ -6,10 +6,10 @@
   "errorCount": 0,
   "errors": [],
   "markdownMetrics": {
-    "markdownFileCount": 71,
-    "uniqueDocumentIds": 69,
-    "totalMarkdownLines": 5091,
-    "totalMarkdownWords": 53015
+    "markdownFileCount": 79,
+    "uniqueDocumentIds": 70,
+    "totalMarkdownLines": 9817,
+    "totalMarkdownWords": 127473
   },
   "schemaAndRegistryMetrics": {
     "schemaFileCount": 24,

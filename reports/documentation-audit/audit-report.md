@@ -44,12 +44,12 @@ All 17 automated Phase 0 audit checks (Markdown inventory, non-empty verificatio
 
 ## 3. Seventeen Automated Audit Checks Summary
 
-1. **Markdown Inventory:** `71` files (`5091` lines, `53015` words).
+1. **Markdown Inventory:** `79` files (`9817` lines, `127473` words).
 2. **Empty-Document Check:** `PASSED` (`0` empty or stub files).
 3. **Relative Link Check:** `PASSED` (`0` broken relative file links).
 4. **Internal Anchor Check:** `PASSED` (`0` broken `#anchor` links).
 5. **Duplicate ID Check:** `PASSED` (`0` duplicate document or entity IDs).
-6. **Required Metadata & Sections:** `PASSED` (`69` unique `DOC-*` IDs).
+6. **Required Metadata & Sections:** `PASSED` (`70` unique `DOC-*` IDs).
 7. **JSON Syntax Check:** `PASSED` across all schemas, fixtures, and registries.
 8. **JSON Schema Draft 2020-12 Validation:** `PASSED` (`24` schemas, `6` valid fixtures passed, `4` invalid fixtures rejected as expected).
 9. **Cross-Registry Foreign-Key Consistency:** `PASSED` (`0` dangling references).

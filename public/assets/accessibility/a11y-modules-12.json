@@ -1,57 +1,68 @@
 {
   "manifestId": "a11y-modules-12",
-  "title": "Screen-Reader Long Descriptions for All 12 CORTEXIA Modules",
-  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
+  "title": "Descriptions of the 12 modules for screen readers",
+  "standard": "WCAG 2.2",
   "entryCount": 12,
   "entries": [
     {
       "id": "MOD-01",
-      "longDescription": "CORTEXIA Module 01 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Observatory",
+      "longDescription": "The nine scales of the brain as a wheel and as a list. Choosing a scale opens the matching studio or page."
     },
     {
       "id": "MOD-02",
-      "longDescription": "CORTEXIA Module 02 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Neuroanatomy",
+      "longDescription": "A 3D brain with a list of all structures. Every structure in the picture can also be chosen from the list, and a flat map replaces the 3D view on request."
     },
     {
       "id": "MOD-03",
-      "longDescription": "CORTEXIA Module 03 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Cells",
+      "longDescription": "A 3D neuron or glial cell with a list of cell types, their drawings and firing patterns. Text and tables repeat what the pictures show."
     },
     {
       "id": "MOD-04",
-      "longDescription": "CORTEXIA Module 04 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Molecules",
+      "longDescription": "Channels, receptors and transmitters with structure drawings, current curves and a table of values."
     },
     {
       "id": "MOD-05",
-      "longDescription": "CORTEXIA Module 05 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Synapses",
+      "longDescription": "The steps of synaptic transmission in 3D, controlled with a slider, and curves of short-term and long-term plasticity."
     },
     {
       "id": "MOD-06",
-      "longDescription": "CORTEXIA Module 06 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Circuits and networks",
+      "longDescription": "Circuit diagrams, a network of 68 brain regions in 3D and matrices. The region table gives the same values as text."
     },
     {
       "id": "MOD-07",
-      "longDescription": "CORTEXIA Module 07 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Neurophysiology",
+      "longDescription": "The action potential in phases, conduction along an axon and brain rhythms, each with labelled curves."
     },
     {
       "id": "MOD-08",
-      "longDescription": "CORTEXIA Module 08 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Computational Lab",
+      "longDescription": "28 models. Every setting is a labelled number field and slider; results appear as curves and as a table of values that can be downloaded."
     },
     {
       "id": "MOD-09",
-      "longDescription": "CORTEXIA Module 09 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Systems",
+      "longDescription": "Sensory, motor, autonomic and reward systems as step-by-step pathways with text for every station."
     },
     {
       "id": "MOD-10",
-      "longDescription": "CORTEXIA Module 10 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Cognition",
+      "longDescription": "Memory, attention, language and decisions, with experiments that can be done with the keyboard."
     },
     {
       "id": "MOD-11",
-      "longDescription": "CORTEXIA Module 11 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Signal analysis",
+      "longDescription": "Filters, spectra, spike trains, networks and statistics for built-in data or your own CSV file. Every chart has axis labels, units and a table of results."
     },
     {
       "id": "MOD-12",
-      "longDescription": "CORTEXIA Module 12 interactive neuroscience workspace with keyboard-accessible UCES Inspector and non-clinical disclaimer."
+      "altText": "Knowledge library",
+      "longDescription": "Search, equations, data sets, sources and glossary. Equations are available to screen readers as MathML."
     }
-  ],
-  "schemaVersion": "1.0.0"
+  ]
 }
