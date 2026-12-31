@@ -52,7 +52,7 @@ const SUB_RAILS: Record<string, { label: string; to: string; tag: string }[]> = 
     { label: 'Spike Train Suite', to: '/analytics/spikes', tag: 'SPIKE' },
     { label: 'Network & Graph Suite', to: '/analytics/networks', tag: 'GRAPH' },
     { label: 'Statistics & Inference', to: '/analytics/stats', tag: 'STATS' },
-    { label: 'CSV Dataset Importer', to: '/analytics/import', tag: 'CSV' },
+    { label: 'Open Your Own Data', to: '/analytics/import', tag: 'CSV' },
   ],
   knowledge: [
     { label: 'Library Home', to: '/knowledge', tag: 'MOD-12' },

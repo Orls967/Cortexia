@@ -7,7 +7,7 @@ export function parseSwc(text: string): SwcNode[] {
   const at = new Map(rows.map((r, i) => [r[0]!, i]));
   return rows.map(([, type, x, y, z, r, p], i) => {
     const parent = p === -1 ? -1 : at.get(p!) ?? NaN;
-    if (!(parent < i)) throw new Error('This SWC file is not sorted from the root outwards.');
+    if (!(parent < i)) throw new Error('This SWC file has a loop or a missing parent: every point must come after its parent.');
     return { type: type!, x: x!, y: y!, z: z!, r: r!, parent };
   });
 }

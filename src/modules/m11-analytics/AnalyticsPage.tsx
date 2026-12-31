@@ -1,14 +1,30 @@
 import { useEffect, useMemo, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { CurvePlot } from '../../components/charts/CurvePlot';
 import { HeatmapCanvas } from '../../components/charts/HeatmapCanvas';
 import { formatNum } from '../../components/charts/palette';
 import { RasterCanvasPlot } from '../../components/charts/RasterCanvasPlot';
 import { TraceCanvasPlot } from '../../components/charts/TraceCanvasPlot';
+import { AssetImage } from '../../components/media/AssetImage';
+import { Calculators } from '../../components/media/Calculators';
+import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { CANONICAL_BANDS } from '../../kernels/analytics/fft';
+import type { DataItem } from '../../data/importData';
 import { getDatasetPayload, useAnalyticsStore } from '../../stores/analyticsStore';
+import { columnsAsText, ImportPanel } from './ImportPanel';
+import { MethodGuide, type Workspace } from './MethodGuide';
+import { RecordingDevices } from './RecordingDevices';
+import { SignalPair } from './SignalPair';
+
+const HEADERS: Record<string, [file: string, alt: string]> = {
+  signals: ['ws-signals-pipeline', 'From the raw signal to rhythms: load, clean, filter, spectrum, time and frequency, average'],
+  spikes: ['ws-spikes-pipeline', 'From spike times to codes: load, raster, intervals, counts, response, pairs'],
+  networks: ['ws-networks-pipeline', 'From a matrix to network values: load, links, neighbours, paths, groups, lesions'],
+  stats: ['ws-stats-pipeline', 'From numbers to a careful answer: look, describe, compare, relate, uncertainty, choose'],
+  import: ['ws-import-schema-map', 'What happens to your file: read, recognize, check, units, report, open'],
+};
 
 export function AnalyticsPage() {
   const { workspace = 'signals' } = useParams();
@@ -24,14 +40,22 @@ export function AnalyticsPage() {
   const errorMessage = useAnalyticsStore((s) => s.errorMessage);
 
   const selectDataset = useAnalyticsStore((s) => s.selectDataset);
-  const importCsv = useAnalyticsStore((s) => s.importCsv);
+  const go = useNavigate();
+  const addItem = useAnalyticsStore((s) => s.addItem);
+  const signalNote = useAnalyticsStore((s) => s.signalNote);
+  const spikeDatasetId = useAnalyticsStore((s) => s.spikeDatasetId);
+  const matrixDatasetId = useAnalyticsStore((s) => s.matrixDatasetId);
+  const keepPercent = useAnalyticsStore((s) => s.keepPercent);
+  const setKeepPercent = useAnalyticsStore((s) => s.setKeepPercent);
+  const statsInput = useAnalyticsStore((s) => s.statsInput);
+  const setStatsInput = useAnalyticsStore((s) => s.setStatsInput);
   const runSignalSuite = useAnalyticsStore((s) => s.runSignalSuite);
   const runSpikeSuite = useAnalyticsStore((s) => s.runSpikeSuite);
   const runNetworkSuite = useAnalyticsStore((s) => s.runNetworkSuite);
   const runStatsSuite = useAnalyticsStore((s) => s.runStatsSuite);
 
   // Signal filter parameters
-  const [filterMode, setFilterMode] = useState<'none' | 'lowpass' | 'highpass' | 'bandpass' | 'notch'>('bandpass');
+  const [filterChoice, setFilterChoice] = useState<{ id: string; mode: 'none' | 'lowpass' | 'highpass' | 'bandpass' | 'notch' } | null>(null);
   const [lowHz, setLowHz] = useState(1);
   const [highHz, setHighHz] = useState(60);
   const [useFir, setUseFir] = useState(false);
@@ -43,22 +67,6 @@ export function AnalyticsPage() {
   const [unitA, setUnitA] = useState(0);
   const [unitB, setUnitB] = useState(1);
 
-  // CSV importer state
-  const [csvText, setCsvText] = useState(
-    'time_s,Ch1_alpha_beta,Ch2_theta\n' +
-    Array.from({ length: 256 }, (_, i) => {
-      const t = i / 128;
-      return `${t.toFixed(4)},${(15 * Math.sin(2 * Math.PI * 10 * t) + 5 * Math.sin(2 * Math.PI * 22 * t)).toFixed(3)},${(12 * Math.sin(2 * Math.PI * 6 * t)).toFixed(3)}`;
-    }).join('\n'),
-  );
-  const [csvName, setCsvName] = useState('sample_oscillation.csv');
-  const [csvFs, setCsvFs] = useState(128);
-  const [csvUnits, setCsvUnits] = useState('uV');
-  const [importStatus, setImportStatus] = useState<string | null>(null);
-
-  // Stats workbench state
-  const [groupAStr, setGroupAStr] = useState('12.1, 14.3, 13.8, 15.2, 11.9, 14.7, 13.5, 16.0');
-  const [groupBStr, setGroupBStr] = useState('8.4, 9.1, 7.9, 10.2, 8.8, 9.6, 7.5, 9.0');
   const [polyDeg, setPolyDeg] = useState(1);
 
   const tsDatasets = useMemo(() => datasets.filter((d) => d.kind === 'timeseries'), [datasets]);
@@ -66,21 +74,39 @@ export function AnalyticsPage() {
     () => tsDatasets.find((d) => d.id === activeDatasetId) ?? tsDatasets[0],
     [tsDatasets, activeDatasetId],
   );
+  // Brain waves start with a band-pass filter; fast recordings of cells start unfiltered, or their spikes would be cut off.
+  const filterMode = filterChoice && filterChoice.id === activeTsMeta?.id ? filterChoice.mode : activeTsMeta && activeTsMeta.samplingRateHz >= 1000 ? 'none' : 'bandpass';
   const activeTsPayload = activeTsMeta ? getDatasetPayload(activeTsMeta.id) : undefined;
-  const spikePayload = getDatasetPayload('DSET-020')?.spikes;
-  const netPayload = getDatasetPayload('DSET-021')?.matrix;
+  const spikePayload = getDatasetPayload(spikeDatasetId)?.spikes;
+  const spikeSets = datasets.filter((d) => d.kind === 'spikes'), matrixSets = datasets.filter((d) => d.kind === 'matrix');
+  const spikeMeta = spikeSets.find((d) => d.id === spikeDatasetId), matrixMeta = matrixSets.find((d) => d.id === matrixDatasetId);
+  const units = activeTsMeta?.channelUnits?.[activeChannelIdx] ?? activeTsMeta?.units ?? '';
+  const openItem = (item: DataItem) => {
+    if (item.kind === 'table') { const [x, y] = columnsAsText(item, item.numeric[0] ?? 0, item.numeric[1] ?? null); setStatsInput(x, y, item.title); return; }
+    const w = addItem(item);
+    if (w && w !== workspace) void go(`/analytics/${w}`);
+  };
+  const netPayload = getDatasetPayload(matrixDatasetId)?.matrix;
 
-  // Auto-run active workspace suite when first visited
+  const computeStats = () => {
+    const nums = (t: string) => Float64Array.from(t.split(/[,\s]+/).filter(Boolean).map(Number).filter(Number.isFinite)), x = nums(statsInput.x), y = nums(statsInput.y);
+    if (x.length >= 3) void runStatsSuite(x, y.length >= 3 ? y : undefined, polyDeg);
+  };
+
+  // Computes the open workspace whenever its dataset has no result yet
   useEffect(() => {
-    if (workspace === 'signals' && !signalResult && jobStatus === 'IDLE') {
+    if (jobStatus === 'RUNNING' || errorMessage) return;
+    if (workspace === 'signals' && !signalResult) {
       void runSignalSuite({ filterMode, lowHz, highHz, order: 4, useFir, demean: true, detrend: false, window: windowKind, welchSegLen: 512, stftWinLen: 256, waveletCycles });
-    } else if (workspace === 'spikes' && !spikeResult && jobStatus === 'IDLE') {
+    } else if (workspace === 'spikes' && !spikeResult) {
       void runSpikeSuite({ binMs, unitA, unitB });
-    } else if (workspace === 'networks' && !networkResult && jobStatus === 'IDLE') {
+    } else if (workspace === 'networks' && !networkResult) {
       void runNetworkSuite({ seed: 42, computeSmallWorld: true, computeLesion: true });
+    } else if (workspace === 'stats' && !statsResult && statsInput.from) {
+      computeStats();
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [workspace]);
+  }, [workspace, activeDatasetId, activeChannelIdx, spikeDatasetId, matrixDatasetId, keepPercent, signalResult, spikeResult, networkResult, statsResult, statsInput.from, jobStatus, errorMessage]);
 
   const tsTime = useMemo(() => {
     if (!signalResult || !activeTsMeta) return new Float64Array(0);
@@ -125,13 +151,15 @@ export function AnalyticsPage() {
           ['spikes', 'B. Spike Train Suite (Raster/ISI/PSTH/CCG/STA)'],
           ['networks', 'C. Graph & Connectome Metrics'],
           ['stats', 'D. Statistical Workbench'],
-          ['import', 'E. CSV Dataset Importer'],
+          ['import', 'E. Open Your Own Data'],
         ] as const).map(([k, lbl]) => (
           <Link key={k} to={`/analytics/${k}`} className={`cx-btn${workspace === k ? ' cx-btn-primary' : ''}`}>
             {lbl}
           </Link>
         ))}
       </div>
+
+      {HEADERS[workspace] && <div className="cx-strip" tabIndex={0} role="region" aria-label="Steps of this workspace"><AssetImage path={`illustrations/analytics-workspaces/${HEADERS[workspace][0]}.svg`} alt={HEADERS[workspace][1]} className="cx-plate wide" /></div>}
 
       {/* A. SIGNAL SUITE */}
       {workspace === 'signals' && activeTsMeta && (
@@ -145,14 +173,14 @@ export function AnalyticsPage() {
                 </select>
               </label>
               <label style={{ fontSize: 11, display: 'flex', flexDirection: 'column', gap: 2 }}>
-                Channel ({activeTsMeta.samplingRateHz} Hz, {activeTsMeta.units})
+                Channel ({activeTsMeta.samplingRateHz} Hz, {units})
                 <select className="cx-select" value={activeChannelIdx} onChange={(e) => selectDataset(activeTsMeta.id, Number(e.target.value))}>
-                  {activeTsMeta.channelNames.map((ch, idx) => <option key={ch} value={idx}>{ch}</option>)}
+                  {activeTsMeta.channelNames.map((ch, idx) => <option key={idx} value={idx}>{ch}</option>)}
                 </select>
               </label>
               <label style={{ fontSize: 11, display: 'flex', flexDirection: 'column', gap: 2 }}>
                 Filter
-                <select className="cx-select" value={filterMode} onChange={(e) => setFilterMode(e.target.value as typeof filterMode)}>
+                <select className="cx-select" value={filterMode} onChange={(e) => setFilterChoice({ id: activeTsMeta.id, mode: e.target.value as typeof filterMode })}>
                   <option value="none">None</option>
                   <option value="bandpass">Band-pass</option>
                   <option value="lowpass">Low-pass</option>
@@ -205,7 +233,7 @@ export function AnalyticsPage() {
             </div>
           </div>
 
-          <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{activeTsMeta.notes}</div>
+          <div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>{activeTsMeta.notes}{signalNote && <strong> {signalNote}</strong>}</div>
 
           {signalResult && (
             <>
@@ -217,7 +245,7 @@ export function AnalyticsPage() {
                 {signalResult.bandPowers.map((b) => (
                   <div key={b.key} className="cx-card" style={{ padding: 10 }}>
                     <div style={{ fontSize: 11, color: 'var(--text-secondary)' }}>{b.label}</div>
-                    <div className="tabular" style={{ fontSize: 16, fontWeight: 700 }}>{formatNum(b.power)} {activeTsMeta.units}²</div>
+                    <div className="tabular" style={{ fontSize: 16, fontWeight: 700 }}>{formatNum(b.power)} {units}²</div>
                   </div>
                 ))}
               </div>
@@ -226,11 +254,11 @@ export function AnalyticsPage() {
                 title={`Multichannel & Filtered Signal — ${activeTsMeta.channelNames[activeChannelIdx] ?? 'Ch 1'}`}
                 x={tsTime}
                 xLabel="time (s)"
-                yLabel={activeTsMeta.units}
+                yLabel={units}
                 series={[
-                  { key: 'filtered', label: 'Filtered', unit: activeTsMeta.units, data: signalResult.filtered },
+                  { key: 'filtered', label: 'Filtered', unit: units, data: signalResult.filtered },
                   ...(activeTsPayload?.channels?.[activeChannelIdx]
-                    ? [{ key: 'raw', label: 'Raw', unit: activeTsMeta.units, data: activeTsPayload.channels[activeChannelIdx]!, dashed: true }]
+                    ? [{ key: 'raw', label: 'Raw', unit: units, data: activeTsPayload.channels[activeChannelIdx]!, dashed: true }]
                     : []),
                 ]}
                 height={210}
@@ -240,7 +268,7 @@ export function AnalyticsPage() {
                 <CurvePlot
                   title="Welch Power Spectral Density (ANALYTIC-004)"
                   xLabel="frequency (Hz)"
-                  yLabel={`${activeTsMeta.units}²/Hz`}
+                  yLabel={`${units}²/Hz`}
                   curves={[{ key: 'psd', label: 'Welch PSD', curve: { x: signalResult.psd.freq, y: signalResult.psd.power } }]}
                 />
                 <HeatmapCanvas
@@ -266,15 +294,16 @@ export function AnalyticsPage() {
                   <CurvePlot
                     title={`Event-Related Potential Average (n=${erpResult.trials} trials, ANALYTIC-007)`}
                     xLabel="time relative to trigger (ms)"
-                    yLabel={activeTsMeta.units}
+                    yLabel={units}
                     curves={[{ key: 'erp', label: 'Mean ERP', curve: { x: erpResult.time, y: erpResult.mean } }]}
                   />
                 ) : (
-                  <div className="cx-card">No event triggers attached to this dataset for ERP averaging.</div>
+                  <div className="cx-card">This recording has no events, so there is no average response. You can add events from a BIDS file under “Open Your Own Data”.</div>
                 )}
               </div>
             </>
           )}
+          {activeTsPayload?.channels && activeTsPayload.channels.length > 1 && <SignalPair key={activeTsMeta.id} channels={activeTsPayload.channels} names={activeTsMeta.channelNames} fs={activeTsMeta.samplingRateHz} active={activeChannelIdx} />}
         </div>
       )}
 
@@ -283,7 +312,8 @@ export function AnalyticsPage() {
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div className="cx-card" style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap', justifyContent: 'space-between' }}>
             <div style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap' }}>
-              <ProvenanceBadge status="SYNTHETIC_BENCHMARK" />
+              <ProvenanceBadge status={spikeMeta?.provenance ?? 'SYNTHETIC_BENCHMARK'} />
+              <label style={{ fontSize: 12 }}>Dataset: <select className="cx-select" value={spikeDatasetId} onChange={(e) => selectDataset(e.target.value)}>{spikeSets.map((d) => <option key={d.id} value={d.id}>{d.title}</option>)}</select></label>
               <label style={{ fontSize: 12 }}>Bin (ms): <input type="number" className="cx-input tabular" style={{ width: 65 }} min={2} max={50} value={binMs} onChange={(e) => setBinMs(Number(e.target.value))} /></label>
               <label style={{ fontSize: 12 }}>Unit A: <input type="number" className="cx-input tabular" style={{ width: 65 }} min={0} max={spikePayload.nNeurons - 1} value={unitA} onChange={(e) => setUnitA(Number(e.target.value))} /></label>
               <label style={{ fontSize: 12 }}>Unit B: <input type="number" className="cx-input tabular" style={{ width: 65 }} min={0} max={spikePayload.nNeurons - 1} value={unitB} onChange={(e) => setUnitB(Number(e.target.value))} /></label>
@@ -294,7 +324,7 @@ export function AnalyticsPage() {
           </div>
 
           <RasterCanvasPlot
-            title="DSET-020 Balanced E/I Spiking Benchmark Raster"
+            title={`Raster: ${spikeMeta?.title ?? ''}`}
             spikes={{ times: spikePayload.times, ids: spikePayload.ids, n: spikePayload.nNeurons }}
             height={210}
           />
@@ -307,8 +337,8 @@ export function AnalyticsPage() {
                   ['CV_ISI (ANALYTIC-010)', formatNum(spikeResult.isi.cv)],
                   ['Local CV₂', formatNum(spikeResult.isi.cv2)],
                   ['Fano Factor (ANALYTIC-011)', formatNum(spikeResult.fano.fano)],
-                  ['Synchrony Index χ (ANALYTIC-015)', formatNum(spikeResult.synchronyChi)],
-                  ['CCG Peak Lag (ANALYTIC-014)', `${formatNum(spikeResult.ccg.peakLagMs)} ms`],
+                  ['Synchrony Index χ (ANALYTIC-015)', Number.isFinite(spikeResult.synchronyChi) ? formatNum(spikeResult.synchronyChi) : 'needs 2 neurons'],
+                  ['CCG Peak Lag (ANALYTIC-014)', spikePayload.nNeurons > 1 ? `${formatNum(spikeResult.ccg.peakLagMs)} ms` : 'needs 2 neurons'],
                 ].map(([k, v]) => (
                   <div key={String(k)} className="cx-card" style={{ padding: 10 }}>
                     <div style={{ fontSize: 11, color: 'var(--text-secondary)' }}>{k}</div>
@@ -331,12 +361,16 @@ export function AnalyticsPage() {
                   yLabel="count"
                   curves={[{ key: 'isi', label: 'ISI counts', curve: { x: spikeResult.isi.histogram.centers, y: spikeResult.isi.histogram.counts } }]}
                 />
+                {spikeResult.psth ? (
                 <CurvePlot
                   title={`PSTH (Unit ${unitA}, ANALYTIC-012)`}
                   xLabel="time from trigger (ms)"
                   yLabel="Hz"
                   curves={[{ key: 'psth', label: 'PSTH', curve: { x: spikeResult.psth.t, y: spikeResult.psth.rate } }]}
                 />
+                ) : (
+                  <div className="cx-card">These spikes have no stimulus times, so there is no response to a stimulus. The test data of the method “Response to a stimulus” below has them.</div>
+                )}
                 <CurvePlot
                   title={`Cross-Correlogram Units ${unitA} vs ${unitB} (ANALYTIC-014)`}
                   xLabel="lag (ms)"
@@ -361,8 +395,10 @@ export function AnalyticsPage() {
       {workspace === 'networks' && netPayload && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div className="cx-card" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
-            <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
-              <ProvenanceBadge status="SYNTHETIC_BENCHMARK" text="DSET-021 Synthetic 68-Region Connectome" />
+            <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}>
+              <ProvenanceBadge status={matrixMeta?.provenance ?? 'SYNTHETIC_BENCHMARK'} />
+              <label style={{ fontSize: 12 }}>Dataset: <select className="cx-select" value={matrixDatasetId} onChange={(e) => selectDataset(e.target.value)}>{matrixSets.map((d) => <option key={d.id} value={d.id}>{d.title}</option>)}</select></label>
+              <label style={{ fontSize: 12 }}>Strongest links kept (%): <input type="number" className="cx-input tabular" style={{ width: 65 }} min={1} max={100} value={keepPercent} onChange={(e) => setKeepPercent(Number(e.target.value))} /></label>
               <span style={{ fontSize: 12, color: 'var(--text-secondary)' }}>Louvain communities, Brandes betweenness, small-worldness σ & targeted vs random lesion robustness</span>
             </div>
             <button type="button" className="cx-btn cx-btn-primary" onClick={() => runNetworkSuite({ seed: 42, computeSmallWorld: true, computeLesion: true })}>
@@ -390,7 +426,7 @@ export function AnalyticsPage() {
               </div>
               <div className="cx-grid-2">
                 <HeatmapCanvas
-                  title="Structural Coupling Weight Matrix (68×68)"
+                  title={`Weights (${netPayload.n} × ${netPayload.n})`}
                   rows={netPayload.n}
                   cols={netPayload.n}
                   data={netPayload.weights}
@@ -419,14 +455,15 @@ export function AnalyticsPage() {
       {workspace === 'stats' && (
         <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
           <div className="cx-card-title">Statistical Workbench (Descriptive, Welch t, Mann–Whitney U, Permutation, Correlation, OLS)</div>
+          {statsInput.from && <div className="cx-note">From {statsInput.from}</div>}
           <div className="cx-grid-2">
             <label style={{ fontSize: 12, display: 'flex', flexDirection: 'column', gap: 4 }}>
               Sample / Predictor X (comma-separated)
-              <textarea className="cx-input tabular" rows={3} value={groupAStr} onChange={(e) => setGroupAStr(e.target.value)} />
+              <textarea className="cx-input tabular" rows={3} value={statsInput.x} onChange={(e) => setStatsInput(e.target.value, statsInput.y)} />
             </label>
             <label style={{ fontSize: 12, display: 'flex', flexDirection: 'column', gap: 4 }}>
               Sample / Outcome Y (comma-separated)
-              <textarea className="cx-input tabular" rows={3} value={groupBStr} onChange={(e) => setGroupBStr(e.target.value)} />
+              <textarea className="cx-input tabular" rows={3} value={statsInput.y} onChange={(e) => setStatsInput(statsInput.x, e.target.value)} />
             </label>
           </div>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
@@ -434,12 +471,7 @@ export function AnalyticsPage() {
             <button
               type="button"
               className="cx-btn cx-btn-primary"
-              onClick={() => {
-                const parseNums = (s: string) => Float64Array.from(s.split(/[,\s]+/).map(Number).filter(Number.isFinite));
-                const x = parseNums(groupAStr);
-                const y = parseNums(groupBStr);
-                if (x.length >= 3) void runStatsSuite(x, y.length >= 3 ? y : undefined, polyDeg);
-              }}
+              onClick={computeStats}
             >
               Compute Statistical Tests
             </button>
@@ -475,46 +507,12 @@ export function AnalyticsPage() {
         </div>
       )}
 
-      {/* E. CSV DATASET IMPORTER */}
-      {workspace === 'import' && (
-        <div className="cx-card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <div className="cx-card-title">CSV Time-Series Dataset Importer & Validator</div>
-          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap', alignItems: 'center' }}>
-            <input
-              type="file"
-              accept=".csv,.tsv,.txt"
-              aria-label="Upload CSV file"
-              onChange={(e) => {
-                const file = e.target.files?.[0];
-                if (!file) return;
-                setCsvName(file.name);
-                file.text().then(setCsvText).catch(() => {});
-              }}
-            />
-            <label style={{ fontSize: 12 }}>Sampling Hz: <input type="number" className="cx-input tabular" style={{ width: 85 }} value={csvFs} onChange={(e) => setCsvFs(Number(e.target.value))} /></label>
-            <label style={{ fontSize: 12 }}>Units: <input type="text" className="cx-input" style={{ width: 80 }} value={csvUnits} onChange={(e) => setCsvUnits(e.target.value)} /></label>
-          </div>
-          <textarea className="cx-input tabular" rows={7} value={csvText} onChange={(e) => setCsvText(e.target.value)} aria-label="CSV preview or paste area" />
-          <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
-            <button
-              type="button"
-              className="cx-btn cx-btn-primary"
-              onClick={() => {
-                const res = importCsv(csvText, csvName, csvFs, csvUnits);
-                setImportStatus(res.ok ? `Imported ${res.meta!.title} (${res.meta!.sampleCount} samples). Switch to Signal Lab to analyze.` : `Error: ${res.error}`);
-              }}
-            >
-              Validate & Import CSV
-            </button>
-            <Link to="/analytics/signals" className="cx-btn">Open in Signal Lab →</Link>
-          </div>
-          {importStatus && (
-            <div className={`cx-banner ${importStatus.startsWith('Error') ? 'cx-banner-rose' : 'cx-banner-emerald'}`}>
-              {importStatus}
-            </div>
-          )}
-        </div>
-      )}
+      {/* E. OPEN ANY FILE */}
+      {workspace === 'import' && <><ImportPanel /><RecordingDevices /></>}
+
+      {workspace !== 'import' && HEADERS[workspace] && <MethodGuide key={workspace} workspace={workspace as Workspace} onOpen={openItem} />}
+      {workspace === 'signals' && <Calculators ids={['nyquist-aliasing-demo', 'morlet-wavelet-tuner']} title="Try it: sampling and wavelets" />}
+      {workspace === 'networks' && <Calculators ids={['mni-ras-lps-converter']} title="Where is this region?" />}
 
       {/* Reference list of implemented methods */}
       <div className="cx-card">
@@ -525,6 +523,7 @@ export function AnalyticsPage() {
           ))}
         </div>
       </div>
+      <VisualLibrary page="analytics" title="Analytics library" intro="Every method picture, sample file, script and device of this module." />
     </div>
   );
 }

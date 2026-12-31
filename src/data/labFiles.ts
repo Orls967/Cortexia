@@ -45,7 +45,7 @@ export function readLabFile(json: unknown): LabFile {
   if (json.format === 'cortexia-experiment' && Array.isArray(json.runs)) {
     return { title, note: text(json.question, ''), runs: json.runs.map((r: unknown, i) => { if (!isObj(r)) throw new Error('A run in this file is damaged.'); return { label: text(r.label, `Run ${i + 1}`), ...readRunConfig(r.modelId, r.config) }; }) };
   }
-  if (json.format === 'cortexia-workspace-preset') return { title, note: text(json.description, ''), runs: [{ label: title, ...readRunConfig(json.modelId, json.config) }] };
+  if (json.format === 'cortexia-workspace-preset') return { title, note: text(json.description, ''), runs: [{ label: title, ...readRunConfig(json.modelId, json.config ?? json.numerical) }] };
   if (json.format === 'cortexia-perturbation') {
     return { title, note: text(json.explanation, ''), runs: [{ label: 'Normal', ...readRunConfig(json.targetModelId, json.controlConfig) }, { label: 'Changed', ...readRunConfig(json.targetModelId, json.perturbedConfig) }] };
   }

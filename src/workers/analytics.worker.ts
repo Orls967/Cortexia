@@ -55,14 +55,13 @@ export function executeAnalyticsJob(job: AnalyticsJob, onProgress?: (fraction: n
       const uB = trains[Math.min(job.unitB, trains.length - 1)] ?? new Float64Array(0);
       onProgress?.(0.6, 'Computing Fano, PSTH, CCG & synchrony');
       const fano = fanoFactor(uA.length ? uA : job.times, job.durationMs, Math.min(200, Math.max(20, job.durationMs / 10)));
-      const triggers = Float64Array.from({ length: Math.max(1, Math.floor((job.durationMs - 200) / 250)) }, (_, k) => 100 + k * 250);
-      const psthRes = psth(uA.length ? uA : job.times, triggers, 50, 150, Math.max(2, job.binMs));
+      const psthRes = job.triggersMs?.length ? psth(uA.length ? uA : job.times, job.triggersMs, 100, 300, Math.max(2, job.binMs)) : undefined;
       const ccg = crossCorrelogram(uA, uB, job.durationMs, 100, Math.max(1, job.binMs));
       const activeTrains = trains.filter((t) => t.length >= 2).slice(0, 120);
       const synchronyChiVal = activeTrains.length >= 2 ? synchronyChi(binnedRates(activeTrains, job.durationMs, Math.max(2, job.binMs), 2)) : NaN;
       const sta = job.lfp && job.lfpFs ? spikeTriggeredAverage(job.lfp, job.lfpFs, uA, 80) : undefined;
       onProgress?.(1, 'Done');
-      return { ratesHz, popRate, isi, fano, psth: psthRes, ccg, synchronyChi: synchronyChiVal, ...(sta ? { sta } : {}) };
+      return { ratesHz, popRate, isi, fano, ccg, synchronyChi: synchronyChiVal, ...(psthRes ? { psth: psthRes } : {}), ...(sta ? { sta } : {}) };
     }
     case 'networkSuite': {
       onProgress?.(0.25, 'Computing degree, path length, betweenness & Louvain communities');

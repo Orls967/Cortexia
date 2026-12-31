@@ -5,7 +5,6 @@ import { resolveEntityRoute, searchEntities } from '../../src/data/routeResolver
 import type { IndexEntity } from '../../src/data/types';
 import { MODELS } from '../../src/kernels/models';
 import { ANALYTIC_METHODS } from '../../src/kernels/analytics';
-import { parseCsvDataset } from '../../src/stores/analyticsStore';
 import { useResearchStore } from '../../src/stores/researchStore';
 import { useSelectionStore } from '../../src/stores/selectionStore';
 
@@ -54,21 +53,6 @@ describe('Platform Data, UCES Coverage, Search, CSV & Research Store', () => {
     expect(modelHits.some((e) => e.id === 'MODEL-001')).toBe(true);
     expect(aliasHits.length).toBeGreaterThan(0);
     expect(dt).toBeLessThan(30);
-  });
-
-  it('validates and parses CSV datasets while rejecting malformed inputs', () => {
-    const csv = 'time_s,EEG_Cz,EEG_Oz\n0.00,1.2,2.4\n0.01,1.5,2.1\n0.02,0.8,1.9\n0.03,1.1,2.0\n';
-    const good = parseCsvDataset(csv, 'test.csv', 100, 'uV');
-    expect(good.ok).toBe(true);
-    expect(good.meta?.channelNames).toEqual(['EEG_Cz', 'EEG_Oz']);
-    expect(good.meta?.sampleCount).toBe(4);
-    expect(good.payload?.channels?.[0]?.[1]).toBeCloseTo(1.5, 6);
-
-    const badFs = parseCsvDataset(csv, 'test.csv', -10, 'uV');
-    expect(badFs.ok).toBe(false);
-
-    const badRows = parseCsvDataset('a,b\n1,2\n', 'tiny.csv', 100, 'uV');
-    expect(badRows.ok).toBe(false);
   });
 
   it('exports and re-imports research bundles with Zod validation', () => {

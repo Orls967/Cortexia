@@ -64,6 +64,8 @@ export type AnalyticsJob =
       binMs: number;
       unitA: number;
       unitB: number;
+      /** Stimulus times; without them no response to a stimulus is computed. */
+      triggersMs?: Float64Array;
       lfp?: Float64Array;
       lfpFs?: number;
     }
@@ -100,7 +102,7 @@ export interface AnalyticsResultMap {
     popRate: { t: Float64Array; rate: Float64Array };
     isi: IsiResult;
     fano: ReturnType<typeof fanoFactor>;
-    psth: ReturnType<typeof psth>;
+    psth?: ReturnType<typeof psth>;
     ccg: ReturnType<typeof crossCorrelogram>;
     synchronyChi: number;
     sta?: ReturnType<typeof spikeTriggeredAverage>;

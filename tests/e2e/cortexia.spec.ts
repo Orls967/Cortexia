@@ -127,8 +127,8 @@ test.describe('CORTEXIA Full Application E2E, 3D Studios, UCES, Workers & Access
     await expect(page.locator('canvas').first()).toBeVisible();
 
     await page.goto('analytics/import', { waitUntil: 'networkidle' });
-    await page.getByRole('button', { name: /Validate & Import CSV/i }).click();
-    await expect(page.locator('body')).toContainText(/Imported sample_oscillation\.csv/i);
+    await page.getByRole('button', { name: 'Check and open' }).click();
+    await expect(page.locator('body')).toContainText('my-data.csv: Signal');
   });
 
   test('checks WCAG 2.1 AA accessibility (axe-core) and mobile responsive layout', async ({ page }) => {
@@ -143,7 +143,7 @@ test.describe('CORTEXIA Full Application E2E, 3D Studios, UCES, Workers & Access
   test('mobile layout: content uses the full width, nothing is clipped, navigation is reachable', async ({ page }) => {
     const width = 390;
     await page.setViewportSize({ width, height: 844 });
-    for (const r of ['explore/observatory', 'explore/anatomy', 'explore/cellular', 'explore/synapses', 'lab/MODEL-001', 'lab/digital-twin', 'analytics/signals', 'knowledge/ANAT-HIPPOCAMPUS', 'research']) {
+    for (const r of ['explore/observatory', 'explore/anatomy', 'explore/cellular', 'explore/synapses', 'lab/MODEL-001', 'lab/digital-twin', 'analytics/signals', 'analytics/import', 'knowledge/ANAT-HIPPOCAMPUS', 'research']) {
       await page.goto(r, { waitUntil: 'networkidle' });
       await expect(page.locator('h1').first()).toBeVisible();
       // The module rail must not take layout space until it is opened.

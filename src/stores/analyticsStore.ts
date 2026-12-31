@@ -5,6 +5,7 @@ import { configWith } from '../kernels/core/config';
 import { syntheticConnectome68 } from '../kernels/models/graphs';
 import type { AnalyticsResultMap } from '../workers/protocol';
 import { submitAnalyticsJob } from '../workers/pools';
+import type { DataItem } from '../data/importData';
 
 export interface ImportedDatasetMeta {
   id: string;
@@ -15,6 +16,9 @@ export interface ImportedDatasetMeta {
   samplingRateHz: number;
   units: string;
   channelNames: string[];
+  channelUnits?: string[];
+  /** Share of the strongest links used for the network values. */
+  keepPercent?: number;
   sampleCount: number;
   notes: string;
 }
@@ -22,7 +26,9 @@ export interface ImportedDatasetMeta {
 export interface ImportedDatasetPayload {
   channels?: Float64Array[];
   triggers?: Float64Array;
-  spikes?: { times: Float64Array; ids: Uint32Array; nNeurons: number; durationMs: number; lfp?: Float64Array; lfpFs?: number };
+  /** Time of the first sample in seconds. */
+  startS?: number;
+  spikes?: { times: Float64Array; ids: Uint32Array; nNeurons: number; durationMs: number; triggersMs?: Float64Array; lfp?: Float64Array; lfpFs?: number };
   matrix?: { weights: Float64Array; n: number; labels: string[] };
 }
 
@@ -95,7 +101,7 @@ function buildBuiltinSyntheticDatasets(): ImportedDatasetMeta[] {
       license: 'CC0-1.0',
       samplingRateHz: 1000,
       units: 'ms (spike timestamps)',
-      channelNames: ['E/I Population (250 neurons)'],
+      channelNames: [`E/I Population (${sp.n} neurons)`],
       sampleCount: sp.times.length,
       notes: 'SYNTHETIC_BENCHMARK: simulated spike trains from Brunel (2000) AI regime for raster, ISI, Fano, PSTH, CCG, and synchrony analysis.',
     });
@@ -128,68 +134,54 @@ function buildBuiltinSyntheticDatasets(): ImportedDatasetMeta[] {
   return metas;
 }
 
-export interface ParsedCsvValidation {
-  ok: boolean;
-  error?: string;
-  meta?: ImportedDatasetMeta;
-  payload?: ImportedDatasetPayload;
+/** Turns opened data into a dataset of the workspaces. Other kinds (tables, notes, setups) are handled by the import panel. */
+export function toDataset(item: DataItem): { meta: ImportedDatasetMeta; payload: ImportedDatasetPayload } | null {
+  const base = { id: `USER-${Date.now().toString(36).toUpperCase()}-${(serial += 1)}`, title: item.title, provenance: 'USER_IMPORTED_CSV' as const, license: 'USER_SUPPLIED', notes: item.notes.join(' ') };
+  if (item.kind === 'signal') {
+    return { meta: { ...base, kind: 'timeseries', samplingRateHz: item.fs, units: item.units[0] ?? 'a.u.', channelUnits: item.units, channelNames: item.names, sampleCount: item.channels[0]!.length }, payload: { channels: item.channels, startS: item.startS, ...(item.triggers ? { triggers: item.triggers } : {}) } };
+  }
+  if (item.kind === 'spikes') {
+    return {
+      meta: { ...base, kind: 'spikes', samplingRateHz: 1000, units: 'ms', channelNames: item.units, sampleCount: item.times.length },
+      payload: { spikes: { times: item.times, ids: item.ids, nNeurons: item.units.length, durationMs: item.durationMs, ...(item.triggersMs ? { triggersMs: item.triggersMs } : {}), ...(item.stimulus && item.stimulusFs ? { lfp: item.stimulus, lfpFs: item.stimulusFs } : {}) } },
+    };
+  }
+  if (item.kind === 'matrix') {
+    const links = item.weights.reduce((k, v) => k + (v > 0 ? 1 : 0), 0) / (item.n * (item.n - 1));
+    return { meta: { ...base, kind: 'matrix', samplingRateHz: 1, units: 'weight', channelNames: item.labels, sampleCount: item.n * item.n, keepPercent: item.n >= 20 && links > 0.2 ? 15 : 100 }, payload: { matrix: { weights: item.weights, n: item.n, labels: item.labels } } };
+  }
+  return null;
+}
+let serial = 0;
+
+/** Keeps the strongest positive links. Negative links have no meaning for paths and groups. */
+export function keepStrongest(weights: Float64Array, n: number, percent: number): Float64Array {
+  const w = weights.map((v) => Math.max(0, v));
+  if (percent >= 100) return w;
+  const limit = Float64Array.from(w.filter((v) => v > 0)).sort().reverse()[Math.max(0, Math.round((percent / 100) * n * (n - 1)) - 1)];
+  return limit === undefined ? w : w.map((v) => (v >= limit ? v : 0));
 }
 
-export function parseCsvDataset(text: string, fileName: string, samplingRateHz: number, units: string): ParsedCsvValidation {
-  if (!(samplingRateHz > 0) || !Number.isFinite(samplingRateHz)) {
-    return { ok: false, error: 'Sampling frequency must be a finite positive number (Hz).' };
-  }
-  const lines = text.split(/\r?\n/).map((l) => l.trim()).filter((l) => l.length > 0 && !l.startsWith('#'));
-  if (lines.length < 4) return { ok: false, error: 'CSV must contain a header row and at least 3 numeric data rows.' };
-  const sep = lines[0]!.includes('\t') ? '\t' : ',';
-  const headers = lines[0]!.split(sep).map((h) => h.trim().replace(/^["']|["']$/g, ''));
-  if (headers.length < 1) return { ok: false, error: 'No columns found in CSV header.' };
+export interface SignalOptions {
+  filterMode: 'none' | 'lowpass' | 'highpass' | 'bandpass' | 'notch';
+  lowHz: number;
+  highHz: number;
+  order: 2 | 4;
+  useFir: boolean;
+  demean: boolean;
+  detrend: boolean;
+  window: 'hann' | 'hamming' | 'rect';
+  welchSegLen: number;
+  stftWinLen: number;
+  waveletCycles: number;
+}
 
-  const startCol = headers.length > 1 && /^(time|t|ms|s|sec)(_.*)?$/i.test(headers[0]!) ? 1 : 0;
-  const colNames = headers.slice(startCol);
-  if (colNames.length === 0) return { ok: false, error: 'No signal columns found after time column.' };
-
-  const nRows = lines.length - 1;
-  if (nRows > 200000) return { ok: false, error: 'CSV exceeds browser limit of 200,000 rows.' };
-  const cols = colNames.map(() => new Float64Array(nRows));
-  let missingValues = 0;
-
-  for (let r = 0; r < nRows; r++) {
-    const parts = lines[r + 1]!.split(sep);
-    if (parts.length < headers.length) {
-      return { ok: false, error: `Row ${r + 2} has ${parts.length} columns; expected ${headers.length}.` };
-    }
-    for (let c = 0; c < colNames.length; c++) {
-      const val = Number(parts[startCol + c]!.trim());
-      if (!Number.isFinite(val)) {
-        missingValues++;
-        cols[c]![r] = r > 0 ? cols[c]![r - 1]! : 0;
-      } else {
-        cols[c]![r] = val;
-      }
-    }
-  }
-  if (missingValues > nRows * colNames.length * 0.25) {
-    return { ok: false, error: `Too many non-numeric or missing values (${missingValues}).` };
-  }
-
-  const id = `USER-CSV-${Date.now().toString(36).toUpperCase()}`;
-  return {
-    ok: true,
-    meta: {
-      id,
-      title: `${fileName} (User Imported CSV)`,
-      kind: 'timeseries',
-      provenance: 'USER_IMPORTED_CSV',
-      license: 'USER_SUPPLIED',
-      samplingRateHz,
-      units: units.trim() || 'a.u.',
-      channelNames: colNames,
-      sampleCount: nRows,
-      notes: `USER_IMPORTED_CSV: ${nRows} samples × ${colNames.length} channel(s) at ${samplingRateHz} Hz${missingValues > 0 ? ` (${missingValues} missing values forward-filled)` : ''}.`,
-    },
-    payload: { channels: cols },
-  };
+/** Makes the settings possible for this recording: cut-offs below half the sampling rate, windows not longer than the signal. */
+export function fitSignalOptions(o: SignalOptions, fs: number, n: number): { options: SignalOptions; waveletFreqs: number[]; note: string } {
+  const top = 0.45 * fs, power2 = (k: number) => 2 ** Math.floor(Math.log2(Math.max(8, Math.min(k, n)))), high = Math.min(o.highHz, top), low = o.lowHz > 0 && o.lowHz < high ? o.lowHz : high / 50;
+  const uses = { low: o.filterMode === 'bandpass' || o.filterMode === 'highpass', high: o.filterMode !== 'none' && o.filterMode !== 'highpass' }, moved = (uses.high && high !== o.highHz) || (uses.low && low !== o.lowHz);
+  const from = Math.max(fs > 20 ? 2 : 0, (3 * fs) / n), to = Math.min(top, Math.max(59.5, from * 12)), waveletFreqs = Array.from({ length: 24 }, (_, i) => from + ((to - from) * i) / 23).filter((f) => f > 0 && f < fs / 2);
+  return { options: { ...o, lowHz: low, highHz: high, welchSegLen: power2(o.welchSegLen), stftWinLen: power2(o.stftWinLen) }, waveletFreqs, note: moved ? `Cut-offs changed to ${Number(low.toPrecision(3))} and ${Number(high.toPrecision(3))} Hz: this recording has ${fs} samples per second.` : '' };
 }
 
 const initialMetas = buildBuiltinSyntheticDatasets();
@@ -198,6 +190,11 @@ interface AnalyticsState {
   datasets: ImportedDatasetMeta[];
   activeDatasetId: string;
   activeChannelIdx: number;
+  spikeDatasetId: string;
+  matrixDatasetId: string;
+  keepPercent: number;
+  signalNote: string;
+  statsInput: { x: string; y: string; from: string };
   signalResult: AnalyticsResultMap['signalSuite'] | null;
   erpResult: AnalyticsResultMap['erp'] | null;
   spikeResult: AnalyticsResultMap['spikeSuite'] | null;
@@ -208,20 +205,12 @@ interface AnalyticsState {
   errorMessage: string | null;
 
   selectDataset: (id: string, channelIdx?: number) => void;
-  importCsv: (text: string, fileName: string, fs: number, units: string) => ParsedCsvValidation;
-  runSignalSuite: (opts: {
-    filterMode: 'none' | 'lowpass' | 'highpass' | 'bandpass' | 'notch';
-    lowHz: number;
-    highHz: number;
-    order: 2 | 4;
-    useFir: boolean;
-    demean: boolean;
-    detrend: boolean;
-    window: 'hann' | 'hamming' | 'rect';
-    welchSegLen: number;
-    stftWinLen: number;
-    waveletCycles: number;
-  }) => Promise<void>;
+  /** Adds opened data and makes it the active dataset of its workspace. Returns the workspace, or null when there is none for this kind. */
+  addItem: (item: DataItem) => 'signals' | 'spikes' | 'networks' | null;
+  attachEvents: (onsetS: number[]) => number;
+  setKeepPercent: (percent: number) => void;
+  setStatsInput: (x: string, y: string, from?: string) => void;
+  runSignalSuite: (opts: SignalOptions) => Promise<void>;
   runSpikeSuite: (opts: { binMs: number; unitA: number; unitB: number }) => Promise<void>;
   runNetworkSuite: (opts: { seed: number; computeSmallWorld: boolean; computeLesion: boolean }) => Promise<void>;
   runStatsSuite: (x: Float64Array, y?: Float64Array, polyDegree?: number) => Promise<void>;
@@ -231,6 +220,11 @@ export const useAnalyticsStore = create<AnalyticsState>((set, get) => ({
   datasets: initialMetas,
   activeDatasetId: 'DSET-019',
   activeChannelIdx: 0,
+  spikeDatasetId: 'DSET-020',
+  matrixDatasetId: 'DSET-021',
+  keepPercent: 100,
+  signalNote: '',
+  statsInput: { x: '12.1, 14.3, 13.8, 15.2, 11.9, 14.7, 13.5, 16.0', y: '8.4, 9.1, 7.9, 10.2, 8.8, 9.6, 7.5, 9.0', from: '' },
   signalResult: null,
   erpResult: null,
   spikeResult: null,
@@ -240,23 +234,33 @@ export const useAnalyticsStore = create<AnalyticsState>((set, get) => ({
   progress: 0,
   errorMessage: null,
 
-  selectDataset: (id, ch = 0) => set({ activeDatasetId: id, activeChannelIdx: ch, errorMessage: null }),
-
-  importCsv: (text, fileName, fs, units) => {
-    const res = parseCsvDataset(text, fileName, fs, units);
-    if (!res.ok || !res.meta || !res.payload) {
-      set({ errorMessage: res.error ?? 'CSV import failed' });
-      return res;
-    }
-    bufferRegistry.set(res.meta.id, res.payload);
-    set((s) => ({
-      datasets: [res.meta!, ...s.datasets],
-      activeDatasetId: res.meta!.id,
-      activeChannelIdx: 0,
-      errorMessage: null,
-    }));
-    return res;
+  selectDataset: (id, ch = 0) => {
+    const d = get().datasets.find((q) => q.id === id);
+    if (!d) return;
+    if (d.kind === 'spikes') set({ spikeDatasetId: id, spikeResult: null, errorMessage: null });
+    else if (d.kind === 'matrix') set({ matrixDatasetId: id, keepPercent: d.keepPercent ?? 100, networkResult: null, errorMessage: null });
+    else set({ activeDatasetId: id, activeChannelIdx: ch, signalResult: null, erpResult: null, signalNote: '', errorMessage: null });
   },
+
+  addItem: (item) => {
+    const d = toDataset(item);
+    if (!d) return null;
+    bufferRegistry.set(d.meta.id, d.payload);
+    set((s) => ({ datasets: [d.meta, ...s.datasets] }));
+    get().selectDataset(d.meta.id);
+    return d.meta.kind === 'timeseries' ? 'signals' : d.meta.kind === 'spikes' ? 'spikes' : 'networks';
+  },
+
+  attachEvents: (onsetS) => {
+    const s = get(), meta = s.datasets.find((d) => d.id === s.activeDatasetId), p = meta && bufferRegistry.get(meta.id);
+    if (!meta || !p?.channels) return 0;
+    const triggers = Float64Array.from(onsetS.map((t) => Math.round((t - (p.startS ?? 0)) * meta.samplingRateHz)).filter((i) => i >= 0 && i < meta.sampleCount));
+    if (triggers.length) { bufferRegistry.set(meta.id, { ...p, triggers }); set({ signalResult: null, erpResult: null }); }
+    return triggers.length;
+  },
+
+  setKeepPercent: (percent) => set({ keepPercent: Math.min(100, Math.max(1, percent || 1)), networkResult: null }),
+  setStatsInput: (x, y, from = '') => set({ statsInput: { x, y, from }, statsResult: null }),
 
   runSignalSuite: async (opts) => {
     const s = get();
@@ -267,10 +271,10 @@ export const useAnalyticsStore = create<AnalyticsState>((set, get) => ({
     const ch = payload?.channels?.[Math.min(s.activeChannelIdx, (payload?.channels?.length ?? 1) - 1)];
     if (!ch) return;
     set({ jobStatus: 'RUNNING', progress: 0, errorMessage: null });
-    const waveletFreqs = Array.from({ length: 24 }, (_, i) => 2 + i * 2.5).filter((f) => f < meta.samplingRateHz / 2);
+    const { options, waveletFreqs, note } = fitSignalOptions(opts, meta.samplingRateHz, ch.length), current = () => get().activeDatasetId === s.activeDatasetId && get().activeChannelIdx === s.activeChannelIdx;
     try {
       const { result } = await submitAnalyticsJob<'signalSuite'>(
-        { kind: 'signalSuite', signal: Float64Array.from(ch), fs: meta.samplingRateHz, waveletFreqs, ...opts },
+        { kind: 'signalSuite', signal: Float64Array.from(ch), fs: meta.samplingRateHz, waveletFreqs, ...options },
         (f) => set({ progress: f }),
       ).promise;
       let erpResult: AnalyticsResultMap['erp'] | null = null;
@@ -285,14 +289,14 @@ export const useAnalyticsStore = create<AnalyticsState>((set, get) => ({
         }).promise;
         erpResult = erp.result;
       }
-      set({ signalResult: result, erpResult, jobStatus: 'COMPLETED', progress: 1 });
+      set({ ...(current() ? { signalResult: result, erpResult, signalNote: note } : {}), jobStatus: 'COMPLETED', progress: 1 });
     } catch (e) {
       set({ jobStatus: 'ERROR', errorMessage: e instanceof Error ? e.message : String(e) });
     }
   },
 
   runSpikeSuite: async ({ binMs, unitA, unitB }) => {
-    const payload = bufferRegistry.get('DSET-020');
+    const id = get().spikeDatasetId, payload = bufferRegistry.get(id);
     if (!payload?.spikes) return;
     set({ jobStatus: 'RUNNING', progress: 0, errorMessage: null });
     try {
@@ -307,25 +311,26 @@ export const useAnalyticsStore = create<AnalyticsState>((set, get) => ({
           binMs,
           unitA,
           unitB,
+          ...(sp.triggersMs ? { triggersMs: Float64Array.from(sp.triggersMs) } : {}),
           ...(sp.lfp ? { lfp: Float64Array.from(sp.lfp), lfpFs: sp.lfpFs } : {}),
         },
         (f) => set({ progress: f }),
       ).promise;
-      set({ spikeResult: result, jobStatus: 'COMPLETED', progress: 1 });
+      set({ ...(get().spikeDatasetId === id ? { spikeResult: result } : {}), jobStatus: 'COMPLETED', progress: 1 });
     } catch (e) {
       set({ jobStatus: 'ERROR', errorMessage: e instanceof Error ? e.message : String(e) });
     }
   },
 
   runNetworkSuite: async ({ seed, computeSmallWorld, computeLesion }) => {
-    const payload = bufferRegistry.get('DSET-021');
+    const id = get().matrixDatasetId, keep = get().keepPercent, payload = bufferRegistry.get(id);
     if (!payload?.matrix) return;
     set({ jobStatus: 'RUNNING', progress: 0, errorMessage: null });
     try {
       const { result } = await submitAnalyticsJob<'networkSuite'>(
         {
           kind: 'networkSuite',
-          weights: Float64Array.from(payload.matrix.weights),
+          weights: keepStrongest(payload.matrix.weights, payload.matrix.n, keep),
           n: payload.matrix.n,
           seed,
           computeSmallWorld,
@@ -333,7 +338,7 @@ export const useAnalyticsStore = create<AnalyticsState>((set, get) => ({
         },
         (f) => set({ progress: f }),
       ).promise;
-      set({ networkResult: result, jobStatus: 'COMPLETED', progress: 1 });
+      set({ ...(get().matrixDatasetId === id && get().keepPercent === keep ? { networkResult: result } : {}), jobStatus: 'COMPLETED', progress: 1 });
     } catch (e) {
       set({ jobStatus: 'ERROR', errorMessage: e instanceof Error ? e.message : String(e) });
     }
