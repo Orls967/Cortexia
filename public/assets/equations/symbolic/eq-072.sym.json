@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-072",
-  "name": "Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule",
-  "domain": "Plasticity",
-  "latex": "\\Delta w_+^{\\mathrm{triplet}} = x_{\\mathrm{pre}}(t)\\left(A_2^+ + A_3^+ y_{\\mathrm{slow}}(t^-)\\right)",
-  "mathmlPath": "exports/mathml/eq-072.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-072",
+ "name": "Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule",
+ "domain": "Plasticity",
+ "latex": "\\Delta w_+^{\\mathrm{triplet}} = x_{\\mathrm{pre}}(t)\\left(A_2^+ + A_3^+ y_{\\mathrm{slow}}(t^-)\\right)",
+ "description": "Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP.",
+ "mathmlPath": "exports/mathml/eq-072.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "y_slow",
+   "latex": "y_{\\mathrm{slow}}",
+   "meaning": "Slow postsynaptic trace (tau_y=114 ms)",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "y_slow",
-      "meaning": "Slow postsynaptic trace (tau_y=114 ms)",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "A_3^+",
-      "meaning": "Triplet potentiation amplitude",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-024"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "A_3^+",
+   "latex": "A_3^{+}",
+   "meaning": "Triplet potentiation amplitude",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-024"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

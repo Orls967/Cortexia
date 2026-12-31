@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-026",
-  "name": "FitzHugh-Nagumo Cubic and Linear Nullclines",
-  "domain": "Reduced Excitable",
-  "latex": "w = v - \\frac{v^3}{3} + I_{\\mathrm{ext}} \\quad (\\dot{v}=0), \\qquad w = \\frac{v + a}{b} \\quad (\\dot{w}=0)",
-  "mathmlPath": "exports/mathml/eq-026.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-026",
+ "name": "FitzHugh-Nagumo Cubic and Linear Nullclines",
+ "domain": "Reduced Excitable",
+ "latex": "w = v - \\frac{v^3}{3} + I_{\\mathrm{ext}} \\quad (\\dot{v}=0), \\qquad w = \\frac{v + a}{b} \\quad (\\dot{w}=0)",
+ "description": "Phase-plane curves whose intersection determines fixed-point stability and Hopf bifurcations.",
+ "mathmlPath": "exports/mathml/eq-026.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "v",
+   "latex": "v",
+   "meaning": "Fast variable",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "v",
-      "meaning": "Fast variable",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "w",
-      "meaning": "Slow variable",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-004"
-  ],
-  "references": [
-    "REF-FITZHUGH-1961"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "w",
+   "latex": "w",
+   "meaning": "Slow variable",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-004"
+ ],
+ "references": [
+  "REF-FITZHUGH-1961"
+ ]
 }

@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-036 Izhikevich 2D Phenomenological Spiking Voltage ODE: Quadratic voltage upswing reproducing realistic spike initiation latency and threshold variability.">
-  <semantics>
-    <mrow><mrow><mo>/</mo><mi>dv</mi><mi>dt</mi></mrow><mo>=</mo><mrow><mn>0.04</mn><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>v</mi><mo>+</mo><mn>140</mn><mo>-</mo><mi>u</mi><mo>+</mo><msub><mi>I</mi><mi>ext</mi></msub><mo>(</mo><mi>t</mi><mo>)</mo></mrow></mrow>
-    <annotation encoding="application/x-tex">\frac{dv}{dt} = 0.04v^2 + 5v + 140 - u + I_{\mathrm{ext}}(t)</annotation>
-  </semantics>
-</math>
+<math alttext="Izhikevich 2D Phenomenological Spiking Voltage ODE: Quadratic voltage upswing reproducing realistic spike initiation latency and threshold variability." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mfrac><mrow><mi>d</mi><mi>v</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><mn>0.04</mn><msup><mi>v</mi><mn>2</mn></msup><mo>+</mo><mn>5</mn><mi>v</mi><mo>+</mo><mn>140</mn><mo>−</mo><mi>u</mi><mo>+</mo><msub><mi>I</mi><mrow><mi mathvariant="normal">e</mi><mi mathvariant="normal">x</mi><mi mathvariant="normal">t</mi></mrow></msub><mo stretchy="false">(</mo><mi>t</mi><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\frac{dv}{dt} = 0.04v^2 + 5v + 140 - u + I_{\mathrm{ext}}(t)</annotation></semantics></math>

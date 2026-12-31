@@ -1,268 +1,253 @@
 {
-  "hubId": "ANAT-MIDBRAIN",
-  "hubLabel": "Midbrain (Mesencephalon)",
-  "category": "ANATOMICAL_STRUCTURE",
-  "scale": "L7",
-  "totalDegree": 38,
-  "displayedNeighborCount": 19,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "ANAT-MIDBRAIN",
+ "hubLabel": "Midbrain (Mesencephalon)",
+ "category": "ANATOMICAL_STRUCTURE",
+ "scale": "L7",
+ "totalLinks": 36,
+ "groups": [
+  {
+   "relationType": "ANATOMICAL_CONNECTION",
+   "direction": "out",
+   "count": 10,
+   "nodes": [
     {
-      "id": "ANAT-MIDBRAIN",
-      "label": "Midbrain (Mesencephalon)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-ENCEPHALON",
+     "label": "Brain (Encephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-ENCEPHALON",
-      "label": "Brain (Encephalon)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-POSTERIOR-COMMISSURE",
+     "label": "Posterior Commissure",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-POSTERIOR-COMMISSURE",
-      "label": "Posterior Commissure",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 401.6,
-      "y": 128.9,
-      "isHub": false
+     "id": "ANAT-SUPERIOR-COLLICULUS",
+     "label": "Superior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SUBSTANTIA-NIGRA",
-      "label": "Substantia Nigra (SNc & SNr)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 465.6,
-      "y": 114.3,
-      "isHub": false
+     "id": "ANAT-INFERIOR-COLLICULUS",
+     "label": "Inferior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SUPERIOR-COLLICULUS",
-      "label": "Superior Colliculus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 467.2,
-      "y": 180.0,
-      "isHub": false
+     "id": "ANAT-VTA",
+     "label": "Ventral Tegmental Area (VTA)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-INFERIOR-COLLICULUS",
-      "label": "Inferior Colliculus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 526.7,
-      "y": 207.8,
-      "isHub": false
+     "id": "ANAT-PAG",
+     "label": "Periaqueductal Gray (PAG)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-VTA",
-      "label": "Ventral Tegmental Area (VTA)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 487.6,
-      "y": 260.6,
-      "isHub": false
+     "id": "ANAT-SUBSTANTIA-NIGRA",
+     "label": "Substantia Nigra (SNc & SNr)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PAG",
-      "label": "Periaqueductal Gray (PAG)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 517.5,
-      "y": 319.1,
-      "isHub": false
+     "id": "ANAT-PONS",
+     "label": "Pons",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "SYS-VISUAL",
-      "label": "Visual System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 454.2,
-      "y": 336.7,
-      "isHub": false
+     "id": "ANAT-CN-III",
+     "label": "Cranial Nerve III — Oculomotor Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "SYS-REWARD",
-      "label": "Mesocorticolimbic Reward, Valuation & Reinforcement System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 441.9,
-      "y": 401.3,
-      "isHub": false
-    },
-    {
-      "id": "SYS-PAIN",
-      "label": "Nociceptive & Descending Pain Modulation System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 381.1,
-      "y": 376.3,
-      "isHub": false
-    },
-    {
-      "id": "MODEL-026",
-      "label": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 331.7,
-      "y": 419.7,
-      "isHub": false
-    },
-    {
-      "id": "ASSET-BRAINSTEM-3D",
-      "label": "Brainstem (Midbrain, Pons, Medulla) & Deep Neuromodulatory/Relay Nuclei",
-      "category": "ASSET_3D",
-      "x": 299.1,
-      "y": 362.6,
-      "isHub": false
-    },
-    {
-      "id": "REF-TNA-FIPAT",
-      "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 233.5,
-      "y": 366.5,
-      "isHub": false
-    },
-    {
-      "id": "REF-DESIKAN-2006",
-      "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 242.8,
-      "y": 301.4,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-PONS",
-      "label": "Pons",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 188.6,
-      "y": 264.2,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-CN-III",
-      "label": "Cranial Nerve III — Oculomotor Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 235.9,
-      "y": 218.6,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-CN-IV",
-      "label": "Cranial Nerve IV — Trochlear Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 216.0,
-      "y": 155.9,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-RED-NUCLEUS",
-      "label": "Red Nucleus (Nucleus Ruber)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 281.4,
-      "y": 149.0,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-026",
-      "label": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
-      "category": "NEURAL_PATHWAY",
-      "x": 304.2,
-      "y": 87.3,
-      "isHub": false
+     "id": "ANAT-CN-IV",
+     "label": "Cranial Nerve IV — Trochlear Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "CONTAINS",
+   "direction": "out",
+   "count": 8,
+   "nodes": [
     {
-      "source": "ANAT-ENCEPHALON",
-      "target": "ANAT-MIDBRAIN",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-SUBSTANTIA-NIGRA",
+     "label": "Substantia Nigra (SNc & SNr)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-POSTERIOR-COMMISSURE",
-      "target": "ANAT-MIDBRAIN",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-SUPERIOR-COLLICULUS",
+     "label": "Superior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-SUBSTANTIA-NIGRA",
-      "relationType": "CONTAINS"
+     "id": "ANAT-INFERIOR-COLLICULUS",
+     "label": "Inferior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-SUPERIOR-COLLICULUS",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-VTA",
+     "label": "Ventral Tegmental Area (VTA)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-INFERIOR-COLLICULUS",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-PAG",
+     "label": "Periaqueductal Gray (PAG)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-VTA",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-CN-III",
+     "label": "Cranial Nerve III — Oculomotor Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-PAG",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-CN-IV",
+     "label": "Cranial Nerve IV — Trochlear Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-MIDBRAIN",
-      "target": "SYS-VISUAL",
-      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "SYS-REWARD",
-      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "SYS-PAIN",
-      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "MODEL-026",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ASSET-BRAINSTEM-3D",
-      "relationType": "VISUALIZED_BY"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "REF-TNA-FIPAT",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-PONS",
-      "target": "ANAT-MIDBRAIN",
-      "relationType": "ANATOMICAL_CONNECTION"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-CN-III",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-CN-IV",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "ANAT-MIDBRAIN",
-      "target": "ANAT-RED-NUCLEUS",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "CIRC-026",
-      "target": "ANAT-MIDBRAIN",
-      "relationType": "CONTAINS"
+     "id": "ANAT-RED-NUCLEUS",
+     "label": "Red Nucleus (Nucleus Ruber)",
+     "category": "ANATOMICAL_STRUCTURE"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PART_OF",
+   "direction": "in",
+   "count": 8,
+   "nodes": [
+    {
+     "id": "ANAT-SUBSTANTIA-NIGRA",
+     "label": "Substantia Nigra (SNc & SNr)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SUPERIOR-COLLICULUS",
+     "label": "Superior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-INFERIOR-COLLICULUS",
+     "label": "Inferior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-VTA",
+     "label": "Ventral Tegmental Area (VTA)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PAG",
+     "label": "Periaqueductal Gray (PAG)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-III",
+     "label": "Cranial Nerve III — Oculomotor Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-IV",
+     "label": "Cranial Nerve IV — Trochlear Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-RED-NUCLEUS",
+     "label": "Red Nucleus (Nucleus Ruber)",
+     "category": "ANATOMICAL_STRUCTURE"
+    }
+   ]
+  },
+  {
+   "relationType": "FUNCTIONALLY_ASSOCIATED_WITH",
+   "direction": "out",
+   "count": 3,
+   "nodes": [
+    {
+     "id": "SYS-VISUAL",
+     "label": "Visual System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-REWARD",
+     "label": "Mesocorticolimbic Reward, Valuation & Reinforcement System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-PAIN",
+     "label": "Nociceptive & Descending Pain Modulation System",
+     "category": "FUNCTIONAL_SYSTEM"
+    }
+   ]
+  },
+  {
+   "relationType": "CONTAINS",
+   "direction": "in",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "ANAT-ENCEPHALON",
+     "label": "Brain (Encephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "CIRC-026",
+     "label": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+     "category": "NEURAL_PATHWAY"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-TNA-FIPAT",
+     "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-DESIKAN-2006",
+     "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "PART_OF",
+   "direction": "out",
+   "count": 1,
+   "nodes": [
+    {
+     "id": "ANAT-ENCEPHALON",
+     "label": "Brain (Encephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
+    }
+   ]
+  },
+  {
+   "relationType": "MODELED_BY",
+   "direction": "out",
+   "count": 1,
+   "nodes": [
+    {
+     "id": "MODEL-026",
+     "label": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
+     "category": "MATHEMATICAL_MODEL"
+    }
+   ]
+  },
+  {
+   "relationType": "VISUALIZED_BY",
+   "direction": "out",
+   "count": 1,
+   "nodes": [
+    {
+     "id": "ASSET-BRAINSTEM-3D",
+     "label": "Brainstem (Midbrain, Pons, Medulla) & Deep Neuromodulatory/Relay Nuclei",
+     "category": "ASSET_3D"
+    }
+   ]
+  }
+ ]
 }

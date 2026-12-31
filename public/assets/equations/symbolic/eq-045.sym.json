@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-045",
-  "name": "NMDA Voltage- and Ligand-Gated Synaptic Current",
-  "domain": "Synaptic Models",
-  "latex": "I_{\\mathrm{NMDA}}(V, t) = g_{\\mathrm{NMDA}}(t)\\,B(V)\\,(V - E_{\\mathrm{NMDA}})",
-  "mathmlPath": "exports/mathml/eq-045.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "pA",
-    "rhsUnit": "pA",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-045",
+ "name": "NMDA Voltage- and Ligand-Gated Synaptic Current",
+ "domain": "Synaptic Models",
+ "latex": "I_{\\mathrm{NMDA}}(V, t) = g_{\\mathrm{NMDA}}(t)\\,B(V)\\,(V - E_{\\mathrm{NMDA}})",
+ "description": "Full NMDA postsynaptic current exhibiting negative slope conductance below -30 mV.",
+ "mathmlPath": "exports/mathml/eq-045.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "pA",
+  "rhsUnit": "pA",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_NMDA",
+   "latex": "I_{\\mathrm{NMDA}}",
+   "meaning": "NMDA current",
+   "unit": "pA"
   },
-  "variables": [
-    {
-      "symbol": "I_NMDA",
-      "meaning": "NMDA current",
-      "unit": "pA"
-    },
-    {
-      "symbol": "g_NMDA",
-      "meaning": "Bi-exponential NMDA conductance",
-      "unit": "nS"
-    },
-    {
-      "symbol": "B(V)",
-      "meaning": "Mg2+ unblock factor",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-014"
-  ],
-  "references": [
-    "REF-TRAYNELIS-2010"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_NMDA",
+   "latex": "g_{\\mathrm{NMDA}}",
+   "meaning": "Bi-exponential NMDA conductance",
+   "unit": "nS"
+  },
+  {
+   "symbol": "B(V)",
+   "latex": "B(V)",
+   "meaning": "Mg2+ unblock factor",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-014"
+ ],
+ "references": [
+  "REF-TRAYNELIS-2010"
+ ]
 }

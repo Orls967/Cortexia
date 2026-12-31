@@ -1,34 +1,36 @@
 {
-  "equationId": "EQ-076",
-  "name": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
-  "domain": "Numerical Solvers",
-  "latex": "\\mathbf{y}_{n+1} = \\mathbf{y}_n + \\frac{h}{6}(\\mathbf{k}_1 + 2\\mathbf{k}_2 + 2\\mathbf{k}_3 + \\mathbf{k}_4)",
-  "mathmlPath": "exports/mathml/eq-076.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "state_unit",
-    "rhsUnit": "state_unit",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-076",
+ "name": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
+ "domain": "Numerical Solvers",
+ "latex": "\\mathbf{y}_{n+1} = \\mathbf{y}_n + \\frac{h}{6}(\\mathbf{k}_1 + 2\\mathbf{k}_2 + 2\\mathbf{k}_3 + \\mathbf{k}_4)",
+ "description": "Fourth-order accurate explicit ODE integrator with local truncation error O(h^5) and global error O(h^4).",
+ "mathmlPath": "exports/mathml/eq-076.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "state_unit",
+  "rhsUnit": "state_unit",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "h",
+   "latex": "h",
+   "meaning": "Time step dt",
+   "unit": "ms"
   },
-  "variables": [
-    {
-      "symbol": "h",
-      "meaning": "Time step dt",
-      "unit": "ms"
-    },
-    {
-      "symbol": "k_1..4",
-      "meaning": "Stage derivatives",
-      "unit": "state_unit/ms"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-001",
-    "MODEL-002",
-    "MODEL-017"
-  ],
-  "references": [
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "k_1..4",
+   "latex": "k_{1\\ldots4}",
+   "meaning": "Stage derivatives",
+   "unit": "state_unit/ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001",
+  "MODEL-002",
+  "MODEL-017"
+ ],
+ "references": [
+  "REF-DAYAN-2001"
+ ]
 }

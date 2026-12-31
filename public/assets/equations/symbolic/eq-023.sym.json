@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-023",
-  "name": "Morris-Lecar Hyperbolic Tangent Steady-State Curves",
-  "domain": "Conductance Models",
-  "latex": "M_\\infty(V) = \\frac{1}{2}\\left[1 + \\tanh\\left(\\frac{V - V_1}{V_2}\\right)\\right], \\qquad W_\\infty(V) = \\frac{1}{2}\\left[1 + \\tanh\\left(\\frac{V - V_3}{V_4}\\right)\\right]",
-  "mathmlPath": "exports/mathml/eq-023.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-023",
+ "name": "Morris-Lecar Hyperbolic Tangent Steady-State Curves",
+ "domain": "Conductance Models",
+ "latex": "M_\\infty(V) = \\frac{1}{2}\\left[1 + \\tanh\\left(\\frac{V - V_1}{V_2}\\right)\\right], \\qquad W_\\infty(V) = \\frac{1}{2}\\left[1 + \\tanh\\left(\\frac{V - V_3}{V_4}\\right)\\right]",
+ "description": "Boltzmann sigmoidal activation curves expressed in hyperbolic tangent form.",
+ "mathmlPath": "exports/mathml/eq-023.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "M_inf",
+   "latex": "M_{\\infty}",
+   "meaning": "Ca2+ steady state",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "M_inf",
-      "meaning": "Ca2+ steady state",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "W_inf",
-      "meaning": "K+ steady state",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-002"
-  ],
-  "references": [
-    "REF-MORRIS-LECAR-1981"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "W_inf",
+   "latex": "W_{\\infty}",
+   "meaning": "K+ steady state",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-002"
+ ],
+ "references": [
+  "REF-MORRIS-LECAR-1981"
+ ]
 }

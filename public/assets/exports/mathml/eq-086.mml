@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-086 Humphries-Gurney Small-Worldness Index (sigma_SW): Ratio of normalized clustering to normalized path length benchmarked against degree-preserving random graphs.">
-  <semantics>
-    <mrow><mrow><msub><mi>σ</mi><mi>SW</mi></msub></mrow><mo>=</mo><mrow><mo>/</mo><mi>C</mi><mo>/</mo><msub><mi>C</mi><mi>rand</mi></msub><mi>L</mi><mo>/</mo><msub><mi>L</mi><mi>rand</mi></msub></mrow></mrow>
-    <annotation encoding="application/x-tex">\sigma_{\mathrm{SW}} = \frac{C / C_{\mathrm{rand}}}{L / L_{\mathrm{rand}}}</annotation>
-  </semantics>
-</math>
+<math alttext="Humphries-Gurney Small-Worldness Index (sigma_SW): Ratio of normalized clustering to normalized path length benchmarked against degree-preserving random graphs." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>σ</mi><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">W</mi></mrow></msub><mo>=</mo><mfrac><mrow><mi>C</mi><mi mathvariant="normal">/</mi><msub><mi>C</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">d</mi></mrow></msub></mrow><mrow><mi>L</mi><mi mathvariant="normal">/</mi><msub><mi>L</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">n</mi><mi mathvariant="normal">d</mi></mrow></msub></mrow></mfrac></mrow><annotation encoding="application/x-tex">\sigma_{\mathrm{SW}} = \frac{C / C_{\mathrm{rand}}}{L / L_{\mathrm{rand}}}</annotation></semantics></math>

@@ -1,17 +1,18 @@
 {
-  "schemaVersion": "1.0.0",
-  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
-  "notebooks": [
-    {
-      "id": "nb-04-brunel-ei-phase-diagram",
-      "title": "Brunel (2000) E/I Spiking Network Dynamical Regimes",
-      "primaryModelOrMethod": "MODEL-021",
-      "linkedExperiments": [
-        "EXP-029"
-      ],
-      "createdAt": "2026-12-29T00:00:00Z",
-      "markdown": "# Brunel (2000) E/I Spiking Network Dynamical Regimes\n\n## Hypothesis\nExplore AI, SR, SIfast, and SIslow presets by varying inhibitory balance g and external drive η; quantify CV_ISI and LFP synchrony.\n\n## Protocol\n1. Open `/lab/MODEL-021` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
-    }
-  ],
-  "runs": []
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [],
+ "notebooks": [
+  {
+   "id": "nb-04-brunel-ei-phase-diagram",
+   "title": "Worksheet: find the balanced state",
+   "linkedRunIds": [],
+   "linkedEntityIds": [
+    "MODEL-021",
+    "REF-BRUNEL-2000"
+   ],
+   "content": "# Worksheet: find the balanced state\n\n**Question.** How strong must inhibition be to keep a network irregular?\n\n1. Open `/lab/MODEL-021` with the preset \"Asynchronous irregular\".\n2. Change only g_Brunel.\n3. Write down the rate, the CV and the synchrony.\n\n**Values to expect (η = 2)**\n\n| Run | Rate of E cells (Hz) | CV of intervals | Synchrony χ | Population rhythm (Hz) |\n|---|---|---|---|---|\n| g = 3 | 332.4 | 0.03102 | 0.2917 | 332 |\n| g = 4 | 122 | 0.6332 | 0.1795 | 89.84 |\n| g = 4.5 | 70.4 | 0.9296 | 0.1893 | 105.5 |\n| g = 5 | 45.3 | 1.087 | 0.187 | 97.66 |\n| g = 6 | 29.52 | 1.182 | 0.1775 | 78.13 |\n\nThere are four times more excitatory cells than inhibitory cells. The balance therefore tips near g = 4.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

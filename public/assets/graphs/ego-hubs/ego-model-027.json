@@ -1,385 +1,225 @@
 {
-  "hubId": "MODEL-027",
-  "hubLabel": "Kuramoto Coupled Phase Oscillator Network",
-  "category": "MATHEMATICAL_MODEL",
-  "scale": "L8",
-  "totalDegree": 39,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "MODEL-027",
+ "hubLabel": "Kuramoto Coupled Phase Oscillator Network",
+ "category": "MATHEMATICAL_MODEL",
+ "scale": "L8",
+ "totalLinks": 36,
+ "groups": [
+  {
+   "relationType": "MODELED_BY",
+   "direction": "in",
+   "count": 24,
+   "nodes": [
     {
-      "id": "MODEL-027",
-      "label": "Kuramoto Coupled Phase Oscillator Network",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-CORPUS-CALLOSUM",
+     "label": "Corpus Callosum",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CORPUS-CALLOSUM",
-      "label": "Corpus Callosum",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+     "label": "Superior Temporal Gyrus & Primary Auditory Cortex (A1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
-      "label": "Superior Temporal Gyrus & Primary Auditory Cortex (A1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-ENTORHINAL-CORTEX",
+     "label": "Entorhinal Cortex (EC)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-ENTORHINAL-CORTEX",
-      "label": "Entorhinal Cortex (EC)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-SEPTAL-NUCLEI",
+     "label": "Septal Nuclei (Medial Septum & Diagonal Band)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SEPTAL-NUCLEI",
-      "label": "Septal Nuclei (Medial Septum & Diagonal Band)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-PULVINAR",
+     "label": "Pulvinar Nucleus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PULVINAR",
-      "label": "Pulvinar Nucleus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-SCN",
+     "label": "Suprachiasmatic Nucleus (SCN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SCN",
-      "label": "Suprachiasmatic Nucleus (SCN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-MAMMILLARY-BODIES",
+     "label": "Mammillary Bodies & Mammillothalamic Tract",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-MAMMILLARY-BODIES",
-      "label": "Mammillary Bodies & Mammillothalamic Tract",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-COCHLEA-ORGAN-CORTI",
+     "label": "Cochlea & Organ of Corti",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-COCHLEA-ORGAN-CORTI",
-      "label": "Cochlea & Organ of Corti",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "MOL-SIG-CLOCK-BMAL1",
+     "label": "Circadian Transcriptional Oscillator Complex (CLOCK:BMAL1 & PER:CRY)",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-SIG-CLOCK-BMAL1",
-      "label": "Circadian Transcriptional Oscillator Complex (CLOCK:BMAL1 & PER:CRY)",
-      "category": "MOLECULE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "MECH-045",
+     "label": "Hippocampal Theta-Gamma Phase-Amplitude Coupling & Sharp-Wave Ripples",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-045",
-      "label": "Hippocampal Theta-Gamma Phase-Amplitude Coupling & Sharp-Wave Ripples",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "MECH-046",
+     "label": "Collective Phase Synchronization of Coupled Neural Oscillators",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-046",
-      "label": "Collective Phase Synchronization of Coupled Neural Oscillators",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "MECH-051",
+     "label": "SCN Molecular Circadian TTFL & Sleep-Wake Flip-Flop Switching",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-051",
-      "label": "SCN Molecular Circadian TTFL & Sleep-Wake Flip-Flop Switching",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "CIRC-009",
+     "label": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
+     "category": "NEURAL_CIRCUIT"
     },
     {
-      "id": "CIRC-009",
-      "label": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "CIRC-022",
+     "label": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
+     "category": "NEURAL_PATHWAY"
     },
     {
-      "id": "CIRC-022",
-      "label": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
-      "category": "NEURAL_PATHWAY",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CIRC-029",
+     "label": "Default Mode Network (DMN: PCC/Precuneus, vmPFC, Angular Gyrus, Hippocampus)",
+     "category": "BRAIN_NETWORK"
     },
     {
-      "id": "CIRC-029",
-      "label": "Default Mode Network (DMN: PCC/Precuneus, vmPFC, Angular Gyrus, Hippocampus)",
-      "category": "BRAIN_NETWORK",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "CIRC-033",
+     "label": "Whole-Brain Parcellated Structural Connectome Graph (68-Region Desikan-Killiany Benchmark)",
+     "category": "BRAIN_NETWORK"
     },
     {
-      "id": "CIRC-033",
-      "label": "Whole-Brain Parcellated Structural Connectome Graph (68-Region Desikan-Killiany Benchmark)",
-      "category": "BRAIN_NETWORK",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CIRC-034",
+     "label": "Synthetic Watts-Strogatz & Brunel In-Silico Benchmark Topology",
+     "category": "BRAIN_NETWORK"
     },
     {
-      "id": "CIRC-034",
-      "label": "Synthetic Watts-Strogatz & Brunel In-Silico Benchmark Topology",
-      "category": "BRAIN_NETWORK",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "SYS-NEUROENDOCRINE",
+     "label": "Hypothalamic-Pituitary Neuroendocrine & Stress Axis System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-NEUROENDOCRINE",
-      "label": "Hypothalamic-Pituitary Neuroendocrine & Stress Axis System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "SYS-AUDITORY",
+     "label": "Auditory System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-AUDITORY",
-      "label": "Auditory System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "SYS-SLEEP",
+     "label": "Sleep, Wakefulness & Circadian Arousal System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-SLEEP",
-      "label": "Sleep, Wakefulness & Circadian Arousal System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "SYS-DEFAULT-MODE",
+     "label": "Default Mode & Internal Mentation Network System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-DEFAULT-MODE",
-      "label": "Default Mode & Internal Mentation Network System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "COG-CONSCIOUSNESS",
+     "label": "Scientific Theories of Consciousness (GNW, IIT & Predictive Processing)",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "COG-CONSCIOUSNESS",
-      "label": "Scientific Theories of Consciousness (GNW, IIT & Predictive Processing)",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "DOM-CIRC",
+     "label": "Circadian Neuroscience & Sleep Regulation",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "DOM-CIRC",
-      "label": "Circadian Neuroscience & Sleep Regulation",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
-    },
-    {
-      "id": "DOM-THEORY",
-      "label": "Theoretical & Mathematical Neuroscience",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
-    },
-    {
-      "id": "EQ-060",
-      "label": "Kuramoto Coupled Phase Oscillator Network Equation",
-      "category": "EQUATION",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
-    },
-    {
-      "id": "EQ-061",
-      "label": "Kuramoto Complex Macroscopic Order Parameter",
-      "category": "EQUATION",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
-    },
-    {
-      "id": "EQ-062",
-      "label": "Kuramoto Critical Coupling and Order Parameter Bifurcation",
-      "category": "EQUATION",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
-    },
-    {
-      "id": "EQ-078",
-      "label": "Euler-Maruyama Stochastic Differential Equation Update",
-      "category": "EQUATION",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "DOM-THEORY",
+     "label": "Theoretical & Mathematical Neuroscience",
+     "category": "COGNITIVE_CONCEPT"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "GOVERNED_BY_EQUATION",
+   "direction": "out",
+   "count": 5,
+   "nodes": [
     {
-      "source": "ANAT-CORPUS-CALLOSUM",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
+     "id": "EQ-060",
+     "label": "Kuramoto Coupled Phase Oscillator Network Equation",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
+     "id": "EQ-061",
+     "label": "Kuramoto Complex Macroscopic Order Parameter",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-ENTORHINAL-CORTEX",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
+     "id": "EQ-062",
+     "label": "Kuramoto Critical Coupling and Order Parameter Bifurcation",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-SEPTAL-NUCLEI",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
+     "id": "EQ-078",
+     "label": "Euler-Maruyama Stochastic Differential Equation Update",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-PULVINAR",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-SCN",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-MAMMILLARY-BODIES",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-COCHLEA-ORGAN-CORTI",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-SIG-CLOCK-BMAL1",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-045",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-046",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-051",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-009",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-022",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-029",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-033",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-034",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-NEUROENDOCRINE",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-AUDITORY",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-SLEEP",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-DEFAULT-MODE",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "COG-CONSCIOUSNESS",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "DOM-CIRC",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "DOM-THEORY",
-      "target": "MODEL-027",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MODEL-027",
-      "target": "EQ-060",
-      "relationType": "GOVERNED_BY_EQUATION"
-    },
-    {
-      "source": "MODEL-027",
-      "target": "EQ-061",
-      "relationType": "GOVERNED_BY_EQUATION"
-    },
-    {
-      "source": "MODEL-027",
-      "target": "EQ-062",
-      "relationType": "GOVERNED_BY_EQUATION"
-    },
-    {
-      "source": "MODEL-027",
-      "target": "EQ-078",
-      "relationType": "GOVERNED_BY_EQUATION"
+     "id": "EQ-101",
+     "label": "Phase-Locking Value (PLV)",
+     "category": "EQUATION"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PARAMETERIZED_BY",
+   "direction": "out",
+   "count": 3,
+   "nodes": [
+    {
+     "id": "PARAM-079",
+     "label": "K_Kuramoto (Kuramoto Global Coupling Strength K)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-080",
+     "label": "f0_Kuramoto (Mean Intrinsic Oscillator Frequency f_0)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-081",
+     "label": "gamma_Kuramoto (Lorentzian Frequency Dispersion Half-Width gamma)",
+     "category": "PARAMETER"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-KURAMOTO-1984",
+     "label": "Kuramoto, Y., & Acebrón, J. A. et al. (2005)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-BREAKSPEAR-2017",
+     "label": "Breakspear, M. (2017)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "EVALUATED_BY_EXPERIMENT",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "EXP-037",
+     "label": "Kuramoto Synchronization Transition Across Critical Coupling K_c",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-042",
+     "label": "Digital Twin Exp C: Connectome Coupling & Delays -> Oscillatory Phase Locking -> Signal Analytics",
+     "category": "EXPERIMENT"
+    }
+   ]
+  }
+ ]
 }

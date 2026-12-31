@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-013",
-  "name": "Hodgkin-Huxley Delayed-Rectifier Potassium Current",
-  "domain": "Hodgkin-Huxley",
-  "latex": "I_K = \\bar{g}_K n^4 (V - E_K)",
-  "mathmlPath": "exports/mathml/eq-013.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uA/cm^2",
-    "rhsUnit": "uA/cm^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-013",
+ "name": "Hodgkin-Huxley Delayed-Rectifier Potassium Current",
+ "domain": "Hodgkin-Huxley",
+ "latex": "I_K = \\bar{g}_K n^4 (V - E_K)",
+ "description": "Outward delayed-rectifier potassium current repolarizing the action potential.",
+ "mathmlPath": "exports/mathml/eq-013.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uA/cm^2",
+  "rhsUnit": "uA/cm^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_K",
+   "latex": "I_{K}",
+   "meaning": "Potassium current",
+   "unit": "uA/cm^2"
   },
-  "variables": [
-    {
-      "symbol": "I_K",
-      "meaning": "Potassium current",
-      "unit": "uA/cm^2"
-    },
-    {
-      "symbol": "g_K",
-      "meaning": "Max K conductance",
-      "unit": "mS/cm^2"
-    },
-    {
-      "symbol": "n",
-      "meaning": "K activation gate",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_K",
+   "latex": "g_{K}",
+   "meaning": "Max K conductance",
+   "unit": "mS/cm^2"
+  },
+  {
+   "symbol": "n",
+   "latex": "n",
+   "meaning": "K activation gate",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

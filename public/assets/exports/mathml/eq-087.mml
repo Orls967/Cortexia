@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-087 Squared Magnitude Response of Nth-Order Butterworth Filter: Maximally flat passband IIR filter response applied zero-phase via forward-backward filtering.">
-  <semantics>
-    <mrow><mrow><mi>H</mi><mo>(</mo><mi>j</mi><mi>ω</mi><msup><mo>)</mo><mn>2</mn></msup></mrow><mo>=</mo><mrow><mo>/</mo><mn>1</mn><mn>1</mn><mo>+</mo><mo>(</mo><mi>ω</mi><mo>/</mo><msub><mi>ω</mi><mi>c</mi></msub><msup><mo>)</mo><mn>2</mn></msup><mi>N</mi></mrow></mrow>
-    <annotation encoding="application/x-tex">|H(j\omega)|^2 = \frac{1}{1 + (\omega / \omega_c)^{2N}}</annotation>
-  </semantics>
-</math>
+<math alttext="Squared Magnitude Response of Nth-Order Butterworth Filter: Maximally flat passband IIR filter response applied zero-phase via forward-backward filtering." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="normal">∣</mi><mi>H</mi><mo stretchy="false">(</mo><mi>j</mi><mi>ω</mi><mo stretchy="false">)</mo><msup><mi mathvariant="normal">∣</mi><mn>2</mn></msup><mo>=</mo><mfrac><mn>1</mn><mrow><mn>1</mn><mo>+</mo><mo stretchy="false">(</mo><mi>ω</mi><mi mathvariant="normal">/</mi><msub><mi>ω</mi><mi>c</mi></msub><msup><mo stretchy="false">)</mo><mrow><mn>2</mn><mi>N</mi></mrow></msup></mrow></mfrac></mrow><annotation encoding="application/x-tex">|H(j\omega)|^2 = \frac{1}{1 + (\omega / \omega_c)^{2N}}</annotation></semantics></math>

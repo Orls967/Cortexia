@@ -1,17 +1,35 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-001",
-  "name": "DSET-001",
-  "description": "34 gyral cortical regions per hemisphere with MNI152 centroids, surface areas, and TNA mappings.",
-  "license": "CC0-1.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-001",
+ "identifier": "DSET-001",
+ "name": "Desikan-Killiany 68-Region Cortical Parcellation Reference Atlas",
+ "description": "34 gyral cortical regions per hemisphere with MNI152 centroids, surface areas, and TNA mappings.",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "isBasedOn": "OpenNeuro",
+ "creditText": "Desikan et al. (2006) NeuroImage; FreeSurfer / OpenNeuro BIDS parcellation metadata.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Reference table compiled from the published atlas.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "All 68 regions with centre coordinates (MNI, mm)",
+   "description": "68 rows × 6 columns"
+  }
+ ],
+ "measurementTechnique": "JSON, table of regions",
+ "citation": [
+  "REF-DESIKAN-2006",
+  "REF-MARKIEWICZ-2021"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-001.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

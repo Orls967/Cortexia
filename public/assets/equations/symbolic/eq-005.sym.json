@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-005",
-  "name": "Ohmic Chord-Conductance Ionic Current",
-  "domain": "Membrane Biophysics",
-  "latex": "I_{\\mathrm{ion}} = g_{\\mathrm{ion}}(V, t)\\,(V - E_{\\mathrm{ion}})",
-  "mathmlPath": "exports/mathml/eq-005.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uA/cm^2",
-    "rhsUnit": "uA/cm^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-005",
+ "name": "Ohmic Chord-Conductance Ionic Current",
+ "domain": "Membrane Biophysics",
+ "latex": "I_{\\mathrm{ion}} = g_{\\mathrm{ion}}(V, t)\\,(V - E_{\\mathrm{ion}})",
+ "description": "Ionic current driven by conductance and electrochemical driving force (V - E_ion).",
+ "mathmlPath": "exports/mathml/eq-005.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uA/cm^2",
+  "rhsUnit": "uA/cm^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_ion",
+   "latex": "I_{\\mathrm{ion}}",
+   "meaning": "Ionic current",
+   "unit": "uA/cm^2"
   },
-  "variables": [
-    {
-      "symbol": "I_ion",
-      "meaning": "Ionic current",
-      "unit": "uA/cm^2"
-    },
-    {
-      "symbol": "g_ion",
-      "meaning": "Conductance",
-      "unit": "mS/cm^2"
-    },
-    {
-      "symbol": "V",
-      "meaning": "Membrane voltage",
-      "unit": "mV"
-    },
-    {
-      "symbol": "E_ion",
-      "meaning": "Reversal potential",
-      "unit": "mV"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-001",
-    "MODEL-002"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_ion",
+   "latex": "g_{\\mathrm{ion}}",
+   "meaning": "Conductance",
+   "unit": "mS/cm^2"
+  },
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Membrane voltage",
+   "unit": "mV"
+  },
+  {
+   "symbol": "E_ion",
+   "latex": "E_{\\mathrm{ion}}",
+   "meaning": "Reversal potential",
+   "unit": "mV"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001",
+  "MODEL-002"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

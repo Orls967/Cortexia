@@ -1,31 +1,63 @@
 {
-  "validationCaseId": "VAL-GRAPH-001",
-  "modelId": "MODEL-028",
-  "modelName": "Connectome Graph Diffusion & Structural-to-Functional Model",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.5,
-  "maxSafeDtMs": 2.0,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-GRAPH-001",
+ "title": "Graph metrics on canonical toy graphs",
+ "modelIds": [
+  "MODEL-028"
+ ],
+ "level": "LEVEL_2_NUMERICAL",
+ "condition": "Graph metric evaluation on complete graph K_10, ring lattice R_10,4, and two-clique modular graph",
+ "expected": "Clustering, path length, efficiency, betweenness, and modularity match exact theoretical values.",
+ "tolerance": "Absolute metric error < 1e-9",
+ "referenceId": "REF-RUBINOV-2010",
+ "checks": [
+  {
+   "label": "K₁₀ clustering coefficient",
+   "criterion": "value = 1",
+   "measured": "1",
+   "passed": true
   },
-  "references": [
-    "REF-SANZ-LEON-2013",
-    "REF-RUBINOV-2010",
-    "REF-BREAKSPEAR-2017"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "K₁₀ characteristic path length",
+   "criterion": "value = 1",
+   "measured": "1",
+   "passed": true
+  },
+  {
+   "label": "R₁₀,₄ |clustering − 1/2|",
+   "criterion": "value < 1e-12",
+   "measured": "0",
+   "passed": true
+  },
+  {
+   "label": "R₁₀,₄ |path length − 5/3|",
+   "criterion": "value < 1e-12",
+   "measured": "0",
+   "passed": true
+  },
+  {
+   "label": "two-clique modularity Q (planted partition)",
+   "criterion": "value > 0.35",
+   "measured": "0.4524",
+   "passed": true
+  },
+  {
+   "label": "Louvain recovers two communities",
+   "criterion": "value = 2",
+   "measured": "2",
+   "passed": true
+  },
+  {
+   "label": "MODEL-028: simulated FC versus Lyapunov prediction (correlation, 20-node ring, G = 0.9)",
+   "criterion": "value > 0.95",
+   "measured": "0.9863",
+   "passed": true
+  },
+  {
+   "label": "MODEL-028: Lyapunov equation residual",
+   "criterion": "value < 1e-10",
+   "measured": "1.592e-19",
+   "passed": true
+  }
+ ]
 }

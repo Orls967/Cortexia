@@ -1,80 +1,290 @@
 {
-  "schemaVersion": "1.0.0",
-  "format": "cortexia-research-bundle",
-  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
-  "exportedAt": "2026-12-29T00:00:00.000Z",
-  "runs": [
-    {
-      "runId": "RUN-STARTER-IZH-RS",
-      "modelId": "MODEL-009",
-      "modelName": "Izhikevich 2D Phenomenological Spiking Model",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "a": 0.02,
-          "b": 0.2,
-          "c": -65,
-          "d": 8
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "firing_rate_hz": 18.5
-      }
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [
+  {
+   "runId": "RUN-IZH-RS",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-009",
+   "modelName": "Izhikevich",
+   "modelVersion": "1.0.0",
+   "presetId": "RS",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.2,
+     "c_Izh": -65,
+     "d_Izh": 8
     },
-    {
-      "runId": "RUN-STARTER-IZH-FS",
-      "modelId": "MODEL-009",
-      "modelName": "Izhikevich 2D Phenomenological Spiking Model",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "a": 0.1,
-          "b": 0.2,
-          "c": -65,
-          "d": 2
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "firing_rate_hz": 74.0
-      }
-    }
-  ],
-  "notebooks": [
-    {
-      "id": "nb-starter-izhikevich-5-firing-classes",
-      "title": "Izhikevich 5-Class Cortical Firing Patterns (RS, IB, CH, FS, LTS)",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
-      "linkedEntityIds": [
-        "CELL-PYRAMIDAL-L5",
-        "CELL-INTERNEURON-PV-BASKET",
-        "MODEL-009",
-        "EXP-016"
-      ],
-      "content": "# Izhikevich 5-Class Cortical Firing Patterns (RS, IB, CH, FS, LTS)\n\n## Objective\nReproducible educational starter notebook for **MODEL-009** (Izhikevich 2D Phenomenological Spiking Model).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
-    }
-  ]
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 12,
+    "firingRateHz": 23.25677314389338,
+    "firstSpikeLatencyMs": 3.8208541751040954,
+    "cvIsi": 0.16477952983763552,
+    "adaptationRatio": 2.088232796876907,
+    "burstCount": 12,
+    "spikesPerBurst": 1,
+    "maxSpikesPerBurst": 1,
+    "peakVoltageMv": 30
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-IZH-IB",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-009",
+   "modelName": "Izhikevich",
+   "modelVersion": "1.0.0",
+   "presetId": "IB",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.2,
+     "c_Izh": -55,
+     "d_Izh": 4
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 17,
+    "firingRateHz": 35.10315320212443,
+    "firstSpikeLatencyMs": 3.8208541751040954,
+    "cvIsi": 0.35262068345090725,
+    "adaptationRatio": 13.125914986114541,
+    "burstCount": 15,
+    "spikesPerBurst": 1.1333333333333333,
+    "maxSpikesPerBurst": 3,
+    "peakVoltageMv": 30
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-IZH-CH",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-009",
+   "modelName": "Izhikevich",
+   "modelVersion": "1.0.0",
+   "presetId": "CH",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.2,
+     "c_Izh": -50,
+     "d_Izh": 2
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 42,
+    "firingRateHz": 93.20013919179527,
+    "firstSpikeLatencyMs": 3.8208541751040954,
+    "cvIsi": 1.5914743057966374,
+    "adaptationRatio": 3.9325911837288987,
+    "burstCount": 8,
+    "spikesPerBurst": 5.25,
+    "maxSpikesPerBurst": 7,
+    "peakVoltageMv": 30
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-IZH-FS",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-009",
+   "modelName": "Izhikevich",
+   "modelVersion": "1.0.0",
+   "presetId": "FS",
+   "config": {
+    "params": {
+     "a_Izh": 0.1,
+     "b_Izh": 0.2,
+     "c_Izh": -65,
+     "d_Izh": 2
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 62,
+    "firingRateHz": 128.55755540758264,
+    "firstSpikeLatencyMs": 3.615147116257301,
+    "cvIsi": 0.06672972593055627,
+    "adaptationRatio": 1.851777144990857,
+    "burstCount": 1,
+    "spikesPerBurst": 62,
+    "maxSpikesPerBurst": 62,
+    "peakVoltageMv": 30
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-IZH-LTS",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-009",
+   "modelName": "Izhikevich",
+   "modelVersion": "1.0.0",
+   "presetId": "LTS",
+   "config": {
+    "params": {
+     "a_Izh": 0.02,
+     "b_Izh": 0.25,
+     "c_Izh": -65,
+     "d_Izh": 2
+    },
+    "initial": {
+     "v": -65,
+     "u": -13
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 20,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 37,
+    "firingRateHz": 77.64691327544107,
+    "firstSpikeLatencyMs": 3.3204960420160177,
+    "cvIsi": 0.20360529541509018,
+    "adaptationRatio": 3.9091832692649504,
+    "burstCount": 33,
+    "spikesPerBurst": 1.121212121212121,
+    "maxSpikesPerBurst": 5,
+    "peakVoltageMv": 30
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  }
+ ],
+ "notebooks": [
+  {
+   "id": "nb-starter-izhikevich-5-firing-classes",
+   "title": "Five firing patterns from one model",
+   "linkedRunIds": [
+    "RUN-IZH-RS",
+    "RUN-IZH-IB",
+    "RUN-IZH-CH",
+    "RUN-IZH-FS",
+    "RUN-IZH-LTS"
+   ],
+   "linkedEntityIds": [
+    "MODEL-009",
+    "CELL-PYRAMIDAL-L5"
+   ],
+   "content": "# Five firing patterns from one model\n\nThe model has two equations and four numbers (a, b, c, d). Each run uses the numbers of one cortical cell class.\n\n| Run | Spikes | Rate (Hz) | CV of intervals | Last interval ÷ first interval |\n|---|---|---|---|---|\n| Regular spiking (RS) | 12 | 23.26 | 0.1648 | 2.088 |\n| Intrinsically bursting (IB) | 17 | 35.1 | 0.3526 | 13.13 |\n| Chattering (CH) | 42 | 93.2 | 1.591 | 3.933 |\n| Fast spiking (FS) | 62 | 128.6 | 0.06673 | 1.852 |\n| Low-threshold spiking (LTS) | 37 | 77.65 | 0.2036 | 3.909 |\n\n**Read it like this**\n\n- A higher *a* lets the cell recover faster, so it can fire faster.\n- A higher *c* resets the voltage closer to threshold, which gives bursts.\n- A last interval that is longer than the first means that the cell slows down.\n\n**Try next:** select two runs in Compare and look at their traces together.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

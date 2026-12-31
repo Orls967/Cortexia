@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-019",
-  "name": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
-  "domain": "Hodgkin-Huxley",
-  "latex": "\\alpha_n(V) = \\frac{0.01(V+55)}{1 - \\exp(-(V+55)/10)}, \\qquad \\beta_n(V) = 0.125\\exp(-(V+65)/80)",
-  "mathmlPath": "exports/mathml/eq-019.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-019",
+ "name": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
+ "domain": "Hodgkin-Huxley",
+ "latex": "\\alpha_n(V) = \\frac{0.01(V+55)}{1 - \\exp(-(V+55)/10)}, \\qquad \\beta_n(V) = 0.125\\exp(-(V+65)/80)",
+ "description": "Voltage-dependent transition rate constants for potassium n gates.",
+ "mathmlPath": "exports/mathml/eq-019.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Membrane potential",
+   "unit": "mV"
   },
-  "variables": [
-    {
-      "symbol": "V",
-      "meaning": "Membrane potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "alpha_n",
-      "meaning": "K activation opening rate",
-      "unit": "1/ms"
-    },
-    {
-      "symbol": "beta_n",
-      "meaning": "K activation closing rate",
-      "unit": "1/ms"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-HH-1952",
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "alpha_n",
+   "latex": "\\alpha_{n}",
+   "meaning": "K activation opening rate",
+   "unit": "1/ms"
+  },
+  {
+   "symbol": "beta_n",
+   "latex": "\\beta_{n}",
+   "meaning": "K activation closing rate",
+   "unit": "1/ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-HH-1952",
+  "REF-DAYAN-2001"
+ ]
 }

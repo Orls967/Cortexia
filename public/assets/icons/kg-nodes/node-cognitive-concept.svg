@@ -1,4 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="KG node COGNITIVE_CONCEPT">
-  <polygon points="12,2.5 20.5,7.2 20.5,16.8 12,21.5 3.5,16.8 3.5,7.2" fill="#F43F5E" fill-opacity="0.2" stroke="#F43F5E" stroke-width="1.75"/>
-  <text x="12" y="15.2" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="800">CC</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Mental function"><circle cx="24" cy="24" r="21" fill="#a3e635" fill-opacity=".22" stroke="#a3e635" stroke-width="2"/><g transform="translate(12 12) scale(1)" fill="none" stroke="#f1f5f9" color="#f1f5f9" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a7 7 0 0 1 7 7c0 3-2 5-3 7H8c-1-2-3-4-3-7a7 7 0 0 1 7-7z"/><path d="M9 21h6"/>
+</g></svg>

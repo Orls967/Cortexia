@@ -1,30 +1,29 @@
 {
-  "validationCaseId": "VAL-LIF-001",
-  "modelId": "MODEL-005",
-  "modelName": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
-  "defaultSolver": "SOLVER-EXACT-LIF",
-  "defaultDtMs": 0.1,
-  "maxSafeDtMs": 0.5,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-LIF-001",
+ "title": "LIF f–I curve against the closed form",
+ "modelIds": [
+  "MODEL-005",
+  "MODEL-006",
+  "MODEL-007"
+ ],
+ "level": "LEVEL_2_NUMERICAL",
+ "condition": "Suprathreshold constant currents I_ext in [250, 600] pA (tau_m=20 ms, R_m=100 MOhm, tau_ref=2 ms)",
+ "expected": "Numerical firing rate matches exact logarithmic formula EQ-029.",
+ "tolerance": "Relative firing-rate error < 0.2%",
+ "referenceId": "REF-DAYAN-2001",
+ "checks": [
+  {
+   "label": "worst relative error of the LIF firing rate",
+   "criterion": "value < 0.2 %",
+   "measured": "1.479e-13 %",
+   "passed": true
   },
-  "references": [
-    "REF-ABBOTT-1999",
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "QIF rate versus arctangent closed form",
+   "criterion": "value < 0.5 %",
+   "measured": "0.00745 %",
+   "passed": true
+  }
+ ]
 }

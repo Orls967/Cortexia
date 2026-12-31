@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-014 Hodgkin-Huxley Ohmic Leak Current: Voltage-independent background chloride/potassium leak current.">
-  <semantics>
-    <mrow><mrow><msub><mi>I</mi><mi>L</mi></msub></mrow><mo>=</mo><mrow><msub><mi>g</mi><mi>L</mi></msub><mo>(</mo><mi>V</mi><mo>-</mo><msub><mi>E</mi><mi>L</mi></msub><mo>)</mo></mrow></mrow>
-    <annotation encoding="application/x-tex">I_L = \bar{g}_L (V - E_L)</annotation>
-  </semantics>
-</math>
+<math alttext="Hodgkin-Huxley Ohmic Leak Current: Voltage-independent background chloride/potassium leak current." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>L</mi></msub><mo>=</mo><msub><mover accent="true"><mi>g</mi><mo>ˉ</mo></mover><mi>L</mi></msub><mo stretchy="false">(</mo><mi>V</mi><mo>−</mo><msub><mi>E</mi><mi>L</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">I_L = \bar{g}_L (V - E_L)</annotation></semantics></math>

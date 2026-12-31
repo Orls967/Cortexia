@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-035",
-  "name": "AdEx Adaptation Current ODE and Spike Jump",
-  "domain": "Spiking Neurons",
-  "latex": "\\tau_w \\frac{dw}{dt} = a(V - E_L) - w, \\qquad V \\ge V_{\\mathrm{peak}} \\implies V \\leftarrow V_{\\mathrm{reset}}, \\ w \\leftarrow w + b",
-  "mathmlPath": "exports/mathml/eq-035.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "pA/ms",
-    "rhsUnit": "pA/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-035",
+ "name": "AdEx Adaptation Current ODE and Spike Jump",
+ "domain": "Spiking Neurons",
+ "latex": "\\tau_w \\frac{dw}{dt} = a(V - E_L) - w, \\qquad V \\ge V_{\\mathrm{peak}} \\implies V \\leftarrow V_{\\mathrm{reset}}, \\ w \\leftarrow w + b",
+ "description": "Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments.",
+ "mathmlPath": "exports/mathml/eq-035.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "pA/ms",
+  "rhsUnit": "pA/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "tau_w",
+   "latex": "\\tau_{w}",
+   "meaning": "Adaptation time constant",
+   "unit": "ms"
   },
-  "variables": [
-    {
-      "symbol": "tau_w",
-      "meaning": "Adaptation time constant",
-      "unit": "ms"
-    },
-    {
-      "symbol": "a",
-      "meaning": "Subthreshold adaptation conductance",
-      "unit": "nS"
-    },
-    {
-      "symbol": "b",
-      "meaning": "Spike-triggered adaptation increment",
-      "unit": "pA"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-008"
-  ],
-  "references": [
-    "REF-BRETTE-GERSTNER-2005"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "a",
+   "latex": "a",
+   "meaning": "Subthreshold adaptation conductance",
+   "unit": "nS"
+  },
+  {
+   "symbol": "b",
+   "latex": "b",
+   "meaning": "Spike-triggered adaptation increment",
+   "unit": "pA"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-008"
+ ],
+ "references": [
+  "REF-BRETTE-GERSTNER-2005"
+ ]
 }

@@ -1,30 +1,73 @@
 {
-  "validationCaseId": "VAL-SYN-001",
-  "modelId": "MODEL-014",
-  "modelName": "Voltage-Dependent NMDA Mg2+-Block Coincidence Synapse",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.1,
-  "maxSafeDtMs": 0.25,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-SYN-001",
+ "title": "Synaptic kernels and NMDA current–voltage relation",
+ "modelIds": [
+  "MODEL-011",
+  "MODEL-012",
+  "MODEL-013",
+  "MODEL-014",
+  "MODEL-015"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "Single presynaptic spike at t_0=10 ms; NMDA I-V sweep across V in [-80, +40] mV at [Mg2+]=1.0 mM",
+ "expected": "Alpha/bi-exponential peaks at analytical t_peak; NMDA I-V exhibits negative slope conductance below -30 mV.",
+ "tolerance": "t_peak error < 0.1 ms; dI/dV < 0 at -50 mV",
+ "referenceId": "REF-TRAYNELIS-2010",
+ "checks": [
+  {
+   "label": "exponential synapse: |charge − w τ| / (w τ)",
+   "criterion": "value < 0.001",
+   "measured": "2.056e-8",
+   "passed": true
   },
-  "references": [
-    "REF-TRAYNELIS-2010",
-    "REF-DESTEXHE-1994"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "alpha synapse: |time to peak − τ_α|",
+   "criterion": "value < 0.02 ms",
+   "measured": "0 ms",
+   "passed": true
+  },
+  {
+   "label": "alpha synapse: |peak conductance − ḡ| / ḡ",
+   "criterion": "value < 0.001",
+   "measured": "2.094e-11",
+   "passed": true
+  },
+  {
+   "label": "bi-exponential AMPA: |time to peak − analytic|",
+   "criterion": "value < 0.02 ms",
+   "measured": "0.004719 ms",
+   "passed": true
+  },
+  {
+   "label": "bi-exponential AMPA: |peak − ḡ| / ḡ",
+   "criterion": "value < 0.001",
+   "measured": "0.00001398",
+   "passed": true
+  },
+  {
+   "label": "NMDA slope conductance at −60 mV (negative slope)",
+   "criterion": "value < 0 nS",
+   "measured": "-0.193 nS",
+   "passed": true
+  },
+  {
+   "label": "NMDA voltage of maximal inward current",
+   "criterion": "-45 ≤ value ≤ -15 mV",
+   "measured": "-27 mV",
+   "passed": true
+  },
+  {
+   "label": "gap junction: |measured − analytic coupling coefficient|",
+   "criterion": "value < 0.02",
+   "measured": "0.0002549",
+   "passed": true
+  },
+  {
+   "label": "gap junction: current conservation residual",
+   "criterion": "value < 1e-9 pA",
+   "measured": "0 pA",
+   "passed": true
+  }
+ ]
 }

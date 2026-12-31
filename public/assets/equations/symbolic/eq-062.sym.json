@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-062",
-  "name": "Kuramoto Critical Coupling and Order Parameter Bifurcation",
-  "domain": "Oscillators",
-  "latex": "K_c = 2\\gamma, \\qquad R_{\\infty}(K) = \\sqrt{1 - \\frac{K_c}{K}} \\quad (K \\ge K_c)",
-  "mathmlPath": "exports/mathml/eq-062.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-062",
+ "name": "Kuramoto Critical Coupling and Order Parameter Bifurcation",
+ "domain": "Oscillators",
+ "latex": "K_c = 2\\gamma, \\qquad R_{\\infty}(K) = \\sqrt{1 - \\frac{K_c}{K}} \\quad (K \\ge K_c)",
+ "description": "Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread.",
+ "mathmlPath": "exports/mathml/eq-062.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "K_c",
+   "latex": "K_{c}",
+   "meaning": "Critical coupling threshold",
+   "unit": "rad/s"
   },
-  "variables": [
-    {
-      "symbol": "K_c",
-      "meaning": "Critical coupling threshold",
-      "unit": "rad/s"
-    },
-    {
-      "symbol": "gamma",
-      "meaning": "Lorentzian frequency half-width",
-      "unit": "rad/s"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-027"
-  ],
-  "references": [
-    "REF-KURAMOTO-1984"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "gamma",
+   "latex": "\\gamma",
+   "meaning": "Lorentzian frequency half-width",
+   "unit": "rad/s"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-027"
+ ],
+ "references": [
+  "REF-KURAMOTO-1984"
+ ]
 }

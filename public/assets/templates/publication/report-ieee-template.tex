@@ -1,10 +1,31 @@
 \documentclass[conference]{IEEEtran}
-\usepackage{amsmath,graphicx}
-\title{Reproducible Computational Neuroscience Exploration Using CORTEXIA}
-\author{\IEEEauthorblockN{Author Name}\IEEEauthorblockA{Department of Neuroscience}}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,graphicx,booktabs,hyperref}
+\title{{{TITLE}}}
+\author{\IEEEauthorblockN{{{AUTHOR}}}}
 \begin{document}
 \maketitle
-\begin{abstract}Educational reproducible simulation report grounded in CORTEXIA v1.0.0 registries.\end{abstract}
+\begin{abstract}
+State the question, the model, the main number and what it means. Use at most 150 words.
+\end{abstract}
+
 \section{Introduction}
-All models operate within verified browser numerical envelopes (ADR-013) and non-clinical scope (ADR-010).
+What did you want to find out, and why?
+
+\section{Methods}
+The simulation was run with Cortexia (\url{{{LINK}}}).
+{{SETUP}}
+
+\section{Results}
+{{RESULTS}}
+% \begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figure.pdf}\caption{Activity over time.}\end{figure}
+
+\section{Discussion}
+{{NOTES}}
+Name one thing that the model leaves out. The result is for teaching and research, not for medical use.
+
+\begin{thebibliography}{1}
+\bibitem{model} {{REFERENCE}}
+\end{thebibliography}
 \end{document}

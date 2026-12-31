@@ -1,23 +1,23 @@
 {
-  "id": "REF-RALL-1962",
-  "type": "article-journal",
-  "title": "Theory of physiological properties of dendrites",
-  "author": [
-    {
-      "family": "Rall",
-      "given": "W."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1962
-      ]
-    ]
-  },
-  "container-title": "Annals of the New York Academy of Sciences",
-  "DOI": "10.1111/j.1749-6632.1962.tb54120.x",
-  "URL": "https://doi.org/10.1111/j.1749-6632.1962.tb54120.x",
-  "note": "Passive cable PDE, electrotonic length constant, and 3/2 power law dendritic branching",
-  "keyword": "Dendrites, Cable Theory"
+ "id": "REF-RALL-1962",
+ "type": "article-journal",
+ "title": "Theory of physiological properties of dendrites",
+ "author": [
+  {
+   "family": "Rall",
+   "given": "W."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1962
+   ]
+  ]
+ },
+ "container-title": "Annals of the New York Academy of Sciences",
+ "DOI": "10.1111/j.1749-6632.1962.tb54120.x",
+ "URL": "https://doi.org/10.1111/j.1749-6632.1962.tb54120.x",
+ "note": "Passive cable PDE, electrotonic length constant, and 3/2 power law dendritic branching",
+ "keyword": "Dendrites, Cable Theory"
 }

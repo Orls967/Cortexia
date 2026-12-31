@@ -1,385 +1,275 @@
 {
-  "hubId": "MODEL-024",
-  "hubLabel": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
-  "category": "MATHEMATICAL_MODEL",
-  "scale": "L4",
-  "totalDegree": 50,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "MODEL-024",
+ "hubLabel": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+ "category": "MATHEMATICAL_MODEL",
+ "scale": "L4",
+ "totalLinks": 46,
+ "groups": [
+  {
+   "relationType": "MODELED_BY",
+   "direction": "in",
+   "count": 34,
+   "nodes": [
     {
-      "id": "MODEL-024",
-      "label": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-TEMPORAL-LOBE",
+     "label": "Temporal Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-TEMPORAL-LOBE",
-      "label": "Temporal Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+     "label": "Parahippocampal Gyrus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
-      "label": "Parahippocampal Gyrus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPAL-FORMATION",
+     "label": "Hippocampal Formation",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPAL-FORMATION",
-      "label": "Hippocampal Formation",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPUS",
+     "label": "Hippocampus Proper (Cornu Ammonis)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPUS",
-      "label": "Hippocampus Proper (Cornu Ammonis)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPUS-CA3",
+     "label": "Hippocampal Subfield CA3",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPUS-CA3",
-      "label": "Hippocampal Subfield CA3",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPUS-CA1",
+     "label": "Hippocampal Subfield CA1",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPUS-CA1",
-      "label": "Hippocampal Subfield CA1",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-AMYGDALA",
+     "label": "Amygdaloid Complex (Amygdala)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-AMYGDALA",
-      "label": "Amygdaloid Complex (Amygdala)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-AMYGDALA-BLA",
+     "label": "Basolateral Amygdala Complex (BLA)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-AMYGDALA-BLA",
-      "label": "Basolateral Amygdala Complex (BLA)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA1",
+     "label": "Hippocampal CA1 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA1",
-      "label": "Hippocampal CA1 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA3",
+     "label": "Hippocampal CA3 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA3",
-      "label": "Hippocampal CA3 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "CELL-COMP-DENDRITIC-SPINE",
+     "label": "Dendritic Spine & Postsynaptic Density (PSD) Compartment",
+     "category": "CELLULAR_COMPONENT"
     },
     {
-      "id": "CELL-COMP-DENDRITIC-SPINE",
-      "label": "Dendritic Spine & Postsynaptic Density (PSD) Compartment",
-      "category": "CELLULAR_COMPONENT",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "MOL-REC-NMDAR",
+     "label": "NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-NMDAR",
-      "label": "NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B)",
-      "category": "RECEPTOR",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "MOL-PEP-BDNF",
+     "label": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-BDNF",
-      "label": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
-      "category": "NEUROTRANSMITTER",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "MOL-SIG-CALMODULIN",
+     "label": "Calmodulin (CaM) Intracellular Ca2+ Sensor",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-SIG-CALMODULIN",
-      "label": "Calmodulin (CaM) Intracellular Ca2+ Sensor",
-      "category": "MOLECULE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "MOL-SIG-CAMKII",
+     "label": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-SIG-CAMKII",
-      "label": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
-      "category": "MOLECULE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "MOL-SIG-CALCINEURIN",
+     "label": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-SIG-CALCINEURIN",
-      "label": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
-      "category": "MOLECULE",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "MOL-SIG-CREB",
+     "label": "cAMP Response Element-Binding Protein (CREB1) & IEGs (c-Fos, Arc)",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-SIG-CREB",
-      "label": "cAMP Response Element-Binding Protein (CREB1) & IEGs (c-Fos, Arc)",
-      "category": "MOLECULE",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "MECH-015",
+     "label": "Action Potential Backpropagation into Dendrites (bAP)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-015",
-      "label": "Action Potential Backpropagation into Dendrites (bAP)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "MECH-032",
+     "label": "Early Long-Term Potentiation (E-LTP via CaMKII & AMPAR Insertion)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-032",
-      "label": "Early Long-Term Potentiation (E-LTP via CaMKII & AMPAR Insertion)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "MECH-033",
+     "label": "Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-033",
-      "label": "Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "MECH-034",
+     "label": "NMDA- and mGluR-Dependent Long-Term Depression (LTD)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-034",
-      "label": "NMDA- and mGluR-Dependent Long-Term Depression (LTD)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "MECH-035",
+     "label": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-035",
-      "label": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "MECH-040",
+     "label": "Structural Dendritic Spine Morphogenesis & Turnover",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-040",
-      "label": "Structural Dendritic Spine Morphogenesis & Turnover",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "CIRC-007",
+     "label": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
+     "category": "NEURAL_CIRCUIT"
     },
     {
-      "id": "CIRC-007",
-      "label": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "CIRC-008",
+     "label": "Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft)",
+     "category": "NEURAL_CIRCUIT"
     },
     {
-      "id": "CIRC-008",
-      "label": "Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "CIRC-015",
+     "label": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+     "category": "NEURAL_CIRCUIT"
     },
     {
-      "id": "CIRC-015",
-      "label": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "SYS-EMOTION",
+     "label": "Emotion, Threat Valuation & Affective Regulation System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-EMOTION",
-      "label": "Emotion, Threat Valuation & Affective Regulation System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "SYS-MEMORY-CONSOLIDATION",
+     "label": "Declarative & Spatial Memory Consolidation System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-MEMORY-CONSOLIDATION",
-      "label": "Declarative & Spatial Memory Consolidation System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "COG-MEMORY-ENC-RET",
+     "label": "Episodic Memory Encoding & Retrieval",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "COG-MEMORY-LT",
+     "label": "Long-Term Memory Systems (Declarative vs Non-Declarative)",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "COG-LEARNING",
+     "label": "Multi-Mechanism Neural Learning (Hebbian, Error-Driven & Reinforcement)",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "COG-EMOTION-REG",
+     "label": "Affective Construction & Cognitive Emotion Regulation",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "DOM-PLAST",
+     "label": "Multi-Timescale Neuroplasticity",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "DOM-LEARN",
+     "label": "Biological & Computational Learning and Memory",
+     "category": "COGNITIVE_CONCEPT"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "GOVERNED_BY_EQUATION",
+   "direction": "out",
+   "count": 4,
+   "nodes": [
     {
-      "source": "ANAT-TEMPORAL-LOBE",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
+     "id": "EQ-069",
+     "label": "Bi & Poo Pair-Based STDP Exponential Timing Window",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-PARAHIPPOCAMPAL-GYRUS",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
+     "id": "EQ-070",
+     "label": "Online Local Eligibility Trace ODEs for Pair STDP",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-HIPPOCAMPAL-FORMATION",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
+     "id": "EQ-071",
+     "label": "Multiplicative Soft-Bound STDP Weight Dependence",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-HIPPOCAMPUS",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-HIPPOCAMPUS-CA3",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-HIPPOCAMPUS-CA1",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-AMYGDALA",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-AMYGDALA-BLA",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-CA1",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-CA3",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-COMP-DENDRITIC-SPINE",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-REC-NMDAR",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-PEP-BDNF",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-SIG-CALMODULIN",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-SIG-CAMKII",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-SIG-CALCINEURIN",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-SIG-CREB",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-015",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-032",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-033",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-034",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-035",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-040",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-007",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-008",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-015",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-EMOTION",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-MEMORY-CONSOLIDATION",
-      "target": "MODEL-024",
-      "relationType": "MODELED_BY"
+     "id": "EQ-072",
+     "label": "Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule",
+     "category": "EQUATION"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PARAMETERIZED_BY",
+   "direction": "out",
+   "count": 4,
+   "nodes": [
+    {
+     "id": "PARAM-070",
+     "label": "tau_plus_STDP (STDP Potentiation Time Constant tau_+)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-071",
+     "label": "tau_minus_STDP (STDP Depression Time Constant tau_-)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-072",
+     "label": "A_plus_STDP (STDP Maximum LTP Amplitude A_+)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-073",
+     "label": "A_minus_STDP (STDP Maximum LTD Amplitude A_-)",
+     "category": "PARAMETER"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-BI-POO-1998",
+     "label": "Bi, G. Q., & Poo, M. M. (1998)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-GERSTNER-2014",
+     "label": "Gerstner, W., Kistler, W. M., Naud, R., & Paninski, L. (2014)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "EVALUATED_BY_EXPERIMENT",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "EXP-034",
+     "label": "Bi & Poo Pair-Based STDP Asymmetric Timing Curve Sweep",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-041",
+     "label": "Digital Twin Exp B: Pair STDP Plasticity -> Directed Connectivity -> Population Recall",
+     "category": "EXPERIMENT"
+    }
+   ]
+  }
+ ]
 }

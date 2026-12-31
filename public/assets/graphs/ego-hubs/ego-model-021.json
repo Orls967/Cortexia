@@ -1,385 +1,375 @@
 {
-  "hubId": "MODEL-021",
-  "hubLabel": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
-  "category": "MATHEMATICAL_MODEL",
-  "scale": "L5",
-  "totalDegree": 69,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "MODEL-021",
+ "hubLabel": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
+ "category": "MATHEMATICAL_MODEL",
+ "scale": "L5",
+ "totalLinks": 66,
+ "groups": [
+  {
+   "relationType": "MODELED_BY",
+   "direction": "in",
+   "count": 51,
+   "nodes": [
     {
-      "id": "MODEL-021",
-      "label": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-FRONTAL-LOBE",
+     "label": "Frontal Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-FRONTAL-LOBE",
-      "label": "Frontal Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-PARIETAL-LOBE",
+     "label": "Parietal Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PARIETAL-LOBE",
-      "label": "Parietal Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-PRECENTRAL-GYRUS",
+     "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PRECENTRAL-GYRUS",
-      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-POSTCENTRAL-GYRUS",
+     "label": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-POSTCENTRAL-GYRUS",
-      "label": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-CENTRAL-SULCUS",
+     "label": "Central Sulcus (of Rolando)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CENTRAL-SULCUS",
-      "label": "Central Sulcus (of Rolando)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-NEOCORTEX-L23",
+     "label": "Neocortical Supragranular Layers (Layers I–III)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NEOCORTEX-L23",
-      "label": "Neocortical Supragranular Layers (Layers I–III)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-NEOCORTEX-L456",
+     "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NEOCORTEX-L456",
-      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPAL-FORMATION",
+     "label": "Hippocampal Formation",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPAL-FORMATION",
-      "label": "Hippocampal Formation",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPUS",
+     "label": "Hippocampus Proper (Cornu Ammonis)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPUS",
-      "label": "Hippocampus Proper (Cornu Ammonis)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-DENTATE-GYRUS",
+     "label": "Dentate Gyrus (DG)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DENTATE-GYRUS",
-      "label": "Dentate Gyrus (DG)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPUS-CA3",
+     "label": "Hippocampal Subfield CA3",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPUS-CA3",
-      "label": "Hippocampal Subfield CA3",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-HIPPOCAMPUS-CA2",
+     "label": "Hippocampal Subfield CA2",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-HIPPOCAMPUS-CA2",
-      "label": "Hippocampal Subfield CA2",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "ANAT-ENTORHINAL-CORTEX",
+     "label": "Entorhinal Cortex (EC)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-ENTORHINAL-CORTEX",
-      "label": "Entorhinal Cortex (EC)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "ANAT-CN-I",
+     "label": "Cranial Nerve I — Olfactory Nerve & Bulb",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-I",
-      "label": "Cranial Nerve I — Olfactory Nerve & Bulb",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "ANAT-NUCLEUS-BASALIS",
+     "label": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NUCLEUS-BASALIS",
-      "label": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "ANAT-FEF-IPS",
+     "label": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-FEF-IPS",
-      "label": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L23",
+     "label": "Neocortical Layer 2/3 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L23",
-      "label": "Neocortical Layer 2/3 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "CELL-STELLATE-L4",
+     "label": "Neocortical Layer 4 Spiny Stellate Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-STELLATE-L4",
-      "label": "Neocortical Layer 4 Spiny Stellate Neuron",
-      "category": "CELL_TYPE",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L6",
+     "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L6",
-      "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA3",
+     "label": "Hippocampal CA3 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA3",
-      "label": "Hippocampal CA3 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "CELL-GRANULE-DG",
+     "label": "Dentate Gyrus Granule Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-GRANULE-DG",
-      "label": "Dentate Gyrus Granule Neuron",
-      "category": "CELL_TYPE",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "CELL-INTERNEURON-PV-BASKET",
+     "label": "Parvalbumin (PV+) Fast-Spiking Basket Interneuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-INTERNEURON-PV-BASKET",
-      "label": "Parvalbumin (PV+) Fast-Spiking Basket Interneuron",
-      "category": "CELL_TYPE",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "CELL-INTERNEURON-PV-CHANDELIER",
+     "label": "Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-INTERNEURON-PV-CHANDELIER",
-      "label": "Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron",
-      "category": "CELL_TYPE",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "CELL-INTERNEURON-SST",
+     "label": "Somatostatin (SST+) Martinotti Interneuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-INTERNEURON-SST",
-      "label": "Somatostatin (SST+) Martinotti Interneuron",
-      "category": "CELL_TYPE",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "CELL-INTERNEURON-VIP",
+     "label": "VIP+ Disinhibitory Interneuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-INTERNEURON-VIP",
-      "label": "VIP+ Disinhibitory Interneuron",
-      "category": "CELL_TYPE",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "CELL-GOLGI-CEREB",
+     "label": "Cerebellar Golgi Interneuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-GOLGI-CEREB",
-      "label": "Cerebellar Golgi Interneuron",
-      "category": "CELL_TYPE",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "MOL-REC-GABAA",
+     "label": "GABA_A Ionotropic Chloride Receptor Channel",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-GABAA",
-      "label": "GABA_A Ionotropic Chloride Receptor Channel",
-      "category": "RECEPTOR",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "MOL-REC-5HT3",
+     "label": "Ionotropic Serotonin 5-HT3 Receptor",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-5HT3",
-      "label": "Ionotropic Serotonin 5-HT3 Receptor",
-      "category": "RECEPTOR",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "MOL-NT-GABA",
+     "label": "Gamma-Aminobutyric Acid (GABA, Primary Inhibitory Neurotransmitter)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-NPY-VIP",
+     "label": "Neuropeptide Y (NPY) & Vasoactive Intestinal Peptide (VIP)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MECH-042",
+     "label": "Excitatory-Inhibitory (E/I) Fluctuation-Driven Balanced State",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-043",
+     "label": "Pyramidal-Interneuron Network Gamma (PING) Rhythm Generation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-045",
+     "label": "Hippocampal Theta-Gamma Phase-Amplitude Coupling & Sharp-Wave Ripples",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "CIRC-001",
+     "label": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-002",
+     "label": "Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-003",
+     "label": "Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-004",
+     "label": "Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-005",
+     "label": "Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-006",
+     "label": "Lateral Surround Inhibition Motif",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-007",
+     "label": "Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-023",
+     "label": "Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway",
+     "category": "NEURAL_PATHWAY"
+    },
+    {
+     "id": "CIRC-031",
+     "label": "Dorsal and Ventral Attention Networks (FEF-IPS vs TPJ-VFC-Insula)",
+     "category": "BRAIN_NETWORK"
+    },
+    {
+     "id": "CIRC-034",
+     "label": "Synthetic Watts-Strogatz & Brunel In-Silico Benchmark Topology",
+     "category": "BRAIN_NETWORK"
+    },
+    {
+     "id": "SYS-SOMATOSENSORY",
+     "label": "Somatosensory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-OLFACTORY",
+     "label": "Olfactory Chemosensory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-MEMORY-CONSOLIDATION",
+     "label": "Declarative & Spatial Memory Consolidation System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "COG-MEMORY-ENC-RET",
+     "label": "Episodic Memory Encoding & Retrieval",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "COG-ATTENTION",
+     "label": "Goal-Directed Dorsal & Stimulus-Driven Ventral Attention",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "DOM-NEUROGEN",
+     "label": "Embryonic & Adult Neurogenesis",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "DOM-CP",
+     "label": "Computational Psychiatry (Educational Theoretical Scope)",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "DOM-THEORY",
+     "label": "Theoretical & Mathematical Neuroscience",
+     "category": "COGNITIVE_CONCEPT"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "GOVERNED_BY_EQUATION",
+   "direction": "out",
+   "count": 8,
+   "nodes": [
     {
-      "source": "ANAT-FRONTAL-LOBE",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-063",
+     "label": "Brunel Balanced Recurrent E/I Network Synaptic Drive",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-PARIETAL-LOBE",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-064",
+     "label": "Balanced Network Mean and Variance of Synaptic Input",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-PRECENTRAL-GYRUS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-094",
+     "label": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-POSTCENTRAL-GYRUS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-095",
+     "label": "Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CENTRAL-SULCUS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-096",
+     "label": "Fano Factor of Spike-Count Variability",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-NEOCORTEX-L23",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-097",
+     "label": "Peri-Stimulus Time Histogram (PSTH)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-NEOCORTEX-L456",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-099",
+     "label": "Normalized Spike-Train Cross-Correlogram (CCG)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-HIPPOCAMPAL-FORMATION",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-HIPPOCAMPUS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-DENTATE-GYRUS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-HIPPOCAMPUS-CA3",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-HIPPOCAMPUS-CA2",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-ENTORHINAL-CORTEX",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-CN-I",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-NUCLEUS-BASALIS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-FEF-IPS",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L23",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-STELLATE-L4",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L6",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-CA3",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-GRANULE-DG",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-INTERNEURON-PV-BASKET",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-INTERNEURON-PV-CHANDELIER",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-INTERNEURON-SST",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-INTERNEURON-VIP",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-GOLGI-CEREB",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-REC-GABAA",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-REC-5HT3",
-      "target": "MODEL-021",
-      "relationType": "MODELED_BY"
+     "id": "EQ-100",
+     "label": "Golomb-Rinzel Population Voltage Synchrony Index (chi)",
+     "category": "EQUATION"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PARAMETERIZED_BY",
+   "direction": "out",
+   "count": 3,
+   "nodes": [
+    {
+     "id": "PARAM-063",
+     "label": "g_Brunel (Brunel Relative Inhibitory Synaptic Strength g = J_I/J_E)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-064",
+     "label": "eta_Brunel (Brunel External Poisson Drive Ratio nu_ext/nu_thr)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-065",
+     "label": "D_Brunel (Brunel Recurrent Axonal Transmission Delay D)",
+     "category": "PARAMETER"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-BRUNEL-2000",
+     "label": "Brunel, N. (2000)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-VANVREESWIJK-1996",
+     "label": "van Vreeswijk, C., & Sompolinsky, H. (1996)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "EVALUATED_BY_EXPERIMENT",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "EXP-030",
+     "label": "Brunel (g, eta) Phase Diagram: AI, SR, SI-Fast & SI-Slow Regimes",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-040",
+     "label": "Digital Twin Exp A: Neuronal Excitability -> Synaptic Response -> Microcircuit Synchrony",
+     "category": "EXPERIMENT"
+    }
+   ]
+  }
+ ]
 }

@@ -1,30 +1,33 @@
 {
-  "validationCaseId": "VAL-HH-002",
-  "modelId": "MODEL-001",
-  "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.01,
-  "maxSafeDtMs": 0.025,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.001,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-HH-002",
+ "title": "Hodgkin–Huxley repetitive firing at 10 µA/cm²",
+ "modelIds": [
+  "MODEL-001"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "Step current I_ext = 10.0 uA/cm^2 for 50 ms at T = 6.3 C (RK4, dt = 0.01 ms)",
+ "expected": "Generates repetitive action potentials with overshoot peak in [+30, +42] mV and firing rate in [65, 78] Hz.",
+ "tolerance": "V_max in [30, 42] mV; f in [65, 78] Hz",
+ "referenceId": "REF-HH-1952",
+ "checks": [
+  {
+   "label": "action-potential peak",
+   "criterion": "30 ≤ value ≤ 42 mV",
+   "measured": "40.26 mV",
+   "passed": true
   },
-  "references": [
-    "REF-HH-1952",
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "steady firing frequency",
+   "criterion": "65 ≤ value ≤ 78 Hz",
+   "measured": "68.32 Hz",
+   "passed": true
+  },
+  {
+   "label": "gating variables stay in [0, 1]",
+   "criterion": "0 ≤ m, h, n ≤ 1",
+   "measured": "0.9942",
+   "passed": true
+  }
+ ]
 }

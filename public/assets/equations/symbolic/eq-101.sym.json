@@ -1,33 +1,35 @@
 {
-  "equationId": "EQ-101",
-  "name": "Phase-Locking Value (PLV)",
-  "domain": "Signal Processing",
-  "latex": "\\mathrm{PLV}_{xy} = \\left|\\frac{1}{N_t}\\sum_{n=1}^{N_t} \\exp\\left(j(\\phi_x[n] - \\phi_y[n])\\right)\\right| \\in [0, 1]",
-  "mathmlPath": "exports/mathml/eq-101.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-101",
+ "name": "Phase-Locking Value (PLV)",
+ "domain": "Signal Processing",
+ "latex": "\\mathrm{PLV}_{xy} = \\left|\\frac{1}{N_t}\\sum_{n=1}^{N_t} \\exp\\left(j(\\phi_x[n] - \\phi_y[n])\\right)\\right| \\in [0, 1]",
+ "description": "Amplitude-independent measure of inter-site phase synchronization.",
+ "mathmlPath": "exports/mathml/eq-101.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "PLV_xy",
+   "latex": "\\mathrm{PLV}_{\\mathrm{xy}}",
+   "meaning": "Phase-locking value",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "PLV_xy",
-      "meaning": "Phase-locking value",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "phi_x, phi_y",
-      "meaning": "Instantaneous Hilbert/wavelet phases",
-      "unit": "rad"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-027",
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-LACHAUX-1999"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "phi_x, phi_y",
+   "latex": "\\phi_{x, phi,y}",
+   "meaning": "Instantaneous Hilbert/wavelet phases",
+   "unit": "rad"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-027",
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-LACHAUX-1999"
+ ]
 }

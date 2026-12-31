@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-033",
-  "name": "Ermentrout-Kopell Theta-Neuron Phase Transformation",
-  "domain": "Spiking Neurons",
-  "latex": "\\frac{d\\theta}{dt} = (1 - \\cos\\theta) + (1 + \\cos\\theta)\\,\\beta I_{\\mathrm{ext}}(t)",
-  "mathmlPath": "exports/mathml/eq-033.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "rad/ms",
-    "rhsUnit": "rad/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-033",
+ "name": "Ermentrout-Kopell Theta-Neuron Phase Transformation",
+ "domain": "Spiking Neurons",
+ "latex": "\\frac{d\\theta}{dt} = (1 - \\cos\\theta) + (1 + \\cos\\theta)\\,\\beta I_{\\mathrm{ext}}(t)",
+ "description": "Exact trigonometric transformation mapping QIF voltage (-inf, +inf) onto phase circle [-pi, pi].",
+ "mathmlPath": "exports/mathml/eq-033.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "rad/ms",
+  "rhsUnit": "rad/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "theta",
+   "latex": "\\theta",
+   "meaning": "Phase variable on unit circle",
+   "unit": "rad"
   },
-  "variables": [
-    {
-      "symbol": "theta",
-      "meaning": "Phase variable on unit circle",
-      "unit": "rad"
-    },
-    {
-      "symbol": "I_ext",
-      "meaning": "Input current",
-      "unit": "pA"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-007"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "I_ext",
+   "latex": "I_{\\mathrm{ext}}",
+   "meaning": "Input current",
+   "unit": "pA"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-007"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

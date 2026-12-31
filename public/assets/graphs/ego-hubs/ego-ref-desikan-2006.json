@@ -1,385 +1,632 @@
 {
-  "hubId": "REF-DESIKAN-2006",
-  "hubLabel": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
-  "category": "SCIENTIFIC_REFERENCE",
-  "scale": "L9",
-  "totalDegree": 123,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "REF-DESIKAN-2006",
+ "hubLabel": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+ "category": "SCIENTIFIC_REFERENCE",
+ "scale": "L9",
+ "totalLinks": 123,
+ "groups": [
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "in",
+   "count": 123,
+   "nodes": [
     {
-      "id": "REF-DESIKAN-2006",
-      "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ASSET-BRAIN-WHOLE",
+     "label": "Whole Human Brain Pial & White-Matter Reference Assembly",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-BRAIN-WHOLE",
-      "label": "Whole Human Brain Pial & White-Matter Reference Assembly",
-      "category": "ASSET_3D",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ASSET-HEMISPHERES-3D",
+     "label": "Left & Right Cerebral Hemispheres with Split Sagittal Seam",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-HEMISPHERES-3D",
-      "label": "Left & Right Cerebral Hemispheres with Split Sagittal Seam",
-      "category": "ASSET_3D",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ASSET-LOBES-CORTEX-3D",
+     "label": "Six Cerebral Lobes (Frontal, Parietal, Temporal, Occipital, Insular, Limbic)",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-LOBES-CORTEX-3D",
-      "label": "Six Cerebral Lobes (Frontal, Parietal, Temporal, Occipital, Insular, Limbic)",
-      "category": "ASSET_3D",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ASSET-CORTICAL-GYRI-3D",
+     "label": "Major Cortical Gyri, Sulci & Functional Landmarks (M1, S1, V1, A1, Broca, dlPFC)",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-CORTICAL-GYRI-3D",
-      "label": "Major Cortical Gyri, Sulci & Functional Landmarks (M1, S1, V1, A1, Broca, dlPFC)",
-      "category": "ASSET_3D",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ASSET-NET-CONNECTOME-68",
+     "label": "Whole-Brain 68-Region Structural & Functional Connectome 3D Graph",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-NET-CONNECTOME-68",
-      "label": "Whole-Brain 68-Region Structural & Functional Connectome 3D Graph",
-      "category": "ASSET_3D",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-CNS",
+     "label": "Central Nervous System",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CNS",
-      "label": "Central Nervous System",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-ENCEPHALON",
+     "label": "Brain (Encephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-ENCEPHALON",
-      "label": "Brain (Encephalon)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-FOREBRAIN",
+     "label": "Forebrain (Prosencephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-FOREBRAIN",
-      "label": "Forebrain (Prosencephalon)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ANAT-TELENCEPHALON",
+     "label": "Telencephalon (Cerebrum)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-TELENCEPHALON",
-      "label": "Telencephalon (Cerebrum)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-DIENCEPHALON",
+     "label": "Diencephalon",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DIENCEPHALON",
-      "label": "Diencephalon",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-LEFT-HEMISPHERE",
+     "label": "Left Cerebral Hemisphere",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-LEFT-HEMISPHERE",
-      "label": "Left Cerebral Hemisphere",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-RIGHT-HEMISPHERE",
+     "label": "Right Cerebral Hemisphere",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-RIGHT-HEMISPHERE",
-      "label": "Right Cerebral Hemisphere",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "ANAT-CORPUS-CALLOSUM",
+     "label": "Corpus Callosum",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CORPUS-CALLOSUM",
-      "label": "Corpus Callosum",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "ANAT-ANTERIOR-COMMISSURE",
+     "label": "Anterior Commissure",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-ANTERIOR-COMMISSURE",
-      "label": "Anterior Commissure",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "ANAT-POSTERIOR-COMMISSURE",
+     "label": "Posterior Commissure",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-POSTERIOR-COMMISSURE",
-      "label": "Posterior Commissure",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "ANAT-FRONTAL-LOBE",
+     "label": "Frontal Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-FRONTAL-LOBE",
-      "label": "Frontal Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "ANAT-PARIETAL-LOBE",
+     "label": "Parietal Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PARIETAL-LOBE",
-      "label": "Parietal Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "ANAT-TEMPORAL-LOBE",
+     "label": "Temporal Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-TEMPORAL-LOBE",
-      "label": "Temporal Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "ANAT-OCCIPITAL-LOBE",
+     "label": "Occipital Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-OCCIPITAL-LOBE",
-      "label": "Occipital Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-INSULAR-LOBE",
+     "label": "Insular Cortex (Insula)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-INSULAR-LOBE",
-      "label": "Insular Cortex (Insula)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-LIMBIC-LOBE",
+     "label": "Limbic Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-LIMBIC-LOBE",
-      "label": "Limbic Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-PRECENTRAL-GYRUS",
+     "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PRECENTRAL-GYRUS",
-      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ANAT-POSTCENTRAL-GYRUS",
+     "label": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-POSTCENTRAL-GYRUS",
-      "label": "Postcentral Gyrus (Primary Somatosensory Cortex, S1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
+     "label": "Superior Frontal Gyrus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SUPERIOR-FRONTAL-GYRUS",
-      "label": "Superior Frontal Gyrus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-DLPFC",
+     "label": "Dorsolateral Prefrontal Cortex (dlPFC)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DLPFC",
-      "label": "Dorsolateral Prefrontal Cortex (dlPFC)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-IFG-BROCA",
+     "label": "Inferior Frontal Gyrus (Pars Opercularis & Triangularis)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-IFG-BROCA",
-      "label": "Inferior Frontal Gyrus (Pars Opercularis & Triangularis)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-OFC-VMPFC",
+     "label": "Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-OFC-VMPFC",
-      "label": "Orbitofrontal & Ventromedial Prefrontal Cortex (OFC / vmPFC)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
+     "label": "Superior Temporal Gyrus & Primary Auditory Cortex (A1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
-      "label": "Superior Temporal Gyrus & Primary Auditory Cortex (A1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-FUSIFORM-GYRUS",
+     "label": "Fusiform (Occipitotemporal) Gyrus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-ANGULAR-SUPRAMARGINAL",
+     "label": "Inferior Parietal Lobule (Angular & Supramarginal Gyri)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CINGULATE-GYRUS",
+     "label": "Cingulate Gyrus (Anterior & Posterior Cingulate)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-ACC",
+     "label": "Anterior Cingulate Cortex (ACC)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PCC",
+     "label": "Posterior Cingulate Cortex & Precuneus (PCC)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PARAHIPPOCAMPAL-GYRUS",
+     "label": "Parahippocampal Gyrus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CENTRAL-SULCUS",
+     "label": "Central Sulcus (of Rolando)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-LATERAL-SULCUS",
+     "label": "Lateral Sulcus (Sylvian Fissure)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CALCARINE-SULCUS",
+     "label": "Calcarine Sulcus & Primary Visual Cortex (V1)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HIPPOCAMPAL-FORMATION",
+     "label": "Hippocampal Formation",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HIPPOCAMPUS",
+     "label": "Hippocampus Proper (Cornu Ammonis)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-DENTATE-GYRUS",
+     "label": "Dentate Gyrus (DG)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HIPPOCAMPUS-CA3",
+     "label": "Hippocampal Subfield CA3",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HIPPOCAMPUS-CA2",
+     "label": "Hippocampal Subfield CA2",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HIPPOCAMPUS-CA1",
+     "label": "Hippocampal Subfield CA1",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SUBICULUM",
+     "label": "Subiculum",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-ENTORHINAL-CORTEX",
+     "label": "Entorhinal Cortex (EC)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-AMYGDALA",
+     "label": "Amygdaloid Complex (Amygdala)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-AMYGDALA-BLA",
+     "label": "Basolateral Amygdala Complex (BLA)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-AMYGDALA-CEA",
+     "label": "Central Nucleus of the Amygdala (CeA)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SEPTAL-NUCLEI",
+     "label": "Septal Nuclei (Medial Septum & Diagonal Band)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-BASAL-GANGLIA",
+     "label": "Basal Ganglia Complex",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-STRIATUM",
+     "label": "Striatum (Dorsal & Ventral)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CAUDATE-NUCLEUS",
+     "label": "Caudate Nucleus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PUTAMEN",
+     "label": "Putamen",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-NUCLEUS-ACCUMBENS",
+     "label": "Nucleus Accumbens (Ventral Striatum, NAc)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-GPE",
+     "label": "Globus Pallidus Externus (GPe)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-GPI",
+     "label": "Globus Pallidus Internus (GPi)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-STN",
+     "label": "Subthalamic Nucleus (STN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SUBSTANTIA-NIGRA",
+     "label": "Substantia Nigra (SNc & SNr)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS",
+     "label": "Thalamus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-VPL",
+     "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-VPM",
+     "label": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-VL",
+     "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-LGN",
+     "label": "Lateral Geniculate Nucleus (LGN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-MGN",
+     "label": "Medial Geniculate Nucleus (MGN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-MD",
+     "label": "Mediodorsal Nucleus of Thalamus (MD)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PULVINAR",
+     "label": "Pulvinar Nucleus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-TRN",
+     "label": "Thalamic Reticular Nucleus (TRN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HYPOTHALAMUS",
+     "label": "Hypothalamus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SCN",
+     "label": "Suprachiasmatic Nucleus (SCN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PVN-HYPO",
+     "label": "Paraventricular Nucleus of Hypothalamus (PVN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PITUITARY-GLAND",
+     "label": "Pituitary Gland (Hypophysis & Infundibulum)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CEREBELLUM",
+     "label": "Cerebellum",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CEREBELLAR-CORTEX",
+     "label": "Cerebellar Cortex (Molecular, Purkinje & Granule Layers)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CEREBELLAR-VERMIS",
+     "label": "Cerebellar Vermis & Fastigial Zone",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-FLOCCULONODULAR-LOBE",
+     "label": "Flocculonodular Lobe (Vestibulocerebellum)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-DENTATE-NUCLEUS",
+     "label": "Deep Cerebellar Nuclei (Dentate, Interposed & Fastigial)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SUPERIOR-CEREBELLAR-PEDUNCLE",
+     "label": "Cerebellar Peduncles (Superior, Middle & Inferior)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-HINDBRAIN",
+     "label": "Hindbrain (Rhombencephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-MIDBRAIN",
+     "label": "Midbrain (Mesencephalon)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SUPERIOR-COLLICULUS",
+     "label": "Superior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-INFERIOR-COLLICULUS",
+     "label": "Inferior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-VTA",
+     "label": "Ventral Tegmental Area (VTA)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PAG",
+     "label": "Periaqueductal Gray (PAG)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PONS",
+     "label": "Pons",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-LOCUS-COERULEUS",
+     "label": "Locus Coeruleus (LC)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-RAPHE-NUCLEI",
+     "label": "Raphe Nuclei (Dorsal & Median Raphe)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-MEDULLA-OBLONGATA",
+     "label": "Medulla Oblongata",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-NTS",
+     "label": "Nucleus of the Solitary Tract (NTS)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-VESTIBULAR-NUCLEI",
+     "label": "Vestibular Nuclear Complex (Superior, Lateral, Medial, Inferior)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-VENTRICULAR-SYSTEM",
+     "label": "Ventricular System & Choroid Plexus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-LATERAL-VENTRICLES",
+     "label": "Lateral Ventricles (Left & Right)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THIRD-VENTRICLE",
+     "label": "Third Ventricle & Cerebral Aqueduct",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-FOURTH-VENTRICLE",
+     "label": "Fourth Ventricle",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-SPINAL-CORD",
+     "label": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-I",
+     "label": "Cranial Nerve I — Olfactory Nerve & Bulb",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-II",
+     "label": "Cranial Nerve II — Optic Nerve, Chiasm & Tract",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-III",
+     "label": "Cranial Nerve III — Oculomotor Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-IV",
+     "label": "Cranial Nerve IV — Trochlear Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-V",
+     "label": "Cranial Nerve V — Trigeminal Nerve & Ganglion",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-VI",
+     "label": "Cranial Nerve VI — Abducens Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-VII",
+     "label": "Cranial Nerve VII — Facial Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-VIII",
+     "label": "Cranial Nerve VIII — Vestibulocochlear Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-IX",
+     "label": "Cranial Nerve IX — Glossopharyngeal Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-X",
+     "label": "Cranial Nerve X — Vagus Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-XI",
+     "label": "Cranial Nerve XI — Accessory Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CN-XII",
+     "label": "Cranial Nerve XII — Hypoglossal Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-INTERNAL-CAPSULE",
+     "label": "Internal Capsule (Anterior Limb, Genu & Posterior Limb)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-ARCUATE-FASCICULUS",
+     "label": "Arcuate Fasciculus & Superior Longitudinal Fasciculus (SLF)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-UNCINATE-FASCICULUS",
+     "label": "Uncinate Fasciculus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-CINGULUM-BUNDLE",
+     "label": "Cingulum Bundle",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-FORNIX",
+     "label": "Fornix (Crus, Body & Columns)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-MAMMILLARY-BODIES",
+     "label": "Mammillary Bodies & Mammillothalamic Tract",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-EPITHALAMUS-HABENULA",
+     "label": "Epithalamus (Pineal Gland & Lateral/Medial Habenula)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-NUCLEUS-BASALIS",
+     "label": "Basal Forebrain Cholinergic Complex (Nucleus Basalis of Meynert)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-RED-NUCLEUS",
+     "label": "Red Nucleus (Nucleus Ruber)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-INFERIOR-OLIVE",
+     "label": "Inferior Olivary Complex",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-RETINA",
+     "label": "Neural Retina (Photoreceptor, Bipolar, Amacrine & Ganglion Layers)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-COCHLEA-ORGAN-CORTI",
+     "label": "Cochlea & Organ of Corti",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-VISUAL-MT-V5",
+     "label": "Middle Temporal Visual Area (V5 / MT)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-FEF-IPS",
+     "label": "Frontal Eye Fields (FEF) & Intraparietal Sulcus (IPS)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "CIRC-033",
+     "label": "Whole-Brain Parcellated Structural Connectome Graph (68-Region Desikan-Killiany Benchmark)",
+     "category": "BRAIN_NETWORK"
+    },
+    {
+     "id": "DSET-001",
+     "label": "Desikan-Killiany 68-Region Cortical Parcellation Reference Atlas",
+     "category": "DATASET"
+    },
+    {
+     "id": "DSET-017",
+     "label": "Human 68-Region Structural Connectome & Tract-Length Matrix Benchmark",
+     "category": "DATASET"
     }
-  ],
-  "edges": [
-    {
-      "source": "ASSET-BRAIN-WHOLE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-HEMISPHERES-3D",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-LOBES-CORTEX-3D",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-CORTICAL-GYRI-3D",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-NET-CONNECTOME-68",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-CNS",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-ENCEPHALON",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-FOREBRAIN",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-TELENCEPHALON",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-DIENCEPHALON",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-LEFT-HEMISPHERE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-RIGHT-HEMISPHERE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-CORPUS-CALLOSUM",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-ANTERIOR-COMMISSURE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-POSTERIOR-COMMISSURE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-FRONTAL-LOBE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-PARIETAL-LOBE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-TEMPORAL-LOBE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-OCCIPITAL-LOBE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-INSULAR-LOBE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-LIMBIC-LOBE",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-PRECENTRAL-GYRUS",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-POSTCENTRAL-GYRUS",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-SUPERIOR-FRONTAL-GYRUS",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-DLPFC",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-IFG-BROCA",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-OFC-VMPFC",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-SUPERIOR-TEMPORAL-GYRUS",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  }
+ ]
 }

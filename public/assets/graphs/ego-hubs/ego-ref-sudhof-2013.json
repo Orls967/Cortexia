@@ -1,385 +1,247 @@
 {
-  "hubId": "REF-SUDHOF-2013",
-  "hubLabel": "Südhof, T. C. (2013)",
-  "category": "SCIENTIFIC_REFERENCE",
-  "scale": "L9",
-  "totalDegree": 46,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "REF-SUDHOF-2013",
+ "hubLabel": "Südhof, T. C. (2013)",
+ "category": "SCIENTIFIC_REFERENCE",
+ "scale": "L9",
+ "totalLinks": 46,
+ "groups": [
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "in",
+   "count": 46,
+   "nodes": [
     {
-      "id": "REF-SUDHOF-2013",
-      "label": "Südhof, T. C. (2013)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ASSET-CHEMICAL-SYNAPSE-3D",
+     "label": "Tripartite Chemical Synapse (Presynaptic Active Zone, 20nm Cleft, Postsynaptic PSD & Astrocyte Leaflet)",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-CHEMICAL-SYNAPSE-3D",
-      "label": "Tripartite Chemical Synapse (Presynaptic Active Zone, 20nm Cleft, Postsynaptic PSD & Astrocyte Leaflet)",
-      "category": "ASSET_3D",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "MOL-REC-MGLUR1-5",
+     "label": "Group I Metabotropic Glutamate Receptors (mGluR1 / mGluR5)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-MGLUR1-5",
-      "label": "Group I Metabotropic Glutamate Receptors (mGluR1 / mGluR5)",
-      "category": "RECEPTOR",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "MOL-REC-MGLUR2-3",
+     "label": "Group II/III Presynaptic Metabotropic Glutamate Receptors (mGluR2/3)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-MGLUR2-3",
-      "label": "Group II/III Presynaptic Metabotropic Glutamate Receptors (mGluR2/3)",
-      "category": "RECEPTOR",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "MOL-REC-GABAB",
+     "label": "Metabotropic GABA_B Receptor (GABBR1 / GABBR2)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-GABAB",
-      "label": "Metabotropic GABA_B Receptor (GABBR1 / GABBR2)",
-      "category": "RECEPTOR",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "MOL-REC-DRD1",
+     "label": "Dopamine D1-Class Receptor (D1 / D5)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-DRD1",
-      "label": "Dopamine D1-Class Receptor (D1 / D5)",
-      "category": "RECEPTOR",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "MOL-REC-DRD2",
+     "label": "Dopamine D2-Class Receptor (D2 / D3 / D4)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-DRD2",
-      "label": "Dopamine D2-Class Receptor (D2 / D3 / D4)",
-      "category": "RECEPTOR",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "MOL-REC-ADRENERGIC-B1",
+     "label": "Noradrenergic Beta-1 & Alpha-2 Receptors",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-ADRENERGIC-B1",
-      "label": "Noradrenergic Beta-1 & Alpha-2 Receptors",
-      "category": "RECEPTOR",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "MOL-REC-MUSCARINIC-M1",
+     "label": "Muscarinic Acetylcholine Receptors (M1 Gq / M2 Gi)",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-MUSCARINIC-M1",
-      "label": "Muscarinic Acetylcholine Receptors (M1 Gq / M2 Gi)",
-      "category": "RECEPTOR",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "MOL-REC-5HT1A-2A",
+     "label": "Serotonergic 5-HT1A (Gi) & 5-HT2A (Gq) Receptors",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-5HT1A-2A",
-      "label": "Serotonergic 5-HT1A (Gi) & 5-HT2A (Gq) Receptors",
-      "category": "RECEPTOR",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "MOL-REC-CB1",
+     "label": "Endocannabinoid CB1 Presynaptic Receptor",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-CB1",
-      "label": "Endocannabinoid CB1 Presynaptic Receptor",
-      "category": "RECEPTOR",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "MOL-REC-MOR-OREXIN",
+     "label": "Mu-Opioid (MOR Gi) & Orexin (OX1/OX2 Gq) Peptide GPCRs",
+     "category": "RECEPTOR"
     },
     {
-      "id": "MOL-REC-MOR-OREXIN",
-      "label": "Mu-Opioid (MOR Gi) & Orexin (OX1/OX2 Gq) Peptide GPCRs",
-      "category": "RECEPTOR",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "MOL-NT-GLUTAMATE",
+     "label": "L-Glutamate (Primary Excitatory Neurotransmitter)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-GLUTAMATE",
-      "label": "L-Glutamate (Primary Excitatory Neurotransmitter)",
-      "category": "NEUROTRANSMITTER",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "MOL-NT-GABA",
+     "label": "Gamma-Aminobutyric Acid (GABA, Primary Inhibitory Neurotransmitter)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-GABA",
-      "label": "Gamma-Aminobutyric Acid (GABA, Primary Inhibitory Neurotransmitter)",
-      "category": "NEUROTRANSMITTER",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "MOL-NT-DOPAMINE",
+     "label": "Dopamine (Catecholamine Neuromodulator)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-DOPAMINE",
-      "label": "Dopamine (Catecholamine Neuromodulator)",
-      "category": "NEUROTRANSMITTER",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "MOL-NT-SEROTONIN",
+     "label": "Serotonin (5-Hydroxytryptamine, 5-HT)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-SEROTONIN",
-      "label": "Serotonin (5-Hydroxytryptamine, 5-HT)",
-      "category": "NEUROTRANSMITTER",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "MOL-NT-ACETYLCHOLINE",
+     "label": "Acetylcholine (ACh)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-ACETYLCHOLINE",
-      "label": "Acetylcholine (ACh)",
-      "category": "NEUROTRANSMITTER",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "MOL-NT-NOREPINEPHRINE",
+     "label": "Norepinephrine (Noradrenaline, NE)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-NOREPINEPHRINE",
-      "label": "Norepinephrine (Noradrenaline, NE)",
-      "category": "NEUROTRANSMITTER",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "MOL-NT-HISTAMINE",
+     "label": "Histamine (Wake-Promoting Monoamine)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-HISTAMINE",
-      "label": "Histamine (Wake-Promoting Monoamine)",
-      "category": "NEUROTRANSMITTER",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "MOL-NT-GLYCINE-ATP",
+     "label": "Glycine & Purinergic ATP Cotransmitters",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-NT-GLYCINE-ATP",
-      "label": "Glycine & Purinergic ATP Cotransmitters",
-      "category": "NEUROTRANSMITTER",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "MOL-PEP-OREXIN",
+     "label": "Orexin-A & Orexin-B (Hypocretin-1 / 2)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-OREXIN",
-      "label": "Orexin-A & Orexin-B (Hypocretin-1 / 2)",
-      "category": "NEUROTRANSMITTER",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "MOL-PEP-ENDORPHIN-ENK",
+     "label": "Endogenous Opioids (Beta-Endorphin, Enkephalin, Dynorphin)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-ENDORPHIN-ENK",
-      "label": "Endogenous Opioids (Beta-Endorphin, Enkephalin, Dynorphin)",
-      "category": "NEUROTRANSMITTER",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "MOL-PEP-SUBSTANCE-P",
+     "label": "Substance P & CGRP (Nociceptive Tachykinin/Peptide)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-SUBSTANCE-P",
-      "label": "Substance P & CGRP (Nociceptive Tachykinin/Peptide)",
-      "category": "NEUROTRANSMITTER",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "MOL-PEP-OXYTOCIN-AVP",
+     "label": "Oxytocin & Arginine Vasopressin (AVP)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-OXYTOCIN-AVP",
-      "label": "Oxytocin & Arginine Vasopressin (AVP)",
-      "category": "NEUROTRANSMITTER",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "MOL-PEP-NPY-VIP",
+     "label": "Neuropeptide Y (NPY) & Vasoactive Intestinal Peptide (VIP)",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-NPY-VIP",
-      "label": "Neuropeptide Y (NPY) & Vasoactive Intestinal Peptide (VIP)",
-      "category": "NEUROTRANSMITTER",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "MOL-PEP-BDNF",
+     "label": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
+     "category": "NEUROTRANSMITTER"
     },
     {
-      "id": "MOL-PEP-BDNF",
-      "label": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
-      "category": "NEUROTRANSMITTER",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "MOL-PUMP-NAK-ATPASE",
+     "label": "Electrogenic Na+/K+-ATPase Pump (Alpha-3 Neuronal / Alpha-2 Glial)",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-PUMP-NAK-ATPASE",
-      "label": "Electrogenic Na+/K+-ATPase Pump (Alpha-3 Neuronal / Alpha-2 Glial)",
-      "category": "MOLECULE",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "MOL-PUMP-PMCA-NCX",
+     "label": "Plasma Membrane Ca2+-ATPase (PMCA) & Na+/Ca2+ Exchanger (NCX)",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-PUMP-PMCA-NCX",
-      "label": "Plasma Membrane Ca2+-ATPase (PMCA) & Na+/Ca2+ Exchanger (NCX)",
-      "category": "MOLECULE",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "MOL-TRANS-KCC2-NKCC1",
+     "label": "Cation-Chloride Cotransporters KCC2 & NKCC1",
+     "category": "MOLECULE"
     },
     {
-      "id": "MOL-TRANS-KCC2-NKCC1",
-      "label": "Cation-Chloride Cotransporters KCC2 & NKCC1",
-      "category": "MOLECULE",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "MOL-TRANS-EAAT2",
+     "label": "Excitatory Amino Acid Transporters EAAT1 (GLAST) & EAAT2 (GLT-1)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-GAT1",
+     "label": "GABA Plasma-Membrane Transporters GAT-1 & GAT-3",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-MONOAMINE",
+     "label": "Monoamine Plasma-Membrane Transporters (DAT, SERT, NET)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-VESICULAR",
+     "label": "Vesicular Neurotransmitter Transporters (VGLUT1/2, VGAT, VMAT2, VAChT)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-VES-SNARE",
+     "label": "Core SNARE Fusion Complex (Synaptobrevin/VAMP2, Syntaxin-1, SNAP-25)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-VES-SYT1",
+     "label": "Synaptotagmin-1 (Fast Synchronous Ca2+ Sensor)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-VES-ACHE",
+     "label": "Synaptic Cleft Acetylcholinesterase (AChE)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CALMODULIN",
+     "label": "Calmodulin (CaM) Intracellular Ca2+ Sensor",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CAMKII",
+     "label": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CALCINEURIN",
+     "label": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CAMP-PKA",
+     "label": "Adenylyl Cyclase – cAMP – Protein Kinase A (PKA) Cascade",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-PLC-IP3-PKC",
+     "label": "Phospholipase C-Beta (PLCbeta) – IP3 / DAG – PKC Cascade",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CREB",
+     "label": "cAMP Response Element-Binding Protein (CREB1) & IEGs (c-Fos, Arc)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-PSD95",
+     "label": "Postsynaptic Density Protein 95 (PSD-95 / DLG4) MAGUK Scaffold",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CLOCK-BMAL1",
+     "label": "Circadian Transcriptional Oscillator Complex (CLOCK:BMAL1 & PER:CRY)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MECH-019",
+     "label": "Presynaptic CaV2.1/2.2 Microdomain Calcium Influx",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-020",
+     "label": "SNARE Complex Zippering & Synaptotagmin-1 Vesicle Exocytosis",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-021",
+     "label": "Vesicular Endocytosis, Re-acidification & Neurotransmitter Refilling",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     }
-  ],
-  "edges": [
-    {
-      "source": "ASSET-CHEMICAL-SYNAPSE-3D",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-MGLUR1-5",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-MGLUR2-3",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-GABAB",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-DRD1",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-DRD2",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-ADRENERGIC-B1",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-MUSCARINIC-M1",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-5HT1A-2A",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-CB1",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-REC-MOR-OREXIN",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-GLUTAMATE",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-GABA",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-DOPAMINE",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-SEROTONIN",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-ACETYLCHOLINE",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-NOREPINEPHRINE",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-HISTAMINE",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-NT-GLYCINE-ATP",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PEP-OREXIN",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PEP-ENDORPHIN-ENK",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PEP-SUBSTANCE-P",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PEP-OXYTOCIN-AVP",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PEP-NPY-VIP",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PEP-BDNF",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PUMP-NAK-ATPASE",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-PUMP-PMCA-NCX",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MOL-TRANS-KCC2-NKCC1",
-      "target": "REF-SUDHOF-2013",
-      "relationType": "DOCUMENTED_BY"
-    }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  }
+ ]
 }

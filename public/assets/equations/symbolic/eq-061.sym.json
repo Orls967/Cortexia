@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-061",
-  "name": "Kuramoto Complex Macroscopic Order Parameter",
-  "domain": "Oscillators",
-  "latex": "R(t)\\,e^{i\\Psi(t)} = \\frac{1}{N}\\sum_{j=1}^{N} e^{i\\theta_j(t)}",
-  "mathmlPath": "exports/mathml/eq-061.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-061",
+ "name": "Kuramoto Complex Macroscopic Order Parameter",
+ "domain": "Oscillators",
+ "latex": "R(t)\\,e^{i\\Psi(t)} = \\frac{1}{N}\\sum_{j=1}^{N} e^{i\\theta_j(t)}",
+ "description": "Centroid of phases on the complex unit circle quantifying global network synchronization.",
+ "mathmlPath": "exports/mathml/eq-061.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "R(t)",
+   "latex": "R(t)",
+   "meaning": "Phase coherence magnitude in [0,1]",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "R(t)",
-      "meaning": "Phase coherence magnitude in [0,1]",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "Psi(t)",
-      "meaning": "Mean collective phase angle",
-      "unit": "rad"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-027"
-  ],
-  "references": [
-    "REF-KURAMOTO-1984"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "Psi(t)",
+   "latex": "\\Psi(t)",
+   "meaning": "Mean collective phase angle",
+   "unit": "rad"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-027"
+ ],
+ "references": [
+  "REF-KURAMOTO-1984"
+ ]
 }

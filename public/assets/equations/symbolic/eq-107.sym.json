@@ -1,28 +1,29 @@
 {
-  "equationId": "EQ-107",
-  "name": "Normalized Local Parameter Sensitivity Index",
-  "domain": "Statistics",
-  "latex": "S_{p_k}^{M} = \\frac{p_{k,0}}{M(\\mathbf{p}_0)} \\cdot \\frac{M(p_{k,0} + \\Delta p_k) - M(p_{k,0} - \\Delta p_k)}{2\\Delta p_k}",
-  "mathmlPath": "exports/mathml/eq-107.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
-  },
-  "variables": [
-    {
-      "symbol": "S_pk^M",
-      "meaning": "Dimensionless elasticity of metric M to parameter p_k",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 1,
-  "relatedModelIds": [
-    "MODEL-001",
-    "MODEL-017"
-  ],
-  "references": [
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-107",
+ "name": "Normalized Local Parameter Sensitivity Index",
+ "domain": "Statistics",
+ "latex": "S_{p_k}^{M} = \\frac{p_{k,0}}{M(\\mathbf{p}_0)} \\cdot \\frac{M(p_{k,0} + \\Delta p_k) - M(p_{k,0} - \\Delta p_k)}{2\\Delta p_k}",
+ "description": "Quantifies relative percentage change in model output metric per percentage change in parameter p_k.",
+ "mathmlPath": "exports/mathml/eq-107.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "S_pk^M",
+   "latex": "S_{\\mathrm{pk}}^{M}",
+   "meaning": "Dimensionless elasticity of metric M to parameter p_k",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001",
+  "MODEL-017"
+ ],
+ "references": [
+  "REF-DAYAN-2001"
+ ]
 }

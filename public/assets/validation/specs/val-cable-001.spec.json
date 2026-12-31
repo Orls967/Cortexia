@@ -1,30 +1,33 @@
 {
-  "validationCaseId": "VAL-CABLE-001",
-  "modelId": "MODEL-010",
-  "modelName": "Passive Cable & Multi-Compartment Rall Dendritic Model",
-  "defaultSolver": "SOLVER-CRANK-NICOLSON",
-  "defaultDtMs": 0.05,
-  "maxSafeDtMs": 0.2,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.001,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-CABLE-001",
+ "title": "Passive cable steady-state attenuation",
+ "modelIds": [
+  "MODEL-010"
+ ],
+ "level": "LEVEL_2_NUMERICAL",
+ "condition": "Steady-state current injection at x=0 in a sealed-end 20-compartment passive dendritic cable",
+ "expected": "Spatial voltage decay matches analytical hyperbolic cosine solution V(x)/V(0) = cosh((L-x)/lambda)/cosh(L/lambda).",
+ "tolerance": "Max relative spatial error < 0.5%",
+ "referenceId": "REF-RALL-1962",
+ "checks": [
+  {
+   "label": "max deviation from the analytic profile (unbranched)",
+   "criterion": "value < 0.5 %",
+   "measured": "0.01275 %",
+   "passed": true
   },
-  "references": [
-    "REF-RALL-1962",
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "max deviation for a Rall 3/2-matched branch",
+   "criterion": "value < 0.5 %",
+   "measured": "0.08093 %",
+   "passed": true
+  },
+  {
+   "label": "deviation for a mismatched branch (control)",
+   "criterion": "value > 2 %",
+   "measured": "29.7 %",
+   "passed": true
+  }
+ ]
 }

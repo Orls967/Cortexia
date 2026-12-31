@@ -1,42 +1,46 @@
 {
-  "equationId": "EQ-007",
-  "name": "Passive Dendritic Electrotonic Space Constant",
-  "domain": "Dendritic Cable",
-  "latex": "\\lambda = \\sqrt{\\frac{r_m}{r_i}} = \\sqrt{\\frac{d R_m}{4 R_i}}",
-  "mathmlPath": "exports/mathml/eq-007.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "um",
-    "rhsUnit": "um",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-007",
+ "name": "Passive Dendritic Electrotonic Space Constant",
+ "domain": "Dendritic Cable",
+ "latex": "\\lambda = \\sqrt{\\frac{r_m}{r_i}} = \\sqrt{\\frac{d R_m}{4 R_i}}",
+ "description": "Characteristic distance over which steady-state subthreshold voltage decays by 1/e.",
+ "mathmlPath": "exports/mathml/eq-007.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "um",
+  "rhsUnit": "um",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "lambda",
+   "latex": "\\lambda",
+   "meaning": "Space constant",
+   "unit": "um"
   },
-  "variables": [
-    {
-      "symbol": "lambda",
-      "meaning": "Space constant",
-      "unit": "um"
-    },
-    {
-      "symbol": "d",
-      "meaning": "Cable diameter",
-      "unit": "um"
-    },
-    {
-      "symbol": "R_m",
-      "meaning": "Specific membrane resistance",
-      "unit": "Ohm*cm^2"
-    },
-    {
-      "symbol": "R_i",
-      "meaning": "Axial cytoplasmic resistivity",
-      "unit": "Ohm*cm"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-010"
-  ],
-  "references": [
-    "REF-RALL-1962"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "d",
+   "latex": "d",
+   "meaning": "Cable diameter",
+   "unit": "um"
+  },
+  {
+   "symbol": "R_m",
+   "latex": "R_{m}",
+   "meaning": "Specific membrane resistance",
+   "unit": "Ohm*cm^2"
+  },
+  {
+   "symbol": "R_i",
+   "latex": "R_{i}",
+   "meaning": "Axial cytoplasmic resistivity",
+   "unit": "Ohm*cm"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-010"
+ ],
+ "references": [
+  "REF-RALL-1962"
+ ]
 }

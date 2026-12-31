@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-025",
-  "name": "FitzHugh-Nagumo Fast Activator-Slow Recovery System",
-  "domain": "Reduced Excitable",
-  "latex": "\\frac{dv}{dt} = v - \\frac{v^3}{3} - w + I_{\\mathrm{ext}}, \\qquad \\frac{dw}{dt} = \\epsilon(v + a - bw)",
-  "mathmlPath": "exports/mathml/eq-025.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-025",
+ "name": "FitzHugh-Nagumo Fast Activator-Slow Recovery System",
+ "domain": "Reduced Excitable",
+ "latex": "\\frac{dv}{dt} = v - \\frac{v^3}{3} - w + I_{\\mathrm{ext}}, \\qquad \\frac{dw}{dt} = \\epsilon(v + a - bw)",
+ "description": "Canonical 2D cubic phase-plane reduction of neuronal excitability and relaxation oscillations.",
+ "mathmlPath": "exports/mathml/eq-025.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "v",
+   "latex": "v",
+   "meaning": "Fast voltage-like activator",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "v",
-      "meaning": "Fast voltage-like activator",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "w",
-      "meaning": "Slow recovery variable",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "epsilon",
-      "meaning": "Timescale separation ratio",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-004"
-  ],
-  "references": [
-    "REF-FITZHUGH-1961",
-    "REF-NAGUMO-1962"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "w",
+   "latex": "w",
+   "meaning": "Slow recovery variable",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "epsilon",
+   "latex": "\\epsilon",
+   "meaning": "Timescale separation ratio",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-004"
+ ],
+ "references": [
+  "REF-FITZHUGH-1961",
+  "REF-NAGUMO-1962"
+ ]
 }

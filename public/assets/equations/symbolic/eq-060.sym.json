@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-060",
-  "name": "Kuramoto Coupled Phase Oscillator Network Equation",
-  "domain": "Oscillators",
-  "latex": "\\frac{d\\theta_i}{dt} = \\omega_i + \\frac{K}{N}\\sum_{j=1}^{N} A_{ij} \\sin\\left(\\theta_j(t - \\tau_{ij}) - \\theta_i(t)\\right) + \\sigma\\xi_i(t)",
-  "mathmlPath": "exports/mathml/eq-060.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "rad/s",
-    "rhsUnit": "rad/s",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-060",
+ "name": "Kuramoto Coupled Phase Oscillator Network Equation",
+ "domain": "Oscillators",
+ "latex": "\\frac{d\\theta_i}{dt} = \\omega_i + \\frac{K}{N}\\sum_{j=1}^{N} A_{ij} \\sin\\left(\\theta_j(t - \\tau_{ij}) - \\theta_i(t)\\right) + \\sigma\\xi_i(t)",
+ "description": "Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays.",
+ "mathmlPath": "exports/mathml/eq-060.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "rad/s",
+  "rhsUnit": "rad/s",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "theta_i",
+   "latex": "\\theta_{i}",
+   "meaning": "Oscillator phase",
+   "unit": "rad"
   },
-  "variables": [
-    {
-      "symbol": "theta_i",
-      "meaning": "Oscillator phase",
-      "unit": "rad"
-    },
-    {
-      "symbol": "omega_i",
-      "meaning": "Natural angular frequency",
-      "unit": "rad/s"
-    },
-    {
-      "symbol": "K",
-      "meaning": "Global coupling strength",
-      "unit": "rad/s"
-    },
-    {
-      "symbol": "tau_ij",
-      "meaning": "Conduction delay",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-027"
-  ],
-  "references": [
-    "REF-KURAMOTO-1984",
-    "REF-BREAKSPEAR-2017"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "omega_i",
+   "latex": "\\omega_{i}",
+   "meaning": "Natural angular frequency",
+   "unit": "rad/s"
+  },
+  {
+   "symbol": "K",
+   "latex": "K",
+   "meaning": "Global coupling strength",
+   "unit": "rad/s"
+  },
+  {
+   "symbol": "tau_ij",
+   "latex": "\\tau_{\\mathrm{ij}}",
+   "meaning": "Conduction delay",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-027"
+ ],
+ "references": [
+  "REF-KURAMOTO-1984",
+  "REF-BREAKSPEAR-2017"
+ ]
 }

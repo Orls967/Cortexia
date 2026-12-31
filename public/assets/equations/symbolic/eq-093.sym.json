@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-093",
-  "name": "Event-Related Potential (ERP) Trial Average and SEM",
-  "domain": "Signal Processing",
-  "latex": "\\bar{v}_{\\mathrm{ERP}}(\\tau) = \\frac{1}{M}\\sum_{m=1}^{M}\\left(v_m(t_m^{\\mathrm{trig}} + \\tau) - \\mu_{\\mathrm{base}, m}\\right), \\qquad \\mathrm{SEM}(\\tau) = \\frac{s(\\tau)}{\\sqrt{M}}",
-  "mathmlPath": "exports/mathml/eq-093.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uV",
-    "rhsUnit": "uV",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-093",
+ "name": "Event-Related Potential (ERP) Trial Average and SEM",
+ "domain": "Signal Processing",
+ "latex": "\\bar{v}_{\\mathrm{ERP}}(\\tau) = \\frac{1}{M}\\sum_{m=1}^{M}\\left(v_m(t_m^{\\mathrm{trig}} + \\tau) - \\mu_{\\mathrm{base}, m}\\right), \\qquad \\mathrm{SEM}(\\tau) = \\frac{s(\\tau)}{\\sqrt{M}}",
+ "description": "Extracts phase-locked evoked neural responses while suppressing background noise by 1/sqrt(M).",
+ "mathmlPath": "exports/mathml/eq-093.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uV",
+  "rhsUnit": "uV",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "v_ERP",
+   "latex": "v_{\\mathrm{ERP}}",
+   "meaning": "Time-locked average waveform",
+   "unit": "uV"
   },
-  "variables": [
-    {
-      "symbol": "v_ERP",
-      "meaning": "Time-locked average waveform",
-      "unit": "uV"
-    },
-    {
-      "symbol": "M",
-      "meaning": "Trial count",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-018"
-  ],
-  "references": [
-    "REF-BUZSAKI-2012"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "M",
+   "latex": "M",
+   "meaning": "Trial count",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-018"
+ ],
+ "references": [
+  "REF-BUZSAKI-2012"
+ ]
 }

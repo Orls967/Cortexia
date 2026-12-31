@@ -1,23 +1,23 @@
 {
-  "id": "REF-NEWMAN-2006",
-  "type": "article-journal",
-  "title": "Modularity and community structure in networks",
-  "author": [
-    {
-      "family": "Newman",
-      "given": "M. E. J."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2006
-      ]
-    ]
-  },
-  "container-title": "Proceedings of the National Academy of Sciences",
-  "DOI": "10.1073/pnas.0601602103",
-  "URL": "https://doi.org/10.1073/pnas.0601602103",
-  "note": "Modularity quality function Q and spectral/greedy community detection in complex networks",
-  "keyword": "Modularity, Community Detection"
+ "id": "REF-NEWMAN-2006",
+ "type": "article-journal",
+ "title": "Modularity and community structure in networks",
+ "author": [
+  {
+   "family": "Newman",
+   "given": "M. E. J."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2006
+   ]
+  ]
+ },
+ "container-title": "Proceedings of the National Academy of Sciences",
+ "DOI": "10.1073/pnas.0601602103",
+ "URL": "https://doi.org/10.1073/pnas.0601602103",
+ "note": "Modularity quality function Q and spectral/greedy community detection in complex networks",
+ "keyword": "Modularity, Community Detection"
 }

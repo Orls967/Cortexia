@@ -1,27 +1,35 @@
 {
-  "id": "REF-AMUNTS-2020",
-  "type": "article-journal",
-  "title": "Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture",
-  "author": [
-    {
-      "family": "Amunts",
-      "given": "K., Mohlberg, H., Bludau, S."
-    },
-    {
-      "family": "Zilles",
-      "given": "K."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2020
-      ]
-    ]
+ "id": "REF-AMUNTS-2020",
+ "type": "article-journal",
+ "title": "Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture",
+ "author": [
+  {
+   "family": "Amunts",
+   "given": "K."
   },
-  "container-title": "Science",
-  "DOI": "10.1126/science.abb4588",
-  "URL": "https://doi.org/10.1126/science.abb4588",
-  "note": "3D probabilistic cytoarchitectonic atlas of the human brain",
-  "keyword": "Cytoarchitecture, Julich-Brain, EBRAINS"
+  {
+   "family": "Mohlberg",
+   "given": "H."
+  },
+  {
+   "family": "Bludau",
+   "given": "S."
+  },
+  {
+   "family": "Zilles",
+   "given": "K."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2020
+   ]
+  ]
+ },
+ "container-title": "Science",
+ "DOI": "10.1126/science.abb4588",
+ "URL": "https://doi.org/10.1126/science.abb4588",
+ "note": "3D probabilistic cytoarchitectonic atlas of the human brain",
+ "keyword": "Cytoarchitecture, Julich-Brain, EBRAINS"
 }

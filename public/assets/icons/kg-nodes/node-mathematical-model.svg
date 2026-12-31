@@ -1,4 +1,2 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" role="img" aria-label="KG node MATHEMATICAL_MODEL">
-  <polygon points="12,2 22,12 12,22 2,12" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-width="1.75"/>
-  <text x="12" y="15.2" text-anchor="middle" fill="#F1F5F9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8" font-weight="800">MM</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Model"><path d="M24 2.5l19 10.8v21.4L24 45.5 5 34.7V13.3z" fill="#a3e635" fill-opacity=".22" stroke="#a3e635" stroke-width="2"/><g transform="translate(12 12) scale(1)" fill="none" stroke="#f1f5f9" color="#f1f5f9" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M7 15l3-5 3 3 4-6"/>
+</g></svg>

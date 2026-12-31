@@ -30,7 +30,8 @@ ER  -
 TY  - JOUR
 ID  - REF-NAGUMO-1962
 TI  - An active pulse transmission line simulating nerve axon
-AU  - Nagumo, J., Arimoto, S.
+AU  - Nagumo, J.
+AU  - Arimoto, S.
 AU  - Yoshizawa, S.
 PY  - 1962
 JO  - Proceedings of the IRE
@@ -112,7 +113,8 @@ ER  -
 TY  - JOUR
 ID  - REF-DESTEXHE-1994
 TI  - Synthesis of models for excitable membranes, synaptic transmission and neuromodulation using a common kinetic formalism
-AU  - Destexhe, A., Mainen, Z. F.
+AU  - Destexhe, A.
+AU  - Mainen, Z. F.
 AU  - Sejnowski, T. J.
 PY  - 1994
 JO  - Journal of Computational Neuroscience
@@ -198,7 +200,10 @@ ER  -
 TY  - JOUR
 ID  - REF-VOGELS-2011
 TI  - Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks
-AU  - Vogels, T. P., Sprekeler, H., Zenke, F., Clopath, C.
+AU  - Vogels, T. P.
+AU  - Sprekeler, H.
+AU  - Zenke, F.
+AU  - Clopath, C.
 AU  - Gerstner, W.
 PY  - 2011
 JO  - Science
@@ -253,7 +258,8 @@ ER  -
 TY  - JOUR
 ID  - REF-BCM-1982
 TI  - Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex
-AU  - Bienenstock, E. L., Cooper, L. N.
+AU  - Bienenstock, E. L.
+AU  - Cooper, L. N.
 AU  - Munro, P. W.
 PY  - 1982
 JO  - The Journal of Neuroscience
@@ -280,7 +286,8 @@ ER  -
 TY  - JOUR
 ID  - REF-SCHULTZ-1997
 TI  - A neural substrate of prediction and reward
-AU  - Schultz, W., Dayan, P.
+AU  - Schultz, W.
+AU  - Dayan, P.
 AU  - Montague, P. R.
 PY  - 1997
 JO  - Science
@@ -296,7 +303,7 @@ TY  - JOUR
 ID  - REF-KURAMOTO-1984
 TI  - Cooperative phenomena in coupled oscillator systems under external fields
 AU  - Kuramoto, Y.
-AU  - Acebrón, J. A. et al.
+AU  - Acebrón, J. A.
 PY  - 2005
 JO  - Reviews of Modern Physics
 DO  - 10.1103/RevModPhys.77.137
@@ -364,7 +371,8 @@ ER  -
 TY  - JOUR
 ID  - REF-SPORNS-2005
 TI  - The Human Connectome: a structural description of the human brain
-AU  - Sporns, O., Tononi, G.
+AU  - Sporns, O.
+AU  - Tononi, G.
 AU  - Kötter, R.
 PY  - 2005
 JO  - PLoS Computational Biology
@@ -378,7 +386,9 @@ ER  -
 TY  - JOUR
 ID  - REF-SANZ-LEON-2013
 TI  - The Virtual Brain: a simulator of primate brain network dynamics
-AU  - Sanz-Leon, P., Knock, S. A., Woodman, M. M., et al.
+AU  - Sanz-Leon, P.
+AU  - Knock, S. A.
+AU  - Woodman, M. M.
 PY  - 2013
 JO  - Frontiers in Neuroinformatics
 DO  - 10.3389/fninf.2013.00010
@@ -458,7 +468,9 @@ ER  -
 TY  - JOUR
 ID  - REF-TRAYNELIS-2010
 TI  - Glutamate receptor ion channels: structure, regulation, and function
-AU  - Traynelis, S. F., Wollmuth, L. P., McBain, C. J., et al.
+AU  - Traynelis, S. F.
+AU  - Wollmuth, L. P.
+AU  - McBain, C. J.
 PY  - 2010
 JO  - Pharmacological Reviews
 DO  - 10.1124/pr.109.002451
@@ -487,7 +499,9 @@ ER  -
 TY  - JOUR
 ID  - REF-ARAQUE-1999
 TI  - Tripartite synapses: glia, the unacknowledged partner
-AU  - Araque, A., Parpura, V., Sanzgiri, R. P.
+AU  - Araque, A.
+AU  - Parpura, V.
+AU  - Sanzgiri, R. P.
 AU  - Haydon, P. G.
 PY  - 1999
 JO  - Trends in Neurosciences
@@ -540,7 +554,10 @@ ER  -
 TY  - JOUR
 ID  - REF-SILBEREIS-2016
 TI  - The cellular and molecular landscapes of the developing human central nervous system
-AU  - Silbereis, J. C., Pochareddy, S., Zhu, Y., Li, M.
+AU  - Silbereis, J. C.
+AU  - Pochareddy, S.
+AU  - Zhu, Y.
+AU  - Li, M.
 AU  - Sestan, N.
 PY  - 2016
 JO  - Neuron
@@ -580,7 +597,8 @@ ER  -
 TY  - JOUR
 ID  - REF-SCAMMELL-2017
 TI  - Neural circuitry of wakefulness and sleep
-AU  - Scammell, T. E., Arrigoni, E.
+AU  - Scammell, T. E.
+AU  - Arrigoni, E.
 AU  - Lipton, J. O.
 PY  - 2017
 JO  - Neuron
@@ -594,7 +612,9 @@ ER  -
 TY  - JOUR
 ID  - REF-BASBAUM-2009
 TI  - Cellular and molecular mechanisms of pain
-AU  - Basbaum, A. I., Bautista, D. M., Scherrer, G.
+AU  - Basbaum, A. I.
+AU  - Bautista, D. M.
+AU  - Scherrer, G.
 AU  - Julius, D.
 PY  - 2009
 JO  - Cell
@@ -622,7 +642,8 @@ ER  -
 TY  - JOUR
 ID  - REF-ALEXANDER-1986
 TI  - Parallel organization of functionally segregated circuits linking basal ganglia and cortex
-AU  - Alexander, G. E., DeLong, M. R.
+AU  - Alexander, G. E.
+AU  - DeLong, M. R.
 AU  - Strick, P. L.
 PY  - 1986
 JO  - Annual Review of Neuroscience
@@ -760,7 +781,9 @@ ER  -
 TY  - JOUR
 ID  - REF-TONONI-2016
 TI  - Integrated information theory: from consciousness to its physical substrate
-AU  - Tononi, G., Boly, M., Massimini, M.
+AU  - Tononi, G.
+AU  - Boly, M.
+AU  - Massimini, M.
 AU  - Koch, C.
 PY  - 2016
 JO  - Nature Reviews Neuroscience
@@ -787,7 +810,8 @@ ER  -
 TY  - JOUR
 ID  - REF-HUYS-2016
 TI  - Computational psychiatry as a bridge from neuroscience to clinical applications
-AU  - Huys, Q. J. M., Maia, T. V.
+AU  - Huys, Q. J. M.
+AU  - Maia, T. V.
 AU  - Frank, M. J.
 PY  - 2016
 JO  - Nature Neuroscience
@@ -801,7 +825,8 @@ ER  -
 TY  - JOUR
 ID  - REF-BUZSAKI-2012
 TI  - The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes
-AU  - Buzsáki, G., Anastassiou, C. A.
+AU  - Buzsáki, G.
+AU  - Anastassiou, C. A.
 AU  - Koch, C.
 PY  - 2012
 JO  - Nature Reviews Neuroscience
@@ -829,7 +854,9 @@ ER  -
 TY  - JOUR
 ID  - REF-TALLON-BAUDRY-1996
 TI  - Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human
-AU  - Tallon-Baudry, C., Bertrand, O., Delpuech, C.
+AU  - Tallon-Baudry, C.
+AU  - Bertrand, O.
+AU  - Delpuech, C.
 AU  - Pernier, J.
 PY  - 1996
 JO  - The Journal of Neuroscience
@@ -843,7 +870,9 @@ ER  -
 TY  - JOUR
 ID  - REF-LACHAUX-1999
 TI  - Measuring phase synchrony in brain signals
-AU  - Lachaux, J. P., Rodriguez, E., Martinerie, J.
+AU  - Lachaux, J. P.
+AU  - Rodriguez, E.
+AU  - Martinerie, J.
 AU  - Varela, F. J.
 PY  - 1999
 JO  - Human Brain Mapping
@@ -857,7 +886,10 @@ ER  -
 TY  - JOUR
 ID  - REF-WOLPAW-2002
 TI  - Brain-computer interfaces for communication and control
-AU  - Wolpaw, J. R., Birbaumer, N., McFarland, D. J., Pfurtscheller, G.
+AU  - Wolpaw, J. R.
+AU  - Birbaumer, N.
+AU  - McFarland, D. J.
+AU  - Pfurtscheller, G.
 AU  - Vaughan, T. M.
 PY  - 2002
 JO  - Clinical Neurophysiology
@@ -898,7 +930,9 @@ ER  -
 TY  - JOUR
 ID  - REF-DESIKAN-2006
 TI  - An automated labeling system for subdividing the human cerebral cortex on MRI scans into gyral based regions of interest
-AU  - Desikan, R. S., Ségonne, F., Fischl, B., et al.
+AU  - Desikan, R. S.
+AU  - Ségonne, F.
+AU  - Fischl, B.
 PY  - 2006
 JO  - NeuroImage
 DO  - 10.1016/j.neuroimage.2006.01.021
@@ -911,7 +945,9 @@ ER  -
 TY  - JOUR
 ID  - REF-DESTRIEUX-2010
 TI  - Automatic parcellation of human cortical gyri and sulci using standard anatomical nomenclature
-AU  - Destrieux, C., Fischl, B., Dale, A.
+AU  - Destrieux, C.
+AU  - Fischl, B.
+AU  - Dale, A.
 AU  - Halgren, E.
 PY  - 2010
 JO  - NeuroImage
@@ -925,7 +961,9 @@ ER  -
 TY  - JOUR
 ID  - REF-GLASSER-2016
 TI  - A multi-modal parcellation of human cerebral cortex
-AU  - Glasser, M. F., Coalson, T. S., Robinson, E. C., et al.
+AU  - Glasser, M. F.
+AU  - Coalson, T. S.
+AU  - Robinson, E. C.
 PY  - 2016
 JO  - Nature
 DO  - 10.1038/nature18933
@@ -938,7 +976,9 @@ ER  -
 TY  - JOUR
 ID  - REF-AMUNTS-2020
 TI  - Julich-Brain: A 3D probabilistic atlas of the human brain's cytoarchitecture
-AU  - Amunts, K., Mohlberg, H., Bludau, S.
+AU  - Amunts, K.
+AU  - Mohlberg, H.
+AU  - Bludau, S.
 AU  - Zilles, K.
 PY  - 2020
 JO  - Science
@@ -953,7 +993,9 @@ ER  -
 TY  - JOUR
 ID  - REF-HAWRYLYCZ-2012
 TI  - An anatomically comprehensive atlas of the adult human brain transcriptome
-AU  - Hawrylycz, M. J., Lein, E. S., Guillozet-Bongaarts, A. L., et al.
+AU  - Hawrylycz, M. J.
+AU  - Lein, E. S.
+AU  - Guillozet-Bongaarts, A. L.
 PY  - 2012
 JO  - Nature
 DO  - 10.1038/nature11405
@@ -963,10 +1005,11 @@ KW  - Transcriptomics
 N1  - Allen Human Brain Atlas anatomical hierarchy and spatial gene expression
 ER  - 
 
-TY  - ELEC
+TY  - JOUR
 ID  - REF-NEUROMORPHO-2007
 TI  - NeuroMorpho.Org: a central resource for neuronal morphologies
-AU  - Ascoli, G. A., Donohue, D. E.
+AU  - Ascoli, G. A.
+AU  - Donohue, D. E.
 AU  - Halavi, M.
 PY  - 2007
 JO  - The Journal of Neuroscience
@@ -977,10 +1020,12 @@ KW  - SWC Morphology
 N1  - Standardized 3D SWC digital neuronal reconstruction repository and citation requirements
 ER  - 
 
-TY  - ELEC
+TY  - JOUR
 ID  - REF-MARKIEWICZ-2021
 TI  - The OpenNeuro resource for sharing of neuroscience data
-AU  - Markiewicz, C. J., Gorgolewski, K. J., Feingold, F., et al.
+AU  - Markiewicz, C. J.
+AU  - Gorgolewski, K. J.
+AU  - Feingold, F.
 PY  - 2021
 JO  - eLife
 DO  - 10.7554/eLife.71774
@@ -994,7 +1039,9 @@ ER  -
 TY  - JOUR
 ID  - REF-GORGOLEWSKI-2016
 TI  - The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments
-AU  - Gorgolewski, K. J., Auer, T., Calhoun, V. D., et al.
+AU  - Gorgolewski, K. J.
+AU  - Auer, T.
+AU  - Calhoun, V. D.
 PY  - 2016
 JO  - Scientific Data
 DO  - 10.1038/sdata.2016.44
@@ -1007,7 +1054,9 @@ ER  -
 TY  - JOUR
 ID  - REF-TEETERS-2015
 TI  - Neurodata Without Borders: creating a common data format for neurophysiology
-AU  - Teeters, J. L., Godfrey, K., Young, R., et al.
+AU  - Teeters, J. L.
+AU  - Godfrey, K.
+AU  - Young, R.
 PY  - 2015
 JO  - Neuron
 DO  - 10.1016/j.neuron.2015.10.025
@@ -1017,10 +1066,12 @@ KW  - Neurophysiology Data
 N1  - Foundational Neurodata Without Borders schema for cellular and systems electrophysiology
 ER  - 
 
-TY  - ELEC
+TY  - JOUR
 ID  - REF-RUBEL-2022
 TI  - The Neurodata Without Borders ecosystem for neurophysiological data science
-AU  - Rübel, O., Tritt, A., Ly, R., et al.
+AU  - Rübel, O.
+AU  - Tritt, A.
+AU  - Ly, R.
 PY  - 2022
 JO  - eLife
 DO  - 10.7554/eLife.78362
@@ -1030,10 +1081,12 @@ KW  - DANDI Archive
 N1  - NWB data standard and DANDI archive integration
 ER  - 
 
-TY  - ELEC
+TY  - JOUR
 ID  - REF-MCDOUGAL-2017
 TI  - Twenty years of ModelDB and beyond: building essential modeling tools for the future of neuroscience
-AU  - McDougal, R. A., Morse, T. M., Carnevale, T., et al.
+AU  - McDougal, R. A.
+AU  - Morse, T. M.
+AU  - Carnevale, T.
 PY  - 2017
 JO  - Journal of Computational Neuroscience
 DO  - 10.1007/s10827-016-0623-7
@@ -1046,10 +1099,13 @@ ER  -
 TY  - BOOK
 ID  - REF-KANDEL-2021
 TI  - Principles of Neural Science (6th Edition)
-AU  - Kandel, E. R., Koester, J. D., Mack, S. H.
+AU  - Kandel, E. R.
+AU  - Koester, J. D.
+AU  - Mack, S. H.
 AU  - Siegelbaum, S. A.
 PY  - 2021
-JO  - McGraw-Hill
+PB  - McGraw-Hill
+SN  - 978-1-259-64223-4
 UR  - https://accessmedicine.mhmedical.com/
 KW  - Comprehensive Neuroscience
 KW  - Neurobiology
@@ -1062,7 +1118,8 @@ TI  - Theoretical Neuroscience: Computational and Mathematical Modeling of Neura
 AU  - Dayan, P.
 AU  - Abbott, L. F.
 PY  - 2001
-JO  - MIT Press
+PB  - MIT Press
+SN  - 978-0-262-04199-7
 UR  - https://mitpress.mit.edu/
 KW  - Theoretical Neuroscience
 KW  - Neural Coding
@@ -1073,10 +1130,12 @@ ER  -
 TY  - BOOK
 ID  - REF-GERSTNER-2014
 TI  - Neuronal Dynamics: From Single Neurons to Networks and Models of Cognition
-AU  - Gerstner, W., Kistler, W. M., Naud, R.
+AU  - Gerstner, W.
+AU  - Kistler, W. M.
+AU  - Naud, R.
 AU  - Paninski, L.
 PY  - 2014
-JO  - Cambridge University Press
+PB  - Cambridge University Press
 DO  - 10.1017/CBO9781107447615
 UR  - https://doi.org/10.1017/CBO9781107447615
 KW  - Computational Neuroscience
@@ -1090,7 +1149,8 @@ ID  - REF-HILLE-2001
 TI  - Ion Channels of Excitable Membranes (3rd Edition)
 AU  - Hille, B.
 PY  - 2001
-JO  - Sinauer Associates / Oxford University Press
+PB  - Sinauer Associates / Oxford University Press
+SN  - 978-0-87893-321-1
 UR  - https://global.oup.com/
 KW  - Ion Channels
 KW  - Nernst
@@ -1105,14 +1165,15 @@ TI  - Reinforcement Learning: An Introduction (2nd Edition)
 AU  - Sutton, R. S.
 AU  - Barto, A. G.
 PY  - 2018
-JO  - MIT Press
+PB  - MIT Press
+SN  - 978-0-262-03924-6
 UR  - http://incompleteideas.net/book/the-book-2nd.html
 KW  - Reinforcement Learning
 KW  - TD Learning
 N1  - Temporal-difference learning, value functions, eligibility traces, and dopamine RPE correspondence
 ER  - 
 
-TY  - ELEC
+TY  - STAND
 ID  - REF-TNA-FIPAT
 TI  - Terminologia Neuroanatomica (TNA)
 AU  - Federative International Programme for Anatomical Terminology (FIPAT)

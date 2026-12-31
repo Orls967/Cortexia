@@ -1,27 +1,27 @@
 {
-  "id": "REF-CORBETTA-SHULMAN-2002",
-  "type": "article-journal",
-  "title": "Control of goal-directed and stimulus-driven attention in the brain",
-  "author": [
-    {
-      "family": "Corbetta",
-      "given": "M."
-    },
-    {
-      "family": "Shulman",
-      "given": "G. L."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2002
-      ]
-    ]
+ "id": "REF-CORBETTA-SHULMAN-2002",
+ "type": "article-journal",
+ "title": "Control of goal-directed and stimulus-driven attention in the brain",
+ "author": [
+  {
+   "family": "Corbetta",
+   "given": "M."
   },
-  "container-title": "Nature Reviews Neuroscience",
-  "DOI": "10.1038/nrn755",
-  "URL": "https://doi.org/10.1038/nrn755",
-  "note": "Segregation and interaction of dorsal FEF-IPS and ventral TPJ-VFC attention networks",
-  "keyword": "Attention, Dorsal/Ventral Networks"
+  {
+   "family": "Shulman",
+   "given": "G. L."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2002
+   ]
+  ]
+ },
+ "container-title": "Nature Reviews Neuroscience",
+ "DOI": "10.1038/nrn755",
+ "URL": "https://doi.org/10.1038/nrn755",
+ "note": "Segregation and interaction of dorsal FEF-IPS and ventral TPJ-VFC attention networks",
+ "keyword": "Attention, Dorsal/Ventral Networks"
 }

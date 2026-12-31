@@ -1,48 +1,53 @@
 {
-  "equationId": "EQ-001",
-  "name": "Nernst Equilibrium Potential",
-  "domain": "Thermodynamics",
-  "latex": "E_X = \\frac{RT}{zF} \\ln\\left(\\frac{[X]_{\\mathrm{out}}}{[X]_{\\mathrm{in}}}\\right)",
-  "mathmlPath": "exports/mathml/eq-001.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "mV",
-    "rhsUnit": "mV",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-001",
+ "name": "Nernst Equilibrium Potential",
+ "domain": "Thermodynamics",
+ "latex": "E_X = \\frac{RT}{zF} \\ln\\left(\\frac{[X]_{\\mathrm{out}}}{[X]_{\\mathrm{in}}}\\right)",
+ "description": "Reversal potential where net electrochemical flux of ion X is zero.",
+ "mathmlPath": "exports/mathml/eq-001.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "mV",
+  "rhsUnit": "mV",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "E_X",
+   "latex": "E_{X}",
+   "meaning": "Equilibrium potential",
+   "unit": "mV"
   },
-  "variables": [
-    {
-      "symbol": "E_X",
-      "meaning": "Equilibrium potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "R",
-      "meaning": "Gas constant",
-      "unit": "J/(mol*K)"
-    },
-    {
-      "symbol": "T",
-      "meaning": "Absolute temperature",
-      "unit": "K"
-    },
-    {
-      "symbol": "z",
-      "meaning": "Ion valence",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "F",
-      "meaning": "Faraday constant",
-      "unit": "C/mol"
-    }
-  ],
-  "variableCount": 5,
-  "relatedModelIds": [
-    "MODEL-001",
-    "MODEL-002"
-  ],
-  "references": [
-    "REF-HILLE-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "R",
+   "latex": "R",
+   "meaning": "Gas constant",
+   "unit": "J/(mol*K)"
+  },
+  {
+   "symbol": "T",
+   "latex": "T",
+   "meaning": "Absolute temperature",
+   "unit": "K"
+  },
+  {
+   "symbol": "z",
+   "latex": "z",
+   "meaning": "Ion valence",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "F",
+   "latex": "F",
+   "meaning": "Faraday constant",
+   "unit": "C/mol"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001",
+  "MODEL-002"
+ ],
+ "references": [
+  "REF-HILLE-2001"
+ ]
 }

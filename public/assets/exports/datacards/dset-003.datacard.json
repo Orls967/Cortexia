@@ -1,17 +1,34 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-003",
-  "name": "DSET-003",
-  "description": "180 multimodal cortical areas per hemisphere defined by architecture, function, connectivity, and topography.",
-  "license": "CC-BY-4.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-003",
+ "identifier": "DSET-003",
+ "name": "HCP-MMP1.0 360-Area Multimodal Cortical Parcellation Index",
+ "description": "180 multimodal cortical areas per hemisphere defined by architecture, function, connectivity, and topography.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isBasedOn": "EBRAINS",
+ "creditText": "Glasser et al. (2016) Nature; Human Connectome Project multimodal parcellation taxonomy.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Reference table compiled from the published atlas. Shows 93 of the 180 areas per hemisphere.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Areas by cortical group",
+   "description": "93 rows × 2 columns"
+  }
+ ],
+ "measurementTechnique": "JSON, table of regions",
+ "citation": [
+  "REF-GLASSER-2016"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-003.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

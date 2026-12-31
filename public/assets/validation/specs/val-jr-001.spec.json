@@ -1,30 +1,27 @@
 {
-  "validationCaseId": "VAL-JR-001",
-  "modelId": "MODEL-018",
-  "modelName": "Jansen-Rit Cortical Column Neural Mass Model",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.5,
-  "maxSafeDtMs": 1.0,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-JR-001",
+ "title": "Jansen–Rit alpha rhythm",
+ "modelIds": [
+  "MODEL-018"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "Jansen-Rit column with C=135 driven by Gaussian thalamic noise p(t) ~ N(220, 22^2) Hz for 10 s",
+ "expected": "Pyramidal dipole output y1 - y2 produces a dominant alpha peak in Welch PSD.",
+ "tolerance": "PSD peak frequency in [8.0, 12.0] Hz",
+ "referenceId": "REF-JANSEN-RIT-1995",
+ "checks": [
+  {
+   "label": "spectral peak of the EEG proxy",
+   "criterion": "8 ≤ value ≤ 12 Hz",
+   "measured": "10.74 Hz",
+   "passed": true
   },
-  "references": [
-    "REF-JANSEN-RIT-1995",
-    "REF-BUZSAKI-2012"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "share of 1–45 Hz power in the alpha band",
+   "criterion": "value > 0.5",
+   "measured": "0.8994",
+   "passed": true
+  }
+ ]
 }

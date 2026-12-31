@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-030",
-  "name": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE",
-  "domain": "Spiking Neurons",
-  "latex": "C_m \\frac{dV}{dt} = -g_L(V - E_L) - g_E(t)(V - E_E) - g_I(t)(V - E_I) + I_{\\mathrm{ext}}(t)",
-  "mathmlPath": "exports/mathml/eq-030.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "pA",
-    "rhsUnit": "pA",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-030",
+ "name": "Conductance-Based Leaky Integrate-and-Fire (COBA-LIF) ODE",
+ "domain": "Spiking Neurons",
+ "latex": "C_m \\frac{dV}{dt} = -g_L(V - E_L) - g_E(t)(V - E_E) - g_I(t)(V - E_I) + I_{\\mathrm{ext}}(t)",
+ "description": "LIF neuron where synaptic inputs modulate total membrane conductance and effective time constant.",
+ "mathmlPath": "exports/mathml/eq-030.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "pA",
+  "rhsUnit": "pA",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "g_E",
+   "latex": "g_{E}",
+   "meaning": "Excitatory synaptic conductance",
+   "unit": "nS"
   },
-  "variables": [
-    {
-      "symbol": "g_E",
-      "meaning": "Excitatory synaptic conductance",
-      "unit": "nS"
-    },
-    {
-      "symbol": "g_I",
-      "meaning": "Inhibitory synaptic conductance",
-      "unit": "nS"
-    },
-    {
-      "symbol": "E_E",
-      "meaning": "Excitatory reversal",
-      "unit": "mV"
-    },
-    {
-      "symbol": "E_I",
-      "meaning": "Inhibitory reversal",
-      "unit": "mV"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-006"
-  ],
-  "references": [
-    "REF-DESTEXHE-1994",
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_I",
+   "latex": "g_{I}",
+   "meaning": "Inhibitory synaptic conductance",
+   "unit": "nS"
+  },
+  {
+   "symbol": "E_E",
+   "latex": "E_{E}",
+   "meaning": "Excitatory reversal",
+   "unit": "mV"
+  },
+  {
+   "symbol": "E_I",
+   "latex": "E_{I}",
+   "meaning": "Inhibitory reversal",
+   "unit": "mV"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-006"
+ ],
+ "references": [
+  "REF-DESTEXHE-1994",
+  "REF-GERSTNER-2014"
+ ]
 }

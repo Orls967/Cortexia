@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-074 Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE): Difference between received plus discounted future value and expected value encoded by VTA dopamine bursts/pauses.">
-  <semantics>
-    <mrow><mrow><msub><mi>δ</mi><mi>t</mi></msub></mrow><mo>=</mo><mrow><msub><mi>r</mi><mi>t</mi></msub><mo>+</mo><mi>γ</mi><mi>V</mi><mo>(</mo><msub><mi>s</mi><mi>t</mi></msub><mo>+</mo><mn>1</mn><mo>)</mo><mo>-</mo><mi>V</mi><mo>(</mo><msub><mi>s</mi><mi>t</mi></msub><mo>)</mo></mrow></mrow>
-    <annotation encoding="application/x-tex">\delta_t = r_t + \gamma V(s_{t+1}) - V(s_t)</annotation>
-  </semantics>
-</math>
+<math alttext="Temporal-Difference (TD) Reward Prediction Error (Dopamine RPE): Difference between received plus discounted future value and expected value encoded by VTA dopamine bursts/pauses." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>δ</mi><mi>t</mi></msub><mo>=</mo><msub><mi>r</mi><mi>t</mi></msub><mo>+</mo><mi>γ</mi><mi>V</mi><mo stretchy="false">(</mo><msub><mi>s</mi><mrow><mi>t</mi><mo>+</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo><mo>−</mo><mi>V</mi><mo stretchy="false">(</mo><msub><mi>s</mi><mi>t</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\delta_t = r_t + \gamma V(s_{t+1}) - V(s_t)</annotation></semantics></math>

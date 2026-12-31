@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-108",
-  "name": "Akaike and Bayesian Information Criteria (AIC & BIC)",
-  "domain": "Statistics",
-  "latex": "\\mathrm{AIC} = 2k - 2\\ln(\\hat{L}), \\qquad \\mathrm{BIC} = k\\ln(n) - 2\\ln(\\hat{L})",
-  "mathmlPath": "exports/mathml/eq-108.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "nats",
-    "rhsUnit": "nats",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-108",
+ "name": "Akaike and Bayesian Information Criteria (AIC & BIC)",
+ "domain": "Statistics",
+ "latex": "\\mathrm{AIC} = 2k - 2\\ln(\\hat{L}), \\qquad \\mathrm{BIC} = k\\ln(n) - 2\\ln(\\hat{L})",
+ "description": "Penalized log-likelihood criteria balancing goodness-of-fit against model complexity.",
+ "mathmlPath": "exports/mathml/eq-108.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "nats",
+  "rhsUnit": "nats",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "k",
+   "latex": "k",
+   "meaning": "Number of free model parameters",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "k",
-      "meaning": "Number of free model parameters",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "n",
-      "meaning": "Sample size",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "L_hat",
-      "meaning": "Maximized likelihood",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-EFRON-1979"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "n",
+   "latex": "n",
+   "meaning": "Sample size",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "L_hat",
+   "latex": "L_{\\mathrm{hat}}",
+   "meaning": "Maximized likelihood",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-EFRON-1979"
+ ]
 }

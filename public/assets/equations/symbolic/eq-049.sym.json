@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-049",
-  "name": "Steady-State Periodic Tsodyks-Markram Release Fraction",
-  "domain": "Short-Term Plasticity",
-  "latex": "u_{\\infty}(f) = \\frac{U_0}{1 - (1 - U_0)\\exp(-1/(f\\tau_{\\mathrm{facil}}))}, \\qquad x_{\\infty}(f) = \\frac{1 - \\exp(-1/(f\\tau_{\\mathrm{rec}}))}{1 - (1 - u_{\\infty})\\exp(-1/(f\\tau_{\\mathrm{rec}}))}",
-  "mathmlPath": "exports/mathml/eq-049.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-049",
+ "name": "Steady-State Periodic Tsodyks-Markram Release Fraction",
+ "domain": "Short-Term Plasticity",
+ "latex": "u_{\\infty}(f) = \\frac{U_0}{1 - (1 - U_0)\\exp(-1/(f\\tau_{\\mathrm{facil}}))}, \\qquad x_{\\infty}(f) = \\frac{1 - \\exp(-1/(f\\tau_{\\mathrm{rec}}))}{1 - (1 - u_{\\infty})\\exp(-1/(f\\tau_{\\mathrm{rec}}))}",
+ "description": "Analytical stationary synaptic response under periodic spike train of frequency f.",
+ "mathmlPath": "exports/mathml/eq-049.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "f",
+   "latex": "f",
+   "meaning": "Stimulation frequency",
+   "unit": "Hz"
   },
-  "variables": [
-    {
-      "symbol": "f",
-      "meaning": "Stimulation frequency",
-      "unit": "Hz"
-    },
-    {
-      "symbol": "u_inf",
-      "meaning": "Steady utilization",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "x_inf",
-      "meaning": "Steady available fraction",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-016"
-  ],
-  "references": [
-    "REF-TSODYKS-1997"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "u_inf",
+   "latex": "u_{\\infty}",
+   "meaning": "Steady utilization",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "x_inf",
+   "latex": "x_{\\infty}",
+   "meaning": "Steady available fraction",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-016"
+ ],
+ "references": [
+  "REF-TSODYKS-1997"
+ ]
 }

@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-004",
-  "name": "Capacitive Transmembrane Current",
-  "domain": "Membrane Biophysics",
-  "latex": "I_C = C_m \\frac{dV}{dt}",
-  "mathmlPath": "exports/mathml/eq-004.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uA/cm^2",
-    "rhsUnit": "uA/cm^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-004",
+ "name": "Capacitive Transmembrane Current",
+ "domain": "Membrane Biophysics",
+ "latex": "I_C = C_m \\frac{dV}{dt}",
+ "description": "Current required to charge the lipid bilayer membrane capacitance.",
+ "mathmlPath": "exports/mathml/eq-004.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uA/cm^2",
+  "rhsUnit": "uA/cm^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_C",
+   "latex": "I_{C}",
+   "meaning": "Capacitive current",
+   "unit": "uA/cm^2"
   },
-  "variables": [
-    {
-      "symbol": "I_C",
-      "meaning": "Capacitive current",
-      "unit": "uA/cm^2"
-    },
-    {
-      "symbol": "C_m",
-      "meaning": "Specific capacitance",
-      "unit": "uF/cm^2"
-    },
-    {
-      "symbol": "V",
-      "meaning": "Membrane potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "t",
-      "meaning": "Time",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-001",
-    "MODEL-005"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "C_m",
+   "latex": "C_{m}",
+   "meaning": "Specific capacitance",
+   "unit": "uF/cm^2"
+  },
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Membrane potential",
+   "unit": "mV"
+  },
+  {
+   "symbol": "t",
+   "latex": "t",
+   "meaning": "Time",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001",
+  "MODEL-005"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

@@ -1,27 +1,35 @@
 {
-  "id": "REF-TALLON-BAUDRY-1996",
-  "type": "article-journal",
-  "title": "Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human",
-  "author": [
-    {
-      "family": "Tallon-Baudry",
-      "given": "C., Bertrand, O., Delpuech, C."
-    },
-    {
-      "family": "Pernier",
-      "given": "J."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1996
-      ]
-    ]
+ "id": "REF-TALLON-BAUDRY-1996",
+ "type": "article-journal",
+ "title": "Stimulus specificity of phase-locked and non-phase-locked 40 Hz visual responses in human",
+ "author": [
+  {
+   "family": "Tallon-Baudry",
+   "given": "C."
   },
-  "container-title": "The Journal of Neuroscience",
-  "DOI": "10.1523/JNEUROSCI.16-13-04240.1996",
-  "URL": "https://doi.org/10.1523/JNEUROSCI.16-13-04240.1996",
-  "note": "Complex Morlet wavelet decomposition separating evoked phase-locked vs induced gamma oscillations",
-  "keyword": "Morlet Wavelet, Time-Frequency Analysis"
+  {
+   "family": "Bertrand",
+   "given": "O."
+  },
+  {
+   "family": "Delpuech",
+   "given": "C."
+  },
+  {
+   "family": "Pernier",
+   "given": "J."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1996
+   ]
+  ]
+ },
+ "container-title": "The Journal of Neuroscience",
+ "DOI": "10.1523/JNEUROSCI.16-13-04240.1996",
+ "URL": "https://doi.org/10.1523/JNEUROSCI.16-13-04240.1996",
+ "note": "Complex Morlet wavelet decomposition separating evoked phase-locked vs induced gamma oscillations",
+ "keyword": "Morlet Wavelet, Time-Frequency Analysis"
 }

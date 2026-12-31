@@ -1,27 +1,27 @@
 {
-  "id": "REF-DAYAN-2001",
-  "type": "book",
-  "title": "Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems",
-  "author": [
-    {
-      "family": "Dayan",
-      "given": "P."
-    },
-    {
-      "family": "Abbott",
-      "given": "L. F."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2001
-      ]
-    ]
+ "id": "REF-DAYAN-2001",
+ "type": "book",
+ "title": "Theoretical Neuroscience: Computational and Mathematical Modeling of Neural Systems",
+ "author": [
+  {
+   "family": "Dayan",
+   "given": "P."
   },
-  "container-title": "MIT Press",
-  "DOI": null,
-  "URL": "https://mitpress.mit.edu/",
-  "note": "Quantitative formulations of neural encoding, membrane models, network dynamics, and plasticity",
-  "keyword": "Theoretical Neuroscience, Neural Coding, Plasticity"
+  {
+   "family": "Abbott",
+   "given": "L. F."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2001
+   ]
+  ]
+ },
+ "publisher": "MIT Press",
+ "ISBN": "978-0-262-04199-7",
+ "URL": "https://mitpress.mit.edu/",
+ "note": "Quantitative formulations of neural encoding, membrane models, network dynamics, and plasticity",
+ "keyword": "Theoretical Neuroscience, Neural Coding, Plasticity"
 }

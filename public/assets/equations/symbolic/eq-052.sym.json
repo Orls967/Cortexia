@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-052",
-  "name": "Wilson-Cowan Inhibitory Population Rate ODE",
-  "domain": "Population Models",
-  "latex": "\\tau_I \\frac{dI}{dt} = -I + (1 - r_I I)\\,\\mathcal{S}_I(w_{IE}E - w_{II}I + Q_{\\mathrm{ext}}(t))",
-  "mathmlPath": "exports/mathml/eq-052.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-052",
+ "name": "Wilson-Cowan Inhibitory Population Rate ODE",
+ "domain": "Population Models",
+ "latex": "\\tau_I \\frac{dI}{dt} = -I + (1 - r_I I)\\,\\mathcal{S}_I(w_{IE}E - w_{II}I + Q_{\\mathrm{ext}}(t))",
+ "description": "Mean-field rate dynamics of the coupled inhibitory interneuron population.",
+ "mathmlPath": "exports/mathml/eq-052.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I",
+   "latex": "I",
+   "meaning": "Inhibitory active fraction",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "I",
-      "meaning": "Inhibitory active fraction",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "tau_I",
-      "meaning": "Inhibitory time constant",
-      "unit": "ms"
-    },
-    {
-      "symbol": "w_IE",
-      "meaning": "E-to-I coupling weight",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-017"
-  ],
-  "references": [
-    "REF-WILSON-COWAN-1972"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "tau_I",
+   "latex": "\\tau_{I}",
+   "meaning": "Inhibitory time constant",
+   "unit": "ms"
+  },
+  {
+   "symbol": "w_IE",
+   "latex": "w_{\\mathrm{IE}}",
+   "meaning": "E-to-I coupling weight",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-017"
+ ],
+ "references": [
+  "REF-WILSON-COWAN-1972"
+ ]
 }

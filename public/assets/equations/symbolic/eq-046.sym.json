@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-046",
-  "name": "Electrical Gap-Junction Ohmic Coupling Current",
-  "domain": "Synaptic Models",
-  "latex": "I_{\\mathrm{gap}, i} = \\sum_{j} g_{\\mathrm{gap}, ij}(V_j - V_i)",
-  "mathmlPath": "exports/mathml/eq-046.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "pA",
-    "rhsUnit": "pA",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-046",
+ "name": "Electrical Gap-Junction Ohmic Coupling Current",
+ "domain": "Synaptic Models",
+ "latex": "I_{\\mathrm{gap}, i} = \\sum_{j} g_{\\mathrm{gap}, ij}(V_j - V_i)",
+ "description": "Bidirectional symmetric current across connexin-36 hemichannel gap junctions.",
+ "mathmlPath": "exports/mathml/eq-046.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "pA",
+  "rhsUnit": "pA",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_gap",
+   "latex": "I_{\\mathrm{gap}}",
+   "meaning": "Electrotonic current",
+   "unit": "pA"
   },
-  "variables": [
-    {
-      "symbol": "I_gap",
-      "meaning": "Electrotonic current",
-      "unit": "pA"
-    },
-    {
-      "symbol": "g_gap",
-      "meaning": "Gap junction conductance",
-      "unit": "nS"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-015"
-  ],
-  "references": [
-    "REF-KANDEL-2021"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_gap",
+   "latex": "g_{\\mathrm{gap}}",
+   "meaning": "Gap junction conductance",
+   "unit": "nS"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-015"
+ ],
+ "references": [
+  "REF-KANDEL-2021"
+ ]
 }

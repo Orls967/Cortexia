@@ -1,23 +1,31 @@
 {
-  "id": "REF-TEETERS-2015",
-  "type": "article-journal",
-  "title": "Neurodata Without Borders: creating a common data format for neurophysiology",
-  "author": [
-    {
-      "family": "Teeters",
-      "given": "J. L., Godfrey, K., Young, R., et al."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2015
-      ]
-    ]
+ "id": "REF-TEETERS-2015",
+ "type": "article-journal",
+ "title": "Neurodata Without Borders: creating a common data format for neurophysiology",
+ "author": [
+  {
+   "family": "Teeters",
+   "given": "J. L."
   },
-  "container-title": "Neuron",
-  "DOI": "10.1016/j.neuron.2015.10.025",
-  "URL": "https://doi.org/10.1016/j.neuron.2015.10.025",
-  "note": "Foundational Neurodata Without Borders schema for cellular and systems electrophysiology",
-  "keyword": "NWB, Neurophysiology Data"
+  {
+   "family": "Godfrey",
+   "given": "K."
+  },
+  {
+   "family": "Young",
+   "given": "R."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2015
+   ]
+  ]
+ },
+ "container-title": "Neuron",
+ "DOI": "10.1016/j.neuron.2015.10.025",
+ "URL": "https://doi.org/10.1016/j.neuron.2015.10.025",
+ "note": "Foundational Neurodata Without Borders schema for cellular and systems electrophysiology",
+ "keyword": "NWB, Neurophysiology Data"
 }

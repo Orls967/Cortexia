@@ -1,50 +1,224 @@
 {
-  "schemaVersion": "1.0.0",
-  "format": "cortexia-research-bundle",
-  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
-  "exportedAt": "2026-12-29T00:00:00.000Z",
-  "runs": [
-    {
-      "runId": "RUN-STARTER-CONN-BASE",
-      "modelId": "MODEL-028",
-      "modelName": "Connectome Graph Diffusion & Structural-to-Functional Model",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "coupling": 0.45,
-          "noise": 0.1
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "global_efficiency": 0.58,
-        "modularity_q": 0.41
-      }
-    }
-  ],
-  "notebooks": [
-    {
-      "id": "nb-starter-connectome-hub-lesion",
-      "title": "Whole-Brain 68-Region Connectome Hub-Lesion Robustness",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
-      "linkedEntityIds": [
-        "CIRC-033",
-        "ANALYTIC-019",
-        "MODEL-028",
-        "EXP-038"
-      ],
-      "content": "# Whole-Brain 68-Region Connectome Hub-Lesion Robustness\n\n## Objective\nReproducible educational starter notebook for **MODEL-028** (Connectome Graph Diffusion & Structural-to-Functional Model).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
-    }
-  ]
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [
+  {
+   "runId": "RUN-CONNECTOME-INTACT",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-028",
+   "modelName": "Connectome Graph Diffusion",
+   "modelVersion": "1.0.0",
+   "presetId": "intact",
+   "config": {
+    "params": {
+     "G_Connectome": 0.65,
+     "sigma_Connectome": 0.1,
+     "tau_x": 20,
+     "graph": 0,
+     "N_nodes": 68,
+     "graph_seed": 1,
+     "delays": 0,
+     "v_cond_Connectome": 6,
+     "lesion": 0,
+     "lesion_fraction": 0.1
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 20000,
+    "seed": 42
+   },
+   "metrics": {
+    "scFcCorrelation": 0.6148278217517539,
+    "scFcTheoryCorrelation": 0.9430959409440992,
+    "fcTheoryCorrelation": 0.6646233966973232,
+    "fcSarCorrelation": 0.6581228791272672,
+    "sarVsOuCorrelation": 0.9877662989782354,
+    "lyapunovResidual": 4.336808689942018e-19,
+    "slowestModeMs": 57.142857142857146,
+    "nodes": 68,
+    "clustering": 0.5435425055720027,
+    "pathLength": 1.9591747146619842,
+    "globalEfficiency": 0.5904302019315215,
+    "modularity": 0.5031995046126229,
+    "communities": 6,
+    "smallWorldSigma": 1.9720182432262419,
+    "lesionedNodes": 0,
+    "lesionEfficiencyRatio": 1,
+    "lesionLcc": 1,
+    "efficiencyAt20Random": 0.9914075779971928,
+    "efficiencyAt20Targeted": 0.9304786819037006,
+    "fcSamples": 9858
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-CONNECTOME-HUB",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-028",
+   "modelName": "Connectome Graph Diffusion",
+   "modelVersion": "1.0.0",
+   "presetId": "hub",
+   "config": {
+    "params": {
+     "G_Connectome": 0.65,
+     "sigma_Connectome": 0.1,
+     "tau_x": 20,
+     "graph": 0,
+     "N_nodes": 68,
+     "graph_seed": 1,
+     "delays": 0,
+     "v_cond_Connectome": 6,
+     "lesion": 3,
+     "lesion_fraction": 0.15
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 20000,
+    "seed": 42
+   },
+   "metrics": {
+    "scFcCorrelation": 0.6890119890562473,
+    "scFcTheoryCorrelation": 0.9395257117062111,
+    "fcTheoryCorrelation": 0.7407756883362868,
+    "fcSarCorrelation": 0.7339921707042621,
+    "sarVsOuCorrelation": 0.9871091331319106,
+    "lyapunovResidual": 5.421010862427522e-19,
+    "slowestModeMs": 57.142857142857146,
+    "nodes": 68,
+    "clustering": 0.5435425055720027,
+    "pathLength": 1.9591747146619842,
+    "globalEfficiency": 0.5904302019315215,
+    "modularity": 0.5031995046126229,
+    "communities": 6,
+    "smallWorldSigma": 1.9720182432262419,
+    "lesionedNodes": 10,
+    "lesionEfficiencyRatio": 0.9500696042117694,
+    "lesionLcc": 0.8529411764705882,
+    "efficiencyAt20Random": 0.9914075779971928,
+    "efficiencyAt20Targeted": 0.9304786819037006,
+    "fcSamples": 9858
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-CONNECTOME-RANDOM",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-028",
+   "modelName": "Connectome Graph Diffusion",
+   "modelVersion": "1.0.0",
+   "presetId": "random",
+   "config": {
+    "params": {
+     "G_Connectome": 0.65,
+     "sigma_Connectome": 0.1,
+     "tau_x": 20,
+     "graph": 0,
+     "N_nodes": 68,
+     "graph_seed": 1,
+     "delays": 0,
+     "v_cond_Connectome": 6,
+     "lesion": 1,
+     "lesion_fraction": 0.15
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 20000,
+    "seed": 42
+   },
+   "metrics": {
+    "scFcCorrelation": 0.6843091353214638,
+    "scFcTheoryCorrelation": 0.9459327368578152,
+    "fcTheoryCorrelation": 0.7283059218657586,
+    "fcSarCorrelation": 0.7191465171924043,
+    "sarVsOuCorrelation": 0.9871580374897982,
+    "lyapunovResidual": 4.336808689942018e-19,
+    "slowestModeMs": 57.142857142857146,
+    "nodes": 68,
+    "clustering": 0.5435425055720027,
+    "pathLength": 1.9591747146619842,
+    "globalEfficiency": 0.5904302019315215,
+    "modularity": 0.5031995046126229,
+    "communities": 6,
+    "smallWorldSigma": 1.9720182432262419,
+    "lesionedNodes": 10,
+    "lesionEfficiencyRatio": 0.9996778040901777,
+    "lesionLcc": 0.8529411764705882,
+    "efficiencyAt20Random": 0.9914075779971928,
+    "efficiencyAt20Targeted": 0.9304786819037006,
+    "fcSamples": 9858
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  }
+ ],
+ "notebooks": [
+  {
+   "id": "nb-starter-connectome-hub-lesion",
+   "title": "Removing hubs or random regions",
+   "linkedRunIds": [
+    "RUN-CONNECTOME-INTACT",
+    "RUN-CONNECTOME-HUB",
+    "RUN-CONNECTOME-RANDOM"
+   ],
+   "linkedEntityIds": [
+    "MODEL-028",
+    "DSET-017"
+   ],
+   "content": "# Removing hubs or random regions\n\nA synthetic network of 68 regions. The same share of regions is removed in two ways.\n\n| Run | Regions removed | Efficiency compared with intact | Regions still connected (share) |\n|---|---|---|---|\n| Intact | 0 | 1 | 1 |\n| Hubs removed (15 %) | 10 | 0.9501 | 0.8529 |\n| Random regions removed (15 %) | 10 | 0.9997 | 0.8529 |\n\n**Read it like this**\n\n- Efficiency says how short the paths between regions are.\n- Losing hubs hurts more than losing the same number of random regions.\n\nThe network is generated by Cortexia. It is not a brain scan and says nothing about a patient.\n\n**Try next:** use a scale-free graph, where hubs matter even more.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

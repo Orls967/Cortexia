@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-002",
-  "name": "Goldman-Hodgkin-Katz (GHK) Voltage Equation",
-  "domain": "Thermodynamics",
-  "latex": "V_m = \\frac{RT}{F} \\ln\\left(\\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}\\right)",
-  "mathmlPath": "exports/mathml/eq-002.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "mV",
-    "rhsUnit": "mV",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-002",
+ "name": "Goldman-Hodgkin-Katz (GHK) Voltage Equation",
+ "domain": "Thermodynamics",
+ "latex": "V_m = \\frac{RT}{F} \\ln\\left(\\frac{P_K[K^+]_o + P_{Na}[Na^+]_o + P_{Cl}[Cl^-]_i}{P_K[K^+]_i + P_{Na}[Na^+]_i + P_{Cl}[Cl^-]_o}\\right)",
+ "description": "Steady-state membrane potential governed by multi-ion permeabilities and concentration gradients.",
+ "mathmlPath": "exports/mathml/eq-002.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "mV",
+  "rhsUnit": "mV",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "V_m",
+   "latex": "V_{m}",
+   "meaning": "Resting membrane potential",
+   "unit": "mV"
   },
-  "variables": [
-    {
-      "symbol": "V_m",
-      "meaning": "Resting membrane potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "P_K",
-      "meaning": "Potassium permeability",
-      "unit": "cm/s"
-    },
-    {
-      "symbol": "P_Na",
-      "meaning": "Sodium permeability",
-      "unit": "cm/s"
-    },
-    {
-      "symbol": "P_Cl",
-      "meaning": "Chloride permeability",
-      "unit": "cm/s"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-GOLDMAN-1943",
-    "REF-HODGKIN-KATZ-1949"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "P_K",
+   "latex": "P_{K}",
+   "meaning": "Potassium permeability",
+   "unit": "cm/s"
+  },
+  {
+   "symbol": "P_Na",
+   "latex": "P_{\\mathrm{Na}}",
+   "meaning": "Sodium permeability",
+   "unit": "cm/s"
+  },
+  {
+   "symbol": "P_Cl",
+   "latex": "P_{\\mathrm{Cl}}",
+   "meaning": "Chloride permeability",
+   "unit": "cm/s"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-GOLDMAN-1943",
+  "REF-HODGKIN-KATZ-1949"
+ ]
 }

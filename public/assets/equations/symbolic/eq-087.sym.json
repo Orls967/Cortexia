@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-087",
-  "name": "Squared Magnitude Response of Nth-Order Butterworth Filter",
-  "domain": "Signal Processing",
-  "latex": "|H(j\\omega)|^2 = \\frac{1}{1 + (\\omega / \\omega_c)^{2N}}",
-  "mathmlPath": "exports/mathml/eq-087.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-087",
+ "name": "Squared Magnitude Response of Nth-Order Butterworth Filter",
+ "domain": "Signal Processing",
+ "latex": "|H(j\\omega)|^2 = \\frac{1}{1 + (\\omega / \\omega_c)^{2N}}",
+ "description": "Maximally flat passband IIR filter response applied zero-phase via forward-backward filtering.",
+ "mathmlPath": "exports/mathml/eq-087.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "omega",
+   "latex": "\\omega",
+   "meaning": "Angular frequency",
+   "unit": "rad/s"
   },
-  "variables": [
-    {
-      "symbol": "omega",
-      "meaning": "Angular frequency",
-      "unit": "rad/s"
-    },
-    {
-      "symbol": "omega_c",
-      "meaning": "Cutoff frequency",
-      "unit": "rad/s"
-    },
-    {
-      "symbol": "N",
-      "meaning": "Filter order",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-018"
-  ],
-  "references": [
-    "REF-WELCH-1967"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "omega_c",
+   "latex": "\\omega_{c}",
+   "meaning": "Cutoff frequency",
+   "unit": "rad/s"
+  },
+  {
+   "symbol": "N",
+   "latex": "N",
+   "meaning": "Filter order",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-018"
+ ],
+ "references": [
+  "REF-WELCH-1967"
+ ]
 }

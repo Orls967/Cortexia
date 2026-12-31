@@ -1,78 +1,260 @@
 {
-  "schemaVersion": "1.0.0",
-  "format": "cortexia-research-bundle",
-  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
-  "exportedAt": "2026-12-29T00:00:00.000Z",
-  "runs": [
-    {
-      "runId": "RUN-STARTER-BRUNEL-AI",
-      "modelId": "MODEL-021",
-      "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "g": 5.0,
-          "eta": 2.0
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "cv_isi": 0.89,
-        "mean_rate_hz": 28.4
-      }
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [
+  {
+   "runId": "RUN-BRUNEL-AI",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-021",
+   "modelName": "Brunel Balanced E/I Network",
+   "modelVersion": "1.0.0",
+   "presetId": "AI",
+   "config": {
+    "params": {
+     "g_Brunel": 5,
+     "eta_Brunel": 2,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
     },
-    {
-      "runId": "RUN-STARTER-BRUNEL-SR",
-      "modelId": "MODEL-021",
-      "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "g": 3.0,
-          "eta": 2.0
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "cv_isi": 0.18,
-        "mean_rate_hz": 92.1
-      }
-    }
-  ],
-  "notebooks": [
-    {
-      "id": "nb-starter-brunel-ei-phase-regimes",
-      "title": "Brunel (g, eta) Balanced E/I Network Regimes (AI vs SR)",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
-      "linkedEntityIds": [
-        "CIRC-003",
-        "MECH-042",
-        "MODEL-021",
-        "EXP-030"
-      ],
-      "content": "# Brunel (g, eta) Balanced E/I Network Regimes (AI vs SR)\n\n## Objective\nReproducible educational starter notebook for **MODEL-021** (Brunel Sparse Balanced Recurrent E/I Spiking Network).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
-    }
-  ]
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   },
+   "metrics": {
+    "meanRateEHz": 45.296759259259254,
+    "meanRateIHz": 45.37592592592592,
+    "cvIsi": 1.0870527250492383,
+    "synchronyChi": 0.18695820317449438,
+    "populationFano": 40.71422478255114,
+    "populationPeakHz": 97.65625,
+    "peakBandFraction": 0.26738548520134975,
+    "nuThrHz": 9.920634920634921,
+    "synapseCount": 900000,
+    "inDegreeE": 240,
+    "weightTimesInDegreeMv": 100.8,
+    "regime": 2
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-BRUNEL-SR",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-021",
+   "modelName": "Brunel Balanced E/I Network",
+   "modelVersion": "1.0.0",
+   "presetId": "SR",
+   "config": {
+    "params": {
+     "g_Brunel": 3,
+     "eta_Brunel": 2,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 300,
+    "seed": 42
+   },
+   "metrics": {
+    "meanRateEHz": 331.9462962962963,
+    "meanRateIHz": 331.8222222222222,
+    "cvIsi": 0.029899167372621705,
+    "synchronyChi": 0.30416746423444485,
+    "populationFano": 514.2186288718759,
+    "populationPeakHz": 335.9375,
+    "peakBandFraction": 0.9999251279585035,
+    "nuThrHz": 9.920634920634921,
+    "synapseCount": 900000,
+    "inDegreeE": 240,
+    "weightTimesInDegreeMv": 100.8,
+    "regime": 1
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-BRUNEL-SIFAST",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-021",
+   "modelName": "Brunel Balanced E/I Network",
+   "modelVersion": "1.0.0",
+   "presetId": "SIfast",
+   "config": {
+    "params": {
+     "g_Brunel": 6,
+     "eta_Brunel": 4,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 500,
+    "seed": 42
+   },
+   "metrics": {
+    "meanRateEHz": 61.79166666666666,
+    "meanRateIHz": 62.55833333333333,
+    "cvIsi": 1.3033715213802304,
+    "synchronyChi": 0.15752587410441543,
+    "populationFano": 40.50928448465312,
+    "populationPeakHz": 152.34375,
+    "peakBandFraction": 0.4488259278052333,
+    "nuThrHz": 9.920634920634921,
+    "synapseCount": 900000,
+    "inDegreeE": 240,
+    "weightTimesInDegreeMv": 100.8,
+    "regime": 3
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-BRUNEL-SISLOW",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-021",
+   "modelName": "Brunel Balanced E/I Network",
+   "modelVersion": "1.0.0",
+   "presetId": "SIslow",
+   "config": {
+    "params": {
+     "g_Brunel": 4.5,
+     "eta_Brunel": 0.9,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1500,
+    "seed": 42
+   },
+   "metrics": {
+    "meanRateEHz": 16.868750000000002,
+    "meanRateIHz": 16.892857142857142,
+    "cvIsi": 0.7906026675702866,
+    "synchronyChi": 0.34091478152860827,
+    "populationFano": 104.7075021212967,
+    "populationPeakHz": 35.15625,
+    "peakBandFraction": 0.2648774475090842,
+    "nuThrHz": 9.920634920634921,
+    "synapseCount": 900000,
+    "inDegreeE": 240,
+    "weightTimesInDegreeMv": 100.8,
+    "regime": 4
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  }
+ ],
+ "notebooks": [
+  {
+   "id": "nb-starter-brunel-ei-phase-regimes",
+   "title": "Four states of a balanced network",
+   "linkedRunIds": [
+    "RUN-BRUNEL-AI",
+    "RUN-BRUNEL-SR",
+    "RUN-BRUNEL-SIFAST",
+    "RUN-BRUNEL-SISLOW"
+   ],
+   "linkedEntityIds": [
+    "MODEL-021",
+    "REF-BRUNEL-2000"
+   ],
+   "content": "# Four states of a balanced network\n\nThe network is the same each time. Only the strength of inhibition (g) and the external input (η) change.\n\n| Run | Rate of E cells (Hz) | CV of intervals | Synchrony χ | Population rhythm (Hz) |\n|---|---|---|---|---|\n| Asynchronous irregular (g = 5, η = 2) | 45.3 | 1.087 | 0.187 | 97.66 |\n| Synchronous regular (g = 3, η = 2) | 331.9 | 0.0299 | 0.3042 | 335.9 |\n| Synchronous irregular, fast (g = 6, η = 4) | 61.79 | 1.303 | 0.1575 | 152.3 |\n| Synchronous irregular, slow (g = 4.5, η = 0.9) | 16.87 | 0.7906 | 0.3409 | 35.16 |\n\n**Read it like this**\n\n- CV near 1 means irregular firing, CV near 0 means clock-like firing.\n- χ near 0 means independent cells, χ near 1 means that all cells fire together.\n\n**Try next:** lower g in small steps from 5 to 3 and note where the irregular state ends.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

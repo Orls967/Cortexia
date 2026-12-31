@@ -1,17 +1,35 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-014",
-  "name": "DSET-014",
-  "description": "Paired pre/post spike timing intervals Delta_t (-100 to +100 ms) and resulting percentage EPSC potentiation/depression.",
-  "license": "CC-BY-4.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-014",
+ "identifier": "DSET-014",
+ "name": "ModelDB Bi & Poo (1998) Hippocampal STDP Timing-Window Reference Points",
+ "description": "Paired pre/post spike timing intervals Delta_t (-100 to +100 ms) and resulting percentage EPSC potentiation/depression.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isBasedOn": "ModelDB",
+ "creditText": "Bi & Poo (1998) J. Neurosci. / ModelDB reference synaptic modification dataset.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Points scattered around the exponential fit published by Bi and Poo (τ₊ = 16.8 ms, τ₋ = 33.7 ms); not their individual cells.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Weight change against spike timing",
+   "description": "60 points"
+  }
+ ],
+ "measurementTechnique": "JSON, values as in an NWB file",
+ "citation": [
+  "REF-BI-POO-1998",
+  "REF-MCDOUGAL-2017"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-014.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

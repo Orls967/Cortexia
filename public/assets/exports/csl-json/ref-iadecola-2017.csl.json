@@ -1,23 +1,23 @@
 {
-  "id": "REF-IADECOLA-2017",
-  "type": "article-journal",
-  "title": "The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease",
-  "author": [
-    {
-      "family": "Iadecola",
-      "given": "C."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2017
-      ]
-    ]
-  },
-  "container-title": "Neuron",
-  "DOI": "10.1016/j.neuron.2017.07.030",
-  "URL": "https://doi.org/10.1016/j.neuron.2017.07.030",
-  "note": "Cellular and molecular mechanisms of neurovascular coupling and hemodynamic responses",
-  "keyword": "Neurovascular Unit, fMRI BOLD"
+ "id": "REF-IADECOLA-2017",
+ "type": "article-journal",
+ "title": "The Neurovascular Unit Coming of Age: A Journey through Neurovascular Coupling in Health and Disease",
+ "author": [
+  {
+   "family": "Iadecola",
+   "given": "C."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2017
+   ]
+  ]
+ },
+ "container-title": "Neuron",
+ "DOI": "10.1016/j.neuron.2017.07.030",
+ "URL": "https://doi.org/10.1016/j.neuron.2017.07.030",
+ "note": "Cellular and molecular mechanisms of neurovascular coupling and hemodynamic responses",
+ "keyword": "Neurovascular Unit, fMRI BOLD"
 }

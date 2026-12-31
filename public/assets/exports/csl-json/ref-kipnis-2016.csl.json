@@ -1,23 +1,23 @@
 {
-  "id": "REF-KIPNIS-2016",
-  "type": "article-journal",
-  "title": "Multifaceted interactions between adaptive immunity and the central nervous system",
-  "author": [
-    {
-      "family": "Kipnis",
-      "given": "J."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2016
-      ]
-    ]
-  },
-  "container-title": "Science",
-  "DOI": "10.1126/science.aag2638",
-  "URL": "https://doi.org/10.1126/science.aag2638",
-  "note": "Meningeal lymphatic vessels and adaptive immune-neural interactions",
-  "keyword": "Neuroimmunology, Meningeal Immunity"
+ "id": "REF-KIPNIS-2016",
+ "type": "article-journal",
+ "title": "Multifaceted interactions between adaptive immunity and the central nervous system",
+ "author": [
+  {
+   "family": "Kipnis",
+   "given": "J."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2016
+   ]
+  ]
+ },
+ "container-title": "Science",
+ "DOI": "10.1126/science.aag2638",
+ "URL": "https://doi.org/10.1126/science.aag2638",
+ "note": "Meningeal lymphatic vessels and adaptive immune-neural interactions",
+ "keyword": "Neuroimmunology, Meningeal Immunity"
 }

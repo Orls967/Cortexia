@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-034",
-  "name": "Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE",
-  "domain": "Spiking Neurons",
-  "latex": "C_m \\frac{dV}{dt} = -g_L(V - E_L) + g_L \\Delta_T \\exp\\left(\\frac{V - V_T}{\\Delta_T}\\right) - w + I_{\\mathrm{ext}}(t)",
-  "mathmlPath": "exports/mathml/eq-034.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "pA",
-    "rhsUnit": "pA",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-034",
+ "name": "Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE",
+ "domain": "Spiking Neurons",
+ "latex": "C_m \\frac{dV}{dt} = -g_L(V - E_L) + g_L \\Delta_T \\exp\\left(\\frac{V - V_T}{\\Delta_T}\\right) - w + I_{\\mathrm{ext}}(t)",
+ "description": "Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w.",
+ "mathmlPath": "exports/mathml/eq-034.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "pA",
+  "rhsUnit": "pA",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "Delta_T",
+   "latex": "\\Delta_{T}",
+   "meaning": "Slope factor",
+   "unit": "mV"
   },
-  "variables": [
-    {
-      "symbol": "Delta_T",
-      "meaning": "Slope factor",
-      "unit": "mV"
-    },
-    {
-      "symbol": "V_T",
-      "meaning": "Effective threshold potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "w",
-      "meaning": "Adaptation current",
-      "unit": "pA"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-008"
-  ],
-  "references": [
-    "REF-BRETTE-GERSTNER-2005"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "V_T",
+   "latex": "V_{T}",
+   "meaning": "Effective threshold potential",
+   "unit": "mV"
+  },
+  {
+   "symbol": "w",
+   "latex": "w",
+   "meaning": "Adaptation current",
+   "unit": "pA"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-008"
+ ],
+ "references": [
+  "REF-BRETTE-GERSTNER-2005"
+ ]
 }

@@ -1,30 +1,39 @@
 {
-  "validationCaseId": "VAL-TDRL-001",
-  "modelId": "MODEL-026",
-  "modelName": "Dopamine Reward-Prediction-Error (TD-RL) Three-Factor Model",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 1.0,
-  "maxSafeDtMs": 10.0,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-TDRL-001",
+ "title": "Dopamine prediction error transfers from reward to cue",
+ "modelIds": [
+  "MODEL-026"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "Pavlovian CS-US conditioning over 30 trials followed by unexpected reward omission trial",
+ "expected": "Phasic RPE delta_t shifts from US to CS and becomes negative at omitted US time.",
+ "tolerance": "delta_CS > 0, delta_US -> 0, delta_omission < 0",
+ "referenceId": "REF-SCHULTZ-1997",
+ "checks": [
+  {
+   "label": "δ at reward on the first trial (unexpected reward)",
+   "criterion": "value > 0.5",
+   "measured": "1",
+   "passed": true
   },
-  "references": [
-    "REF-SCHULTZ-1997",
-    "REF-SUTTON-BARTO-2018"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "δ at cue after training",
+   "criterion": "value > 0.3",
+   "measured": "0.5983",
+   "passed": true
+  },
+  {
+   "label": "|δ at reward after training|",
+   "criterion": "value < 0.1",
+   "measured": "0.00008059",
+   "passed": true
+  },
+  {
+   "label": "δ at omitted reward (dip)",
+   "criterion": "value < -0.3",
+   "measured": "-0.9999",
+   "passed": true
+  }
+ ]
 }

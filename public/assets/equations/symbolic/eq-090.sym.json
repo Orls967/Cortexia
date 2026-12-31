@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-090",
-  "name": "Welch Averaged Modified Periodogram Power Spectral Density (PSD)",
-  "domain": "Signal Processing",
-  "latex": "\\hat{P}_{xx}(f_k) = \\frac{1}{K f_s L U}\\sum_{m=1}^{K}\\left|\\sum_{n=0}^{L-1} w[n]\\,x_m[n]\\,e^{-j2\\pi kn/L}\\right|^2",
-  "mathmlPath": "exports/mathml/eq-090.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uV^2/Hz",
-    "rhsUnit": "uV^2/Hz",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-090",
+ "name": "Welch Averaged Modified Periodogram Power Spectral Density (PSD)",
+ "domain": "Signal Processing",
+ "latex": "\\hat{P}_{xx}(f_k) = \\frac{1}{K f_s L U}\\sum_{m=1}^{K}\\left|\\sum_{n=0}^{L-1} w[n]\\,x_m[n]\\,e^{-j2\\pi kn/L}\\right|^2",
+ "description": "Variance-reduced spectral power estimator averaging windowed periodograms across overlapped segments.",
+ "mathmlPath": "exports/mathml/eq-090.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uV^2/Hz",
+  "rhsUnit": "uV^2/Hz",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "P_xx",
+   "latex": "P_{\\mathrm{xx}}",
+   "meaning": "Power spectral density",
+   "unit": "uV^2/Hz"
   },
-  "variables": [
-    {
-      "symbol": "P_xx",
-      "meaning": "Power spectral density",
-      "unit": "uV^2/Hz"
-    },
-    {
-      "symbol": "K",
-      "meaning": "Number of overlapped segments",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "U",
-      "meaning": "Window energy normalization",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-018"
-  ],
-  "references": [
-    "REF-WELCH-1967"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "K",
+   "latex": "K",
+   "meaning": "Number of overlapped segments",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "U",
+   "latex": "U",
+   "meaning": "Window energy normalization",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-018"
+ ],
+ "references": [
+  "REF-WELCH-1967"
+ ]
 }

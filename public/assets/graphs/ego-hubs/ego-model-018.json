@@ -1,385 +1,260 @@
 {
-  "hubId": "MODEL-018",
-  "hubLabel": "Jansen-Rit Cortical Column Neural Mass Model",
-  "category": "MATHEMATICAL_MODEL",
-  "scale": "L6",
-  "totalDegree": 46,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "MODEL-018",
+ "hubLabel": "Jansen-Rit Cortical Column Neural Mass Model",
+ "category": "MATHEMATICAL_MODEL",
+ "scale": "L6",
+ "totalLinks": 43,
+ "groups": [
+  {
+   "relationType": "MODELED_BY",
+   "direction": "in",
+   "count": 25,
+   "nodes": [
     {
-      "id": "MODEL-018",
-      "label": "Jansen-Rit Cortical Column Neural Mass Model",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-DIENCEPHALON",
+     "label": "Diencephalon",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DIENCEPHALON",
-      "label": "Diencephalon",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-OCCIPITAL-LOBE",
+     "label": "Occipital Lobe",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-OCCIPITAL-LOBE",
-      "label": "Occipital Lobe",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-CALCARINE-SULCUS",
+     "label": "Calcarine Sulcus & Primary Visual Cortex (V1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CALCARINE-SULCUS",
-      "label": "Calcarine Sulcus & Primary Visual Cortex (V1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-NEOCORTEX-L456",
+     "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NEOCORTEX-L456",
-      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-THALAMUS",
+     "label": "Thalamus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THALAMUS",
-      "label": "Thalamus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-THALAMUS-VPL",
+     "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THALAMUS-VPL",
-      "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-THALAMUS-VPM",
+     "label": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THALAMUS-VPM",
-      "label": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-THALAMUS-VL",
+     "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THALAMUS-VL",
-      "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ANAT-LGN",
+     "label": "Lateral Geniculate Nucleus (LGN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-LGN",
-      "label": "Lateral Geniculate Nucleus (LGN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-MGN",
+     "label": "Medial Geniculate Nucleus (MGN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-MGN",
-      "label": "Medial Geniculate Nucleus (MGN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-TRN",
+     "label": "Thalamic Reticular Nucleus (TRN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-TRN",
-      "label": "Thalamic Reticular Nucleus (TRN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-INFERIOR-COLLICULUS",
+     "label": "Inferior Colliculus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-INFERIOR-COLLICULUS",
-      "label": "Inferior Colliculus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L6",
+     "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L6",
-      "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "CELL-THALAMOCORTICAL-RELAY",
+     "label": "Thalamocortical Relay Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-THALAMOCORTICAL-RELAY",
-      "label": "Thalamocortical Relay Neuron",
-      "category": "CELL_TYPE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CELL-TRN-GABA",
+     "label": "Thalamic Reticular Nucleus (TRN) GABAergic Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-TRN-GABA",
-      "label": "Thalamic Reticular Nucleus (TRN) GABAergic Neuron",
-      "category": "CELL_TYPE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "MECH-044",
+     "label": "Thalamocortical Alpha (8–12 Hz) & Sleep Spindle (11–16 Hz) Generation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-044",
-      "label": "Thalamocortical Alpha (8–12 Hz) & Sleep Spindle (11–16 Hz) Generation",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "MECH-049",
+     "label": "Neurovascular Coupling & Hemodynamic BOLD Response",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-049",
-      "label": "Neurovascular Coupling & Hemodynamic BOLD Response",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "CIRC-001",
+     "label": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
+     "category": "NEURAL_CIRCUIT"
     },
     {
-      "id": "CIRC-001",
-      "label": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "CIRC-010",
+     "label": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
+     "category": "NEURAL_CIRCUIT"
     },
     {
-      "id": "CIRC-010",
-      "label": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
-      "category": "NEURAL_CIRCUIT",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "CIRC-019",
+     "label": "Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1)",
+     "category": "NEURAL_PATHWAY"
     },
     {
-      "id": "CIRC-019",
-      "label": "Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1)",
-      "category": "NEURAL_PATHWAY",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "SYS-VISUAL",
+     "label": "Visual System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-VISUAL",
-      "label": "Visual System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "SYS-SLEEP",
+     "label": "Sleep, Wakefulness & Circadian Arousal System",
+     "category": "FUNCTIONAL_SYSTEM"
     },
     {
-      "id": "SYS-SLEEP",
-      "label": "Sleep, Wakefulness & Circadian Arousal System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "COG-PERCEPTION",
+     "label": "Hierarchical Sensory Perception & Predictive Inference",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "COG-PERCEPTION",
-      "label": "Hierarchical Sensory Perception & Predictive Inference",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "DOM-VASC",
+     "label": "Neurovascular Biology & Hemodynamic Coupling",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "DOM-VASC",
-      "label": "Neurovascular Biology & Hemodynamic Coupling",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
-    },
-    {
-      "id": "DOM-TECH",
-      "label": "Neurotechnology, Electrophysiology & Brain-Computer Interfaces",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
-    },
-    {
-      "id": "EQ-055",
-      "label": "Jansen-Rit Postsynaptic Potential Second-Order ODE Operator",
-      "category": "EQUATION",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
-    },
-    {
-      "id": "EQ-056",
-      "label": "Jansen-Rit Population Firing-Rate Sigmoid",
-      "category": "EQUATION",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
-    },
-    {
-      "id": "EQ-057",
-      "label": "Jansen-Rit Pyramidal EEG Dipole Proxy Signal",
-      "category": "EQUATION",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "DOM-TECH",
+     "label": "Neurotechnology, Electrophysiology & Brain-Computer Interfaces",
+     "category": "COGNITIVE_CONCEPT"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "GOVERNED_BY_EQUATION",
+   "direction": "out",
+   "count": 11,
+   "nodes": [
     {
-      "source": "ANAT-DIENCEPHALON",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-055",
+     "label": "Jansen-Rit Postsynaptic Potential Second-Order ODE Operator",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-OCCIPITAL-LOBE",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-056",
+     "label": "Jansen-Rit Population Firing-Rate Sigmoid",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CALCARINE-SULCUS",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-057",
+     "label": "Jansen-Rit Pyramidal EEG Dipole Proxy Signal",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-NEOCORTEX-L456",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-087",
+     "label": "Squared Magnitude Response of Nth-Order Butterworth Filter",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-088",
+     "label": "Linear-Phase Windowed-Sinc FIR Filter Convolution",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-THALAMUS-VPL",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-089",
+     "label": "Discrete Fourier Transform (DFT)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-THALAMUS-VPM",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-090",
+     "label": "Welch Averaged Modified Periodogram Power Spectral Density (PSD)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-THALAMUS-VL",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-091",
+     "label": "Short-Time Fourier Transform (STFT) Spectrogram",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-LGN",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-092",
+     "label": "Complex Morlet Wavelet Kernel and Time-Frequency Transform",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-MGN",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
+     "id": "EQ-093",
+     "label": "Event-Related Potential (ERP) Trial Average and SEM",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-TRN",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-INFERIOR-COLLICULUS",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L6",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-THALAMOCORTICAL-RELAY",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-TRN-GABA",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-044",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-049",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-001",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-010",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-019",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-VISUAL",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "SYS-SLEEP",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "COG-PERCEPTION",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "DOM-VASC",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "DOM-TECH",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MODEL-018",
-      "target": "EQ-055",
-      "relationType": "GOVERNED_BY_EQUATION"
-    },
-    {
-      "source": "MODEL-018",
-      "target": "EQ-056",
-      "relationType": "GOVERNED_BY_EQUATION"
-    },
-    {
-      "source": "MODEL-018",
-      "target": "EQ-057",
-      "relationType": "GOVERNED_BY_EQUATION"
+     "id": "EQ-102",
+     "label": "Magnitude-Squared Spectral Coherence",
+     "category": "EQUATION"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PARAMETERIZED_BY",
+   "direction": "out",
+   "count": 3,
+   "nodes": [
+    {
+     "id": "PARAM-056",
+     "label": "A_JR (Jansen-Rit Excitatory Synaptic Gain A)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-057",
+     "label": "B_JR (Jansen-Rit Inhibitory Synaptic Gain B)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-058",
+     "label": "C_JR (Jansen-Rit Global Connectivity Constant C)",
+     "category": "PARAMETER"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-JANSEN-RIT-1995",
+     "label": "Jansen, B. H., & Rit, V. G. (1995)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-BUZSAKI-2012",
+     "label": "Buzsáki, G., Anastassiou, C. A., & Koch, C. (2012)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "EVALUATED_BY_EXPERIMENT",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "EXP-027",
+     "label": "Jansen-Rit Cortical Column Alpha Rhythm & Visual Evoked Potential",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-039",
+     "label": "Synthetic Ground-Truth EEG Spectral & Wavelet Resolution Benchmark",
+     "category": "EXPERIMENT"
+    }
+   ]
+  }
+ ]
 }

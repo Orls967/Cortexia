@@ -1,18 +1,19 @@
 {
-  "schemaVersion": "1.0.0",
-  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
-  "notebooks": [
-    {
-      "id": "nb-01-hodgkin-huxley-pharmacology",
-      "title": "Hodgkin–Huxley Ion Channel Pharmacology (TTX & TEA)",
-      "primaryModelOrMethod": "MODEL-001",
-      "linkedExperiments": [
-        "EXP-001",
-        "EXP-003"
-      ],
-      "createdAt": "2026-12-29T00:00:00Z",
-      "markdown": "# Hodgkin–Huxley Ion Channel Pharmacology (TTX & TEA)\n\n## Hypothesis\nCompare control step firing (10 µA/cm²) against 80% Na+ block (TTX) and 75% K+ block (TEA). Record peak voltage, AP half-width, and firing frequency.\n\n## Protocol\n1. Open `/lab/MODEL-001` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
-    }
-  ],
-  "runs": []
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [],
+ "notebooks": [
+  {
+   "id": "nb-01-hodgkin-huxley-pharmacology",
+   "title": "Worksheet: blocking ion channels",
+   "linkedRunIds": [],
+   "linkedEntityIds": [
+    "MODEL-001",
+    "EXP-001",
+    "EXP-003"
+   ],
+   "content": "# Worksheet: blocking ion channels\n\n**Question.** Which channel starts the spike and which one ends it?\n\n1. Open `/lab/MODEL-001` and run the preset \"Repetitive firing\".\n2. Set g_Na to 24 (80 % block) and run again.\n3. Set g_Na back to 120 and g_K to 9 (75 % block).\n4. Fill in the empty columns.\n\n| Run | Spikes | Peak (mV) | My explanation |\n|---|---|---|---|\n| Control | | | |\n| Sodium block | | | |\n| Potassium block | | | |\n\n**Values to expect**\n\n| Run | Spikes | Rate (Hz) | Peak (mV) | Lowest voltage (mV) |\n|---|---|---|---|---|\n| Control | 7 | 68.09 | 40.26 | -75.08 |\n| Sodium channels blocked by 80 % (TTX) | 0 | 0 | -52.59 | -66.14 |\n| Potassium channels blocked by 75 % (TEA) | 10 | 95.02 | 46.28 | -70.69 |",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

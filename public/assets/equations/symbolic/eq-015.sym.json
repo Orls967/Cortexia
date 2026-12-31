@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-015",
-  "name": "First-Order Hodgkin-Huxley Gating Kinetic ODE",
-  "domain": "Hodgkin-Huxley",
-  "latex": "\\frac{dx}{dt} = \\phi_T \\left[\\alpha_x(V)(1 - x) - \\beta_x(V)x\\right] = \\phi_T \\frac{x_\\infty(V) - x}{\\tau_x(V)}",
-  "mathmlPath": "exports/mathml/eq-015.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-015",
+ "name": "First-Order Hodgkin-Huxley Gating Kinetic ODE",
+ "domain": "Hodgkin-Huxley",
+ "latex": "\\frac{dx}{dt} = \\phi_T \\left[\\alpha_x(V)(1 - x) - \\beta_x(V)x\\right] = \\phi_T \\frac{x_\\infty(V) - x}{\\tau_x(V)}",
+ "description": "Two-state Markov transition kinetics for voltage-dependent ion channel gates.",
+ "mathmlPath": "exports/mathml/eq-015.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "x",
+   "latex": "x",
+   "meaning": "Gating variable m, h, or n",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "x",
-      "meaning": "Gating variable m, h, or n",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "alpha_x",
-      "meaning": "Opening rate",
-      "unit": "1/ms"
-    },
-    {
-      "symbol": "beta_x",
-      "meaning": "Closing rate",
-      "unit": "1/ms"
-    },
-    {
-      "symbol": "phi_T",
-      "meaning": "Temperature factor",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-001",
-    "MODEL-003"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "alpha_x",
+   "latex": "\\alpha_{x}",
+   "meaning": "Opening rate",
+   "unit": "1/ms"
+  },
+  {
+   "symbol": "beta_x",
+   "latex": "\\beta_{x}",
+   "meaning": "Closing rate",
+   "unit": "1/ms"
+  },
+  {
+   "symbol": "phi_T",
+   "latex": "\\phi_{T}",
+   "meaning": "Temperature factor",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001",
+  "MODEL-003"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

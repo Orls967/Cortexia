@@ -1,29 +1,52 @@
 {
-  "validationCaseId": "VAL-WC-001",
-  "modelId": "MODEL-017",
-  "modelName": "Wilson-Cowan Excitatory-Inhibitory Population Model",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.1,
-  "maxSafeDtMs": 0.5,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-WC-001",
+ "title": "Wilson–Cowan limit cycle and bistability",
+ "modelIds": [
+  "MODEL-017",
+  "MODEL-019"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "Wilson-Cowan limit-cycle preset (P_ext=1.25) vs bistable working-memory preset",
+ "expected": "Jacobian eigenvalues and nullcline crossings accurately predict limit cycle vs dual stable attractors.",
+ "tolerance": "100% agreement between Jacobian sign and trajectory",
+ "referenceId": "REF-WILSON-COWAN-1972",
+ "checks": [
+  {
+   "label": "limit cycle: late oscillation amplitude of E",
+   "criterion": "value > 0.05",
+   "measured": "0.3528",
+   "passed": true
   },
-  "references": [
-    "REF-WILSON-COWAN-1972"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "limit cycle: Jacobian trace at the fixed point (unstable)",
+   "criterion": "value > 0",
+   "measured": "0.1085",
+   "passed": true
+  },
+  {
+   "label": "limit cycle: Jacobian determinant (focus, not saddle)",
+   "criterion": "value > 0",
+   "measured": "0.01781",
+   "passed": true
+  },
+  {
+   "label": "bistable: stable fixed points",
+   "criterion": "value = 2",
+   "measured": "2",
+   "passed": true
+  },
+  {
+   "label": "bistable: final E after a transient cue minus final E without cue",
+   "criterion": "value > 0.1",
+   "measured": "0.4625",
+   "passed": true
+  },
+  {
+   "label": "bistable: late amplitude (settles, no oscillation)",
+   "criterion": "value < 0.001",
+   "measured": "1.972e-9",
+   "passed": true
+  }
+ ]
 }

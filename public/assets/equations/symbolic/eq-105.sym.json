@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-105",
-  "name": "Efron Nonparametric Bootstrap Standard Error and Percentile CI",
-  "domain": "Statistics",
-  "latex": "\\widehat{\\mathrm{SE}}_{\\mathrm{boot}} = \\sqrt{\\frac{1}{B-1}\\sum_{b=1}^{B}\\left(\\hat{\\theta}^{*(b)} - \\bar{\\theta}^*\\right)^2}",
-  "mathmlPath": "exports/mathml/eq-105.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "metric_unit",
-    "rhsUnit": "metric_unit",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-105",
+ "name": "Efron Nonparametric Bootstrap Standard Error and Percentile CI",
+ "domain": "Statistics",
+ "latex": "\\widehat{\\mathrm{SE}}_{\\mathrm{boot}} = \\sqrt{\\frac{1}{B-1}\\sum_{b=1}^{B}\\left(\\hat{\\theta}^{*(b)} - \\bar{\\theta}^*\\right)^2}",
+ "description": "Distribution-free standard error and confidence interval estimation via resampling with replacement.",
+ "mathmlPath": "exports/mathml/eq-105.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "metric_unit",
+  "rhsUnit": "metric_unit",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "B",
+   "latex": "B",
+   "meaning": "Bootstrap resample count (1000-5000)",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "B",
-      "meaning": "Bootstrap resample count (1000-5000)",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "theta^*",
-      "meaning": "Statistic on resample b",
-      "unit": "metric_unit"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-EFRON-1979"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "theta^*",
+   "latex": "\\theta^{*}",
+   "meaning": "Statistic on resample b",
+   "unit": "metric_unit"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-EFRON-1979"
+ ]
 }

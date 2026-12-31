@@ -1,33 +1,35 @@
 {
-  "equationId": "EQ-075",
-  "name": "Three-Factor Dopamine-Modulated Eligibility Trace Plasticity",
-  "domain": "Reinforcement Learning",
-  "latex": "\\frac{de_{ij}}{dt} = -\\frac{e_{ij}}{\\tau_e} + \\mathrm{Hebb}(r_j, r_i), \\qquad \\frac{dw_{ij}}{dt} = \\eta_{\\mathrm{DA}}\\,\\delta_{\\mathrm{DA}}(t)\\,e_{ij}(t)",
-  "mathmlPath": "exports/mathml/eq-075.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-075",
+ "name": "Three-Factor Dopamine-Modulated Eligibility Trace Plasticity",
+ "domain": "Reinforcement Learning",
+ "latex": "\\frac{de_{ij}}{dt} = -\\frac{e_{ij}}{\\tau_e} + \\mathrm{Hebb}(r_j, r_i), \\qquad \\frac{dw_{ij}}{dt} = \\eta_{\\mathrm{DA}}\\,\\delta_{\\mathrm{DA}}(t)\\,e_{ij}(t)",
+ "description": "Bridges millisecond Hebbian spike coincidence with delayed behavioral reward via decaying eligibility traces.",
+ "mathmlPath": "exports/mathml/eq-075.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "e_ij",
+   "latex": "e_{\\mathrm{ij}}",
+   "meaning": "Synaptic eligibility flag",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "e_ij",
-      "meaning": "Synaptic eligibility flag",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "delta_DA",
-      "meaning": "Dopamine RPE signal",
-      "unit": "reward_unit"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-026"
-  ],
-  "references": [
-    "REF-SCHULTZ-1997",
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "delta_DA",
+   "latex": "\\delta_{\\mathrm{DA}}",
+   "meaning": "Dopamine RPE signal",
+   "unit": "reward_unit"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-026"
+ ],
+ "references": [
+  "REF-SCHULTZ-1997",
+  "REF-GERSTNER-2014"
+ ]
 }

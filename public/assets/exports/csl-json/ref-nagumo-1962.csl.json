@@ -1,27 +1,31 @@
 {
-  "id": "REF-NAGUMO-1962",
-  "type": "article-journal",
-  "title": "An active pulse transmission line simulating nerve axon",
-  "author": [
-    {
-      "family": "Nagumo",
-      "given": "J., Arimoto, S."
-    },
-    {
-      "family": "Yoshizawa",
-      "given": "S."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1962
-      ]
-    ]
+ "id": "REF-NAGUMO-1962",
+ "type": "article-journal",
+ "title": "An active pulse transmission line simulating nerve axon",
+ "author": [
+  {
+   "family": "Nagumo",
+   "given": "J."
   },
-  "container-title": "Proceedings of the IRE",
-  "DOI": "10.1109/JRPROC.1962.288235",
-  "URL": "https://doi.org/10.1109/JRPROC.1962.288235",
-  "note": "Active pulse propagation and circuit realization of the FitzHugh-Nagumo equations",
-  "keyword": "Excitable Media, FitzHugh-Nagumo"
+  {
+   "family": "Arimoto",
+   "given": "S."
+  },
+  {
+   "family": "Yoshizawa",
+   "given": "S."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1962
+   ]
+  ]
+ },
+ "container-title": "Proceedings of the IRE",
+ "DOI": "10.1109/JRPROC.1962.288235",
+ "URL": "https://doi.org/10.1109/JRPROC.1962.288235",
+ "note": "Active pulse propagation and circuit realization of the FitzHugh-Nagumo equations",
+ "keyword": "Excitable Media, FitzHugh-Nagumo"
 }

@@ -1,17 +1,18 @@
 {
-  "schemaVersion": "1.0.0",
-  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
-  "notebooks": [
-    {
-      "id": "nb-03-stdp-learning-window",
-      "title": "Pair vs Triplet Spike-Timing-Dependent Plasticity",
-      "primaryModelOrMethod": "MODEL-024",
-      "linkedExperiments": [
-        "EXP-033"
-      ],
-      "createdAt": "2026-12-29T00:00:00Z",
-      "markdown": "# Pair vs Triplet Spike-Timing-Dependent Plasticity\n\n## Hypothesis\nSweep pre–post timing Δt from −50 ms to +50 ms and contrast asymmetric pair STDP against high-frequency triplet LTP facilitation.\n\n## Protocol\n1. Open `/lab/MODEL-024` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
-    }
-  ],
-  "runs": []
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [],
+ "notebooks": [
+  {
+   "id": "nb-03-stdp-learning-window",
+   "title": "Worksheet: measure the learning window",
+   "linkedRunIds": [],
+   "linkedEntityIds": [
+    "MODEL-024",
+    "REF-BI-POO-1998"
+   ],
+   "content": "# Worksheet: measure the learning window\n\n**Question.** How long does the synapse remember a spike?\n\n1. Open `/lab/MODEL-024`.\n2. Change delta_t and write down the weight change after 60 pairs.\n3. Draw the change against the time difference.\n\n**Values to expect (start weight 0.5)**\n\n| Run | Final weight | Change (%) | Spike pairs |\n|---|---|---|---|\n| −40 ms | 0.3073 | -38.54 | 60 |\n| −20 ms | 0.1511 | -69.78 | 60 |\n| −10 ms | 0.03054 | -93.89 | 60 |\n| −5 ms | 0 | -100 | 60 |\n| +5 ms | 0.9436 | 88.73 | 60 |\n| +10 ms | 0.8286 | 65.73 | 60 |\n| +20 ms | 0.6795 | 35.89 | 60 |\n| +40 ms | 0.5501 | 10.02 | 60 |\n\n**Think further:** the time constants are 16.8 ms and 33.7 ms. Which side of the curve is wider? The weight cannot go below 0, so the strongest weakening is cut off.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

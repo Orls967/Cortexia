@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-085",
-  "name": "Newman-Girvan Network Modularity Q",
-  "domain": "Network Science",
-  "latex": "Q = \\frac{1}{2m}\\sum_{i,j}\\left[W_{ij} - \\gamma_{\\mathrm{res}}\\frac{s_i s_j}{2m}\\right]\\delta(c_i, c_j)",
-  "mathmlPath": "exports/mathml/eq-085.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-085",
+ "name": "Newman-Girvan Network Modularity Q",
+ "domain": "Network Science",
+ "latex": "Q = \\frac{1}{2m}\\sum_{i,j}\\left[W_{ij} - \\gamma_{\\mathrm{res}}\\frac{s_i s_j}{2m}\\right]\\delta(c_i, c_j)",
+ "description": "Measures segregation of a brain network into densely intra-connected modules relative to a null model.",
+ "mathmlPath": "exports/mathml/eq-085.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "Q",
+   "latex": "Q",
+   "meaning": "Modularity quality index",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "Q",
-      "meaning": "Modularity quality index",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "c_i",
-      "meaning": "Community assignment of node i",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "2m",
-      "meaning": "Total edge weight",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-NEWMAN-2006"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "c_i",
+   "latex": "c_{i}",
+   "meaning": "Community assignment of node i",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "2m",
+   "latex": "\\text{2m}",
+   "meaning": "Total edge weight",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-NEWMAN-2006"
+ ]
 }

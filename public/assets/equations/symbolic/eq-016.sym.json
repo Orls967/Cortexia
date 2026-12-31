@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-016",
-  "name": "Steady-State Gating Activation and Time Constant",
-  "domain": "Hodgkin-Huxley",
-  "latex": "x_\\infty(V) = \\frac{\\alpha_x(V)}{\\alpha_x(V) + \\beta_x(V)}, \\qquad \\tau_x(V) = \\frac{1}{\\alpha_x(V) + \\beta_x(V)}",
-  "mathmlPath": "exports/mathml/eq-016.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-016",
+ "name": "Steady-State Gating Activation and Time Constant",
+ "domain": "Hodgkin-Huxley",
+ "latex": "x_\\infty(V) = \\frac{\\alpha_x(V)}{\\alpha_x(V) + \\beta_x(V)}, \\qquad \\tau_x(V) = \\frac{1}{\\alpha_x(V) + \\beta_x(V)}",
+ "description": "Equilibrium open probability and voltage-dependent time constant of a gating particle.",
+ "mathmlPath": "exports/mathml/eq-016.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "x_inf",
+   "latex": "x_{\\infty}",
+   "meaning": "Asymptotic open fraction",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "x_inf",
-      "meaning": "Asymptotic open fraction",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "tau_x",
-      "meaning": "Relaxation time constant",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "tau_x",
+   "latex": "\\tau_{x}",
+   "meaning": "Relaxation time constant",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

@@ -1,27 +1,39 @@
 {
-  "id": "REF-SILBEREIS-2016",
-  "type": "article-journal",
-  "title": "The cellular and molecular landscapes of the developing human central nervous system",
-  "author": [
-    {
-      "family": "Silbereis",
-      "given": "J. C., Pochareddy, S., Zhu, Y., Li, M."
-    },
-    {
-      "family": "Sestan",
-      "given": "N."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2016
-      ]
-    ]
+ "id": "REF-SILBEREIS-2016",
+ "type": "article-journal",
+ "title": "The cellular and molecular landscapes of the developing human central nervous system",
+ "author": [
+  {
+   "family": "Silbereis",
+   "given": "J. C."
   },
-  "container-title": "Neuron",
-  "DOI": "10.1016/j.neuron.2015.12.008",
-  "URL": "https://doi.org/10.1016/j.neuron.2015.12.008",
-  "note": "Spatiotemporal neurogenesis, migration, synaptogenesis, and myelination in human brain development",
-  "keyword": "Developmental Neuroscience, Corticogenesis"
+  {
+   "family": "Pochareddy",
+   "given": "S."
+  },
+  {
+   "family": "Zhu",
+   "given": "Y."
+  },
+  {
+   "family": "Li",
+   "given": "M."
+  },
+  {
+   "family": "Sestan",
+   "given": "N."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2016
+   ]
+  ]
+ },
+ "container-title": "Neuron",
+ "DOI": "10.1016/j.neuron.2015.12.008",
+ "URL": "https://doi.org/10.1016/j.neuron.2015.12.008",
+ "note": "Spatiotemporal neurogenesis, migration, synaptogenesis, and myelination in human brain development",
+ "keyword": "Developmental Neuroscience, Corticogenesis"
 }

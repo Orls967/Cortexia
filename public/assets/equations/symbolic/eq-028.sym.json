@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-028",
-  "name": "Integrate-and-Fire Threshold Reset and Refractory Rule",
-  "domain": "Spiking Neurons",
-  "latex": "V(t^-) \\ge V_{\\mathrm{th}} \\implies t_{\\mathrm{sp}} = t, \\quad V(t^+) \\leftarrow V_{\\mathrm{reset}}, \\quad V(t) = V_{\\mathrm{reset}} \\ \\forall t \\in (t_{\\mathrm{sp}}, t_{\\mathrm{sp}}+\\tau_{\\mathrm{ref}}]",
-  "mathmlPath": "exports/mathml/eq-028.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "mV",
-    "rhsUnit": "mV",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-028",
+ "name": "Integrate-and-Fire Threshold Reset and Refractory Rule",
+ "domain": "Spiking Neurons",
+ "latex": "V(t^-) \\ge V_{\\mathrm{th}} \\implies t_{\\mathrm{sp}} = t, \\quad V(t^+) \\leftarrow V_{\\mathrm{reset}}, \\quad V(t) = V_{\\mathrm{reset}} \\ \\forall t \\in (t_{\\mathrm{sp}}, t_{\\mathrm{sp}}+\\tau_{\\mathrm{ref}}]",
+ "description": "Discontinuous spike emission, reset, and absolute refractory clamping rule.",
+ "mathmlPath": "exports/mathml/eq-028.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "mV",
+  "rhsUnit": "mV",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "V_th",
+   "latex": "V_{\\mathrm{th}}",
+   "meaning": "Spike threshold",
+   "unit": "mV"
   },
-  "variables": [
-    {
-      "symbol": "V_th",
-      "meaning": "Spike threshold",
-      "unit": "mV"
-    },
-    {
-      "symbol": "V_reset",
-      "meaning": "Reset potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "tau_ref",
-      "meaning": "Absolute refractory period",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-005",
-    "MODEL-006"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "V_reset",
+   "latex": "V_{\\mathrm{reset}}",
+   "meaning": "Reset potential",
+   "unit": "mV"
+  },
+  {
+   "symbol": "tau_ref",
+   "latex": "\\tau_{\\mathrm{ref}}",
+   "meaning": "Absolute refractory period",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-005",
+  "MODEL-006"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

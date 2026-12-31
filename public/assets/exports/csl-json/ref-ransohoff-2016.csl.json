@@ -1,23 +1,23 @@
 {
-  "id": "REF-RANSOHOFF-2016",
-  "type": "article-journal",
-  "title": "How neuroinflammation contributes to neurodegeneration",
-  "author": [
-    {
-      "family": "Ransohoff",
-      "given": "R. M."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2016
-      ]
-    ]
-  },
-  "container-title": "Science",
-  "DOI": "10.1126/science.aag2590",
-  "URL": "https://doi.org/10.1126/science.aag2590",
-  "note": "Microglial homeostatic surveillance, inflammatory signaling, and critique of binary polarization",
-  "keyword": "Microglia, Neuroimmunology"
+ "id": "REF-RANSOHOFF-2016",
+ "type": "article-journal",
+ "title": "How neuroinflammation contributes to neurodegeneration",
+ "author": [
+  {
+   "family": "Ransohoff",
+   "given": "R. M."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2016
+   ]
+  ]
+ },
+ "container-title": "Science",
+ "DOI": "10.1126/science.aag2590",
+ "URL": "https://doi.org/10.1126/science.aag2590",
+ "note": "Microglial homeostatic surveillance, inflammatory signaling, and critique of binary polarization",
+ "keyword": "Microglia, Neuroimmunology"
 }

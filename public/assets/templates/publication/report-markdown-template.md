@@ -1,9 +1,34 @@
-# CORTEXIA Student Lab Practicum Report
+# {{TITLE}}
 
-- **Module / Model ID:** `MODEL-001`
-- **Preset Config:** `.cortexia.json`
-- **Solver & Step Size:** `SOLVER-RK4`, `dt = 0.01 ms`, `seed = 42`
+**{{AUTHOR}}**, {{DATE}}
 
-## 1. Hypothesis
-## 2. Parameter Sweep Observations
-## 3. Epistemic Scope & Limitations (ADR-010)
+## Question
+
+Write one sentence: what did you want to find out?
+
+## Model and settings
+
+{{SETUP}}
+
+## Results
+
+{{RESULTS}}
+
+## What the numbers mean
+
+Explain the result in your own words. Mention the units.
+
+## Limits
+
+{{NOTES}}
+
+- The model is a simplification. Name one thing that it leaves out.
+- The result is for teaching and research, not for medical use.
+
+## Repeat this run
+
+Open {{LINK}} and enter the settings above. The same seed gives the same numbers.
+
+## Reference
+
+{{REFERENCE}}

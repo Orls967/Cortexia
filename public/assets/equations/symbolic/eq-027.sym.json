@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-027",
-  "name": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
-  "domain": "Spiking Neurons",
-  "latex": "\\tau_m \\frac{dV}{dt} = -(V - E_L) + R_m I_{\\mathrm{ext}}(t)",
-  "mathmlPath": "exports/mathml/eq-027.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "mV",
-    "rhsUnit": "mV",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-027",
+ "name": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
+ "domain": "Spiking Neurons",
+ "latex": "\\tau_m \\frac{dV}{dt} = -(V - E_L) + R_m I_{\\mathrm{ext}}(t)",
+ "description": "Subthreshold linear RC membrane integration prior to threshold crossing.",
+ "mathmlPath": "exports/mathml/eq-027.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "mV",
+  "rhsUnit": "mV",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "tau_m",
+   "latex": "\\tau_{m}",
+   "meaning": "Membrane time constant",
+   "unit": "ms"
   },
-  "variables": [
-    {
-      "symbol": "tau_m",
-      "meaning": "Membrane time constant",
-      "unit": "ms"
-    },
-    {
-      "symbol": "V",
-      "meaning": "Membrane potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "E_L",
-      "meaning": "Leak reversal",
-      "unit": "mV"
-    },
-    {
-      "symbol": "R_m",
-      "meaning": "Input resistance",
-      "unit": "MOhm"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-005"
-  ],
-  "references": [
-    "REF-ABBOTT-1999",
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Membrane potential",
+   "unit": "mV"
+  },
+  {
+   "symbol": "E_L",
+   "latex": "E_{L}",
+   "meaning": "Leak reversal",
+   "unit": "mV"
+  },
+  {
+   "symbol": "R_m",
+   "latex": "R_{m}",
+   "meaning": "Input resistance",
+   "unit": "MOhm"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-005"
+ ],
+ "references": [
+  "REF-ABBOTT-1999",
+  "REF-DAYAN-2001"
+ ]
 }

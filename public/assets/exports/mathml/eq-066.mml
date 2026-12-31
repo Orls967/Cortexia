@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-066 Basic Rate-Based Correlation Hebbian Learning Rule: Synaptic weight grows proportionally to correlated pre- and postsynaptic firing.">
-  <semantics>
-    <mrow><mrow><msub><mi>τ</mi><mi>w</mi></msub><mo>/</mo><msub><mi>dw</mi><mi>ij</mi></msub><mi>dt</mi></mrow><mo>=</mo><mrow><msub><mi>x</mi><mi>j</mi></msub><msub><mi>y</mi><mi>i</mi></msub></mrow></mrow>
-    <annotation encoding="application/x-tex">\tau_w \frac{dw_{ij}}{dt} = x_j y_i</annotation>
-  </semantics>
-</math>
+<math alttext="Basic Rate-Based Correlation Hebbian Learning Rule: Synaptic weight grows proportionally to correlated pre- and postsynaptic firing." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>τ</mi><mi>w</mi></msub><mfrac><mrow><mi>d</mi><msub><mi>w</mi><mrow><mi>i</mi><mi>j</mi></mrow></msub></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac><mo>=</mo><msub><mi>x</mi><mi>j</mi></msub><msub><mi>y</mi><mi>i</mi></msub></mrow><annotation encoding="application/x-tex">\tau_w \frac{dw_{ij}}{dt} = x_j y_i</annotation></semantics></math>

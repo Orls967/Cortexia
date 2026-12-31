@@ -1,23 +1,23 @@
 {
-  "id": "REF-ABBOTT-1999",
-  "type": "article-journal",
-  "title": "Lapicque's introduction of the integrate-and-fire model neuron (1907)",
-  "author": [
-    {
-      "family": "Abbott",
-      "given": "L. F."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1999
-      ]
-    ]
-  },
-  "container-title": "Brain Research Bulletin",
-  "DOI": "10.1016/S0361-9230(99)00161-6",
-  "URL": "https://doi.org/10.1016/S0361-9230(99)00161-6",
-  "note": "Historical and mathematical formulation of leaky integrate-and-fire models",
-  "keyword": "LIF, Spiking Neurons"
+ "id": "REF-ABBOTT-1999",
+ "type": "article-journal",
+ "title": "Lapicque's introduction of the integrate-and-fire model neuron (1907)",
+ "author": [
+  {
+   "family": "Abbott",
+   "given": "L. F."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1999
+   ]
+  ]
+ },
+ "container-title": "Brain Research Bulletin",
+ "DOI": "10.1016/S0361-9230(99)00161-6",
+ "URL": "https://doi.org/10.1016/S0361-9230(99)00161-6",
+ "note": "Historical and mathematical formulation of leaky integrate-and-fire models",
+ "keyword": "LIF, Spiking Neurons"
 }

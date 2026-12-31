@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-080",
-  "name": "Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance",
-  "domain": "Network Science",
-  "latex": "\\mathbf{C} = \\frac{\\sigma^2 \\tau_x}{2}(\\mathbf{I} - G\\tilde{\\mathbf{W}})^{-1}(\\mathbf{I} - G\\tilde{\\mathbf{W}}^\\top)^{-1}",
-  "mathmlPath": "exports/mathml/eq-080.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "activity^2",
-    "rhsUnit": "activity^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-080",
+ "name": "Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance",
+ "domain": "Network Science",
+ "latex": "\\mathbf{C} = \\frac{\\sigma^2 \\tau_x}{2}(\\mathbf{I} - G\\tilde{\\mathbf{W}})^{-1}(\\mathbf{I} - G\\tilde{\\mathbf{W}}^\\top)^{-1}",
+ "description": "Predicts functional covariance and correlation matrix analytically from structural connectivity W.",
+ "mathmlPath": "exports/mathml/eq-080.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "activity^2",
+  "rhsUnit": "activity^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "C",
+   "latex": "C",
+   "meaning": "Stationary covariance matrix",
+   "unit": "activity^2"
   },
-  "variables": [
-    {
-      "symbol": "C",
-      "meaning": "Stationary covariance matrix",
-      "unit": "activity^2"
-    },
-    {
-      "symbol": "G",
-      "meaning": "Global coupling gain",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "W_tilde",
-      "meaning": "Normalized structural connectome",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-BREAKSPEAR-2017",
-    "REF-SANZ-LEON-2013"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "G",
+   "latex": "G",
+   "meaning": "Global coupling gain",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "W_tilde",
+   "latex": "\\tilde{W}",
+   "meaning": "Normalized structural connectome",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-BREAKSPEAR-2017",
+  "REF-SANZ-LEON-2013"
+ ]
 }

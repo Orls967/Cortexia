@@ -1,51 +1,307 @@
 {
-  "schemaVersion": "1.0.0",
-  "format": "cortexia-research-bundle",
-  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
-  "exportedAt": "2026-12-29T00:00:00.000Z",
-  "runs": [
-    {
-      "runId": "RUN-STARTER-TWIN-C",
-      "modelId": "MODEL-027",
-      "modelName": "Kuramoto Coupled Phase Oscillator Network",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "K": 1.8,
-          "velocity_m_s": 6.0
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "mean_plv": 0.64,
-        "order_param_r": 0.71
-      }
-    }
-  ],
-  "notebooks": [
-    {
-      "id": "nb-starter-digital-twin-exp040-042",
-      "title": "5-Tier Educational Brain Digital Twin Showcase (EXP-040..042)",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
-      "linkedEntityIds": [
-        "EXP-040",
-        "EXP-041",
-        "EXP-042",
-        "MODEL-027",
-        "MODEL-028"
-      ],
-      "content": "# 5-Tier Educational Brain Digital Twin Showcase (EXP-040..042)\n\n## Objective\nReproducible educational starter notebook for **MODEL-027** (Kuramoto Coupled Phase Oscillator Network).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
-    }
-  ]
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [
+  {
+   "runId": "RUN-BRUNEL-AI",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-021",
+   "modelName": "Brunel Balanced E/I Network",
+   "modelVersion": "1.0.0",
+   "presetId": "AI",
+   "config": {
+    "params": {
+     "g_Brunel": 5,
+     "eta_Brunel": 2,
+     "D_Brunel": 1.5,
+     "N": 3000,
+     "epsilon": 0.1,
+     "J_E": 0.42,
+     "tau_m": 20,
+     "V_th": 20,
+     "V_reset": 10,
+     "tau_ref": 2
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 1000,
+    "seed": 42
+   },
+   "metrics": {
+    "meanRateEHz": 45.296759259259254,
+    "meanRateIHz": 45.37592592592592,
+    "cvIsi": 1.0870527250492383,
+    "synchronyChi": 0.18695820317449438,
+    "populationFano": 40.71422478255114,
+    "populationPeakHz": 97.65625,
+    "peakBandFraction": 0.26738548520134975,
+    "nuThrHz": 9.920634920634921,
+    "synapseCount": 900000,
+    "inDegreeE": 240,
+    "weightTimesInDegreeMv": 100.8,
+    "regime": 2
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-STDP-LTP",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-024",
+   "modelName": "Pair & Triplet STDP",
+   "modelVersion": "1.0.0",
+   "presetId": "ltp",
+   "config": {
+    "params": {
+     "tau_plus_STDP": 16.8,
+     "tau_minus_STDP": 33.7,
+     "A_plus_STDP": 0.01,
+     "A_minus_STDP": 0.0105,
+     "bounds": 0,
+     "w_min": 0,
+     "w_max": 1,
+     "rule": 0,
+     "A3_plus": 0.0065,
+     "tau_y": 114,
+     "protocol": 0,
+     "delta_t": 10,
+     "n_pairs": 60,
+     "pair_freq": 5,
+     "rate_pre": 10,
+     "rate_post": 10
+    },
+    "initial": {
+     "w": 0.5
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-HYBRID-SPIKE",
+    "dtMs": 0.1,
+    "durationMs": 12500,
+    "seed": 42
+   },
+   "metrics": {
+    "finalWeight": 0.8286497537419437,
+    "weightChange": 0.3286497537419437,
+    "weightChangePct": 65.72995074838875,
+    "pairsDelivered": 60,
+    "preSpikes": 60,
+    "postSpikes": 60,
+    "windowMaxAbsError": 5.551115123125783e-17,
+    "windowIntegral": -0.18585000000000004
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-JANSEN-RIT",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-018",
+   "modelName": "Jansen–Rit Neural Mass",
+   "modelVersion": "1.0.0",
+   "presetId": "alpha",
+   "config": {
+    "params": {
+     "A_JR": 3.25,
+     "B_JR": 22,
+     "C_JR": 135,
+     "a_rate": 100,
+     "b_rate": 50,
+     "p_mean": 220,
+     "p_sd": 22,
+     "v0": 6,
+     "e0": 2.5,
+     "r_slope": 0.56
+    },
+    "initial": {
+     "y0": 0,
+     "y1": 0,
+     "y2": 0
+    },
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 6000,
+    "seed": 42
+   },
+   "metrics": {
+    "peakFrequencyHz": 10.7421875,
+    "alphaBandFraction": 0.88890628281003,
+    "eegMeanMv": 7.5649620724191475,
+    "eegAmplitudeMv": 3.5060837049402647
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-KURAMOTO-LOW",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-027",
+   "modelName": "Kuramoto Phase Oscillators",
+   "modelVersion": "1.0.0",
+   "presetId": "incoh",
+   "config": {
+    "params": {
+     "K_Kuramoto": 1,
+     "f0_Kuramoto": 10,
+     "gamma_Kuramoto": 1,
+     "N_osc": 100,
+     "topology": 0,
+     "delay_ms": 0,
+     "sigma_K": 0,
+     "freq_dist": 0
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 10000,
+    "seed": 42
+   },
+   "metrics": {
+    "orderParameterMean": 0.07755459524571601,
+    "orderParameterFinal": 0.09402751583024006,
+    "criticalCoupling": 2,
+    "orderParameterPredicted": 0,
+    "finiteSizeFloor": 0.1
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-KURAMOTO-HIGH",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-027",
+   "modelName": "Kuramoto Phase Oscillators",
+   "modelVersion": "1.0.0",
+   "presetId": "sync",
+   "config": {
+    "params": {
+     "K_Kuramoto": 4,
+     "f0_Kuramoto": 10,
+     "gamma_Kuramoto": 1,
+     "N_osc": 100,
+     "topology": 0,
+     "delay_ms": 0,
+     "sigma_K": 0,
+     "freq_dist": 0
+    },
+    "initial": {},
+    "stimulus": {
+     "kind": "none",
+     "amplitude": 0,
+     "baseline": 0,
+     "startMs": 10,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.5,
+    "durationMs": 10000,
+    "seed": 42
+   },
+   "metrics": {
+    "orderParameterMean": 0.6998139927462624,
+    "orderParameterFinal": 0.644276581862471,
+    "criticalCoupling": 2,
+    "orderParameterPredicted": 0.7071067811865476,
+    "finiteSizeFloor": 0.1
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  }
+ ],
+ "notebooks": [
+  {
+   "id": "nb-starter-digital-twin-exp040-042",
+   "title": "The parts behind the Digital Twin",
+   "linkedRunIds": [
+    "RUN-BRUNEL-AI",
+    "RUN-STDP-LTP",
+    "RUN-JANSEN-RIT",
+    "RUN-KURAMOTO-LOW",
+    "RUN-KURAMOTO-HIGH"
+   ],
+   "linkedEntityIds": [
+    "EXP-040",
+    "EXP-041",
+    "EXP-042",
+    "MODEL-021",
+    "MODEL-024",
+    "MODEL-018",
+    "MODEL-027"
+   ],
+   "content": "# The parts behind the Digital Twin\n\nThe three Digital Twin experiments join several models. These runs show the parts alone.\n\n| Part | Model | Result |\n|---|---|---|\n| Network of spiking cells | MODEL-021 | 45.3 Hz, CV 1.087 |\n| Learning at one synapse | MODEL-024 | weight 0.5 → 0.8286 |\n| Rhythm of one cortical area | MODEL-018 | 10.74 Hz |\n| Rhythms of many areas, weak coupling | MODEL-027 | order 0.07755 |\n| Rhythms of many areas, strong coupling | MODEL-027 | order 0.6998 |\n\nOpen the full experiments on the Digital Twin page. The twin is a teaching model, not the brain of a real person.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

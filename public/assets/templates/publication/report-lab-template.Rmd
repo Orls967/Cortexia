@@ -1,7 +1,44 @@
 ---
-title: "CORTEXIA Lab Report (RMarkdown)"
+title: "{{TITLE}}"
+author: "{{AUTHOR}}"
+date: "{{DATE}}"
 output: html_document
 ---
 
-## Methods & Reproducibility
-Load exported CSV from `samples/recordings/` and preset `.cortexia.json` for auditability.
+## Question
+
+Write one sentence: what did you want to find out?
+
+## Model and settings
+
+{{SETUP}}
+
+## Results
+
+{{RESULTS}}
+
+```{r run, fig.cap="The run, from the CSV file that the Lab exports.", fig.height=6}
+run <- read.csv("run.csv", comment.char = "#", check.names = FALSE)  # file from the Lab: Export, CSV
+per <- length(run) - 1
+par(mfrow = c(per, 1), mar = c(4, 4, 1, 1))
+for (name in names(run)[-1]) plot(run[[1]], run[[name]], type = "l", xlab = names(run)[1], ylab = name)
+```
+
+## What the numbers mean
+
+Explain the result in your own words. Mention the units.
+
+## Limits
+
+{{NOTES}}
+
+- The model is a simplification. Name one thing that it leaves out.
+- The result is for teaching and research, not for medical use.
+
+## Repeat this run
+
+Open {{LINK}} and enter the settings above. The same seed gives the same numbers.
+
+## Reference
+
+{{REFERENCE}}

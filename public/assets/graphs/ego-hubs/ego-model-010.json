@@ -1,385 +1,240 @@
 {
-  "hubId": "MODEL-010",
-  "hubLabel": "Passive Cable & Multi-Compartment Rall Dendritic Model",
-  "category": "MATHEMATICAL_MODEL",
-  "scale": "L2",
-  "totalDegree": 43,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "MODEL-010",
+ "hubLabel": "Passive Cable & Multi-Compartment Rall Dendritic Model",
+ "category": "MATHEMATICAL_MODEL",
+ "scale": "L2",
+ "totalLinks": 39,
+ "groups": [
+  {
+   "relationType": "MODELED_BY",
+   "direction": "in",
+   "count": 28,
+   "nodes": [
     {
-      "id": "MODEL-010",
-      "label": "Passive Cable & Multi-Compartment Rall Dendritic Model",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-VENTRICULAR-SYSTEM",
+     "label": "Ventricular System & Choroid Plexus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-VENTRICULAR-SYSTEM",
-      "label": "Ventricular System & Choroid Plexus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-LATERAL-VENTRICLES",
+     "label": "Lateral Ventricles (Left & Right)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-LATERAL-VENTRICLES",
-      "label": "Lateral Ventricles (Left & Right)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-THIRD-VENTRICLE",
+     "label": "Third Ventricle & Cerebral Aqueduct",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THIRD-VENTRICLE",
-      "label": "Third Ventricle & Cerebral Aqueduct",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-FOURTH-VENTRICLE",
+     "label": "Fourth Ventricle",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-FOURTH-VENTRICLE",
-      "label": "Fourth Ventricle",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-MENINGES-BBB",
+     "label": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-MENINGES-BBB",
-      "label": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-SPINAL-CORD",
+     "label": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINAL-CORD",
-      "label": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-CORTICOSPINAL-TRACT",
+     "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CORTICOSPINAL-TRACT",
-      "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-SPINOTHALAMIC-TRACT",
+     "label": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINOTHALAMIC-TRACT",
-      "label": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L5",
+     "label": "Neocortical Layer 5 Thick-Tufted Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L5",
-      "label": "Neocortical Layer 5 Thick-Tufted Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA1",
+     "label": "Hippocampal CA1 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA1",
-      "label": "Hippocampal CA1 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "CELL-ASTROCYTE-FIBROUS",
+     "label": "Fibrous Astrocyte (White Matter)",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-ASTROCYTE-FIBROUS",
-      "label": "Fibrous Astrocyte (White Matter)",
-      "category": "CELL_TYPE",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "CELL-OLIGODENDROCYTE",
+     "label": "Myelinating Oligodendrocyte",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-OLIGODENDROCYTE",
-      "label": "Myelinating Oligodendrocyte",
-      "category": "CELL_TYPE",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "CELL-SCHWANN",
+     "label": "Peripheral Myelinating Schwann Cell",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-SCHWANN",
-      "label": "Peripheral Myelinating Schwann Cell",
-      "category": "CELL_TYPE",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "CELL-EPENDYMAL",
+     "label": "Ventricular Ciliated Ependymal Cell",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-EPENDYMAL",
-      "label": "Ventricular Ciliated Ependymal Cell",
-      "category": "CELL_TYPE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CELL-COMP-DENDRITIC-SPINE",
+     "label": "Dendritic Spine & Postsynaptic Density (PSD) Compartment",
+     "category": "CELLULAR_COMPONENT"
     },
     {
-      "id": "CELL-COMP-DENDRITIC-SPINE",
-      "label": "Dendritic Spine & Postsynaptic Density (PSD) Compartment",
-      "category": "CELLULAR_COMPONENT",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "CELL-COMP-AIS",
+     "label": "Axon Initial Segment (AIS) & Node of Ranvier Compartment",
+     "category": "CELLULAR_COMPONENT"
     },
     {
-      "id": "CELL-COMP-AIS",
-      "label": "Axon Initial Segment (AIS) & Node of Ranvier Compartment",
-      "category": "CELLULAR_COMPONENT",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "MOL-CH-NAV1-2",
+     "label": "Voltage-Gated Sodium Channel NaV1.2",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-NAV1-2",
-      "label": "Voltage-Gated Sodium Channel NaV1.2",
-      "category": "ION_CHANNEL",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "MOL-CH-NAV1-6",
+     "label": "Voltage-Gated Sodium Channel NaV1.6",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-NAV1-6",
-      "label": "Voltage-Gated Sodium Channel NaV1.6",
-      "category": "ION_CHANNEL",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "MOL-CH-KV4-2",
+     "label": "Transient A-Type Potassium Channel Kv4.2 (I_A)",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-KV4-2",
-      "label": "Transient A-Type Potassium Channel Kv4.2 (I_A)",
-      "category": "ION_CHANNEL",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "MOL-CH-HCN1",
+     "label": "Hyperpolarization-Activated Cyclic-Nucleotide Channel HCN1/2 (I_h)",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-HCN1",
-      "label": "Hyperpolarization-Activated Cyclic-Nucleotide Channel HCN1/2 (I_h)",
-      "category": "ION_CHANNEL",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "MECH-005",
+     "label": "Membrane Capacitive Charging & RC Low-Pass Filtering",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-005",
-      "label": "Membrane Capacitive Charging & RC Low-Pass Filtering",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "MECH-012",
+     "label": "Axon Initial Segment (AIS) Spike Initiation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-012",
-      "label": "Axon Initial Segment (AIS) Spike Initiation",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "MECH-013",
+     "label": "Unmyelinated Continuous Cable Conduction",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-013",
-      "label": "Unmyelinated Continuous Cable Conduction",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "MECH-014",
+     "label": "Myelinated Saltatory Conduction Across Nodes of Ranvier",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-014",
-      "label": "Myelinated Saltatory Conduction Across Nodes of Ranvier",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "MECH-015",
+     "label": "Action Potential Backpropagation into Dendrites (bAP)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-015",
-      "label": "Action Potential Backpropagation into Dendrites (bAP)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "MECH-027",
+     "label": "Dendritic Spatial and Temporal Synaptic Integration",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-027",
-      "label": "Dendritic Spatial and Temporal Synaptic Integration",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "MECH-028",
+     "label": "Dendritic NMDA and Calcium Plateau Potentials",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-028",
-      "label": "Dendritic NMDA and Calcium Plateau Potentials",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-026",
-      "label": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
-      "category": "NEURAL_PATHWAY",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "CIRC-026",
+     "label": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+     "category": "NEURAL_PATHWAY"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "GOVERNED_BY_EQUATION",
+   "direction": "out",
+   "count": 5,
+   "nodes": [
     {
-      "source": "ANAT-VENTRICULAR-SYSTEM",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
+     "id": "EQ-006",
+     "label": "Passive Membrane Time Constant",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-LATERAL-VENTRICLES",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
+     "id": "EQ-007",
+     "label": "Passive Dendritic Electrotonic Space Constant",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-THIRD-VENTRICLE",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
+     "id": "EQ-008",
+     "label": "One-Dimensional Passive Cable PDE",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-FOURTH-VENTRICLE",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
+     "id": "EQ-009",
+     "label": "Rall 3/2 Power Law for Equivalent Dendritic Cylinder",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-MENINGES-BBB",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-SPINAL-CORD",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-CORTICOSPINAL-TRACT",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-SPINOTHALAMIC-TRACT",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L5",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-CA1",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-ASTROCYTE-FIBROUS",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-OLIGODENDROCYTE",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-SCHWANN",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-EPENDYMAL",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-COMP-DENDRITIC-SPINE",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-COMP-AIS",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-NAV1-2",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-NAV1-6",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-KV4-2",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-HCN1",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-005",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-012",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-013",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-014",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-015",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-027",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MECH-028",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CIRC-026",
-      "target": "MODEL-010",
-      "relationType": "MODELED_BY"
+     "id": "EQ-010",
+     "label": "Multi-Compartment Coupled Membrane ODE",
+     "category": "EQUATION"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PARAMETERIZED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "PARAM-036",
+     "label": "lambda_cable (Dendritic Electrotonic Length Constant)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-037",
+     "label": "N_comp_cable (Number of Dendritic Cable Compartments)",
+     "category": "PARAMETER"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-RALL-1962",
+     "label": "Rall, W. (1962)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-DAYAN-2001",
+     "label": "Dayan, P., & Abbott, L. F. (2001)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "EVALUATED_BY_EXPERIMENT",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "EXP-018",
+     "label": "Passive Dendritic Cable Spatial Attenuation & Temporal Filtering",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-019",
+     "label": "Rall 3/2 Dendritic Branch Impedance Matching Test",
+     "category": "EXPERIMENT"
+    }
+   ]
+  }
+ ]
 }

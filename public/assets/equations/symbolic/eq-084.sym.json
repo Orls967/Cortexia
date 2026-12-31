@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-084",
-  "name": "Node Betweenness Centrality",
-  "domain": "Network Science",
-  "latex": "b_i = \\frac{1}{(N-1)(N-2)}\\sum_{\\substack{s \\neq i \\neq t \\\\ s \\neq t}} \\frac{\\sigma_{st}(i)}{\\sigma_{st}}",
-  "mathmlPath": "exports/mathml/eq-084.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-084",
+ "name": "Node Betweenness Centrality",
+ "domain": "Network Science",
+ "latex": "b_i = \\frac{1}{(N-1)(N-2)}\\sum_{\\substack{s \\neq i \\neq t \\\\ s \\neq t}} \\frac{\\sigma_{st}(i)}{\\sigma_{st}}",
+ "description": "Identifies connector hubs acting as bridges along shortest communication paths.",
+ "mathmlPath": "exports/mathml/eq-084.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "sigma_st",
+   "latex": "\\sigma_{\\mathrm{st}}",
+   "meaning": "Total shortest paths from s to t",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "sigma_st",
-      "meaning": "Total shortest paths from s to t",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "sigma_st(i)",
-      "meaning": "Shortest paths passing through i",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-RUBINOV-2010"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "sigma_st(i)",
+   "latex": "\\sigma_{\\mathrm{st}}(i)",
+   "meaning": "Shortest paths passing through i",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-RUBINOV-2010"
+ ]
 }

@@ -1,27 +1,31 @@
 {
-  "id": "REF-BUZSAKI-2012",
-  "type": "article-journal",
-  "title": "The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes",
-  "author": [
-    {
-      "family": "Buzsáki",
-      "given": "G., Anastassiou, C. A."
-    },
-    {
-      "family": "Koch",
-      "given": "C."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2012
-      ]
-    ]
+ "id": "REF-BUZSAKI-2012",
+ "type": "article-journal",
+ "title": "The origin of extracellular fields and currents — EEG, ECoG, LFP and spikes",
+ "author": [
+  {
+   "family": "Buzsáki",
+   "given": "G."
   },
-  "container-title": "Nature Reviews Neuroscience",
-  "DOI": "10.1038/nrn3241",
-  "URL": "https://doi.org/10.1038/nrn3241",
-  "note": "Biophysical origin of LFP and EEG from synchronous postsynaptic currents in pyramidal dendrites",
-  "keyword": "EEG, LFP, Extracellular Fields"
+  {
+   "family": "Anastassiou",
+   "given": "C. A."
+  },
+  {
+   "family": "Koch",
+   "given": "C."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2012
+   ]
+  ]
+ },
+ "container-title": "Nature Reviews Neuroscience",
+ "DOI": "10.1038/nrn3241",
+ "URL": "https://doi.org/10.1038/nrn3241",
+ "note": "Biophysical origin of LFP and EEG from synchronous postsynaptic currents in pyramidal dendrites",
+ "keyword": "EEG, LFP, Extracellular Fields"
 }

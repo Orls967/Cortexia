@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-094",
-  "name": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
-  "domain": "Spike Analytics",
-  "latex": "r_i = \\frac{N_{\\mathrm{sp}, i}}{T}, \\qquad R_{\\mathrm{pop}}(t) = \\frac{1}{N}\\sum_{i=1}^{N}\\sum_{f} \\frac{1}{\\sqrt{2\\pi}\\sigma_K}\\exp\\left(-\\frac{(t - t_i^{(f)})^2}{2\\sigma_K^2}\\right)",
-  "mathmlPath": "exports/mathml/eq-094.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "Hz",
-    "rhsUnit": "Hz",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-094",
+ "name": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
+ "domain": "Spike Analytics",
+ "latex": "r_i = \\frac{N_{\\mathrm{sp}, i}}{T}, \\qquad R_{\\mathrm{pop}}(t) = \\frac{1}{N}\\sum_{i=1}^{N}\\sum_{f} \\frac{1}{\\sqrt{2\\pi}\\sigma_K}\\exp\\left(-\\frac{(t - t_i^{(f)})^2}{2\\sigma_K^2}\\right)",
+ "description": "Converts discrete point-process spike times into continuous firing-rate trajectories.",
+ "mathmlPath": "exports/mathml/eq-094.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "Hz",
+  "rhsUnit": "Hz",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "r_i",
+   "latex": "r_{i}",
+   "meaning": "Single-neuron firing rate",
+   "unit": "Hz"
   },
-  "variables": [
-    {
-      "symbol": "r_i",
-      "meaning": "Single-neuron firing rate",
-      "unit": "Hz"
-    },
-    {
-      "symbol": "R_pop",
-      "meaning": "Instantaneous population firing rate",
-      "unit": "Hz"
-    },
-    {
-      "symbol": "sigma_K",
-      "meaning": "Gaussian kernel width",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-005",
-    "MODEL-021"
-  ],
-  "references": [
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "R_pop",
+   "latex": "R_{\\mathrm{pop}}",
+   "meaning": "Instantaneous population firing rate",
+   "unit": "Hz"
+  },
+  {
+   "symbol": "sigma_K",
+   "latex": "\\sigma_{K}",
+   "meaning": "Gaussian kernel width",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-005",
+  "MODEL-021"
+ ],
+ "references": [
+  "REF-DAYAN-2001"
+ ]
 }

@@ -1,0 +1,23 @@
+{
+  "categories": {
+    "ANATOMICAL_STRUCTURE": ["Brain structure", "Brain structures", "ent-anat"], "ASSET_3D": ["3D scene", "3D scenes", "cube"], "BRAIN_NETWORK": ["Brain network", "Brain networks", "ent-brain-network"],
+    "CELLULAR_COMPONENT": ["Cell part", "Cell parts", "ent-cell-comp"], "CELL_TYPE": ["Cell type", "Cell types", "ent-cell"], "COGNITIVE_CONCEPT": ["Mental function", "Mental functions", "ent-cog"],
+    "DATASET": ["Dataset", "Datasets", "ent-dset"], "EQUATION": ["Equation", "Equations", "ent-eq"], "EXPERIMENT": ["Experiment", "Experiments", "ent-exp"], "FUNCTIONAL_SYSTEM": ["Brain system", "Brain systems", "ent-sys"],
+    "ION_CHANNEL": ["Ion channel", "Ion channels", "ent-ion-channel"], "MATHEMATICAL_MODEL": ["Model", "Models", "ent-model"], "MOLECULE": ["Molecule", "Molecules", "ent-molecule"], "NEURAL_CIRCUIT": ["Circuit", "Circuits", "ent-circ"],
+    "NEURAL_PATHWAY": ["Pathway", "Pathways", "ent-pathway"], "NEUROTRANSMITTER": ["Neurotransmitter", "Neurotransmitters", "ent-neurotransmitter"], "PARAMETER": ["Parameter", "Parameters", "ent-param"],
+    "PHYSIOLOGICAL_MECHANISM": ["Mechanism", "Mechanisms", "ent-mech"], "RECEPTOR": ["Receptor", "Receptors", "ent-receptor"], "SCIENTIFIC_REFERENCE": ["Publication", "Publications", "ent-ref"]
+  },
+  "relations": {
+    "ANATOMICAL_CONNECTION": ["Wired together", "is wired to", "is wired to", "A physical connection of nerve fibres."],
+    "CONTAINS": ["Contains", "contains", "is found in", "The first item has the second inside it."],
+    "DOCUMENTED_BY": ["Described in", "is described in", "describes", "The publication that supports an entry."],
+    "EVALUATED_BY_EXPERIMENT": ["Tested in", "is tested in", "tests", "A virtual experiment that uses the item."],
+    "FUNCTIONALLY_ASSOCIATED_WITH": ["Works with", "works with", "works with", "The two are active or needed together. This does not prove a fibre connection."],
+    "GOVERNED_BY_EQUATION": ["Calculated with", "is calculated with", "is used by", "The equation that describes the item."],
+    "MODELED_BY": ["Modelled by", "is modelled by", "models", "A simplified simulation of the item."],
+    "PARAMETERIZED_BY": ["Has the parameter", "has the parameter", "is a parameter of", "A number that can be changed in the model."],
+    "PART_OF": ["Part of", "is part of", "includes", "Position in the hierarchy of brain structures."],
+    "PARTICIPATES_IN": ["Takes part in", "takes part in", "involves", "The item has a role in the circuit, system or function."],
+    "VISUALIZED_BY": ["Shown in", "is shown in", "shows", "The 3D scene that contains the item."]
+  }
+}

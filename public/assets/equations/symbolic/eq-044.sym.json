@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-044",
-  "name": "Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors",
-  "domain": "Synaptic Models",
-  "latex": "B(V) = \\frac{1}{1 + \\frac{[\\mathrm{Mg}^{2+}]_{\\mathrm{out}}}{3.57\\,\\mathrm{mM}} \\exp(-0.062\\,\\mathrm{mV}^{-1}\\,V)}",
-  "mathmlPath": "exports/mathml/eq-044.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-044",
+ "name": "Jahr-Stevens Extracellular Mg2+ Block of NMDA Receptors",
+ "domain": "Synaptic Models",
+ "latex": "B(V) = \\frac{1}{1 + \\frac{[\\mathrm{Mg}^{2+}]_{\\mathrm{out}}}{3.57\\,\\mathrm{mM}} \\exp(-0.062\\,\\mathrm{mV}^{-1}\\,V)}",
+ "description": "Voltage-dependent relief of Mg2+ pore block endowing NMDARs with coincidence detection.",
+ "mathmlPath": "exports/mathml/eq-044.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "B(V)",
+   "latex": "B(V)",
+   "meaning": "Unblocked fraction",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "B(V)",
-      "meaning": "Unblocked fraction",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "[Mg2+]_out",
-      "meaning": "Extracellular magnesium concentration",
-      "unit": "mM"
-    },
-    {
-      "symbol": "V",
-      "meaning": "Postsynaptic voltage",
-      "unit": "mV"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-014"
-  ],
-  "references": [
-    "REF-TRAYNELIS-2010",
-    "REF-DESTEXHE-1994"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "[Mg2+]_out",
+   "latex": "[\\mathrm{Mg}^{2+}]_{\\mathrm{out}}",
+   "meaning": "Extracellular magnesium concentration",
+   "unit": "mM"
+  },
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Postsynaptic voltage",
+   "unit": "mV"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-014"
+ ],
+ "references": [
+  "REF-TRAYNELIS-2010",
+  "REF-DESTEXHE-1994"
+ ]
 }

@@ -1,33 +1,35 @@
 {
-  "equationId": "EQ-038",
-  "name": "Sub-Step Linear Threshold Crossing Time Interpolation",
-  "domain": "Numerical Solvers",
-  "latex": "t_{\\mathrm{sp}} = t_n + h \\frac{V_{\\mathrm{th}} - V_n}{V_{n+1} - V_n}",
-  "mathmlPath": "exports/mathml/eq-038.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "ms",
-    "rhsUnit": "ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-038",
+ "name": "Sub-Step Linear Threshold Crossing Time Interpolation",
+ "domain": "Numerical Solvers",
+ "latex": "t_{\\mathrm{sp}} = t_n + h \\frac{V_{\\mathrm{th}} - V_n}{V_{n+1} - V_n}",
+ "description": "Eliminates grid-quantization artifacts in fixed-step integrate-and-fire simulations.",
+ "mathmlPath": "exports/mathml/eq-038.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "ms",
+  "rhsUnit": "ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "t_sp",
+   "latex": "t_{\\mathrm{sp}}",
+   "meaning": "Interpolated spike time",
+   "unit": "ms"
   },
-  "variables": [
-    {
-      "symbol": "t_sp",
-      "meaning": "Interpolated spike time",
-      "unit": "ms"
-    },
-    {
-      "symbol": "h",
-      "meaning": "Integration time step",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-005",
-    "MODEL-008"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "h",
+   "latex": "h",
+   "meaning": "Integration time step",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-005",
+  "MODEL-008"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

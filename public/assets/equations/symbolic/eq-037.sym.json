@@ -1,42 +1,46 @@
 {
-  "equationId": "EQ-037",
-  "name": "Izhikevich Recovery Variable ODE and After-Spike Reset",
-  "domain": "Spiking Neurons",
-  "latex": "\\frac{du}{dt} = a(bv - u), \\qquad v \\ge 30\\,\\mathrm{mV} \\implies v \\leftarrow c, \\ u \\leftarrow u + d",
-  "mathmlPath": "exports/mathml/eq-037.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-037",
+ "name": "Izhikevich Recovery Variable ODE and After-Spike Reset",
+ "domain": "Spiking Neurons",
+ "latex": "\\frac{du}{dt} = a(bv - u), \\qquad v \\ge 30\\,\\mathrm{mV} \\implies v \\leftarrow c, \\ u \\leftarrow u + d",
+ "description": "Four-parameter (a,b,c,d) reset law generating RS, IB, CH, FS, and LTS cortical firing classes.",
+ "mathmlPath": "exports/mathml/eq-037.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "a",
+   "latex": "a",
+   "meaning": "Recovery time scale",
+   "unit": "1/ms"
   },
-  "variables": [
-    {
-      "symbol": "a",
-      "meaning": "Recovery time scale",
-      "unit": "1/ms"
-    },
-    {
-      "symbol": "b",
-      "meaning": "Subthreshold sensitivity",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "c",
-      "meaning": "After-spike reset voltage",
-      "unit": "mV"
-    },
-    {
-      "symbol": "d",
-      "meaning": "After-spike recovery jump",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-009"
-  ],
-  "references": [
-    "REF-IZHIKEVICH-2003"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "b",
+   "latex": "b",
+   "meaning": "Subthreshold sensitivity",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "c",
+   "latex": "c",
+   "meaning": "After-spike reset voltage",
+   "unit": "mV"
+  },
+  {
+   "symbol": "d",
+   "latex": "d",
+   "meaning": "After-spike recovery jump",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-009"
+ ],
+ "references": [
+  "REF-IZHIKEVICH-2003"
+ ]
 }

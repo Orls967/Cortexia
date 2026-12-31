@@ -1,27 +1,31 @@
 {
-  "id": "REF-BCM-1982",
-  "type": "article-journal",
-  "title": "Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex",
-  "author": [
-    {
-      "family": "Bienenstock",
-      "given": "E. L., Cooper, L. N."
-    },
-    {
-      "family": "Munro",
-      "given": "P. W."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1982
-      ]
-    ]
+ "id": "REF-BCM-1982",
+ "type": "article-journal",
+ "title": "Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex",
+ "author": [
+  {
+   "family": "Bienenstock",
+   "given": "E. L."
   },
-  "container-title": "The Journal of Neuroscience",
-  "DOI": "10.1523/JNEUROSCI.02-01-00032.1982",
-  "URL": "https://doi.org/10.1523/JNEUROSCI.02-01-00032.1982",
-  "note": "Sliding modification threshold rule stabilizing bidirectional LTP/LTD",
-  "keyword": "BCM Plasticity, Visual Cortex"
+  {
+   "family": "Cooper",
+   "given": "L. N."
+  },
+  {
+   "family": "Munro",
+   "given": "P. W."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1982
+   ]
+  ]
+ },
+ "container-title": "The Journal of Neuroscience",
+ "DOI": "10.1523/JNEUROSCI.02-01-00032.1982",
+ "URL": "https://doi.org/10.1523/JNEUROSCI.02-01-00032.1982",
+ "note": "Sliding modification threshold rule stabilizing bidirectional LTP/LTD",
+ "keyword": "BCM Plasticity, Visual Cortex"
 }

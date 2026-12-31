@@ -1,17 +1,34 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-004",
-  "name": "DSET-004",
-  "description": "Cytoarchitectonic laminar density profiles and probabilistic stereotaxic bounds across cortical and subcortical areas.",
-  "license": "CC-BY-4.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-004",
+ "identifier": "DSET-004",
+ "name": "Julich-Brain Probabilistic Cytoarchitectonic Region Summary",
+ "description": "Cytoarchitectonic laminar density profiles and probabilistic stereotaxic bounds across cortical and subcortical areas.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isBasedOn": "EBRAINS",
+ "creditText": "Amunts et al. (2020) Science; EBRAINS Julich-Brain Cytoarchitectonic Atlas (CC BY 4.0).",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Reference table compiled from the published atlas. A selection of areas; probability maps are not included.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Cytoarchitectonic areas",
+   "description": "37 rows × 3 columns"
+  }
+ ],
+ "measurementTechnique": "JSON, table of regions",
+ "citation": [
+  "REF-AMUNTS-2020"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-004.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

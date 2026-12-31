@@ -1,385 +1,197 @@
 {
-  "hubId": "REF-HH-1952",
-  "hubLabel": "Hodgkin, A. L., & Huxley, A. F. (1952)",
-  "category": "SCIENTIFIC_REFERENCE",
-  "scale": "L9",
-  "totalDegree": 36,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "REF-HH-1952",
+ "hubLabel": "Hodgkin, A. L., & Huxley, A. F. (1952)",
+ "category": "SCIENTIFIC_REFERENCE",
+ "scale": "L9",
+ "totalLinks": 36,
+ "groups": [
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "in",
+   "count": 36,
+   "nodes": [
     {
-      "id": "REF-HH-1952",
-      "label": "Hodgkin, A. L., & Huxley, A. F. (1952)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ASSET-ION-CHANNELS-GATING-3D",
+     "label": "Voltage-Gated Ion Channel Family Cutaway (NaV m3h, KV n4, CaV, HCN, K2P)",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-ION-CHANNELS-GATING-3D",
-      "label": "Voltage-Gated Ion Channel Family Cutaway (NaV m3h, KV n4, CaV, HCN, K2P)",
-      "category": "ASSET_3D",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "MECH-007",
+     "label": "Action Potential Threshold & Regenerative Na+ Upstroke",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-007",
-      "label": "Action Potential Threshold & Regenerative Na+ Upstroke",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "MECH-008",
+     "label": "Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-008",
-      "label": "Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate)",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "MECH-009",
+     "label": "Delayed-Rectifier Potassium Repolarization & Afterhyperpolarization",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-009",
-      "label": "Delayed-Rectifier Potassium Repolarization & Afterhyperpolarization",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "MECH-010",
+     "label": "Absolute and Relative Refractory Periods",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-010",
-      "label": "Absolute and Relative Refractory Periods",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "MECH-011",
+     "label": "Anodal Break (Post-Inhibitory Rebound) Excitation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-011",
-      "label": "Anodal Break (Post-Inhibitory Rebound) Excitation",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "DOM-COMP",
+     "label": "Comparative & Evolutionary Neuroscience",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "DOM-COMP",
-      "label": "Comparative & Evolutionary Neuroscience",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "EQ-004",
+     "label": "Capacitive Transmembrane Current",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-004",
-      "label": "Capacitive Transmembrane Current",
-      "category": "EQUATION",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "EQ-005",
+     "label": "Ohmic Chord-Conductance Ionic Current",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-005",
-      "label": "Ohmic Chord-Conductance Ionic Current",
-      "category": "EQUATION",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "EQ-011",
+     "label": "Hodgkin-Huxley Master Membrane Balance Equation",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-011",
-      "label": "Hodgkin-Huxley Master Membrane Balance Equation",
-      "category": "EQUATION",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "EQ-012",
+     "label": "Hodgkin-Huxley Sodium Current",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-012",
-      "label": "Hodgkin-Huxley Sodium Current",
-      "category": "EQUATION",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "EQ-013",
+     "label": "Hodgkin-Huxley Delayed-Rectifier Potassium Current",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-013",
-      "label": "Hodgkin-Huxley Delayed-Rectifier Potassium Current",
-      "category": "EQUATION",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "EQ-014",
+     "label": "Hodgkin-Huxley Ohmic Leak Current",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-014",
-      "label": "Hodgkin-Huxley Ohmic Leak Current",
-      "category": "EQUATION",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "EQ-015",
+     "label": "First-Order Hodgkin-Huxley Gating Kinetic ODE",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-015",
-      "label": "First-Order Hodgkin-Huxley Gating Kinetic ODE",
-      "category": "EQUATION",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "EQ-016",
+     "label": "Steady-State Gating Activation and Time Constant",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-016",
-      "label": "Steady-State Gating Activation and Time Constant",
-      "category": "EQUATION",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "EQ-017",
+     "label": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-017",
-      "label": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
-      "category": "EQUATION",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "EQ-018",
+     "label": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-018",
-      "label": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
-      "category": "EQUATION",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "EQ-019",
+     "label": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-019",
-      "label": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
-      "category": "EQUATION",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "EQ-020",
+     "label": "Q10 Temperature Scaling Factor for Channel Kinetics",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-020",
-      "label": "Q10 Temperature Scaling Factor for Channel Kinetics",
-      "category": "EQUATION",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "EQ-077",
+     "label": "Rush-Larsen Exponential Euler Gating Update",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-077",
-      "label": "Rush-Larsen Exponential Euler Gating Update",
-      "category": "EQUATION",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "PARAM-001",
+     "label": "C_m (Specific Membrane Capacitance)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-001",
-      "label": "C_m (Specific Membrane Capacitance)",
-      "category": "PARAMETER",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "PARAM-002",
+     "label": "g_Na_max (Maximum Sodium Conductance)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-002",
-      "label": "g_Na_max (Maximum Sodium Conductance)",
-      "category": "PARAMETER",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "PARAM-003",
+     "label": "g_K_max (Maximum Delayed-Rectifier Potassium Conductance)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-003",
-      "label": "g_K_max (Maximum Delayed-Rectifier Potassium Conductance)",
-      "category": "PARAMETER",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "PARAM-004",
+     "label": "g_L (Membrane Leak Conductance)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-004",
-      "label": "g_L (Membrane Leak Conductance)",
-      "category": "PARAMETER",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "PARAM-005",
+     "label": "E_Na (Sodium Reversal Potential)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-005",
-      "label": "E_Na (Sodium Reversal Potential)",
-      "category": "PARAMETER",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "PARAM-006",
+     "label": "E_K (Potassium Reversal Potential)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-006",
-      "label": "E_K (Potassium Reversal Potential)",
-      "category": "PARAMETER",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "PARAM-007",
+     "label": "E_L (Leak Reversal Potential)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-007",
-      "label": "E_L (Leak Reversal Potential)",
-      "category": "PARAMETER",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "PARAM-008",
+     "label": "T_celsius (Operating Temperature)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-008",
-      "label": "T_celsius (Operating Temperature)",
-      "category": "PARAMETER",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "MODEL-001",
+     "label": "Hodgkin-Huxley Conductance-Based Membrane Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "EXP-001",
+     "label": "Hodgkin-Huxley Action Potential Threshold & Rheobase Step",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-002",
+     "label": "Hodgkin-Huxley Repetitive Firing f-I Curve Sweep",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-003",
+     "label": "Absolute vs Relative Refractory Period Paired-Pulse Probe",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-004",
+     "label": "Anodal Break (Post-Hyperpolarization Rebound) Excitation",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-005",
+     "label": "Simulated TTX (g_Na Block) vs TEA (g_K Block) Channel Pharmacology",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-006",
+     "label": "Q10 Thermal Acceleration of Action Potential Kinetics",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "DSET-011",
+     "label": "Hodgkin-Huxley (1952) Squid Giant Axon Reference Action Potential Benchmark",
+     "category": "DATASET"
     }
-  ],
-  "edges": [
-    {
-      "source": "ASSET-ION-CHANNELS-GATING-3D",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MECH-007",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MECH-008",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MECH-009",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MECH-010",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "MECH-011",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "DOM-COMP",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-004",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-005",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-011",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-012",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-013",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-014",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-015",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-016",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-017",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-018",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-019",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-020",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-077",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-001",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-002",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-003",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-004",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-005",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-006",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-007",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-008",
-      "target": "REF-HH-1952",
-      "relationType": "DOCUMENTED_BY"
-    }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  }
+ ]
 }

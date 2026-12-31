@@ -1,33 +1,35 @@
 {
-  "equationId": "EQ-078",
-  "name": "Euler-Maruyama Stochastic Differential Equation Update",
-  "domain": "Numerical Solvers",
-  "latex": "\\mathbf{y}_{n+1} = \\mathbf{y}_n + \\mathbf{f}(t_n, \\mathbf{y}_n)h + \\mathbf{G}(t_n, \\mathbf{y}_n)\\sqrt{h}\\,\\boldsymbol{\\xi}_n, \\qquad \\boldsymbol{\\xi}_n \\sim \\mathcal{N}(\\mathbf{0}, \\mathbf{I})",
-  "mathmlPath": "exports/mathml/eq-078.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "state_unit",
-    "rhsUnit": "state_unit",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-078",
+ "name": "Euler-Maruyama Stochastic Differential Equation Update",
+ "domain": "Numerical Solvers",
+ "latex": "\\mathbf{y}_{n+1} = \\mathbf{y}_n + \\mathbf{f}(t_n, \\mathbf{y}_n)h + \\mathbf{G}(t_n, \\mathbf{y}_n)\\sqrt{h}\\,\\boldsymbol{\\xi}_n, \\qquad \\boldsymbol{\\xi}_n \\sim \\mathcal{N}(\\mathbf{0}, \\mathbf{I})",
+ "description": "First-order Ito stochastic integrator scaling Wiener increments by sqrt(h).",
+ "mathmlPath": "exports/mathml/eq-078.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "state_unit",
+  "rhsUnit": "state_unit",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "h",
+   "latex": "h",
+   "meaning": "Time step",
+   "unit": "ms"
   },
-  "variables": [
-    {
-      "symbol": "h",
-      "meaning": "Time step",
-      "unit": "ms"
-    },
-    {
-      "symbol": "xi_n",
-      "meaning": "Standard normal variate",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-019",
-    "MODEL-027"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "xi_n",
+   "latex": "\\xi_{n}",
+   "meaning": "Standard normal variate",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-019",
+  "MODEL-027"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

@@ -1,38 +1,41 @@
 {
-  "equationId": "EQ-003",
-  "name": "GHK Constant-Field Ionic Current Equation",
-  "domain": "Thermodynamics",
-  "latex": "I_X = P_X z^2 \\frac{V F^2}{RT} \\frac{[X]_i - [X]_o \\exp(-zVF/RT)}{1 - \\exp(-zVF/RT)}",
-  "mathmlPath": "exports/mathml/eq-003.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uA/cm^2",
-    "rhsUnit": "uA/cm^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-003",
+ "name": "GHK Constant-Field Ionic Current Equation",
+ "domain": "Thermodynamics",
+ "latex": "I_X = P_X z^2 \\frac{V F^2}{RT} \\frac{[X]_i - [X]_o \\exp(-zVF/RT)}{1 - \\exp(-zVF/RT)}",
+ "description": "Nonlinear current-voltage relation for electrodiffusion across a homogeneous membrane.",
+ "mathmlPath": "exports/mathml/eq-003.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uA/cm^2",
+  "rhsUnit": "uA/cm^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_X",
+   "latex": "I_{X}",
+   "meaning": "Ionic current density",
+   "unit": "uA/cm^2"
   },
-  "variables": [
-    {
-      "symbol": "I_X",
-      "meaning": "Ionic current density",
-      "unit": "uA/cm^2"
-    },
-    {
-      "symbol": "P_X",
-      "meaning": "Membrane permeability",
-      "unit": "cm/s"
-    },
-    {
-      "symbol": "V",
-      "meaning": "Membrane potential",
-      "unit": "mV"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-GOLDMAN-1943",
-    "REF-HILLE-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "P_X",
+   "latex": "P_{X}",
+   "meaning": "Membrane permeability",
+   "unit": "cm/s"
+  },
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Membrane potential",
+   "unit": "mV"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-GOLDMAN-1943",
+  "REF-HILLE-2001"
+ ]
 }

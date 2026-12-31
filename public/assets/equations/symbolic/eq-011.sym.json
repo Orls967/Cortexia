@@ -1,47 +1,52 @@
 {
-  "equationId": "EQ-011",
-  "name": "Hodgkin-Huxley Master Membrane Balance Equation",
-  "domain": "Hodgkin-Huxley",
-  "latex": "C_m \\frac{dV}{dt} = I_{\\mathrm{ext}}(t) - \\bar{g}_{Na} m^3 h (V - E_{Na}) - \\bar{g}_K n^4 (V - E_K) - \\bar{g}_L (V - E_L)",
-  "mathmlPath": "exports/mathml/eq-011.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uA/cm^2",
-    "rhsUnit": "uA/cm^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-011",
+ "name": "Hodgkin-Huxley Master Membrane Balance Equation",
+ "domain": "Hodgkin-Huxley",
+ "latex": "C_m \\frac{dV}{dt} = I_{\\mathrm{ext}}(t) - \\bar{g}_{Na} m^3 h (V - E_{Na}) - \\bar{g}_K n^4 (V - E_K) - \\bar{g}_L (V - E_L)",
+ "description": "Four-variable conductance-based differential equation for squid giant axon excitability.",
+ "mathmlPath": "exports/mathml/eq-011.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uA/cm^2",
+  "rhsUnit": "uA/cm^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "C_m",
+   "latex": "C_{m}",
+   "meaning": "Capacitance",
+   "unit": "uF/cm^2"
   },
-  "variables": [
-    {
-      "symbol": "C_m",
-      "meaning": "Capacitance",
-      "unit": "uF/cm^2"
-    },
-    {
-      "symbol": "V",
-      "meaning": "Voltage",
-      "unit": "mV"
-    },
-    {
-      "symbol": "m",
-      "meaning": "Na activation",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "h",
-      "meaning": "Na inactivation",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "n",
-      "meaning": "K activation",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 5,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "V",
+   "latex": "V",
+   "meaning": "Voltage",
+   "unit": "mV"
+  },
+  {
+   "symbol": "m",
+   "latex": "m",
+   "meaning": "Na activation",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "h",
+   "latex": "h",
+   "meaning": "Na inactivation",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "n",
+   "latex": "n",
+   "meaning": "K activation",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

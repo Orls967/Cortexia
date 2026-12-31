@@ -1,17 +1,35 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-018",
-  "name": "DSET-018",
-  "description": "68x68 empirical functional connectivity matrix highlighting Default Mode, Frontoparietal, Visual, and Somatomotor modules.",
-  "license": "CC0-1.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-018",
+ "identifier": "DSET-018",
+ "name": "Human 68-Region Empirical Resting-State Functional Connectivity Matrix",
+ "description": "68x68 empirical functional connectivity matrix highlighting Default Mode, Frontoparietal, Visual, and Somatomotor modules.",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "isBasedOn": "OpenNeuro",
+ "creditText": "Group-average 68-region resting-state functional correlation matrix paired with DSET-017.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Calculated with the CORTEXIA network model from the synthetic connectome of DSET-017; not measured with fMRI.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Correlation of activity (Pearson r)",
+   "description": "68 × 68 matrix"
+  }
+ ],
+ "measurementTechnique": "JSON, square matrix",
+ "citation": [
+  "REF-RAICHLE-2015",
+  "REF-BULLMORE-2009"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-018.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

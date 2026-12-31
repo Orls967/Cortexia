@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-007 Passive Dendritic Electrotonic Space Constant: Characteristic distance over which steady-state subthreshold voltage decays by 1/e.">
-  <semantics>
-    <mrow><mrow><mi>λ</mi></mrow><mo>=</mo><mrow><mo>√</mo><mo>/</mo><msub><mi>r</mi><mi>m</mi></msub><msub><mi>r</mi><mi>i</mi></msub><mo>=</mo><mo>√</mo><mo>/</mo><mi>d</mi><msub><mi>R</mi><mi>m</mi></msub><mn>4</mn><msub><mi>R</mi><mi>i</mi></msub></mrow></mrow>
-    <annotation encoding="application/x-tex">\lambda = \sqrt{\frac{r_m}{r_i}} = \sqrt{\frac{d R_m}{4 R_i}}</annotation>
-  </semantics>
-</math>
+<math alttext="Passive Dendritic Electrotonic Space Constant: Characteristic distance over which steady-state subthreshold voltage decays by 1/e." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>λ</mi><mo>=</mo><msqrt><mfrac><msub><mi>r</mi><mi>m</mi></msub><msub><mi>r</mi><mi>i</mi></msub></mfrac></msqrt><mo>=</mo><msqrt><mfrac><mrow><mi>d</mi><msub><mi>R</mi><mi>m</mi></msub></mrow><mrow><mn>4</mn><msub><mi>R</mi><mi>i</mi></msub></mrow></mfrac></msqrt></mrow><annotation encoding="application/x-tex">\lambda = \sqrt{\frac{r_m}{r_i}} = \sqrt{\frac{d R_m}{4 R_i}}</annotation></semantics></math>

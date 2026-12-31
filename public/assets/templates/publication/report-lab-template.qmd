@@ -1,10 +1,54 @@
 ---
-title: "CORTEXIA Computational Neuroscience Lab Report"
-format: html
+title: "{{TITLE}}"
+author: "{{AUTHOR}}"
+date: "{{DATE}}"
+format:
+  html:
+    embed-resources: true
+  pdf: default
+jupyter: python3
 ---
 
-## 1. Objective & Model Provenance
-Specify `MODEL-*`, solver (`SOLVER-RK4`), `dt`, deterministic `seed`, and ADR-010 educational disclaimer.
+## Question
 
-## 2. Quantitative Results
-Insert exported CSV traces and `validation/convergence/conv-*.svg` verification figures.
+Write one sentence: what did you want to find out?
+
+## Model and settings
+
+{{SETUP}}
+
+## Results
+
+{{RESULTS}}
+
+```{python}
+#| label: fig-run
+#| fig-cap: "The run, from the CSV file that the Lab exports."
+import pandas as pd
+import matplotlib.pyplot as plt
+
+run = pd.read_csv("run.csv", comment="#")  # file from the Lab: Export, CSV
+time = run.columns[0]
+run.plot(x=time, subplots=True, figsize=(7, 1.6 * (len(run.columns) - 1)), legend=True)
+plt.xlabel(time)
+plt.tight_layout()
+```
+
+## What the numbers mean
+
+Explain the result in your own words. Mention the units.
+
+## Limits
+
+{{NOTES}}
+
+- The model is a simplification. Name one thing that it leaves out.
+- The result is for teaching and research, not for medical use.
+
+## Repeat this run
+
+Open {{LINK}} and enter the settings above. The same seed gives the same numbers.
+
+## Reference
+
+{{REFERENCE}}

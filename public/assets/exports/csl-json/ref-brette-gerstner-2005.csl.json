@@ -1,27 +1,27 @@
 {
-  "id": "REF-BRETTE-GERSTNER-2005",
-  "type": "article-journal",
-  "title": "Adaptive exponential integrate-and-fire model as an effective description of neuronal activity",
-  "author": [
-    {
-      "family": "Brette",
-      "given": "R."
-    },
-    {
-      "family": "Gerstner",
-      "given": "W."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2005
-      ]
-    ]
+ "id": "REF-BRETTE-GERSTNER-2005",
+ "type": "article-journal",
+ "title": "Adaptive exponential integrate-and-fire model as an effective description of neuronal activity",
+ "author": [
+  {
+   "family": "Brette",
+   "given": "R."
   },
-  "container-title": "Journal of Neurophysiology",
-  "DOI": "10.1152/jn.00686.2005",
-  "URL": "https://doi.org/10.1152/jn.00686.2005",
-  "note": "AdEx exponential spike initiation and subthreshold/spike-triggered adaptation equations",
-  "keyword": "AdEx, Spike Adaptation"
+  {
+   "family": "Gerstner",
+   "given": "W."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2005
+   ]
+  ]
+ },
+ "container-title": "Journal of Neurophysiology",
+ "DOI": "10.1152/jn.00686.2005",
+ "URL": "https://doi.org/10.1152/jn.00686.2005",
+ "note": "AdEx exponential spike initiation and subthreshold/spike-triggered adaptation equations",
+ "keyword": "AdEx, Spike Adaptation"
 }

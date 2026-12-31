@@ -1,23 +1,23 @@
 {
-  "id": "REF-RAICHLE-2015",
-  "type": "article-journal",
-  "title": "The brain's default mode network",
-  "author": [
-    {
-      "family": "Raichle",
-      "given": "M. E."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2015
-      ]
-    ]
-  },
-  "container-title": "Annual Review of Neuroscience",
-  "DOI": "10.1146/annurev-neuro-071013-014030",
-  "URL": "https://doi.org/10.1146/annurev-neuro-071013-014030",
-  "note": "Anatomy, metabolism, and intrinsic dynamics of the default mode network (mPFC, PCC, angular gyrus)",
-  "keyword": "Default Mode Network, Intrinsic Activity"
+ "id": "REF-RAICHLE-2015",
+ "type": "article-journal",
+ "title": "The brain's default mode network",
+ "author": [
+  {
+   "family": "Raichle",
+   "given": "M. E."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2015
+   ]
+  ]
+ },
+ "container-title": "Annual Review of Neuroscience",
+ "DOI": "10.1146/annurev-neuro-071013-014030",
+ "URL": "https://doi.org/10.1146/annurev-neuro-071013-014030",
+ "note": "Anatomy, metabolism, and intrinsic dynamics of the default mode network (mPFC, PCC, angular gyrus)",
+ "keyword": "Default Mode Network, Intrinsic Activity"
 }

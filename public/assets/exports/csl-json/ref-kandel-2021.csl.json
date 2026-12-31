@@ -1,27 +1,35 @@
 {
-  "id": "REF-KANDEL-2021",
-  "type": "book",
-  "title": "Principles of Neural Science (6th Edition)",
-  "author": [
-    {
-      "family": "Kandel",
-      "given": "E. R., Koester, J. D., Mack, S. H."
-    },
-    {
-      "family": "Siegelbaum",
-      "given": "S. A."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2021
-      ]
-    ]
+ "id": "REF-KANDEL-2021",
+ "type": "book",
+ "title": "Principles of Neural Science (6th Edition)",
+ "author": [
+  {
+   "family": "Kandel",
+   "given": "E. R."
   },
-  "container-title": "McGraw-Hill",
-  "DOI": null,
-  "URL": "https://accessmedicine.mhmedical.com/",
-  "note": "Comprehensive reference for cellular, molecular, synaptic, systems, and cognitive neuroscience",
-  "keyword": "Comprehensive Neuroscience, Neurobiology"
+  {
+   "family": "Koester",
+   "given": "J. D."
+  },
+  {
+   "family": "Mack",
+   "given": "S. H."
+  },
+  {
+   "family": "Siegelbaum",
+   "given": "S. A."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2021
+   ]
+  ]
+ },
+ "publisher": "McGraw-Hill",
+ "ISBN": "978-1-259-64223-4",
+ "URL": "https://accessmedicine.mhmedical.com/",
+ "note": "Comprehensive reference for cellular, molecular, synaptic, systems, and cognitive neuroscience",
+ "keyword": "Comprehensive Neuroscience, Neurobiology"
 }

@@ -1,15 +1,38 @@
 \documentclass[aspectratio=169]{beamer}
-\usetheme{Madrid}
-\title{Computational Neuroscience Lab with CORTEXIA v1.0.0}
-\author{Instructor / Student Name}
-\date{\today}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,graphicx}
+\usetheme{default}
+\definecolor{ink}{HTML}{0F4C75}
+\setbeamercolor{structure}{fg=ink}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}[frame number]
+\title{{{TITLE}}}
+\author{{{AUTHOR}}}
+\date{{{DATE}}}
 \begin{document}
 \frame{\titlepage}
-\begin{frame}{Nine-Scale Architecture (L1--L9)}
+\begin{frame}{Question}
+  What did you want to find out? Write one sentence.
+\end{frame}
+\begin{frame}{Model and settings}
+  \footnotesize
+  {{SETUP}}
+\end{frame}
+\begin{frame}{Result}
+  \footnotesize
+  {{RESULTS}}
+  % \includegraphics[width=\textwidth]{figure.pdf}
+\end{frame}
+\begin{frame}{What it means}
   \begin{itemize}
-    \item L1--L3: Ion Channels, Synapses \& Hodgkin--Huxley Biophysics (\texttt{MODEL-001})
-    \item L4--L6: Cellular Morphology, Microcircuits \& Functional Systems
-    \item L7--L9: 68-Region DK Connectome (\texttt{MODEL-027/028}) \& Knowledge Graph
+    \item The main number, in words.
+    \item What the model leaves out.
+    \item What you would try next.
   \end{itemize}
+\end{frame}
+\begin{frame}{Source}
+  {{REFERENCE}}\\[1em]
+  Simulated with Cortexia. For teaching and research, not for medical use.
 \end{frame}
 \end{document}

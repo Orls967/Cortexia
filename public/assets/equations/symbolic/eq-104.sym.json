@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-104",
-  "name": "Ordinary Least Squares (OLS) Linear Regression Estimator",
-  "domain": "Statistics",
-  "latex": "\\hat{\\boldsymbol{\\beta}} = (\\mathbf{X}^\\top\\mathbf{X})^{-1}\\mathbf{X}^\\top\\mathbf{y}, \\qquad R^2 = 1 - \\frac{\\sum_i (y_i - \\hat{y}_i)^2}{\\sum_i (y_i - \\bar{y})^2}",
-  "mathmlPath": "exports/mathml/eq-104.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "parameter_unit",
-    "rhsUnit": "parameter_unit",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-104",
+ "name": "Ordinary Least Squares (OLS) Linear Regression Estimator",
+ "domain": "Statistics",
+ "latex": "\\hat{\\boldsymbol{\\beta}} = (\\mathbf{X}^\\top\\mathbf{X})^{-1}\\mathbf{X}^\\top\\mathbf{y}, \\qquad R^2 = 1 - \\frac{\\sum_i (y_i - \\hat{y}_i)^2}{\\sum_i (y_i - \\bar{y})^2}",
+ "description": "Linear model fit and explained variance fraction accompanied by residual diagnostics.",
+ "mathmlPath": "exports/mathml/eq-104.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "parameter_unit",
+  "rhsUnit": "parameter_unit",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "beta_hat",
+   "latex": "\\beta_{\\mathrm{hat}}",
+   "meaning": "Least-squares coefficient vector",
+   "unit": "parameter_unit"
   },
-  "variables": [
-    {
-      "symbol": "beta_hat",
-      "meaning": "Least-squares coefficient vector",
-      "unit": "parameter_unit"
-    },
-    {
-      "symbol": "R^2",
-      "meaning": "Coefficient of determination",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-EFRON-1979"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "R^2",
+   "latex": "R^{2}",
+   "meaning": "Coefficient of determination",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-EFRON-1979"
+ ]
 }

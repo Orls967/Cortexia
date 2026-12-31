@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-106",
-  "name": "Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold",
-  "domain": "Statistics",
-  "latex": "k_{\\max} = \\max\\left\\{k \\in \\{1,\\dots,m\\} : p_{(k)} \\le \\frac{k}{m}\\,q_{\\mathrm{FDR}}\\right\\}",
-  "mathmlPath": "exports/mathml/eq-106.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-106",
+ "name": "Benjamini-Hochberg False Discovery Rate (FDR) Step-Up Threshold",
+ "domain": "Statistics",
+ "latex": "k_{\\max} = \\max\\left\\{k \\in \\{1,\\dots,m\\} : p_{(k)} \\le \\frac{k}{m}\\,q_{\\mathrm{FDR}}\\right\\}",
+ "description": "Controls expected proportion of false positives across multichannel or multi-edge connectome comparisons.",
+ "mathmlPath": "exports/mathml/eq-106.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "p_(k)",
+   "latex": "\\text{p\\_(k)}",
+   "meaning": "k-th smallest p-value",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "p_(k)",
-      "meaning": "k-th smallest p-value",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "m",
-      "meaning": "Total hypothesis tests",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "q_FDR",
-      "meaning": "Target FDR level (e.g. 0.05)",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-BENJAMINI-HOCHBERG-1995"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "m",
+   "latex": "m",
+   "meaning": "Total hypothesis tests",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "q_FDR",
+   "latex": "q_{\\mathrm{FDR}}",
+   "meaning": "Target FDR level (e.g. 0.05)",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-BENJAMINI-HOCHBERG-1995"
+ ]
 }

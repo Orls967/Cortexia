@@ -1,23 +1,23 @@
 {
-  "id": "REF-BRUNEL-2000",
-  "type": "article-journal",
-  "title": "Dynamics of sparsely connected networks of excitatory and inhibitory spiking neurons",
-  "author": [
-    {
-      "family": "Brunel",
-      "given": "N."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2000
-      ]
-    ]
-  },
-  "container-title": "Journal of Computational Neuroscience",
-  "DOI": "10.1023/A:1008925309027",
-  "URL": "https://doi.org/10.1023/A:1008925309027",
-  "note": "Phase diagram of sparse recurrent E/I networks (SR, AI, SI-fast, SI-slow regimes)",
-  "keyword": "Spiking Networks, E/I Balance"
+ "id": "REF-BRUNEL-2000",
+ "type": "article-journal",
+ "title": "Dynamics of sparsely connected networks of excitatory and inhibitory spiking neurons",
+ "author": [
+  {
+   "family": "Brunel",
+   "given": "N."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2000
+   ]
+  ]
+ },
+ "container-title": "Journal of Computational Neuroscience",
+ "DOI": "10.1023/A:1008925309027",
+ "URL": "https://doi.org/10.1023/A:1008925309027",
+ "note": "Phase diagram of sparse recurrent E/I networks (SR, AI, SI-fast, SI-slow regimes)",
+ "keyword": "Spiking Networks, E/I Balance"
 }

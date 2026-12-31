@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-071",
-  "name": "Multiplicative Soft-Bound STDP Weight Dependence",
-  "domain": "Plasticity",
-  "latex": "A_+(w) = \\eta_+(w_{\\max} - w), \\qquad A_-(w) = \\eta_-(w - w_{\\min})",
-  "mathmlPath": "exports/mathml/eq-071.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-071",
+ "name": "Multiplicative Soft-Bound STDP Weight Dependence",
+ "domain": "Plasticity",
+ "latex": "A_+(w) = \\eta_+(w_{\\max} - w), \\qquad A_-(w) = \\eta_-(w - w_{\\min})",
+ "description": "State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions.",
+ "mathmlPath": "exports/mathml/eq-071.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "w_max",
+   "latex": "w_{\\mathrm{max}}",
+   "meaning": "Upper weight bound",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "w_max",
-      "meaning": "Upper weight bound",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "w_min",
-      "meaning": "Lower weight bound",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-024"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "w_min",
+   "latex": "w_{\\mathrm{min}}",
+   "meaning": "Lower weight bound",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-024"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

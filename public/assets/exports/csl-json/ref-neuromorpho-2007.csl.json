@@ -1,27 +1,31 @@
 {
-  "id": "REF-NEUROMORPHO-2007",
-  "type": "dataset",
-  "title": "NeuroMorpho.Org: a central resource for neuronal morphologies",
-  "author": [
-    {
-      "family": "Ascoli",
-      "given": "G. A., Donohue, D. E."
-    },
-    {
-      "family": "Halavi",
-      "given": "M."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2007
-      ]
-    ]
+ "id": "REF-NEUROMORPHO-2007",
+ "type": "article-journal",
+ "title": "NeuroMorpho.Org: a central resource for neuronal morphologies",
+ "author": [
+  {
+   "family": "Ascoli",
+   "given": "G. A."
   },
-  "container-title": "The Journal of Neuroscience",
-  "DOI": "10.1523/JNEUROSCI.2055-07.2007",
-  "URL": "https://doi.org/10.1523/JNEUROSCI.2055-07.2007",
-  "note": "Standardized 3D SWC digital neuronal reconstruction repository and citation requirements",
-  "keyword": "NeuroMorpho.Org, SWC Morphology"
+  {
+   "family": "Donohue",
+   "given": "D. E."
+  },
+  {
+   "family": "Halavi",
+   "given": "M."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2007
+   ]
+  ]
+ },
+ "container-title": "The Journal of Neuroscience",
+ "DOI": "10.1523/JNEUROSCI.2055-07.2007",
+ "URL": "https://doi.org/10.1523/JNEUROSCI.2055-07.2007",
+ "note": "Standardized 3D SWC digital neuronal reconstruction repository and citation requirements",
+ "keyword": "NeuroMorpho.Org, SWC Morphology"
 }

@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-041",
-  "name": "Second-Order ODE Cascade for Alpha-Function Synapse",
-  "domain": "Synaptic Models",
-  "latex": "\\frac{dz}{dt} = -\\frac{z}{\\tau_\\alpha} + e \\sum_f \\delta(t - t^{(f)}), \\qquad \\frac{dg_{\\mathrm{syn}}}{dt} = \\frac{\\bar{g}_{\\mathrm{syn}}z - g_{\\mathrm{syn}}}{\\tau_\\alpha}",
-  "mathmlPath": "exports/mathml/eq-041.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "nS/ms",
-    "rhsUnit": "nS/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-041",
+ "name": "Second-Order ODE Cascade for Alpha-Function Synapse",
+ "domain": "Synaptic Models",
+ "latex": "\\frac{dz}{dt} = -\\frac{z}{\\tau_\\alpha} + e \\sum_f \\delta(t - t^{(f)}), \\qquad \\frac{dg_{\\mathrm{syn}}}{dt} = \\frac{\\bar{g}_{\\mathrm{syn}}z - g_{\\mathrm{syn}}}{\\tau_\\alpha}",
+ "description": "Markov state-variable representation of alpha-function synapses for arbitrary spike trains.",
+ "mathmlPath": "exports/mathml/eq-041.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "nS/ms",
+  "rhsUnit": "nS/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "z",
+   "latex": "z",
+   "meaning": "Auxiliary cascade state",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "z",
-      "meaning": "Auxiliary cascade state",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "g_syn",
-      "meaning": "Conductance",
-      "unit": "nS"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-012"
-  ],
-  "references": [
-    "REF-DESTEXHE-1994"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_syn",
+   "latex": "g_{\\mathrm{syn}}",
+   "meaning": "Conductance",
+   "unit": "nS"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-012"
+ ],
+ "references": [
+  "REF-DESTEXHE-1994"
+ ]
 }

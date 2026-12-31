@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 103 28" width="103" height="28" role="img" aria-label="KG relation CONTAINS">
-  <rect x="0.5" y="0.5" width="102" height="27" rx="5" fill="#0D1422" stroke="#1E293B"/>
-  <line x1="10" y1="14" x2="38" y2="14" stroke="#06B6D4" stroke-width="2"/>
-  <polygon points="44,14 38,10 32,14 38,18" fill="#06B6D4"/>
-  <text x="50" y="17.5" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">CONTAINS</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 32" width="146" height="32" role="img" aria-label="Contains"><rect x=".5" y=".5" width="145" height="31" rx="7" fill="#0f172a" stroke="#1e293b"/><path d="M14 16H48" stroke="#f59e0b" stroke-width="2.4" stroke-dasharray=""/><path d="M58 16l-11-5.5v11z" fill="#f59e0b"/><text x="68" y="20.5" fill="#f1f5f9" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Contains</text></svg>

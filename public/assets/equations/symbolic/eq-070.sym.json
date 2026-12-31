@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-070",
-  "name": "Online Local Eligibility Trace ODEs for Pair STDP",
-  "domain": "Plasticity",
-  "latex": "\\frac{dx_{\\mathrm{pre}}}{dt} = -\\frac{x_{\\mathrm{pre}}}{\\tau_+} + \\sum_f \\delta(t - t_{\\mathrm{pre}}^{(f)}), \\qquad \\frac{dy_{\\mathrm{post}}}{dt} = -\\frac{y_{\\mathrm{post}}}{\\tau_-} + \\sum_f \\delta(t - t_{\\mathrm{post}}^{(f)})",
-  "mathmlPath": "exports/mathml/eq-070.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-070",
+ "name": "Online Local Eligibility Trace ODEs for Pair STDP",
+ "domain": "Plasticity",
+ "latex": "\\frac{dx_{\\mathrm{pre}}}{dt} = -\\frac{x_{\\mathrm{pre}}}{\\tau_+} + \\sum_f \\delta(t - t_{\\mathrm{pre}}^{(f)}), \\qquad \\frac{dy_{\\mathrm{post}}}{dt} = -\\frac{y_{\\mathrm{post}}}{\\tau_-} + \\sum_f \\delta(t - t_{\\mathrm{post}}^{(f)})",
+ "description": "Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories.",
+ "mathmlPath": "exports/mathml/eq-070.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "x_pre",
+   "latex": "x_{\\mathrm{pre}}",
+   "meaning": "Presynaptic trace",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "x_pre",
-      "meaning": "Presynaptic trace",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "y_post",
-      "meaning": "Postsynaptic trace",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-024"
-  ],
-  "references": [
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "y_post",
+   "latex": "y_{\\mathrm{post}}",
+   "meaning": "Postsynaptic trace",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-024"
+ ],
+ "references": [
+  "REF-GERSTNER-2014"
+ ]
 }

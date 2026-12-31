@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-014",
-  "name": "Hodgkin-Huxley Ohmic Leak Current",
-  "domain": "Hodgkin-Huxley",
-  "latex": "I_L = \\bar{g}_L (V - E_L)",
-  "mathmlPath": "exports/mathml/eq-014.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uA/cm^2",
-    "rhsUnit": "uA/cm^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-014",
+ "name": "Hodgkin-Huxley Ohmic Leak Current",
+ "domain": "Hodgkin-Huxley",
+ "latex": "I_L = \\bar{g}_L (V - E_L)",
+ "description": "Voltage-independent background chloride/potassium leak current.",
+ "mathmlPath": "exports/mathml/eq-014.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uA/cm^2",
+  "rhsUnit": "uA/cm^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "I_L",
+   "latex": "I_{L}",
+   "meaning": "Leak current",
+   "unit": "uA/cm^2"
   },
-  "variables": [
-    {
-      "symbol": "I_L",
-      "meaning": "Leak current",
-      "unit": "uA/cm^2"
-    },
-    {
-      "symbol": "g_L",
-      "meaning": "Leak conductance",
-      "unit": "mS/cm^2"
-    },
-    {
-      "symbol": "E_L",
-      "meaning": "Leak reversal",
-      "unit": "mV"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-001"
-  ],
-  "references": [
-    "REF-HH-1952"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "g_L",
+   "latex": "g_{L}",
+   "meaning": "Leak conductance",
+   "unit": "mS/cm^2"
+  },
+  {
+   "symbol": "E_L",
+   "latex": "E_{L}",
+   "meaning": "Leak reversal",
+   "unit": "mV"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-001"
+ ],
+ "references": [
+  "REF-HH-1952"
+ ]
 }

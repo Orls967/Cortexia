@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-004 Capacitive Transmembrane Current: Current required to charge the lipid bilayer membrane capacitance.">
-  <semantics>
-    <mrow><mrow><msub><mi>I</mi><mi>C</mi></msub></mrow><mo>=</mo><mrow><msub><mi>C</mi><mi>m</mi></msub><mo>/</mo><mi>dV</mi><mi>dt</mi></mrow></mrow>
-    <annotation encoding="application/x-tex">I_C = C_m \frac{dV}{dt}</annotation>
-  </semantics>
-</math>
+<math alttext="Capacitive Transmembrane Current: Current required to charge the lipid bilayer membrane capacitance." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>I</mi><mi>C</mi></msub><mo>=</mo><msub><mi>C</mi><mi>m</mi></msub><mfrac><mrow><mi>d</mi><mi>V</mi></mrow><mrow><mi>d</mi><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">I_C = C_m \frac{dV}{dt}</annotation></semantics></math>

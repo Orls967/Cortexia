@@ -1,23 +1,48 @@
 ---
 marp: true
-theme: default
 paginate: true
-backgroundColor: #0a0e17
-color: #f1f5f9
+backgroundColor: "#0a0e17"
+color: "#f1f5f9"
+style: |
+  h1, h2 { color: #38bdf8; }
+  table { font-size: 0.7em; background: transparent; }
+  th, td { background: #0f172a; border-color: #334155; }
 ---
 
-# CORTEXIA v1.0.0 — Lecture Deck Starter
-### Computational Neuroscience & Brain Systems Platform
+# {{TITLE}}
+
+{{AUTHOR}}, {{DATE}}
 
 ---
 
-## Slide 2 · Membrane Excitability (`MODEL-001`)
-- Embed `diagrams/param-sweeps/sweep-model-001.png`
-- Embed `diagrams/phase-planes/phase-model-001.svg`
-- Embed `diagrams/bifurcations/bif-model-001.svg`
+## Question
+
+What did you want to find out? Write one sentence.
 
 ---
 
-## Slide 3 · Connectomics & Digital Twin (`EXP-041`)
-- Embed `atlas-2d/rsn-glass-brain/rsn-dmn.svg`
-- Educational non-clinical scope disclaimer (ADR-010).
+## Model and settings
+
+{{SETUP}}
+
+---
+
+## Result
+
+{{RESULTS}}
+
+---
+
+## What it means
+
+- The main number, in words.
+- What the model leaves out.
+- What you would try next.
+
+---
+
+## Source
+
+{{REFERENCE}}
+
+Simulated with Cortexia, {{LINK}}. For teaching and research, not for medical use.

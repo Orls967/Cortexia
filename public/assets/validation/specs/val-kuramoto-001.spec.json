@@ -1,30 +1,39 @@
 {
-  "validationCaseId": "VAL-KURAMOTO-001",
-  "modelId": "MODEL-027",
-  "modelName": "Kuramoto Coupled Phase Oscillator Network",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.5,
-  "maxSafeDtMs": 2.0,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-KURAMOTO-001",
+ "title": "Kuramoto synchronization transition",
+ "modelIds": [
+  "MODEL-027"
+ ],
+ "level": "LEVEL_2_NUMERICAL",
+ "condition": "Coupling sweep K from 0.5*K_c to 3.0*K_c on Lorentzian oscillator ensemble (K_c = 2*gamma)",
+ "expected": "Order parameter R transitions from incoherent O(N^-1/2) below K_c to sqrt(1 - K_c/K) above K_c.",
+ "tolerance": "Mean |R_sim - R_analytic| < 0.06 for K > 1.3*K_c",
+ "referenceId": "REF-KURAMOTO-1984",
+ "checks": [
+  {
+   "label": "K = 0.5 K_c: order parameter (finite-size floor ≈ 0.071)",
+   "criterion": "value < 0.21213203435596426",
+   "measured": "0.07982",
+   "passed": true
   },
-  "references": [
-    "REF-KURAMOTO-1984",
-    "REF-BREAKSPEAR-2017"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "K = 1.5 K_c: |R − √(1 − K_c/K)|",
+   "criterion": "value < 0.05",
+   "measured": "0.004937",
+   "passed": true
+  },
+  {
+   "label": "K = 2 K_c: |R − √(1 − K_c/K)|",
+   "criterion": "value < 0.05",
+   "measured": "0.0005429",
+   "passed": true
+  },
+  {
+   "label": "K = 3 K_c: |R − √(1 − K_c/K)|",
+   "criterion": "value < 0.05",
+   "measured": "0.00008942",
+   "passed": true
+  }
+ ]
 }

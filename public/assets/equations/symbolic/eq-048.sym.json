@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-048",
-  "name": "Tsodyks-Markram Spike-Arrival Jump Update",
-  "domain": "Short-Term Plasticity",
-  "latex": "u^+ = u^- + U_0(1 - u^-), \\qquad \\Delta r = u^+ x^-, \\qquad x^+ = x^- - \\Delta r",
-  "mathmlPath": "exports/mathml/eq-048.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-048",
+ "name": "Tsodyks-Markram Spike-Arrival Jump Update",
+ "domain": "Short-Term Plasticity",
+ "latex": "u^+ = u^- + U_0(1 - u^-), \\qquad \\Delta r = u^+ x^-, \\qquad x^+ = x^- - \\Delta r",
+ "description": "Discrete facilitation jump and vesicle pool depletion at each presynaptic action potential.",
+ "mathmlPath": "exports/mathml/eq-048.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "U_0",
+   "latex": "U_{0}",
+   "meaning": "Baseline release probability",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "U_0",
-      "meaning": "Baseline release probability",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "Delta_r",
-      "meaning": "Released vesicle fraction",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-016"
-  ],
-  "references": [
-    "REF-TSODYKS-1997"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "Delta_r",
+   "latex": "\\Delta_{r}",
+   "meaning": "Released vesicle fraction",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-016"
+ ],
+ "references": [
+  "REF-TSODYKS-1997"
+ ]
 }

@@ -1,17 +1,20 @@
 {
-  "schemaVersion": "1.0.0",
-  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
-  "notebooks": [
-    {
-      "id": "nb-05-eeg-spectral-wavelet-lab",
-      "title": "BIDS EEG Zero-Phase Filtering, Welch PSD & Morlet Wavelets",
-      "primaryModelOrMethod": "ANALYTIC-006",
-      "linkedExperiments": [
-        "EXP-037"
-      ],
-      "createdAt": "2026-12-29T00:00:00Z",
-      "markdown": "# BIDS EEG Zero-Phase Filtering, Welch PSD & Morlet Wavelets\n\n## Hypothesis\nLoad sub-01 resting BIDS EEG fixture, apply 1–45 Hz zero-phase filtfilt, compare eyes-open vs eyes-closed 10 Hz alpha power.\n\n## Protocol\n1. Open `/lab/ANALYTIC-006` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
-    }
-  ],
-  "runs": []
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [],
+ "notebooks": [
+  {
+   "id": "nb-05-eeg-spectral-wavelet-lab",
+   "title": "Worksheet: rhythm in an EEG signal",
+   "linkedRunIds": [],
+   "linkedEntityIds": [
+    "MODEL-018",
+    "ANALYTIC-WELCH-PSD",
+    "ANALYTIC-MORLET-TF",
+    "DSET-015"
+   ],
+   "content": "# Worksheet: rhythm in an EEG signal\n\n**Question.** At which frequency does the signal repeat?\n\n1. Open `/analytics/import` and choose an EEG example.\n2. Look at the power spectrum and find the highest peak.\n3. Compare the peak with eyes open and eyes closed.\n4. Run `/lab/MODEL-018` and look for the same peak in the simulated EEG.\n\n| Signal | Peak (Hz) | Band |\n|---|---|---|\n| Example, eyes closed | | |\n| Example, eyes open | | |\n| Model, C = 135 | 10.74 | alpha |\n\nThe share of power between 8 and 12 Hz is 0.8889 with C = 135 and 0.1794 with C = 68.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

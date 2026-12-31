@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-081",
-  "name": "Node Degree and Weighted Node Strength",
-  "domain": "Network Science",
-  "latex": "k_i = \\sum_{j=1}^N A_{ij}, \\qquad s_i^{\\mathrm{out}} = \\sum_{j=1}^N W_{ij}, \\qquad s_i^{\\mathrm{in}} = \\sum_{j=1}^N W_{ji}",
-  "mathmlPath": "exports/mathml/eq-081.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-081",
+ "name": "Node Degree and Weighted Node Strength",
+ "domain": "Network Science",
+ "latex": "k_i = \\sum_{j=1}^N A_{ij}, \\qquad s_i^{\\mathrm{out}} = \\sum_{j=1}^N W_{ij}, \\qquad s_i^{\\mathrm{in}} = \\sum_{j=1}^N W_{ji}",
+ "description": "Fundamental local connectivity centrality of brain network node i.",
+ "mathmlPath": "exports/mathml/eq-081.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "k_i",
+   "latex": "k_{i}",
+   "meaning": "Binary degree",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "k_i",
-      "meaning": "Binary degree",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "s_i",
-      "meaning": "Weighted strength",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-RUBINOV-2010"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "s_i",
+   "latex": "s_{i}",
+   "meaning": "Weighted strength",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-RUBINOV-2010"
+ ]
 }

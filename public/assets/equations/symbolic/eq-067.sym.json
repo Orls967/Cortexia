@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-067",
-  "name": "Oja Multiplicatively Normalized Hebbian PCA Rule",
-  "domain": "Plasticity",
-  "latex": "\\tau_w \\frac{d\\mathbf{w}}{dt} = y\\,\\mathbf{x} - \\alpha y^2 \\mathbf{w}",
-  "mathmlPath": "exports/mathml/eq-067.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-067",
+ "name": "Oja Multiplicatively Normalized Hebbian PCA Rule",
+ "domain": "Plasticity",
+ "latex": "\\tau_w \\frac{d\\mathbf{w}}{dt} = y\\,\\mathbf{x} - \\alpha y^2 \\mathbf{w}",
+ "description": "Stabilizes Hebbian learning so weight vector norm converges to 1/sqrt(alpha) along the first principal component.",
+ "mathmlPath": "exports/mathml/eq-067.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "w",
+   "latex": "w",
+   "meaning": "Synaptic weight vector",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "w",
-      "meaning": "Synaptic weight vector",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "x",
-      "meaning": "Input rate vector",
-      "unit": "Hz"
-    },
-    {
-      "symbol": "y",
-      "meaning": "Output w^T x",
-      "unit": "Hz"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-023"
-  ],
-  "references": [
-    "REF-OJA-1982"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "x",
+   "latex": "x",
+   "meaning": "Input rate vector",
+   "unit": "Hz"
+  },
+  {
+   "symbol": "y",
+   "latex": "y",
+   "meaning": "Output w^T x",
+   "unit": "Hz"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-023"
+ ],
+ "references": [
+  "REF-OJA-1982"
+ ]
 }

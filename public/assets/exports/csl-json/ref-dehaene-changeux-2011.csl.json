@@ -1,27 +1,27 @@
 {
-  "id": "REF-DEHAENE-CHANGEUX-2011",
-  "type": "article-journal",
-  "title": "Experimental and theoretical approaches to conscious processing",
-  "author": [
-    {
-      "family": "Dehaene",
-      "given": "S."
-    },
-    {
-      "family": "Changeux",
-      "given": "J. P."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2011
-      ]
-    ]
+ "id": "REF-DEHAENE-CHANGEUX-2011",
+ "type": "article-journal",
+ "title": "Experimental and theoretical approaches to conscious processing",
+ "author": [
+  {
+   "family": "Dehaene",
+   "given": "S."
   },
-  "container-title": "Neuron",
-  "DOI": "10.1016/j.neuron.2011.03.018",
-  "URL": "https://doi.org/10.1016/j.neuron.2011.03.018",
-  "note": "Global Neuronal Workspace hypothesis and late frontoparietal ignition markers",
-  "keyword": "Consciousness, Global Neuronal Workspace"
+  {
+   "family": "Changeux",
+   "given": "J. P."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2011
+   ]
+  ]
+ },
+ "container-title": "Neuron",
+ "DOI": "10.1016/j.neuron.2011.03.018",
+ "URL": "https://doi.org/10.1016/j.neuron.2011.03.018",
+ "note": "Global Neuronal Workspace hypothesis and late frontoparietal ignition markers",
+ "keyword": "Consciousness, Global Neuronal Workspace"
 }

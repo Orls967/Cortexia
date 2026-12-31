@@ -1,27 +1,28 @@
 {
-  "equationId": "EQ-103",
-  "name": "Pearson Sample Linear Correlation Coefficient",
-  "domain": "Statistics",
-  "latex": "r_{xy} = \\frac{\\sum_{i=1}^n (x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum_{i=1}^n (x_i - \\bar{x})^2 \\sum_{i=1}^n (y_i - \\bar{y})^2}} \\in [-1, 1]",
-  "mathmlPath": "exports/mathml/eq-103.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "dimensionless",
-    "rhsUnit": "dimensionless",
-    "consistent": true
-  },
-  "variables": [
-    {
-      "symbol": "r_xy",
-      "meaning": "Pearson correlation",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 1,
-  "relatedModelIds": [
-    "MODEL-028"
-  ],
-  "references": [
-    "REF-RUBINOV-2010"
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-103",
+ "name": "Pearson Sample Linear Correlation Coefficient",
+ "domain": "Statistics",
+ "latex": "r_{xy} = \\frac{\\sum_{i=1}^n (x_i - \\bar{x})(y_i - \\bar{y})}{\\sqrt{\\sum_{i=1}^n (x_i - \\bar{x})^2 \\sum_{i=1}^n (y_i - \\bar{y})^2}} \\in [-1, 1]",
+ "description": "Normalized covariance measuring linear association (explicitly non-causal).",
+ "mathmlPath": "exports/mathml/eq-103.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "dimensionless",
+  "rhsUnit": "dimensionless",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "r_xy",
+   "latex": "r_{\\mathrm{xy}}",
+   "meaning": "Pearson correlation",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-028"
+ ],
+ "references": [
+  "REF-RUBINOV-2010"
+ ]
 }

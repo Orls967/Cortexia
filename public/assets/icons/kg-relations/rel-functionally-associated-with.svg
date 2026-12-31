@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 215 28" width="215" height="28" role="img" aria-label="KG relation FUNCTIONALLY_ASSOCIATED_WITH">
-  <rect x="0.5" y="0.5" width="214" height="27" rx="5" fill="#0D1422" stroke="#1E293B"/>
-  <line x1="10" y1="14" x2="38" y2="14" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5 3"/>
-  <polyline points="36,9.5 43,14 36,18.5" fill="none" stroke="#F59E0B" stroke-width="1.8"/>
-  <text x="50" y="17.5" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">FUNCTIONALLY ASSOCIATED WITH</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 32" width="168" height="32" role="img" aria-label="Works with"><rect x=".5" y=".5" width="167" height="31" rx="7" fill="#0f172a" stroke="#1e293b"/><path d="M14 16H48" stroke="#f43f5e" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M58 16l-11-5.5v11z" fill="#f43f5e"/><text x="68" y="20.5" fill="#f1f5f9" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Works with</text></svg>

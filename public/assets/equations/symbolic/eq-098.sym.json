@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-098",
-  "name": "Spike-Triggered Average (STA) Reverse Correlation",
-  "domain": "Spike Analytics",
-  "latex": "\\mathrm{STA}(\\tau) = \\frac{1}{N_{\\mathrm{sp}}}\\sum_{f=1}^{N_{\\mathrm{sp}}} s(t^{(f)} - \\tau)",
-  "mathmlPath": "exports/mathml/eq-098.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "stimulus_unit",
-    "rhsUnit": "stimulus_unit",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-098",
+ "name": "Spike-Triggered Average (STA) Reverse Correlation",
+ "domain": "Spike Analytics",
+ "latex": "\\mathrm{STA}(\\tau) = \\frac{1}{N_{\\mathrm{sp}}}\\sum_{f=1}^{N_{\\mathrm{sp}}} s(t^{(f)} - \\tau)",
+ "description": "Estimates the linear receptive-field filter of a spiking neuron under white-noise stimulation.",
+ "mathmlPath": "exports/mathml/eq-098.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "stimulus_unit",
+  "rhsUnit": "stimulus_unit",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "STA(tau)",
+   "latex": "\\mathrm{STA}(\\tau)",
+   "meaning": "Average stimulus preceding a spike by lag tau",
+   "unit": "stimulus_unit"
   },
-  "variables": [
-    {
-      "symbol": "STA(tau)",
-      "meaning": "Average stimulus preceding a spike by lag tau",
-      "unit": "stimulus_unit"
-    },
-    {
-      "symbol": "s(t)",
-      "meaning": "Zero-mean stimulus waveform",
-      "unit": "stimulus_unit"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-005"
-  ],
-  "references": [
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "s(t)",
+   "latex": "s(t)",
+   "meaning": "Zero-mean stimulus waveform",
+   "unit": "stimulus_unit"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-005"
+ ],
+ "references": [
+  "REF-DAYAN-2001"
+ ]
 }

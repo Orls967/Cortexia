@@ -1,110 +1,198 @@
 {
-  "schemaVersion": "1.0.0",
-  "format": "cortexia-research-bundle",
-  "provenance": "SYNTHETIC_EDUCATIONAL_SAMPLE",
-  "exportedAt": "2026-12-29T00:00:00.000Z",
-  "runs": [
-    {
-      "runId": "RUN-STARTER-HH-BASE",
-      "modelId": "MODEL-001",
-      "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "g_Na": 120,
-          "g_K": 36,
-          "g_L": 0.3
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "spike_count": 4,
-        "peak_v_mv": 36.2
-      }
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [
+  {
+   "runId": "RUN-HH-CONTROL",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-001",
+   "modelName": "Hodgkin–Huxley",
+   "modelVersion": "1.0.0",
+   "presetId": "step10",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
     },
-    {
-      "runId": "RUN-STARTER-HH-TTX",
-      "modelId": "MODEL-001",
-      "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "g_Na": 0,
-          "g_K": 36,
-          "g_L": 0.3
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "spike_count": 0,
-        "peak_v_mv": -51.4
-      }
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
     },
-    {
-      "runId": "RUN-STARTER-HH-TEA",
-      "modelId": "MODEL-001",
-      "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
-      "timestamp": "2026-12-29T00:00:00.000Z",
-      "status": "COMPLETED",
-      "config": {
-        "solver": "rk4",
-        "dtMs": 0.05,
-        "durationMs": 100,
-        "seed": 42,
-        "params": {
-          "g_Na": 120,
-          "g_K": 6,
-          "g_L": 0.3
-        },
-        "initial": {},
-        "stimulus": {
-          "kind": "step",
-          "amplitude": 10,
-          "startMs": 10,
-          "durationMs": 60
-        }
-      },
-      "metrics": {
-        "spike_count": 1,
-        "peak_v_mv": 41.8
-      }
-    }
-  ],
-  "notebooks": [
-    {
-      "id": "nb-starter-hh-ttx-tea-pharmacology",
-      "title": "HH Pharmacology: Baseline vs TTX (g_Na Block) vs TEA (g_K Block)",
-      "updatedAt": "2026-12-29T00:00:00.000Z",
-      "linkedEntityIds": [
-        "ANAT-NEOCORTEX-L456",
-        "MOL-CH-NAV1-1",
-        "MOL-CH-KV1-1",
-        "MODEL-001",
-        "EXP-005"
-      ],
-      "content": "# HH Pharmacology: Baseline vs TTX (g_Na Block) vs TEA (g_K Block)\n\n## Objective\nReproducible educational starter notebook for **MODEL-001** (Hodgkin-Huxley Conductance-Based Membrane Model).\n\n## Method\nLoad any recorded run via **Reproduce** in ENV-05 Research to re-execute the exact solver, `dt`, and deterministic seed (`42`).\n\n*Educational & computational research use only; non-clinical.*\n"
-    }
-  ]
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 100,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 7,
+    "firingRateHz": 68.0916037564413,
+    "firstSpikeLatencyMs": 1.8991181726809945,
+    "cvIsi": 0.007859625489836998,
+    "adaptationRatio": 0.9808811508094564,
+    "peakVoltageMv": 40.26032215877746,
+    "minVoltageMv": -75.07813727574569,
+    "gateMin": 0.016049471226470147,
+    "gateMax": 0.9941695098935989
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-HH-TTX",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-001",
+   "modelName": "Hodgkin–Huxley",
+   "modelVersion": "1.0.0",
+   "presetId": "step10",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 24,
+     "g_K_max": 36,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 100,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 0,
+    "firingRateHz": 0,
+    "peakVoltageMv": -52.58581554422997,
+    "minVoltageMv": -66.1409333732986,
+    "gateMin": 0.04624482748720346,
+    "gateMax": 0.6108183457925943
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  },
+  {
+   "runId": "RUN-HH-TEA",
+   "experimentType": "SINGLE_RUN",
+   "modelId": "MODEL-001",
+   "modelName": "Hodgkin–Huxley",
+   "modelVersion": "1.0.0",
+   "presetId": "step10",
+   "config": {
+    "params": {
+     "C_m": 1,
+     "g_Na_max": 120,
+     "g_K_max": 9,
+     "g_L": 0.3,
+     "E_Na": 50,
+     "E_K": -77,
+     "E_L": -54.387,
+     "T_celsius": 6.3
+    },
+    "initial": {
+     "V": -65,
+     "m": 0.05293,
+     "h": 0.59612,
+     "n": 0.31768
+    },
+    "stimulus": {
+     "kind": "step",
+     "amplitude": 10,
+     "baseline": 0,
+     "startMs": 5,
+     "durationMs": 1000000000,
+     "pulseWidthMs": 1,
+     "pulseIntervalMs": 20,
+     "pulseCount": 2,
+     "laterPulseScale": 1,
+     "frequencyHz": 10,
+     "sigma": 0,
+     "tauMs": 5
+    },
+    "solver": "SOLVER-RK4",
+    "dtMs": 0.01,
+    "durationMs": 100,
+    "seed": 42
+   },
+   "metrics": {
+    "spikeCount": 10,
+    "firingRateHz": 95.01639621042841,
+    "firstSpikeLatencyMs": -1.9778379569902103,
+    "cvIsi": 0.019614017658573377,
+    "adaptationRatio": 0.9438344335974084,
+    "peakVoltageMv": 46.27786024159185,
+    "minVoltageMv": -70.69397159797701,
+    "gateMin": 0.027546911345678042,
+    "gateMax": 0.998004469169554
+   },
+   "status": "COMPLETED",
+   "elapsedMs": 0,
+   "createdAt": "2026-12-31T00:00:00.000Z",
+   "notes": []
+  }
+ ],
+ "notebooks": [
+  {
+   "id": "nb-starter-hh-ttx-tea-pharmacology",
+   "title": "What happens when a channel is blocked?",
+   "linkedRunIds": [
+    "RUN-HH-CONTROL",
+    "RUN-HH-TTX",
+    "RUN-HH-TEA"
+   ],
+   "linkedEntityIds": [
+    "MODEL-001",
+    "EXP-001",
+    "MOL-CH-NAV"
+   ],
+   "content": "# What happens when a channel is blocked?\n\nThree runs of the same membrane with the same current (10 µA/cm²). Only one conductance changes.\n\n| Run | Spikes | Rate (Hz) | Peak (mV) | Lowest voltage (mV) |\n|---|---|---|---|---|\n| Control | 7 | 68.09 | 40.26 | -75.08 |\n| Sodium channels blocked by 80 % (TTX) | 0 | 0 | -52.59 | -66.14 |\n| Potassium channels blocked by 75 % (TEA) | 10 | 95.02 | 46.28 | -70.69 |\n\n**Read it like this**\n\n- Without enough sodium channels the membrane cannot fire.\n- With few potassium channels the spikes are higher and follow each other faster, and the voltage falls less deeply after each one.\n\n**Try next:** press Reproduce on a run, change the block, and find the smallest sodium conductance that still gives a spike.",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

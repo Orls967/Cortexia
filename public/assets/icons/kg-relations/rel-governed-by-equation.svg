@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 28" width="170" height="28" role="img" aria-label="KG relation GOVERNED_BY_EQUATION">
-  <rect x="0.5" y="0.5" width="169" height="27" rx="5" fill="#0D1422" stroke="#1E293B"/>
-  <line x1="10" y1="14" x2="38" y2="14" stroke="#A855F7" stroke-width="2" stroke-dasharray="6 2"/>
-  <polygon points="44,14 36,9.5 36,18.5" fill="#A855F7"/>
-  <text x="50" y="17.5" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">GOVERNED BY EQUATION</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 197 32" width="197" height="32" role="img" aria-label="Calculated with"><rect x=".5" y=".5" width="196" height="31" rx="7" fill="#0f172a" stroke="#1e293b"/><path d="M14 16H48" stroke="#a3e635" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M58 16l-11-5.5v11z" fill="#a3e635"/><text x="68" y="20.5" fill="#f1f5f9" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Calculated with</text></svg>

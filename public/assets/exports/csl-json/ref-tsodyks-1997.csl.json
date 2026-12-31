@@ -1,27 +1,27 @@
 {
-  "id": "REF-TSODYKS-1997",
-  "type": "article-journal",
-  "title": "The neural code between neocortical pyramidal neurons depends on neurotransmitter release probability",
-  "author": [
-    {
-      "family": "Tsodyks",
-      "given": "M. V."
-    },
-    {
-      "family": "Markram",
-      "given": "H."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1997
-      ]
-    ]
+ "id": "REF-TSODYKS-1997",
+ "type": "article-journal",
+ "title": "The neural code between neocortical pyramidal neurons depends on neurotransmitter release probability",
+ "author": [
+  {
+   "family": "Tsodyks",
+   "given": "M. V."
   },
-  "container-title": "Proceedings of the National Academy of Sciences",
-  "DOI": "10.1073/pnas.94.2.719",
-  "URL": "https://doi.org/10.1073/pnas.94.2.719",
-  "note": "Tsodyks-Markram short-term synaptic depression and facilitation equations",
-  "keyword": "Short-Term Plasticity, Synaptic Depression"
+  {
+   "family": "Markram",
+   "given": "H."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1997
+   ]
+  ]
+ },
+ "container-title": "Proceedings of the National Academy of Sciences",
+ "DOI": "10.1073/pnas.94.2.719",
+ "URL": "https://doi.org/10.1073/pnas.94.2.719",
+ "note": "Tsodyks-Markram short-term synaptic depression and facilitation equations",
+ "keyword": "Short-Term Plasticity, Synaptic Depression"
 }

@@ -1,17 +1,40 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-011",
-  "name": "DSET-011",
-  "description": "High-precision reference traces of V(t), m(t), h(t), n(t), I_Na(t), and I_K(t) at 6.3 C for solver verification.",
-  "license": "CC-BY-4.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-011",
+ "identifier": "DSET-011",
+ "name": "Hodgkin-Huxley (1952) Squid Giant Axon Reference Action Potential Benchmark",
+ "description": "High-precision reference traces of V(t), m(t), h(t), n(t), I_Na(t), and I_K(t) at 6.3 C for solver verification.",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "isBasedOn": "ModelDB",
+ "creditText": "Hodgkin & Huxley (1952) J. Physiol. / ModelDB reference benchmark trace (McDougal et al., 2017).",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Calculated with the CORTEXIA Hodgkin-Huxley model at 6.3 °C with the parameters of the 1952 paper.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Membrane potential",
+   "description": "1 trace × 301 samples"
+  },
+  {
+   "@type": "PropertyValue",
+   "name": "Gating variables",
+   "description": "3 traces × 301 samples"
+  }
+ ],
+ "measurementTechnique": "JSON, values as in an NWB file",
+ "citation": [
+  "REF-HH-1952",
+  "REF-MCDOUGAL-2017"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-011.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

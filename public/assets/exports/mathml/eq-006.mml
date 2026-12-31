@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-006 Passive Membrane Time Constant: Characteristic exponential relaxation time of passive membrane voltage.">
-  <semantics>
-    <mrow><mrow><msub><mi>τ</mi><mi>m</mi></msub></mrow><mo>=</mo><mrow><msub><mi>R</mi><mi>m</mi></msub><msub><mi>C</mi><mi>m</mi></msub><mo>=</mo><mo>/</mo><msub><mi>C</mi><mi>m</mi></msub><msub><mi>g</mi><mi>L</mi></msub></mrow></mrow>
-    <annotation encoding="application/x-tex">\tau_m = R_m C_m = \frac{C_m}{g_L}</annotation>
-  </semantics>
-</math>
+<math alttext="Passive Membrane Time Constant: Characteristic exponential relaxation time of passive membrane voltage." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><msub><mi>τ</mi><mi>m</mi></msub><mo>=</mo><msub><mi>R</mi><mi>m</mi></msub><msub><mi>C</mi><mi>m</mi></msub><mo>=</mo><mfrac><msub><mi>C</mi><mi>m</mi></msub><msub><mi>g</mi><mi>L</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\tau_m = R_m C_m = \frac{C_m}{g_L}</annotation></semantics></math>

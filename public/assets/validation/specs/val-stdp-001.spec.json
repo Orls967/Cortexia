@@ -1,30 +1,34 @@
 {
-  "validationCaseId": "VAL-STDP-001",
-  "modelId": "MODEL-024",
-  "modelName": "Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP)",
-  "defaultSolver": "SOLVER-HYBRID-SPIKE",
-  "defaultDtMs": 0.1,
-  "maxSafeDtMs": 0.5,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-STDP-001",
+ "title": "Pair-based STDP window",
+ "modelIds": [
+  "MODEL-024",
+  "MODEL-025"
+ ],
+ "level": "LEVEL_2_NUMERICAL",
+ "condition": "60 spike pairs swept across relative timing Delta_t in [-100, +100] ms",
+ "expected": "Simulated trace-based weight update matches analytical Bi & Poo exponential window EQ-069.",
+ "tolerance": "Max absolute discrepancy < 1e-6",
+ "referenceId": "REF-BI-POO-1998",
+ "checks": [
+  {
+   "label": "max |trace-rule window − analytic window|",
+   "criterion": "value < 0.000001",
+   "measured": "5.551e-17",
+   "passed": true
   },
-  "references": [
-    "REF-BI-POO-1998",
-    "REF-GERSTNER-2014"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "pre-before-post pairing: weight change",
+   "criterion": "value > 0 %",
+   "measured": "65.73 %",
+   "passed": true
+  },
+  {
+   "label": "post-before-pre pairing: weight change",
+   "criterion": "value < 0 %",
+   "measured": "-93.89 %",
+   "passed": true
+  }
+ ]
 }

@@ -1,385 +1,307 @@
 {
-  "hubId": "REF-DAYAN-2001",
-  "hubLabel": "Dayan, P., & Abbott, L. F. (2001)",
-  "category": "SCIENTIFIC_REFERENCE",
-  "scale": "L9",
-  "totalDegree": 58,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "REF-DAYAN-2001",
+ "hubLabel": "Dayan, P., & Abbott, L. F. (2001)",
+ "category": "SCIENTIFIC_REFERENCE",
+ "scale": "L9",
+ "totalLinks": 58,
+ "groups": [
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "in",
+   "count": 58,
+   "nodes": [
     {
-      "id": "REF-DAYAN-2001",
-      "label": "Dayan, P., & Abbott, L. F. (2001)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "MECH-005",
+     "label": "Membrane Capacitive Charging & RC Low-Pass Filtering",
+     "category": "PHYSIOLOGICAL_MECHANISM"
     },
     {
-      "id": "MECH-005",
-      "label": "Membrane Capacitive Charging & RC Low-Pass Filtering",
-      "category": "PHYSIOLOGICAL_MECHANISM",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "COG-LEARNING",
+     "label": "Multi-Mechanism Neural Learning (Hebbian, Error-Driven & Reinforcement)",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "COG-LEARNING",
-      "label": "Multi-Mechanism Neural Learning (Hebbian, Error-Driven & Reinforcement)",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "DOM-THEORY",
+     "label": "Theoretical & Mathematical Neuroscience",
+     "category": "COGNITIVE_CONCEPT"
     },
     {
-      "id": "DOM-THEORY",
-      "label": "Theoretical & Mathematical Neuroscience",
-      "category": "COGNITIVE_CONCEPT",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "EQ-010",
+     "label": "Multi-Compartment Coupled Membrane ODE",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-010",
-      "label": "Multi-Compartment Coupled Membrane ODE",
-      "category": "EQUATION",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "EQ-017",
+     "label": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-017",
-      "label": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
-      "category": "EQUATION",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "EQ-018",
+     "label": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-018",
-      "label": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
-      "category": "EQUATION",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "EQ-019",
+     "label": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-019",
-      "label": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
-      "category": "EQUATION",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "EQ-024",
+     "label": "Connor-Stevens Transient A-Type Potassium Current (I_A)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-024",
-      "label": "Connor-Stevens Transient A-Type Potassium Current (I_A)",
-      "category": "EQUATION",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "EQ-027",
+     "label": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-027",
-      "label": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF) ODE",
-      "category": "EQUATION",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "EQ-029",
+     "label": "Analytical CUBA-LIF Steady-State f-I Curve",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-029",
-      "label": "Analytical CUBA-LIF Steady-State f-I Curve",
-      "category": "EQUATION",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "EQ-039",
+     "label": "Single-Exponential Current-Based Synaptic Filter",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-039",
-      "label": "Single-Exponential Current-Based Synaptic Filter",
-      "category": "EQUATION",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "EQ-040",
+     "label": "Alpha-Function Postsynaptic Conductance Kernel",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-040",
-      "label": "Alpha-Function Postsynaptic Conductance Kernel",
-      "category": "EQUATION",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "EQ-066",
+     "label": "Basic Rate-Based Correlation Hebbian Learning Rule",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-066",
-      "label": "Basic Rate-Based Correlation Hebbian Learning Rule",
-      "category": "EQUATION",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "EQ-076",
+     "label": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-076",
-      "label": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
-      "category": "EQUATION",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "EQ-094",
+     "label": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-094",
-      "label": "Mean Firing Rate and Gaussian-Smoothed Population Rate",
-      "category": "EQUATION",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "EQ-095",
+     "label": "Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-095",
-      "label": "Inter-Spike Interval Coefficient of Variation (CV_ISI and Local CV2)",
-      "category": "EQUATION",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "EQ-096",
+     "label": "Fano Factor of Spike-Count Variability",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-096",
-      "label": "Fano Factor of Spike-Count Variability",
-      "category": "EQUATION",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "EQ-097",
+     "label": "Peri-Stimulus Time Histogram (PSTH)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-097",
-      "label": "Peri-Stimulus Time Histogram (PSTH)",
-      "category": "EQUATION",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "EQ-098",
+     "label": "Spike-Triggered Average (STA) Reverse Correlation",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-098",
-      "label": "Spike-Triggered Average (STA) Reverse Correlation",
-      "category": "EQUATION",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "EQ-099",
+     "label": "Normalized Spike-Train Cross-Correlogram (CCG)",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-099",
-      "label": "Normalized Spike-Train Cross-Correlogram (CCG)",
-      "category": "EQUATION",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "EQ-107",
+     "label": "Normalized Local Parameter Sensitivity Index",
+     "category": "EQUATION"
     },
     {
-      "id": "EQ-107",
-      "label": "Normalized Local Parameter Sensitivity Index",
-      "category": "EQUATION",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "PARAM-013",
+     "label": "g_A_max (Connor-Stevens A-Current Conductance)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-013",
-      "label": "g_A_max (Connor-Stevens A-Current Conductance)",
-      "category": "PARAMETER",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "PARAM-014",
+     "label": "E_A (A-Current Reversal Potential)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-014",
-      "label": "E_A (A-Current Reversal Potential)",
-      "category": "PARAMETER",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "PARAM-018",
+     "label": "tau_m_LIF (LIF Membrane Time Constant)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-018",
-      "label": "tau_m_LIF (LIF Membrane Time Constant)",
-      "category": "PARAMETER",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "PARAM-019",
+     "label": "R_m_LIF (LIF Membrane Input Resistance)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-019",
-      "label": "R_m_LIF (LIF Membrane Input Resistance)",
-      "category": "PARAMETER",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "PARAM-020",
+     "label": "V_th_LIF (LIF Spike Threshold Potential)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-020",
-      "label": "V_th_LIF (LIF Spike Threshold Potential)",
-      "category": "PARAMETER",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "PARAM-021",
+     "label": "V_reset_LIF (LIF Post-Spike Reset Potential)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-021",
-      "label": "V_reset_LIF (LIF Post-Spike Reset Potential)",
-      "category": "PARAMETER",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "PARAM-022",
+     "label": "tau_ref_LIF (LIF Absolute Refractory Period)",
+     "category": "PARAMETER"
     },
     {
-      "id": "PARAM-022",
-      "label": "tau_ref_LIF (LIF Absolute Refractory Period)",
-      "category": "PARAMETER",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "PARAM-038",
+     "label": "tau_syn_cuba (Current-Synapse Exponential Decay Constant)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-039",
+     "label": "w_syn_cuba (Current-Synapse Postsynaptic Amplitude)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-040",
+     "label": "g_max_alpha (Alpha-Synapse Peak Conductance)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-041",
+     "label": "tau_alpha (Alpha-Synapse Time-to-Peak Constant)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-061",
+     "label": "p_ff_SNN (Feedforward SNN Inter-Layer Connection Probability)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-062",
+     "label": "J_ff_SNN (Feedforward Synaptic Weight J_ff)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "MODEL-001",
+     "label": "Hodgkin-Huxley Conductance-Based Membrane Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-003",
+     "label": "Connor-Stevens Transient A-Current Conductance Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-005",
+     "label": "Current-Based Leaky Integrate-and-Fire (CUBA-LIF)",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-010",
+     "label": "Passive Cable & Multi-Compartment Rall Dendritic Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-011",
+     "label": "Single-Exponential Current-Based Synapse",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-012",
+     "label": "Alpha-Function Postsynaptic Conductance Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-020",
+     "label": "Feedforward Spiking Cascade / Synfire Network",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "MODEL-023",
+     "label": "Rate-Based Hebbian, Oja PCA & BCM Plasticity Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "EXP-007",
+     "label": "Hodgkin-Huxley Local Parameter Sensitivity Matrix",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-008",
+     "label": "Numerical Solver Stability & Convergence Comparison (FE vs RK4 vs Rush-Larsen)",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-010",
+     "label": "Connor-Stevens A-Current Linearization of Low-Frequency Firing",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-012",
+     "label": "CUBA-LIF Analytical vs Numerical f-I Curve Verification",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-017",
+     "label": "Ornstein-Uhlenbeck Colored Synaptic Noise Spike-Timing Reliability",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-021",
+     "label": "Current-Based vs Conductance-Based Synaptic Saturation",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-029",
+     "label": "Feedforward Synfire Pulse-Packet Survival vs Dispersion Map",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "ANALYTIC-009",
+     "label": "Spike Train Raster & Gaussian-Kernel Population Firing Rate",
+     "category": "EQUATION"
+    },
+    {
+     "id": "ANALYTIC-010",
+     "label": "Inter-Spike Interval (ISI) Histogram, CV_ISI & Local CV2",
+     "category": "EQUATION"
+    },
+    {
+     "id": "ANALYTIC-011",
+     "label": "Fano Factor Spike-Count Variability Analysis",
+     "category": "EQUATION"
+    },
+    {
+     "id": "ANALYTIC-012",
+     "label": "Peri-Stimulus Time Histogram (PSTH)",
+     "category": "EQUATION"
+    },
+    {
+     "id": "ANALYTIC-013",
+     "label": "Spike-Triggered Average (STA) Linear Filter Estimation",
+     "category": "EQUATION"
+    },
+    {
+     "id": "ANALYTIC-014",
+     "label": "Spike-Train Cross-Correlogram (CCG) & Auto-Correlogram (ACG)",
+     "category": "EQUATION"
+    },
+    {
+     "id": "ANALYTIC-025",
+     "label": "Nonlinear Least-Squares Parameter Estimation & Local Sensitivity Index",
+     "category": "EQUATION"
+    },
+    {
+     "id": "DSET-020",
+     "label": "CORTEXIA Synthetic Ground-Truth Poisson, Refractory & Gamma-Modulated Spike Trains",
+     "category": "DATASET"
+    },
+    {
+     "id": "DSET-021",
+     "label": "CORTEXIA Synthetic White-Noise Stimulus & LIF Spike-Triggered Average (STA) Benchmark",
+     "category": "DATASET"
     }
-  ],
-  "edges": [
-    {
-      "source": "MECH-005",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "COG-LEARNING",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "DOM-THEORY",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-010",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-017",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-018",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-019",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-024",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-027",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-029",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-039",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-040",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-066",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-076",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-094",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-095",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-096",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-097",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-098",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-099",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "EQ-107",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-013",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-014",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-018",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-019",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-020",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-021",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "PARAM-022",
-      "target": "REF-DAYAN-2001",
-      "relationType": "DOCUMENTED_BY"
-    }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  }
+ ]
 }

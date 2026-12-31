@@ -1,30 +1,33 @@
 {
-  "validationCaseId": "VAL-HH-003",
-  "modelId": "MODEL-001",
-  "modelName": "Hodgkin-Huxley Conductance-Based Membrane Model",
-  "defaultSolver": "SOLVER-RK4",
-  "defaultDtMs": 0.01,
-  "maxSafeDtMs": 0.025,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.001,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-HH-003",
+ "title": "Hodgkin–Huxley absolute refractory block",
+ "modelIds": [
+  "MODEL-001"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "Paired suprathreshold pulses separated by Delta_t = 1.2 ms during absolute refractory period",
+ "expected": "Second pulse fails to evoke regenerative upstroke due to h-gate inactivation.",
+ "tolerance": "Second pulse peak dV/dt suppressed > 80%",
+ "referenceId": "REF-HH-1952",
+ "checks": [
+  {
+   "label": "spikes evoked by the pulse pair",
+   "criterion": "value = 1",
+   "measured": "1",
+   "passed": true
   },
-  "references": [
-    "REF-HH-1952",
-    "REF-DAYAN-2001"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "suppression of the second upstroke (dV/dt peak)",
+   "criterion": "value > 80 %",
+   "measured": "99.62 %",
+   "passed": true
+  },
+  {
+   "label": "control: spikes with a 25 ms interval",
+   "criterion": "value = 2",
+   "measured": "2",
+   "passed": true
+  }
+ ]
 }

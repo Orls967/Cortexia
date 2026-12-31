@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-088",
-  "name": "Linear-Phase Windowed-Sinc FIR Filter Convolution",
-  "domain": "Signal Processing",
-  "latex": "y[n] = \\sum_{k=0}^{M} b_k x[n - k]",
-  "mathmlPath": "exports/mathml/eq-088.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "uV",
-    "rhsUnit": "uV",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-088",
+ "name": "Linear-Phase Windowed-Sinc FIR Filter Convolution",
+ "domain": "Signal Processing",
+ "latex": "y[n] = \\sum_{k=0}^{M} b_k x[n - k]",
+ "description": "Finite impulse response convolution guaranteeing constant group delay across all frequencies.",
+ "mathmlPath": "exports/mathml/eq-088.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "uV",
+  "rhsUnit": "uV",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "y[n]",
+   "latex": "y[n]",
+   "meaning": "Filtered output sample",
+   "unit": "uV"
   },
-  "variables": [
-    {
-      "symbol": "y[n]",
-      "meaning": "Filtered output sample",
-      "unit": "uV"
-    },
-    {
-      "symbol": "b_k",
-      "meaning": "Symmetric FIR tap coefficients",
-      "unit": "dimensionless"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-018"
-  ],
-  "references": [
-    "REF-WELCH-1967"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "b_k",
+   "latex": "b_{k}",
+   "meaning": "Symmetric FIR tap coefficients",
+   "unit": "dimensionless"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-018"
+ ],
+ "references": [
+  "REF-WELCH-1967"
+ ]
 }

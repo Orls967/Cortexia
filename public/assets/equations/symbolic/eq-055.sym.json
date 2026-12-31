@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-055",
-  "name": "Jansen-Rit Postsynaptic Potential Second-Order ODE Operator",
-  "domain": "Neural Mass",
-  "latex": "\\ddot{y}_k(t) + 2a\\dot{y}_k(t) + a^2 y_k(t) = A a\\,\\mathrm{Sigm}(v_k(t))",
-  "mathmlPath": "exports/mathml/eq-055.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "mV/s^2",
-    "rhsUnit": "mV/s^2",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-055",
+ "name": "Jansen-Rit Postsynaptic Potential Second-Order ODE Operator",
+ "domain": "Neural Mass",
+ "latex": "\\ddot{y}_k(t) + 2a\\dot{y}_k(t) + a^2 y_k(t) = A a\\,\\mathrm{Sigm}(v_k(t))",
+ "description": "Second-order linear differential operator converting firing rates into alpha-kernel PSPs.",
+ "mathmlPath": "exports/mathml/eq-055.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "mV/s^2",
+  "rhsUnit": "mV/s^2",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "y_k",
+   "latex": "y_{k}",
+   "meaning": "Postsynaptic membrane potential",
+   "unit": "mV"
   },
-  "variables": [
-    {
-      "symbol": "y_k",
-      "meaning": "Postsynaptic membrane potential",
-      "unit": "mV"
-    },
-    {
-      "symbol": "A",
-      "meaning": "Max EPSP/IPSP amplitude",
-      "unit": "mV"
-    },
-    {
-      "symbol": "a",
-      "meaning": "Inverse synaptic time constant",
-      "unit": "1/s"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-018"
-  ],
-  "references": [
-    "REF-JANSEN-RIT-1995"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "A",
+   "latex": "A",
+   "meaning": "Max EPSP/IPSP amplitude",
+   "unit": "mV"
+  },
+  {
+   "symbol": "a",
+   "latex": "a",
+   "meaning": "Inverse synaptic time constant",
+   "unit": "1/s"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-018"
+ ],
+ "references": [
+  "REF-JANSEN-RIT-1995"
+ ]
 }

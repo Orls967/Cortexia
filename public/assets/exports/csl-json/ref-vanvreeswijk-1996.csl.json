@@ -1,27 +1,27 @@
 {
-  "id": "REF-VANVREESWIJK-1996",
-  "type": "article-journal",
-  "title": "Chaos in neuronal networks with balanced excitatory and inhibitory activity",
-  "author": [
-    {
-      "family": "van Vreeswijk",
-      "given": "C."
-    },
-    {
-      "family": "Sompolinsky",
-      "given": "H."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1996
-      ]
-    ]
+ "id": "REF-VANVREESWIJK-1996",
+ "type": "article-journal",
+ "title": "Chaos in neuronal networks with balanced excitatory and inhibitory activity",
+ "author": [
+  {
+   "family": "van Vreeswijk",
+   "given": "C."
   },
-  "container-title": "Science",
-  "DOI": "10.1126/science.274.5293.1724",
-  "URL": "https://doi.org/10.1126/science.274.5293.1724",
-  "note": "Theoretical foundation of fluctuation-driven balanced excitatory and inhibitory cortical dynamics",
-  "keyword": "Balanced Networks, Asynchronous Irregular"
+  {
+   "family": "Sompolinsky",
+   "given": "H."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1996
+   ]
+  ]
+ },
+ "container-title": "Science",
+ "DOI": "10.1126/science.274.5293.1724",
+ "URL": "https://doi.org/10.1126/science.274.5293.1724",
+ "note": "Theoretical foundation of fluctuation-driven balanced excitatory and inhibitory cortical dynamics",
+ "keyword": "Balanced Networks, Asynchronous Irregular"
 }

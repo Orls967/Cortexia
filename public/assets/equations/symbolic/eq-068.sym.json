@@ -1,32 +1,34 @@
 {
-  "equationId": "EQ-068",
-  "name": "Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule",
-  "domain": "Plasticity",
-  "latex": "\\tau_w \\frac{d\\mathbf{w}}{dt} = y(y - \\theta_M)\\mathbf{x}, \\qquad \\tau_\\theta \\frac{d\\theta_M}{dt} = y^2 - \\theta_M",
-  "mathmlPath": "exports/mathml/eq-068.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-068",
+ "name": "Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule",
+ "domain": "Plasticity",
+ "latex": "\\tau_w \\frac{d\\mathbf{w}}{dt} = y(y - \\theta_M)\\mathbf{x}, \\qquad \\tau_\\theta \\frac{d\\theta_M}{dt} = y^2 - \\theta_M",
+ "description": "Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M).",
+ "mathmlPath": "exports/mathml/eq-068.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "theta_M",
+   "latex": "\\theta_{M}",
+   "meaning": "Modification threshold",
+   "unit": "Hz^2"
   },
-  "variables": [
-    {
-      "symbol": "theta_M",
-      "meaning": "Modification threshold",
-      "unit": "Hz^2"
-    },
-    {
-      "symbol": "tau_theta",
-      "meaning": "Threshold sliding time constant",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 2,
-  "relatedModelIds": [
-    "MODEL-023"
-  ],
-  "references": [
-    "REF-BCM-1982"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "tau_theta",
+   "latex": "\\tau_{\\theta}",
+   "meaning": "Threshold sliding time constant",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-023"
+ ],
+ "references": [
+  "REF-BCM-1982"
+ ]
 }

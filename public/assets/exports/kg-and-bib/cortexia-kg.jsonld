@@ -1,7 +1,7 @@
 {
   "@context": {
     "schema": "https://schema.org/",
-    "cortexia": "https://cortexia.neuro/vocab#",
+    "cortexia": "https://orls967.github.io/Cortexia/knowledge/",
     "id": "@id",
     "type": "@type",
     "label": "schema:name",
@@ -17,7 +17,7 @@
     },
     "relationType": "cortexia:relationType"
   },
-  "@id": "https://cortexia.neuro/graph/v1.0.0",
+  "@id": "https://orls967.github.io/Cortexia/knowledge/graph",
   "schema:name": "CORTEXIA Scientific Knowledge Graph",
   "cortexia:nodeCount": 774,
   "cortexia:edgeCount": 3451,

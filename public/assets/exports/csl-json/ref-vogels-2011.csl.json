@@ -1,27 +1,39 @@
 {
-  "id": "REF-VOGELS-2011",
-  "type": "article-journal",
-  "title": "Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks",
-  "author": [
-    {
-      "family": "Vogels",
-      "given": "T. P., Sprekeler, H., Zenke, F., Clopath, C."
-    },
-    {
-      "family": "Gerstner",
-      "given": "W."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2011
-      ]
-    ]
+ "id": "REF-VOGELS-2011",
+ "type": "article-journal",
+ "title": "Inhibitory plasticity balances excitation and inhibition in sensory pathways and memory networks",
+ "author": [
+  {
+   "family": "Vogels",
+   "given": "T. P."
   },
-  "container-title": "Science",
-  "DOI": "10.1126/science.1211095",
-  "URL": "https://doi.org/10.1126/science.1211095",
-  "note": "Symmetric inhibitory STDP rule stabilizing cortical E/I balance around target firing rate",
-  "keyword": "Inhibitory Plasticity, E/I Balance"
+  {
+   "family": "Sprekeler",
+   "given": "H."
+  },
+  {
+   "family": "Zenke",
+   "given": "F."
+  },
+  {
+   "family": "Clopath",
+   "given": "C."
+  },
+  {
+   "family": "Gerstner",
+   "given": "W."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2011
+   ]
+  ]
+ },
+ "container-title": "Science",
+ "DOI": "10.1126/science.1211095",
+ "URL": "https://doi.org/10.1126/science.1211095",
+ "note": "Symmetric inhibitory STDP rule stabilizing cortical E/I balance around target firing rate",
+ "keyword": "Inhibitory Plasticity, E/I Balance"
 }

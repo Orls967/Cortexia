@@ -1,385 +1,582 @@
 {
-  "hubId": "REF-KANDEL-2021",
-  "hubLabel": "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (2021)",
-  "category": "SCIENTIFIC_REFERENCE",
-  "scale": "L9",
-  "totalDegree": 113,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "REF-KANDEL-2021",
+ "hubLabel": "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (2021)",
+ "category": "SCIENTIFIC_REFERENCE",
+ "scale": "L9",
+ "totalLinks": 113,
+ "groups": [
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "in",
+   "count": 113,
+   "nodes": [
     {
-      "id": "REF-KANDEL-2021",
-      "label": "Kandel, E. R., Koester, J. D., Mack, S. H., & Siegelbaum, S. A. (2021)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ASSET-SPINAL-CORD-3D",
+     "label": "Spinal Cord Cross-Section & Longitudinal Tract Assembly",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-SPINAL-CORD-3D",
-      "label": "Spinal Cord Cross-Section & Longitudinal Tract Assembly",
-      "category": "ASSET_3D",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ASSET-CRANIAL-NERVES-3D",
+     "label": "Twelve Cranial Nerves (CN I–XII), Retina & Cochlea Sensory Organs",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-CRANIAL-NERVES-3D",
-      "label": "Twelve Cranial Nerves (CN I–XII), Retina & Cochlea Sensory Organs",
-      "category": "ASSET_3D",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ASSET-PNS-OVERVIEW",
+     "label": "Peripheral Nervous System (DRG, Sympathetic Chain & Parasympathetic/Enteric Plexuses)",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-PNS-OVERVIEW",
-      "label": "Peripheral Nervous System (DRG, Sympathetic Chain & Parasympathetic/Enteric Plexuses)",
-      "category": "ASSET_3D",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ASSET-NEURON-CEREBELLAR-3D",
+     "label": "Cerebellar Purkinje, Granule & Golgi Cellular Assembly",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-NEURON-CEREBELLAR-3D",
-      "label": "Cerebellar Purkinje, Granule & Golgi Cellular Assembly",
-      "category": "ASSET_3D",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ASSET-AIS-NODE-RANVIER-3D",
+     "label": "Axon Initial Segment (AIS), Myelin Internode & Node of Ranvier Cutaway",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-AIS-NODE-RANVIER-3D",
-      "label": "Axon Initial Segment (AIS), Myelin Internode & Node of Ranvier Cutaway",
-      "category": "ASSET_3D",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ASSET-DENDRITIC-SPINE-3D",
+     "label": "Dendritic Spine & Postsynaptic Density (PSD-95 / Actin / Spine Apparatus) Cutaway",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-DENDRITIC-SPINE-3D",
-      "label": "Dendritic Spine & Postsynaptic Density (PSD-95 / Actin / Spine Apparatus) Cutaway",
-      "category": "ASSET_3D",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ASSET-AXONAL-TRANSPORT-3D",
+     "label": "Microtubule Track with Kinesin (Anterograde) & Dynein (Retrograde) Cargo Transport",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-AXONAL-TRANSPORT-3D",
-      "label": "Microtubule Track with Kinesin (Anterograde) & Dynein (Retrograde) Cargo Transport",
-      "category": "ASSET_3D",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ASSET-ELECTRICAL-GAP-3D",
+     "label": "Electrical Synapse Connexon (Cx36) Gap-Junction Plaque",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-ELECTRICAL-GAP-3D",
-      "label": "Electrical Synapse Connexon (Cx36) Gap-Junction Plaque",
-      "category": "ASSET_3D",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ASSET-INTRACELLULAR-CASCADE-3D",
+     "label": "Postsynaptic Ca2+ / Calmodulin / CaMKII vs Calcineurin & cAMP/PKA/CREB Signaling Scene",
+     "category": "ASSET_3D"
     },
     {
-      "id": "ASSET-INTRACELLULAR-CASCADE-3D",
-      "label": "Postsynaptic Ca2+ / Calmodulin / CaMKII vs Calcineurin & cAMP/PKA/CREB Signaling Scene",
-      "category": "ASSET_3D",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-NERVOUS-SYSTEM",
+     "label": "Human Nervous System",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NERVOUS-SYSTEM",
-      "label": "Human Nervous System",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-PNS",
+     "label": "Peripheral Nervous System",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PNS",
-      "label": "Peripheral Nervous System",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-NEOCORTEX-L23",
+     "label": "Neocortical Supragranular Layers (Layers I–III)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NEOCORTEX-L23",
-      "label": "Neocortical Supragranular Layers (Layers I–III)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "ANAT-NEOCORTEX-L456",
+     "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NEOCORTEX-L456",
-      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "ANAT-MENINGES-BBB",
+     "label": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-MENINGES-BBB",
-      "label": "Cranial Meninges (Dura, Arachnoid, Pia) & Blood-Brain Barrier",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "ANAT-SPINAL-DORSAL-HORN",
+     "label": "Spinal Cord Dorsal Horn (Rexed Laminae I–VI)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINAL-DORSAL-HORN",
-      "label": "Spinal Cord Dorsal Horn (Rexed Laminae I–VI)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "ANAT-SPINAL-VENTRAL-HORN",
+     "label": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINAL-VENTRAL-HORN",
-      "label": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "ANAT-CORTICOSPINAL-TRACT",
+     "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CORTICOSPINAL-TRACT",
-      "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "ANAT-SPINOTHALAMIC-TRACT",
+     "label": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINOTHALAMIC-TRACT",
-      "label": "Spinothalamic (Anterolateral) & Dorsal Column-Medial Lemniscus Tracts",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "ANAT-DRG",
+     "label": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DRG",
-      "label": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-SYMPATHETIC-CHAIN",
+     "label": "Sympathetic Paravertebral & Prevertebral Ganglia",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SYMPATHETIC-CHAIN",
-      "label": "Sympathetic Paravertebral & Prevertebral Ganglia",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-PARASYMPATHETIC-ENTERIC",
+     "label": "Parasympathetic Terminal Ganglia & Enteric Nervous System",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PARASYMPATHETIC-ENTERIC",
-      "label": "Parasympathetic Terminal Ganglia & Enteric Nervous System",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L23",
+     "label": "Neocortical Layer 2/3 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L23",
-      "label": "Neocortical Layer 2/3 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L5",
+     "label": "Neocortical Layer 5 Thick-Tufted Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L5",
-      "label": "Neocortical Layer 5 Thick-Tufted Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "CELL-STELLATE-L4",
+     "label": "Neocortical Layer 4 Spiny Stellate Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-STELLATE-L4",
-      "label": "Neocortical Layer 4 Spiny Stellate Neuron",
-      "category": "CELL_TYPE",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-L6",
+     "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-L6",
-      "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA1",
+     "label": "Hippocampal CA1 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA1",
-      "label": "Hippocampal CA1 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA3",
+     "label": "Hippocampal CA3 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA3",
-      "label": "Hippocampal CA3 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "CELL-GRANULE-DG",
+     "label": "Dentate Gyrus Granule Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-GRANULE-DG",
-      "label": "Dentate Gyrus Granule Neuron",
-      "category": "CELL_TYPE",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "CELL-INTERNEURON-PV-BASKET",
+     "label": "Parvalbumin (PV+) Fast-Spiking Basket Interneuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-INTERNEURON-PV-CHANDELIER",
+     "label": "Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-INTERNEURON-SST",
+     "label": "Somatostatin (SST+) Martinotti Interneuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-INTERNEURON-VIP",
+     "label": "VIP+ Disinhibitory Interneuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-PURKINJE",
+     "label": "Cerebellar Purkinje Neuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-GRANULE-CEREB",
+     "label": "Cerebellar Granule Neuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-GOLGI-CEREB",
+     "label": "Cerebellar Golgi Interneuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-MSN-D1",
+     "label": "Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN)",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-MSN-D2",
+     "label": "Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN)",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-MOTOR-ALPHA",
+     "label": "Spinal Alpha Motor Neuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-SENSORY-DRG",
+     "label": "Dorsal Root Ganglion Pseudounipolar Sensory Neuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-RETINAL-GANGLION",
+     "label": "Retinal Ganglion Cell (M, P & Melanopsin ipRGC)",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-THALAMOCORTICAL-RELAY",
+     "label": "Thalamocortical Relay Neuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-TRN-GABA",
+     "label": "Thalamic Reticular Nucleus (TRN) GABAergic Neuron",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "CELL-DOPAMINE-VTA-SNC",
+     "label": "Midbrain Dopaminergic Neuron (VTA & SNc)",
+     "category": "CELL_TYPE"
+    },
+    {
+     "id": "MOL-REC-MGLUR1-5",
+     "label": "Group I Metabotropic Glutamate Receptors (mGluR1 / mGluR5)",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-MGLUR2-3",
+     "label": "Group II/III Presynaptic Metabotropic Glutamate Receptors (mGluR2/3)",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-GABAB",
+     "label": "Metabotropic GABA_B Receptor (GABBR1 / GABBR2)",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-DRD1",
+     "label": "Dopamine D1-Class Receptor (D1 / D5)",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-DRD2",
+     "label": "Dopamine D2-Class Receptor (D2 / D3 / D4)",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-ADRENERGIC-B1",
+     "label": "Noradrenergic Beta-1 & Alpha-2 Receptors",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-MUSCARINIC-M1",
+     "label": "Muscarinic Acetylcholine Receptors (M1 Gq / M2 Gi)",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-5HT1A-2A",
+     "label": "Serotonergic 5-HT1A (Gi) & 5-HT2A (Gq) Receptors",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-CB1",
+     "label": "Endocannabinoid CB1 Presynaptic Receptor",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-REC-MOR-OREXIN",
+     "label": "Mu-Opioid (MOR Gi) & Orexin (OX1/OX2 Gq) Peptide GPCRs",
+     "category": "RECEPTOR"
+    },
+    {
+     "id": "MOL-NT-GLUTAMATE",
+     "label": "L-Glutamate (Primary Excitatory Neurotransmitter)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-GABA",
+     "label": "Gamma-Aminobutyric Acid (GABA, Primary Inhibitory Neurotransmitter)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-DOPAMINE",
+     "label": "Dopamine (Catecholamine Neuromodulator)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-SEROTONIN",
+     "label": "Serotonin (5-Hydroxytryptamine, 5-HT)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-ACETYLCHOLINE",
+     "label": "Acetylcholine (ACh)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-NOREPINEPHRINE",
+     "label": "Norepinephrine (Noradrenaline, NE)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-HISTAMINE",
+     "label": "Histamine (Wake-Promoting Monoamine)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-NT-GLYCINE-ATP",
+     "label": "Glycine & Purinergic ATP Cotransmitters",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-OREXIN",
+     "label": "Orexin-A & Orexin-B (Hypocretin-1 / 2)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-ENDORPHIN-ENK",
+     "label": "Endogenous Opioids (Beta-Endorphin, Enkephalin, Dynorphin)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-SUBSTANCE-P",
+     "label": "Substance P & CGRP (Nociceptive Tachykinin/Peptide)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-OXYTOCIN-AVP",
+     "label": "Oxytocin & Arginine Vasopressin (AVP)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-NPY-VIP",
+     "label": "Neuropeptide Y (NPY) & Vasoactive Intestinal Peptide (VIP)",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PEP-BDNF",
+     "label": "Brain-Derived Neurotrophic Factor (BDNF) & TrkB Receptor",
+     "category": "NEUROTRANSMITTER"
+    },
+    {
+     "id": "MOL-PUMP-NAK-ATPASE",
+     "label": "Electrogenic Na+/K+-ATPase Pump (Alpha-3 Neuronal / Alpha-2 Glial)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-PUMP-PMCA-NCX",
+     "label": "Plasma Membrane Ca2+-ATPase (PMCA) & Na+/Ca2+ Exchanger (NCX)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-KCC2-NKCC1",
+     "label": "Cation-Chloride Cotransporters KCC2 & NKCC1",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-EAAT2",
+     "label": "Excitatory Amino Acid Transporters EAAT1 (GLAST) & EAAT2 (GLT-1)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-GAT1",
+     "label": "GABA Plasma-Membrane Transporters GAT-1 & GAT-3",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-MONOAMINE",
+     "label": "Monoamine Plasma-Membrane Transporters (DAT, SERT, NET)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-TRANS-VESICULAR",
+     "label": "Vesicular Neurotransmitter Transporters (VGLUT1/2, VGAT, VMAT2, VAChT)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-VES-SNARE",
+     "label": "Core SNARE Fusion Complex (Synaptobrevin/VAMP2, Syntaxin-1, SNAP-25)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-VES-SYT1",
+     "label": "Synaptotagmin-1 (Fast Synchronous Ca2+ Sensor)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-VES-ACHE",
+     "label": "Synaptic Cleft Acetylcholinesterase (AChE)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CALMODULIN",
+     "label": "Calmodulin (CaM) Intracellular Ca2+ Sensor",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CAMKII",
+     "label": "Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CALCINEURIN",
+     "label": "Calcineurin (Protein Phosphatase 2B, PP2B) & PP1 Cascade",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CAMP-PKA",
+     "label": "Adenylyl Cyclase – cAMP – Protein Kinase A (PKA) Cascade",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-PLC-IP3-PKC",
+     "label": "Phospholipase C-Beta (PLCbeta) – IP3 / DAG – PKC Cascade",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CREB",
+     "label": "cAMP Response Element-Binding Protein (CREB1) & IEGs (c-Fos, Arc)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-PSD95",
+     "label": "Postsynaptic Density Protein 95 (PSD-95 / DLG4) MAGUK Scaffold",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MOL-SIG-CLOCK-BMAL1",
+     "label": "Circadian Transcriptional Oscillator Complex (CLOCK:BMAL1 & PER:CRY)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MECH-003",
+     "label": "Electrogenic Na+/K+-ATPase Active Ion Pumping",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-014",
+     "label": "Myelinated Saltatory Conduction Across Nodes of Ranvier",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-026",
+     "label": "Electrical Gap-Junction Electrotonic Synchronization",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-031",
+     "label": "Retrograde Endocannabinoid Suppression of Synaptic Transmission (DSI/DSE)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-033",
+     "label": "Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-040",
+     "label": "Structural Dendritic Spine Morphogenesis & Turnover",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-048",
+     "label": "Astrocyte-Neuron Lactate Shuttle (ANLS) Metabolic Coupling",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "CIRC-006",
+     "label": "Lateral Surround Inhibition Motif",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-014",
+     "label": "Cerebellar Cortico-Nuclear-Olivary Microzone Loop",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-015",
+     "label": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-022",
+     "label": "Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1)",
+     "category": "NEURAL_PATHWAY"
+    },
+    {
+     "id": "CIRC-023",
+     "label": "Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway",
+     "category": "NEURAL_PATHWAY"
+    },
+    {
+     "id": "CIRC-026",
+     "label": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+     "category": "NEURAL_PATHWAY"
+    },
+    {
+     "id": "CIRC-027",
+     "label": "Vestibulo-Ocular Reflex (VOR) Three-Neuron Arc & Floccular Loop",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "SYS-NEUROENDOCRINE",
+     "label": "Hypothalamic-Pituitary Neuroendocrine & Stress Axis System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-AUDITORY",
+     "label": "Auditory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-SOMATOSENSORY",
+     "label": "Somatosensory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-VESTIBULAR",
+     "label": "Vestibular Balance & Gaze Stabilization System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-OLFACTORY",
+     "label": "Olfactory Chemosensory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-GUSTATORY",
+     "label": "Gustatory & Viscerosensory Taste System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-MOTOR",
+     "label": "Somatic Voluntary & Subcortical Motor Control System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-AUTONOMIC",
+     "label": "Autonomic Nervous System (Sympathetic, Parasympathetic & Enteric)",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-EMOTION",
+     "label": "Emotion, Threat Valuation & Affective Regulation System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "COG-EMOTION-REG",
+     "label": "Affective Construction & Cognitive Emotion Regulation",
+     "category": "COGNITIVE_CONCEPT"
+    },
+    {
+     "id": "EQ-046",
+     "label": "Electrical Gap-Junction Ohmic Coupling Current",
+     "category": "EQUATION"
+    },
+    {
+     "id": "PARAM-048",
+     "label": "g_gap (Electrical Gap-Junction Conductance)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "MODEL-015",
+     "label": "Electrical Gap-Junction Ohmic Coupling Model",
+     "category": "MATHEMATICAL_MODEL"
+    },
+    {
+     "id": "EXP-024",
+     "label": "Electrical Gap-Junction Sub-Millisecond Pair Synchronization",
+     "category": "EXPERIMENT"
     }
-  ],
-  "edges": [
-    {
-      "source": "ASSET-SPINAL-CORD-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-CRANIAL-NERVES-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-PNS-OVERVIEW",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-NEURON-CEREBELLAR-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-AIS-NODE-RANVIER-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-DENDRITIC-SPINE-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-AXONAL-TRANSPORT-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-ELECTRICAL-GAP-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ASSET-INTRACELLULAR-CASCADE-3D",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-NERVOUS-SYSTEM",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-PNS",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-NEOCORTEX-L23",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-NEOCORTEX-L456",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-MENINGES-BBB",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-SPINAL-DORSAL-HORN",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-SPINAL-VENTRAL-HORN",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-CORTICOSPINAL-TRACT",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-SPINOTHALAMIC-TRACT",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-DRG",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-SYMPATHETIC-CHAIN",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-PARASYMPATHETIC-ENTERIC",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L23",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L5",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-STELLATE-L4",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-L6",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-CA1",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-PYRAMIDAL-CA3",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "CELL-GRANULE-DG",
-      "target": "REF-KANDEL-2021",
-      "relationType": "DOCUMENTED_BY"
-    }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  }
+ ]
 }

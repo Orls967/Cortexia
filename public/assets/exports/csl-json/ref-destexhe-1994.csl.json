@@ -1,27 +1,31 @@
 {
-  "id": "REF-DESTEXHE-1994",
-  "type": "article-journal",
-  "title": "Synthesis of models for excitable membranes, synaptic transmission and neuromodulation using a common kinetic formalism",
-  "author": [
-    {
-      "family": "Destexhe",
-      "given": "A., Mainen, Z. F."
-    },
-    {
-      "family": "Sejnowski",
-      "given": "T. J."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1994
-      ]
-    ]
+ "id": "REF-DESTEXHE-1994",
+ "type": "article-journal",
+ "title": "Synthesis of models for excitable membranes, synaptic transmission and neuromodulation using a common kinetic formalism",
+ "author": [
+  {
+   "family": "Destexhe",
+   "given": "A."
   },
-  "container-title": "Journal of Computational Neuroscience",
-  "DOI": "10.1007/BF00961734",
-  "URL": "https://doi.org/10.1007/BF00961734",
-  "note": "Kinetic Markov and bi-exponential conductance formulations for AMPA, NMDA, and GABA synapses",
-  "keyword": "Synaptic Models, AMPA, NMDA, GABA"
+  {
+   "family": "Mainen",
+   "given": "Z. F."
+  },
+  {
+   "family": "Sejnowski",
+   "given": "T. J."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1994
+   ]
+  ]
+ },
+ "container-title": "Journal of Computational Neuroscience",
+ "DOI": "10.1007/BF00961734",
+ "URL": "https://doi.org/10.1007/BF00961734",
+ "note": "Kinetic Markov and bi-exponential conductance formulations for AMPA, NMDA, and GABA synapses",
+ "keyword": "Synaptic Models, AMPA, NMDA, GABA"
 }

@@ -1,385 +1,298 @@
 {
-  "hubId": "ANAT-THALAMUS",
-  "hubLabel": "Thalamus",
-  "category": "ANATOMICAL_STRUCTURE",
-  "scale": "L7",
-  "totalDegree": 46,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "ANAT-THALAMUS",
+ "hubLabel": "Thalamus",
+ "category": "ANATOMICAL_STRUCTURE",
+ "scale": "L7",
+ "totalLinks": 45,
+ "groups": [
+  {
+   "relationType": "ANATOMICAL_CONNECTION",
+   "direction": "out",
+   "count": 11,
+   "nodes": [
     {
-      "id": "ANAT-THALAMUS",
-      "label": "Thalamus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-DIENCEPHALON",
+     "label": "Diencephalon",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DIENCEPHALON",
-      "label": "Diencephalon",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-NEOCORTEX-L456",
+     "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-NEOCORTEX-L456",
-      "label": "Neocortical Granular & Infragranular Layers (Layers IV–VI)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-AMYGDALA-BLA",
+     "label": "Basolateral Amygdala Complex (BLA)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-AMYGDALA-BLA",
-      "label": "Basolateral Amygdala Complex (BLA)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-SUBSTANTIA-NIGRA",
+     "label": "Substantia Nigra (SNc & SNr)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SUBSTANTIA-NIGRA",
-      "label": "Substantia Nigra (SNc & SNr)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-THALAMUS-VPL",
+     "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THALAMUS-VPL",
-      "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-LGN",
+     "label": "Lateral Geniculate Nucleus (LGN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-LGN",
-      "label": "Lateral Geniculate Nucleus (LGN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-MGN",
+     "label": "Medial Geniculate Nucleus (MGN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-MGN",
-      "label": "Medial Geniculate Nucleus (MGN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-THALAMUS-MD",
+     "label": "Mediodorsal Nucleus of Thalamus (MD)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-THALAMUS-MD",
-      "label": "Mediodorsal Nucleus of Thalamus (MD)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ANAT-TRN",
+     "label": "Thalamic Reticular Nucleus (TRN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-TRN",
-      "label": "Thalamic Reticular Nucleus (TRN)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-INTERNAL-CAPSULE",
+     "label": "Internal Capsule (Anterior Limb, Genu & Posterior Limb)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "SYS-VISUAL",
-      "label": "Visual System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
-    },
-    {
-      "id": "SYS-SOMATOSENSORY",
-      "label": "Somatosensory System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
-    },
-    {
-      "id": "SYS-SLEEP",
-      "label": "Sleep, Wakefulness & Circadian Arousal System",
-      "category": "FUNCTIONAL_SYSTEM",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
-    },
-    {
-      "id": "MODEL-018",
-      "label": "Jansen-Rit Cortical Column Neural Mass Model",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
-    },
-    {
-      "id": "ASSET-THALAMUS-HYPO-3D",
-      "label": "Diencephalon: Thalamic Nuclei (VPL, VPM, VL, LGN, MGN, MD, Pulvinar, TRN) & Hypothalamus",
-      "category": "ASSET_3D",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
-    },
-    {
-      "id": "REF-TNA-FIPAT",
-      "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
-    },
-    {
-      "id": "REF-DESIKAN-2006",
-      "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
-      "category": "SCIENTIFIC_REFERENCE",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-THALAMUS-VPM",
-      "label": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-THALAMUS-VL",
-      "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-PULVINAR",
-      "label": "Pulvinar Nucleus",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-INTERNAL-CAPSULE",
-      "label": "Internal Capsule (Anterior Limb, Genu & Posterior Limb)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
-    },
-    {
-      "id": "ANAT-MAMMILLARY-BODIES",
-      "label": "Mammillary Bodies & Mammillothalamic Tract",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
-    },
-    {
-      "id": "CELL-PYRAMIDAL-L6",
-      "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
-    },
-    {
-      "id": "CELL-THALAMOCORTICAL-RELAY",
-      "label": "Thalamocortical Relay Neuron",
-      "category": "CELL_TYPE",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-001",
-      "label": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-002",
-      "label": "Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-009",
-      "label": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-010",
-      "label": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
-      "category": "NEURAL_CIRCUIT",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
-    },
-    {
-      "id": "CIRC-015",
-      "label": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
-      "category": "NEURAL_CIRCUIT",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-MAMMILLARY-BODIES",
+     "label": "Mammillary Bodies & Mammillothalamic Tract",
+     "category": "ANATOMICAL_STRUCTURE"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "CONTAINS",
+   "direction": "out",
+   "count": 10,
+   "nodes": [
     {
-      "source": "ANAT-DIENCEPHALON",
-      "target": "ANAT-THALAMUS",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-THALAMUS-VPL",
+     "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-NEOCORTEX-L456",
-      "target": "ANAT-THALAMUS",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-THALAMUS-VPM",
+     "label": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-AMYGDALA-BLA",
-      "target": "ANAT-THALAMUS",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-THALAMUS-VL",
+     "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-SUBSTANTIA-NIGRA",
-      "target": "ANAT-THALAMUS",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-LGN",
+     "label": "Lateral Geniculate Nucleus (LGN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-THALAMUS-VPL",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-MGN",
+     "label": "Medial Geniculate Nucleus (MGN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-LGN",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-THALAMUS-MD",
+     "label": "Mediodorsal Nucleus of Thalamus (MD)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-MGN",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-PULVINAR",
+     "label": "Pulvinar Nucleus",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-THALAMUS-MD",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "ANAT-TRN",
+     "label": "Thalamic Reticular Nucleus (TRN)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-TRN",
-      "relationType": "ANATOMICAL_CONNECTION"
+     "id": "CELL-PYRAMIDAL-L6",
+     "label": "Neocortical Layer 6 Corticothalamic Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "source": "ANAT-THALAMUS",
-      "target": "SYS-VISUAL",
-      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "SYS-SOMATOSENSORY",
-      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "SYS-SLEEP",
-      "relationType": "FUNCTIONALLY_ASSOCIATED_WITH"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "MODEL-018",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "ASSET-THALAMUS-HYPO-3D",
-      "relationType": "VISUALIZED_BY"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "REF-TNA-FIPAT",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "REF-DESIKAN-2006",
-      "relationType": "DOCUMENTED_BY"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-THALAMUS-VPM",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-THALAMUS-VL",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "ANAT-PULVINAR",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "ANAT-INTERNAL-CAPSULE",
-      "target": "ANAT-THALAMUS",
-      "relationType": "ANATOMICAL_CONNECTION"
-    },
-    {
-      "source": "ANAT-MAMMILLARY-BODIES",
-      "target": "ANAT-THALAMUS",
-      "relationType": "ANATOMICAL_CONNECTION"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "CELL-PYRAMIDAL-L6",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "ANAT-THALAMUS",
-      "target": "CELL-THALAMOCORTICAL-RELAY",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "CIRC-001",
-      "target": "ANAT-THALAMUS",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "CIRC-002",
-      "target": "ANAT-THALAMUS",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "CIRC-009",
-      "target": "ANAT-THALAMUS",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "CIRC-010",
-      "target": "ANAT-THALAMUS",
-      "relationType": "CONTAINS"
-    },
-    {
-      "source": "CIRC-015",
-      "target": "ANAT-THALAMUS",
-      "relationType": "CONTAINS"
+     "id": "CELL-THALAMOCORTICAL-RELAY",
+     "label": "Thalamocortical Relay Neuron",
+     "category": "CELL_TYPE"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PART_OF",
+   "direction": "in",
+   "count": 8,
+   "nodes": [
+    {
+     "id": "ANAT-THALAMUS-VPL",
+     "label": "Ventral Posterolateral Nucleus of Thalamus (VPL)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-VPM",
+     "label": "Ventral Posteromedial Nucleus of Thalamus (VPM)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-VL",
+     "label": "Ventral Lateral & Ventral Anterior Thalamic Nuclei (VL / VA)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-LGN",
+     "label": "Lateral Geniculate Nucleus (LGN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-MGN",
+     "label": "Medial Geniculate Nucleus (MGN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-THALAMUS-MD",
+     "label": "Mediodorsal Nucleus of Thalamus (MD)",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-PULVINAR",
+     "label": "Pulvinar Nucleus",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "ANAT-TRN",
+     "label": "Thalamic Reticular Nucleus (TRN)",
+     "category": "ANATOMICAL_STRUCTURE"
+    }
+   ]
+  },
+  {
+   "relationType": "CONTAINS",
+   "direction": "in",
+   "count": 7,
+   "nodes": [
+    {
+     "id": "ANAT-DIENCEPHALON",
+     "label": "Diencephalon",
+     "category": "ANATOMICAL_STRUCTURE"
+    },
+    {
+     "id": "CIRC-001",
+     "label": "Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-002",
+     "label": "Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-009",
+     "label": "Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-010",
+     "label": "Thalamocortical-Reticular (TC – TRN – Cortex) Loop",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "CIRC-015",
+     "label": "Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC)",
+     "category": "NEURAL_CIRCUIT"
+    },
+    {
+     "id": "SYS-SLEEP",
+     "label": "Sleep, Wakefulness & Circadian Arousal System",
+     "category": "FUNCTIONAL_SYSTEM"
+    }
+   ]
+  },
+  {
+   "relationType": "FUNCTIONALLY_ASSOCIATED_WITH",
+   "direction": "out",
+   "count": 4,
+   "nodes": [
+    {
+     "id": "SYS-VISUAL",
+     "label": "Visual System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-SOMATOSENSORY",
+     "label": "Somatosensory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-SLEEP",
+     "label": "Sleep, Wakefulness & Circadian Arousal System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "COG-CONSCIOUSNESS",
+     "label": "Scientific Theories of Consciousness (GNW, IIT & Predictive Processing)",
+     "category": "COGNITIVE_CONCEPT"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-TNA-FIPAT",
+     "label": "Federative International Programme for Anatomical Terminology (FIPAT) (2017)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-DESIKAN-2006",
+     "label": "Desikan, R. S., Ségonne, F., Fischl, B., et al. (2006)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  },
+  {
+   "relationType": "PART_OF",
+   "direction": "out",
+   "count": 1,
+   "nodes": [
+    {
+     "id": "ANAT-DIENCEPHALON",
+     "label": "Diencephalon",
+     "category": "ANATOMICAL_STRUCTURE"
+    }
+   ]
+  },
+  {
+   "relationType": "MODELED_BY",
+   "direction": "out",
+   "count": 1,
+   "nodes": [
+    {
+     "id": "MODEL-018",
+     "label": "Jansen-Rit Cortical Column Neural Mass Model",
+     "category": "MATHEMATICAL_MODEL"
+    }
+   ]
+  },
+  {
+   "relationType": "VISUALIZED_BY",
+   "direction": "out",
+   "count": 1,
+   "nodes": [
+    {
+     "id": "ASSET-THALAMUS-HYPO-3D",
+     "label": "Diencephalon: Thalamic Nuclei (VPL, VPM, VL, LGN, MGN, MD, Pulvinar, TRN) & Hypothalamus",
+     "category": "ASSET_3D"
+    }
+   ]
+  }
+ ]
 }

@@ -1,43 +1,47 @@
 {
-  "equationId": "EQ-006",
-  "name": "Passive Membrane Time Constant",
-  "domain": "Membrane Biophysics",
-  "latex": "\\tau_m = R_m C_m = \\frac{C_m}{g_L}",
-  "mathmlPath": "exports/mathml/eq-006.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "ms",
-    "rhsUnit": "ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-006",
+ "name": "Passive Membrane Time Constant",
+ "domain": "Membrane Biophysics",
+ "latex": "\\tau_m = R_m C_m = \\frac{C_m}{g_L}",
+ "description": "Characteristic exponential relaxation time of passive membrane voltage.",
+ "mathmlPath": "exports/mathml/eq-006.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "ms",
+  "rhsUnit": "ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "tau_m",
+   "latex": "\\tau_{m}",
+   "meaning": "Membrane time constant",
+   "unit": "ms"
   },
-  "variables": [
-    {
-      "symbol": "tau_m",
-      "meaning": "Membrane time constant",
-      "unit": "ms"
-    },
-    {
-      "symbol": "R_m",
-      "meaning": "Membrane resistance",
-      "unit": "MOhm"
-    },
-    {
-      "symbol": "C_m",
-      "meaning": "Capacitance",
-      "unit": "pF"
-    },
-    {
-      "symbol": "g_L",
-      "meaning": "Leak conductance",
-      "unit": "nS"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-005",
-    "MODEL-010"
-  ],
-  "references": [
-    "REF-RALL-1962"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "R_m",
+   "latex": "R_{m}",
+   "meaning": "Membrane resistance",
+   "unit": "MOhm"
+  },
+  {
+   "symbol": "C_m",
+   "latex": "C_{m}",
+   "meaning": "Capacitance",
+   "unit": "pF"
+  },
+  {
+   "symbol": "g_L",
+   "latex": "g_{L}",
+   "meaning": "Leak conductance",
+   "unit": "nS"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-005",
+  "MODEL-010"
+ ],
+ "references": [
+  "REF-RALL-1962"
+ ]
 }

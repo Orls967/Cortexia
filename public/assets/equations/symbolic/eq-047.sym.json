@@ -1,42 +1,46 @@
 {
-  "equationId": "EQ-047",
-  "name": "Tsodyks-Markram Inter-Spike Recovery ODEs",
-  "domain": "Short-Term Plasticity",
-  "latex": "\\frac{du}{dt} = \\frac{U_0 - u}{\\tau_{\\mathrm{facil}}}, \\qquad \\frac{dx}{dt} = \\frac{1 - x}{\\tau_{\\mathrm{rec}}}",
-  "mathmlPath": "exports/mathml/eq-047.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/ms",
-    "rhsUnit": "1/ms",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-047",
+ "name": "Tsodyks-Markram Inter-Spike Recovery ODEs",
+ "domain": "Short-Term Plasticity",
+ "latex": "\\frac{du}{dt} = \\frac{U_0 - u}{\\tau_{\\mathrm{facil}}}, \\qquad \\frac{dx}{dt} = \\frac{1 - x}{\\tau_{\\mathrm{rec}}}",
+ "description": "Continuous relaxation of presynaptic Ca2+ utilization u and vesicle pool recovery x between spikes.",
+ "mathmlPath": "exports/mathml/eq-047.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/ms",
+  "rhsUnit": "1/ms",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "u",
+   "latex": "u",
+   "meaning": "Vesicle release utilization",
+   "unit": "dimensionless"
   },
-  "variables": [
-    {
-      "symbol": "u",
-      "meaning": "Vesicle release utilization",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "x",
-      "meaning": "Available vesicle pool fraction",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "tau_facil",
-      "meaning": "Facilitation decay time",
-      "unit": "ms"
-    },
-    {
-      "symbol": "tau_rec",
-      "meaning": "Vesicle recovery time",
-      "unit": "ms"
-    }
-  ],
-  "variableCount": 4,
-  "relatedModelIds": [
-    "MODEL-016"
-  ],
-  "references": [
-    "REF-TSODYKS-1997"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "x",
+   "latex": "x",
+   "meaning": "Available vesicle pool fraction",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "tau_facil",
+   "latex": "\\tau_{\\mathrm{facil}}",
+   "meaning": "Facilitation decay time",
+   "unit": "ms"
+  },
+  {
+   "symbol": "tau_rec",
+   "latex": "\\tau_{\\mathrm{rec}}",
+   "meaning": "Vesicle recovery time",
+   "unit": "ms"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-016"
+ ],
+ "references": [
+  "REF-TSODYKS-1997"
+ ]
 }

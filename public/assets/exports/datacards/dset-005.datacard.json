@@ -1,17 +1,34 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-005",
-  "name": "DSET-005",
-  "description": "Regionally aggregated transcriptomic expression profiles for major NaV, KV, CaV, AMPA, NMDA, and GABA receptor subunits.",
-  "license": "ALLEN_NONCOMMERCIAL",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-005",
+ "identifier": "DSET-005",
+ "name": "Allen Human Brain Atlas Anatomical Ontology & Ion-Channel Gene Expression Summary",
+ "description": "Regionally aggregated transcriptomic expression profiles for major NaV, KV, CaV, AMPA, NMDA, and GABA receptor subunits.",
+ "license": "Allen Institute terms of use",
+ "isBasedOn": "Allen Brain Atlas",
+ "creditText": "Allen Institute for Brain Science; Hawrylycz et al. (2012) Nature. Non-commercial educational citation required on same page.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Gene list with the best-known expression pattern in words. The numeric z-scores of the Allen atlas are not redistributed here.",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "Marker and channel genes",
+   "description": "31 rows × 3 columns"
+  }
+ ],
+ "measurementTechnique": "JSON, table of regions",
+ "citation": [
+  "REF-HAWRYLYCZ-2012"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-005.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

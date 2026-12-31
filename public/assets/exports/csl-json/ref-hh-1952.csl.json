@@ -1,27 +1,27 @@
 {
-  "id": "REF-HH-1952",
-  "type": "article-journal",
-  "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
-  "author": [
-    {
-      "family": "Hodgkin",
-      "given": "A. L."
-    },
-    {
-      "family": "Huxley",
-      "given": "A. F."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        1952
-      ]
-    ]
+ "id": "REF-HH-1952",
+ "type": "article-journal",
+ "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+ "author": [
+  {
+   "family": "Hodgkin",
+   "given": "A. L."
   },
-  "container-title": "The Journal of Physiology",
-  "DOI": "10.1113/jphysiol.1952.sp004764",
-  "URL": "https://doi.org/10.1113/jphysiol.1952.sp004764",
-  "note": "Governing membrane current equation, m3h Na+ and n4 K+ gating kinetics, squid giant axon parameters",
-  "keyword": "Electrophysiology, Action Potential, Hodgkin-Huxley"
+  {
+   "family": "Huxley",
+   "given": "A. F."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    1952
+   ]
+  ]
+ },
+ "container-title": "The Journal of Physiology",
+ "DOI": "10.1113/jphysiol.1952.sp004764",
+ "URL": "https://doi.org/10.1113/jphysiol.1952.sp004764",
+ "note": "Governing membrane current equation, m3h Na+ and n4 K+ gating kinetics, squid giant axon parameters",
+ "keyword": "Electrophysiology, Action Potential, Hodgkin-Huxley"
 }

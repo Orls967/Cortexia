@@ -1,385 +1,450 @@
 {
-  "hubId": "MODEL-001",
-  "hubLabel": "Hodgkin-Huxley Conductance-Based Membrane Model",
-  "category": "MATHEMATICAL_MODEL",
-  "scale": "L3",
-  "totalDegree": 88,
-  "displayedNeighborCount": 28,
-  "nodes": [
+ "schemaVersion": "1.1.0",
+ "hubId": "MODEL-001",
+ "hubLabel": "Hodgkin-Huxley Conductance-Based Membrane Model",
+ "category": "MATHEMATICAL_MODEL",
+ "scale": "L3",
+ "totalLinks": 81,
+ "groups": [
+  {
+   "relationType": "MODELED_BY",
+   "direction": "in",
+   "count": 45,
+   "nodes": [
     {
-      "id": "MODEL-001",
-      "label": "Hodgkin-Huxley Conductance-Based Membrane Model",
-      "category": "MATHEMATICAL_MODEL",
-      "x": 360.0,
-      "y": 250.0,
-      "isHub": true
+     "id": "ANAT-PNS",
+     "label": "Peripheral Nervous System",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PNS",
-      "label": "Peripheral Nervous System",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 360.0,
-      "y": 78.0,
-      "isHub": false
+     "id": "ANAT-PRECENTRAL-GYRUS",
+     "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-PRECENTRAL-GYRUS",
-      "label": "Precentral Gyrus (Primary Motor Cortex, M1)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "ANAT-SPINAL-CORD",
+     "label": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINAL-CORD",
-      "label": "Spinal Cord (Cervical, Thoracic, Lumbar, Sacral)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 95.0,
-      "isHub": false
+     "id": "ANAT-SPINAL-VENTRAL-HORN",
+     "label": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-SPINAL-VENTRAL-HORN",
-      "label": "Spinal Cord Ventral & Lateral Horns (Rexed Laminae VII–IX)",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 149.9,
-      "isHub": false
+     "id": "ANAT-CORTICOSPINAL-TRACT",
+     "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CORTICOSPINAL-TRACT",
-      "label": "Lateral & Anterior Corticospinal (Pyramidal) Tracts",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "ANAT-DRG",
+     "label": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-DRG",
-      "label": "Dorsal Root Ganglia (DRG) & Spinal Nerves",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 194.5,
-      "isHub": false
+     "id": "ANAT-CN-III",
+     "label": "Cranial Nerve III — Oculomotor Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-III",
-      "label": "Cranial Nerve III — Oculomotor Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 211.7,
-      "isHub": false
+     "id": "ANAT-CN-IV",
+     "label": "Cranial Nerve IV — Trochlear Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-IV",
-      "label": "Cranial Nerve IV — Trochlear Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 488.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "ANAT-CN-V",
+     "label": "Cranial Nerve V — Trigeminal Nerve & Ganglion",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-V",
-      "label": "Cranial Nerve V — Trigeminal Nerve & Ganglion",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 527.7,
-      "y": 288.3,
-      "isHub": false
+     "id": "ANAT-CN-VI",
+     "label": "Cranial Nerve VI — Abducens Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-VI",
-      "label": "Cranial Nerve VI — Abducens Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 475.3,
-      "y": 305.5,
-      "isHub": false
+     "id": "ANAT-CN-VII",
+     "label": "Cranial Nerve VII — Facial Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-VII",
-      "label": "Cranial Nerve VII — Facial Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 494.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "ANAT-CN-IX",
+     "label": "Cranial Nerve IX — Glossopharyngeal Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-IX",
-      "label": "Cranial Nerve IX — Glossopharyngeal Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 439.8,
-      "y": 350.1,
-      "isHub": false
+     "id": "ANAT-CN-XI",
+     "label": "Cranial Nerve XI — Accessory Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-XI",
-      "label": "Cranial Nerve XI — Accessory Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 434.6,
-      "y": 405.0,
-      "isHub": false
+     "id": "ANAT-CN-XII",
+     "label": "Cranial Nerve XII — Hypoglossal Nerve",
+     "category": "ANATOMICAL_STRUCTURE"
     },
     {
-      "id": "ANAT-CN-XII",
-      "label": "Cranial Nerve XII — Hypoglossal Nerve",
-      "category": "ANATOMICAL_STRUCTURE",
-      "x": 388.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CELL-PYRAMIDAL-CA1",
+     "label": "Hippocampal CA1 Pyramidal Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PYRAMIDAL-CA1",
-      "label": "Hippocampal CA1 Pyramidal Neuron",
-      "category": "CELL_TYPE",
-      "x": 360.0,
-      "y": 422.0,
-      "isHub": false
+     "id": "CELL-PURKINJE",
+     "label": "Cerebellar Purkinje Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-PURKINJE",
-      "label": "Cerebellar Purkinje Neuron",
-      "category": "CELL_TYPE",
-      "x": 331.5,
-      "y": 374.8,
-      "isHub": false
+     "id": "CELL-MOTOR-ALPHA",
+     "label": "Spinal Alpha Motor Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-MOTOR-ALPHA",
-      "label": "Spinal Alpha Motor Neuron",
-      "category": "CELL_TYPE",
-      "x": 285.4,
-      "y": 405.0,
-      "isHub": false
+     "id": "CELL-SENSORY-DRG",
+     "label": "Dorsal Root Ganglion Pseudounipolar Sensory Neuron",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-SENSORY-DRG",
-      "label": "Dorsal Root Ganglion Pseudounipolar Sensory Neuron",
-      "category": "CELL_TYPE",
-      "x": 280.2,
-      "y": 350.1,
-      "isHub": false
+     "id": "CELL-SCHWANN",
+     "label": "Peripheral Myelinating Schwann Cell",
+     "category": "CELL_TYPE"
     },
     {
-      "id": "CELL-SCHWANN",
-      "label": "Peripheral Myelinating Schwann Cell",
-      "category": "CELL_TYPE",
-      "x": 225.5,
-      "y": 357.2,
-      "isHub": false
+     "id": "CELL-COMP-AIS",
+     "label": "Axon Initial Segment (AIS) & Node of Ranvier Compartment",
+     "category": "CELLULAR_COMPONENT"
     },
     {
-      "id": "CELL-COMP-AIS",
-      "label": "Axon Initial Segment (AIS) & Node of Ranvier Compartment",
-      "category": "CELLULAR_COMPONENT",
-      "x": 244.7,
-      "y": 305.5,
-      "isHub": false
+     "id": "MOL-CH-NAV1-1",
+     "label": "Voltage-Gated Sodium Channel NaV1.1",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-NAV1-1",
-      "label": "Voltage-Gated Sodium Channel NaV1.1",
-      "category": "ION_CHANNEL",
-      "x": 192.3,
-      "y": 288.3,
-      "isHub": false
+     "id": "MOL-CH-NAV1-2",
+     "label": "Voltage-Gated Sodium Channel NaV1.2",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-NAV1-2",
-      "label": "Voltage-Gated Sodium Channel NaV1.2",
-      "category": "ION_CHANNEL",
-      "x": 232.0,
-      "y": 250.0,
-      "isHub": false
+     "id": "MOL-CH-NAV1-6",
+     "label": "Voltage-Gated Sodium Channel NaV1.6",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-NAV1-6",
-      "label": "Voltage-Gated Sodium Channel NaV1.6",
-      "category": "ION_CHANNEL",
-      "x": 192.3,
-      "y": 211.7,
-      "isHub": false
+     "id": "MOL-CH-NAV1-7",
+     "label": "Peripheral Nociceptive Sodium Channel NaV1.7",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-NAV1-7",
-      "label": "Peripheral Nociceptive Sodium Channel NaV1.7",
-      "category": "ION_CHANNEL",
-      "x": 244.7,
-      "y": 194.5,
-      "isHub": false
+     "id": "MOL-CH-KV1-1",
+     "label": "Low-Threshold Delayed-Rectifier Potassium Channel Kv1.1",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-KV1-1",
-      "label": "Low-Threshold Delayed-Rectifier Potassium Channel Kv1.1",
-      "category": "ION_CHANNEL",
-      "x": 225.5,
-      "y": 142.8,
-      "isHub": false
+     "id": "MOL-CH-KV2-1",
+     "label": "Somatic Delayed-Rectifier Potassium Channel Kv2.1",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-KV2-1",
-      "label": "Somatic Delayed-Rectifier Potassium Channel Kv2.1",
-      "category": "ION_CHANNEL",
-      "x": 280.2,
-      "y": 149.9,
-      "isHub": false
+     "id": "MOL-CH-KV3-1",
+     "label": "Ultra-Fast Repolarizing Potassium Channel Kv3.1",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-KV3-1",
-      "label": "Ultra-Fast Repolarizing Potassium Channel Kv3.1",
-      "category": "ION_CHANNEL",
-      "x": 285.4,
-      "y": 95.0,
-      "isHub": false
+     "id": "MOL-CH-K2P-LEAK",
+     "label": "Two-Pore-Domain Background Leak Potassium Channel (K2P / TREK / TASK)",
+     "category": "ION_CHANNEL"
     },
     {
-      "id": "MOL-CH-K2P-LEAK",
-      "label": "Two-Pore-Domain Background Leak Potassium Channel (K2P / TREK / TASK)",
-      "category": "ION_CHANNEL",
-      "x": 331.5,
-      "y": 125.2,
-      "isHub": false
+     "id": "MOL-PUMP-NAK-ATPASE",
+     "label": "Electrogenic Na+/K+-ATPase Pump (Alpha-3 Neuronal / Alpha-2 Glial)",
+     "category": "MOLECULE"
+    },
+    {
+     "id": "MECH-001",
+     "label": "Resting Membrane Potential Generation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-002",
+     "label": "Nernst Electrochemical Equilibrium Balance",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-003",
+     "label": "Electrogenic Na+/K+-ATPase Active Ion Pumping",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-006",
+     "label": "Voltage-Sensor S4 Helix Translocation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-007",
+     "label": "Action Potential Threshold & Regenerative Na+ Upstroke",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-008",
+     "label": "Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate)",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-009",
+     "label": "Delayed-Rectifier Potassium Repolarization & Afterhyperpolarization",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-010",
+     "label": "Absolute and Relative Refractory Periods",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-011",
+     "label": "Anodal Break (Post-Inhibitory Rebound) Excitation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-012",
+     "label": "Axon Initial Segment (AIS) Spike Initiation",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "MECH-048",
+     "label": "Astrocyte-Neuron Lactate Shuttle (ANLS) Metabolic Coupling",
+     "category": "PHYSIOLOGICAL_MECHANISM"
+    },
+    {
+     "id": "CIRC-023",
+     "label": "Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway",
+     "category": "NEURAL_PATHWAY"
+    },
+    {
+     "id": "CIRC-026",
+     "label": "Lateral Corticospinal (Pyramidal) Voluntary Motor Tract",
+     "category": "NEURAL_PATHWAY"
+    },
+    {
+     "id": "SYS-SOMATOSENSORY",
+     "label": "Somatosensory System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "SYS-MOTOR",
+     "label": "Somatic Voluntary & Subcortical Motor Control System",
+     "category": "FUNCTIONAL_SYSTEM"
+    },
+    {
+     "id": "DOM-COMP",
+     "label": "Comparative & Evolutionary Neuroscience",
+     "category": "COGNITIVE_CONCEPT"
     }
-  ],
-  "edges": [
+   ]
+  },
+  {
+   "relationType": "GOVERNED_BY_EQUATION",
+   "direction": "out",
+   "count": 18,
+   "nodes": [
     {
-      "source": "ANAT-PNS",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-001",
+     "label": "Nernst Equilibrium Potential",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-PRECENTRAL-GYRUS",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-002",
+     "label": "Goldman-Hodgkin-Katz (GHK) Voltage Equation",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-SPINAL-CORD",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-003",
+     "label": "GHK Constant-Field Ionic Current Equation",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-SPINAL-VENTRAL-HORN",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-004",
+     "label": "Capacitive Transmembrane Current",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CORTICOSPINAL-TRACT",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-005",
+     "label": "Ohmic Chord-Conductance Ionic Current",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-DRG",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-011",
+     "label": "Hodgkin-Huxley Master Membrane Balance Equation",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-III",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-012",
+     "label": "Hodgkin-Huxley Sodium Current",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-IV",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-013",
+     "label": "Hodgkin-Huxley Delayed-Rectifier Potassium Current",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-V",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-014",
+     "label": "Hodgkin-Huxley Ohmic Leak Current",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-VI",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-015",
+     "label": "First-Order Hodgkin-Huxley Gating Kinetic ODE",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-VII",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-016",
+     "label": "Steady-State Gating Activation and Time Constant",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-IX",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-017",
+     "label": "Hodgkin-Huxley Sodium Activation Rates (alpha_m, beta_m)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-XI",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-018",
+     "label": "Hodgkin-Huxley Sodium Inactivation Rates (alpha_h, beta_h)",
+     "category": "EQUATION"
     },
     {
-      "source": "ANAT-CN-XII",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-019",
+     "label": "Hodgkin-Huxley Potassium Activation Rates (alpha_n, beta_n)",
+     "category": "EQUATION"
     },
     {
-      "source": "CELL-PYRAMIDAL-CA1",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-020",
+     "label": "Q10 Temperature Scaling Factor for Channel Kinetics",
+     "category": "EQUATION"
     },
     {
-      "source": "CELL-PURKINJE",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-076",
+     "label": "Classical Fourth-Order Runge-Kutta (RK4) Step Update",
+     "category": "EQUATION"
     },
     {
-      "source": "CELL-MOTOR-ALPHA",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-077",
+     "label": "Rush-Larsen Exponential Euler Gating Update",
+     "category": "EQUATION"
     },
     {
-      "source": "CELL-SENSORY-DRG",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-SCHWANN",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "CELL-COMP-AIS",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-NAV1-1",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-NAV1-2",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-NAV1-6",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-NAV1-7",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-KV1-1",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-KV2-1",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-KV3-1",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
-    },
-    {
-      "source": "MOL-CH-K2P-LEAK",
-      "target": "MODEL-001",
-      "relationType": "MODELED_BY"
+     "id": "EQ-107",
+     "label": "Normalized Local Parameter Sensitivity Index",
+     "category": "EQUATION"
     }
-  ],
-  "schemaVersion": "1.0.0"
+   ]
+  },
+  {
+   "relationType": "PARAMETERIZED_BY",
+   "direction": "out",
+   "count": 8,
+   "nodes": [
+    {
+     "id": "PARAM-001",
+     "label": "C_m (Specific Membrane Capacitance)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-002",
+     "label": "g_Na_max (Maximum Sodium Conductance)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-003",
+     "label": "g_K_max (Maximum Delayed-Rectifier Potassium Conductance)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-004",
+     "label": "g_L (Membrane Leak Conductance)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-005",
+     "label": "E_Na (Sodium Reversal Potential)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-006",
+     "label": "E_K (Potassium Reversal Potential)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-007",
+     "label": "E_L (Leak Reversal Potential)",
+     "category": "PARAMETER"
+    },
+    {
+     "id": "PARAM-008",
+     "label": "T_celsius (Operating Temperature)",
+     "category": "PARAMETER"
+    }
+   ]
+  },
+  {
+   "relationType": "EVALUATED_BY_EXPERIMENT",
+   "direction": "out",
+   "count": 8,
+   "nodes": [
+    {
+     "id": "EXP-001",
+     "label": "Hodgkin-Huxley Action Potential Threshold & Rheobase Step",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-002",
+     "label": "Hodgkin-Huxley Repetitive Firing f-I Curve Sweep",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-003",
+     "label": "Absolute vs Relative Refractory Period Paired-Pulse Probe",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-004",
+     "label": "Anodal Break (Post-Hyperpolarization Rebound) Excitation",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-005",
+     "label": "Simulated TTX (g_Na Block) vs TEA (g_K Block) Channel Pharmacology",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-006",
+     "label": "Q10 Thermal Acceleration of Action Potential Kinetics",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-007",
+     "label": "Hodgkin-Huxley Local Parameter Sensitivity Matrix",
+     "category": "EXPERIMENT"
+    },
+    {
+     "id": "EXP-008",
+     "label": "Numerical Solver Stability & Convergence Comparison (FE vs RK4 vs Rush-Larsen)",
+     "category": "EXPERIMENT"
+    }
+   ]
+  },
+  {
+   "relationType": "DOCUMENTED_BY",
+   "direction": "out",
+   "count": 2,
+   "nodes": [
+    {
+     "id": "REF-HH-1952",
+     "label": "Hodgkin, A. L., & Huxley, A. F. (1952)",
+     "category": "SCIENTIFIC_REFERENCE"
+    },
+    {
+     "id": "REF-DAYAN-2001",
+     "label": "Dayan, P., & Abbott, L. F. (2001)",
+     "category": "SCIENTIFIC_REFERENCE"
+    }
+   ]
+  }
+ ]
 }

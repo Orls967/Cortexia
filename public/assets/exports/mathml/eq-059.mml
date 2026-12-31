@@ -1,7 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<math xmlns="http://www.w3.org/1998/Math/MathML" display="block" alttext="EQ-059 Abbott-Chance Gain-Modulated Population Input-Output Function: Smooth threshold-linear transfer function approximating a noisy LIF neuron population.">
-  <semantics>
-    <mrow><mrow><mi>H</mi><mo>(</mo><msub><mi>x</mi><mi>i</mi></msub><mo>)</mo></mrow><mo>=</mo><mrow><mo>/</mo><mi>a</mi><msub><mi>x</mi><mi>i</mi></msub><mo>-</mo><mi>b</mi><mn>1</mn><mo>-</mo><mi>exp</mi><mo>[</mo><mo>-</mo><mi>d</mi><mo>(</mo><mi>a</mi><msub><mi>x</mi><mi>i</mi></msub><mo>-</mo><mi>b</mi><mo>)</mo><mo>]</mo></mrow></mrow>
-    <annotation encoding="application/x-tex">H(x_i) = \frac{a x_i - b}{1 - \exp[-d(a x_i - b)]}</annotation>
-  </semantics>
-</math>
+<math alttext="Abbott-Chance Gain-Modulated Population Input-Output Function: Smooth threshold-linear transfer function approximating a noisy LIF neuron population." xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi>H</mi><mo stretchy="false">(</mo><msub><mi>x</mi><mi>i</mi></msub><mo stretchy="false">)</mo><mo>=</mo><mfrac><mrow><mi>a</mi><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>b</mi></mrow><mrow><mn>1</mn><mo>−</mo><mi>exp</mi><mo>⁡</mo><mo stretchy="false">[</mo><mo>−</mo><mi>d</mi><mo stretchy="false">(</mo><mi>a</mi><msub><mi>x</mi><mi>i</mi></msub><mo>−</mo><mi>b</mi><mo stretchy="false">)</mo><mo stretchy="false">]</mo></mrow></mfrac></mrow><annotation encoding="application/x-tex">H(x_i) = \frac{a x_i - b}{1 - \exp[-d(a x_i - b)]}</annotation></semantics></math>

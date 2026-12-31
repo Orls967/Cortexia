@@ -1,17 +1,17 @@
 {
-  "schemaVersion": "1.0.0",
-  "bundleType": "CORTEXIA_STARTER_NOTEBOOK",
-  "notebooks": [
-    {
-      "id": "nb-02-izhikevich-firing-zoo",
-      "title": "Cortical Firing Phenotypes Zoo (RS, IB, CH, FS, LTS)",
-      "primaryModelOrMethod": "MODEL-009",
-      "linkedExperiments": [
-        "EXP-011"
-      ],
-      "createdAt": "2026-12-29T00:00:00Z",
-      "markdown": "# Cortical Firing Phenotypes Zoo (RS, IB, CH, FS, LTS)\n\n## Hypothesis\nExecute all five canonical Izhikevich parameter presets and classify inter-spike interval (ISI) adaptation and bursting behavior.\n\n## Protocol\n1. Open `/lab/MODEL-009` (or `/analytics/signals`).\n2. Record baseline metrics with `seed = 42`.\n3. Apply target perturbation and compare overlays in Research Workspace.\n\n## Observations\n| Condition | Metric 1 | Metric 2 | Notes |\n|---|---|---|---|\n| Baseline | | | |\n| Intervention | | | |\n"
-    }
-  ],
-  "runs": []
+ "format": "cortexia-research-bundle-v1",
+ "exportedAt": "2026-12-31T00:00:00.000Z",
+ "runs": [],
+ "notebooks": [
+  {
+   "id": "nb-02-izhikevich-firing-zoo",
+   "title": "Worksheet: name the firing pattern",
+   "linkedRunIds": [],
+   "linkedEntityIds": [
+    "MODEL-009"
+   ],
+   "content": "# Worksheet: name the firing pattern\n\n**Question.** Can you tell the cell class from its spikes?\n\n1. Open `/lab/MODEL-009` and choose a preset without looking at its name.\n2. Write down the number of spikes and the shape of the intervals.\n3. Compare with the table.\n\n| Run | Spikes | Rate (Hz) | CV of intervals | Last interval ÷ first interval |\n|---|---|---|---|---|\n| Regular spiking (RS) | 12 | 23.26 | 0.1648 | 2.088 |\n| Intrinsically bursting (IB) | 17 | 35.1 | 0.3526 | 13.13 |\n| Chattering (CH) | 42 | 93.2 | 1.591 | 3.933 |\n| Fast spiking (FS) | 62 | 128.6 | 0.06673 | 1.852 |\n| Low-threshold spiking (LTS) | 37 | 77.65 | 0.2036 | 3.909 |\n\n**Think further:** which of the four numbers would you change to turn a regular cell into a bursting cell?",
+   "updatedAt": "2026-12-31T00:00:00.000Z"
+  }
+ ]
 }

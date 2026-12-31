@@ -1,23 +1,23 @@
 {
-  "id": "REF-TAKAHASHI-2017",
-  "type": "article-journal",
-  "title": "Transcriptional architecture of the mammalian circadian clock",
-  "author": [
-    {
-      "family": "Takahashi",
-      "given": "J. S."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2017
-      ]
-    ]
-  },
-  "container-title": "Nature Reviews Genetics",
-  "DOI": "10.1038/nrg.2016.150",
-  "URL": "https://doi.org/10.1038/nrg.2016.150",
-  "note": "CLOCK:BMAL1 and PER:CRY transcriptional-translational feedback loops in the suprachiasmatic nucleus",
-  "keyword": "Circadian Neuroscience, SCN"
+ "id": "REF-TAKAHASHI-2017",
+ "type": "article-journal",
+ "title": "Transcriptional architecture of the mammalian circadian clock",
+ "author": [
+  {
+   "family": "Takahashi",
+   "given": "J. S."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2017
+   ]
+  ]
+ },
+ "container-title": "Nature Reviews Genetics",
+ "DOI": "10.1038/nrg.2016.150",
+ "URL": "https://doi.org/10.1038/nrg.2016.150",
+ "note": "CLOCK:BMAL1 and PER:CRY transcriptional-translational feedback loops in the suprachiasmatic nucleus",
+ "keyword": "Circadian Neuroscience, SCN"
 }

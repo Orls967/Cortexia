@@ -1,23 +1,23 @@
 {
-  "id": "REF-BADDELEY-2003",
-  "type": "article-journal",
-  "title": "Working memory: looking back and looking forward",
-  "author": [
-    {
-      "family": "Baddeley",
-      "given": "A."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2003
-      ]
-    ]
-  },
-  "container-title": "Nature Reviews Neuroscience",
-  "DOI": "10.1038/nrn1201",
-  "URL": "https://doi.org/10.1038/nrn1201",
-  "note": "Multicomponent working memory framework and frontoparietal substrates",
-  "keyword": "Working Memory, Executive Control"
+ "id": "REF-BADDELEY-2003",
+ "type": "article-journal",
+ "title": "Working memory: looking back and looking forward",
+ "author": [
+  {
+   "family": "Baddeley",
+   "given": "A."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2003
+   ]
+  ]
+ },
+ "container-title": "Nature Reviews Neuroscience",
+ "DOI": "10.1038/nrn1201",
+ "URL": "https://doi.org/10.1038/nrn1201",
+ "note": "Multicomponent working memory framework and frontoparietal substrates",
+ "keyword": "Working Memory, Executive Control"
 }

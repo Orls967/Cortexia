@@ -1,30 +1,35 @@
 {
-  "validationCaseId": "VAL-BRUNEL-001",
-  "modelId": "MODEL-021",
-  "modelName": "Brunel Sparse Balanced Recurrent E/I Spiking Network",
-  "defaultSolver": "SOLVER-HYBRID-SPIKE",
-  "defaultDtMs": 0.1,
-  "maxSafeDtMs": 0.2,
-  "dtConvergenceLadderMs": [
-    0.2,
-    0.1,
-    0.05,
-    0.025,
-    0.01,
-    0.005
-  ],
-  "acceptanceTolerances": {
-    "relativeL2ErrorMax": 0.005,
-    "spikeTimingErrorMsMax": 0.25,
-    "peakAmplitudeErrorPctMax": 1.5,
-    "expectedOrderFE": 1.0,
-    "expectedOrderRK2": 2.0,
-    "expectedOrderRK4": 4.0
+ "schemaVersion": "1.1.0",
+ "validationCaseId": "VAL-BRUNEL-001",
+ "title": "Brunel asynchronous-irregular versus synchronous-regular state",
+ "modelIds": [
+  "MODEL-020",
+  "MODEL-021",
+  "MODEL-022"
+ ],
+ "level": "LEVEL_3_BEHAVIOR",
+ "condition": "1000-neuron sparse E/I network in AI regime (g=5, eta=2) vs SR regime (g=3, eta=2)",
+ "expected": "AI state exhibits irregular asynchronous firing; SR state exhibits synchronous regular volleys.",
+ "tolerance": "AI mean CV_ISI in [0.75, 1.15]; SR CV_ISI < 0.25",
+ "referenceId": "REF-BRUNEL-2000",
+ "checks": [
+  {
+   "label": "AI: mean CV of inter-spike intervals",
+   "criterion": "0.75 ≤ value ≤ 1.15",
+   "measured": "1.087",
+   "passed": true
   },
-  "references": [
-    "REF-BRUNEL-2000",
-    "REF-VANVREESWIJK-1996"
-  ],
-  "schemaVersion": "1.0.0",
-  "provenance": "SCIENTIFIC_AND_NUMERICAL_QA"
+  {
+   "label": "SR: mean CV of inter-spike intervals",
+   "criterion": "value < 0.25",
+   "measured": "0.0299",
+   "passed": true
+  },
+  {
+   "label": "SR / AI firing-rate ratio",
+   "criterion": "value > 3",
+   "measured": "7.328",
+   "passed": true
+  }
+ ]
 }

@@ -1,27 +1,31 @@
 {
-  "id": "REF-SCAMMELL-2017",
-  "type": "article-journal",
-  "title": "Neural circuitry of wakefulness and sleep",
-  "author": [
-    {
-      "family": "Scammell",
-      "given": "T. E., Arrigoni, E."
-    },
-    {
-      "family": "Lipton",
-      "given": "J. O."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2017
-      ]
-    ]
+ "id": "REF-SCAMMELL-2017",
+ "type": "article-journal",
+ "title": "Neural circuitry of wakefulness and sleep",
+ "author": [
+  {
+   "family": "Scammell",
+   "given": "T. E."
   },
-  "container-title": "Neuron",
-  "DOI": "10.1016/j.neuron.2017.01.014",
-  "URL": "https://doi.org/10.1016/j.neuron.2017.01.014",
-  "note": "Mutual inhibition flip-flop circuitry between ascending arousal nuclei, orexin, and VLPO",
-  "keyword": "Sleep and Arousal, Hypothalamus"
+  {
+   "family": "Arrigoni",
+   "given": "E."
+  },
+  {
+   "family": "Lipton",
+   "given": "J. O."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2017
+   ]
+  ]
+ },
+ "container-title": "Neuron",
+ "DOI": "10.1016/j.neuron.2017.01.014",
+ "URL": "https://doi.org/10.1016/j.neuron.2017.01.014",
+ "note": "Mutual inhibition flip-flop circuitry between ascending arousal nuclei, orexin, and VLPO",
+ "keyword": "Sleep and Arousal, Hypothalamus"
 }

@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 114 28" width="114" height="28" role="img" aria-label="KG relation MODELED_BY">
-  <rect x="0.5" y="0.5" width="113" height="27" rx="5" fill="#0D1422" stroke="#1E293B"/>
-  <line x1="10" y1="14" x2="38" y2="14" stroke="#38BDF8" stroke-width="2"/>
-  <polygon points="44,14 36,9.5 36,18.5" fill="#38BDF8"/>
-  <text x="50" y="17.5" fill="#CBD5E1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8">MODELED BY</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 32" width="168" height="32" role="img" aria-label="Modelled by"><rect x=".5" y=".5" width="167" height="31" rx="7" fill="#0f172a" stroke="#1e293b"/><path d="M14 16H48" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M58 16l-11-5.5v11z" fill="#94a3b8"/><text x="68" y="20.5" fill="#f1f5f9" font-family="Inter, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Modelled by</text></svg>

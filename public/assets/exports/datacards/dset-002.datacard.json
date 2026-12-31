@@ -1,17 +1,34 @@
 {
-  "@context": "https://schema.org/",
-  "@type": "Dataset",
-  "identifier": "DSET-002",
-  "name": "DSET-002",
-  "description": "74 sulcal and gyral cortical subdivisions per hemisphere following standard anatomical nomenclature.",
-  "license": "CC0-1.0",
-  "modality": "Multimodal",
-  "provenance": "EMPIRICAL_CURATED_SUBSET",
-  "creator": "Open Neuroscience Consortium",
-  "educationalUse": "Computational neuroscience research & education (non-clinical)",
-  "adrCompliance": [
-    "ADR-010",
-    "ADR-012"
-  ],
-  "schemaVersion": "1.0.0"
+ "@context": "https://schema.org/",
+ "@type": "Dataset",
+ "@id": "https://orls967.github.io/Cortexia/knowledge/DSET-002",
+ "identifier": "DSET-002",
+ "name": "Destrieux 148-Region Sulcal-Gyral Cortical Atlas Metadata",
+ "description": "74 sulcal and gyral cortical subdivisions per hemisphere following standard anatomical nomenclature.",
+ "license": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "isBasedOn": "OpenNeuro",
+ "creditText": "Destrieux et al. (2010) NeuroImage; FreeSurfer a2009s parcellation table.",
+ "creator": {
+  "@type": "Organization",
+  "name": "Cortexia"
+ },
+ "abstract": "Reference table compiled from the published atlas. Each label exists in both hemispheres (2 × 74 = 148).",
+ "encodingFormat": "application/json",
+ "variableMeasured": [
+  {
+   "@type": "PropertyValue",
+   "name": "The 74 labels of one hemisphere",
+   "description": "74 rows × 3 columns"
+  }
+ ],
+ "measurementTechnique": "JSON, table of regions",
+ "citation": [
+  "REF-DESTRIEUX-2010"
+ ],
+ "distribution": {
+  "@type": "DataDownload",
+  "contentUrl": "https://orls967.github.io/Cortexia/assets/samples/datasets-preview/preview-dset-002.json",
+  "encodingFormat": "application/json"
+ },
+ "version": "1.1.0"
 }

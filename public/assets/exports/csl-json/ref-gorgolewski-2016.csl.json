@@ -1,23 +1,31 @@
 {
-  "id": "REF-GORGOLEWSKI-2016",
-  "type": "article-journal",
-  "title": "The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments",
-  "author": [
-    {
-      "family": "Gorgolewski",
-      "given": "K. J., Auer, T., Calhoun, V. D., et al."
-    }
-  ],
-  "issued": {
-    "date-parts": [
-      [
-        2016
-      ]
-    ]
+ "id": "REF-GORGOLEWSKI-2016",
+ "type": "article-journal",
+ "title": "The brain imaging data structure, a format for organizing and describing outputs of neuroimaging experiments",
+ "author": [
+  {
+   "family": "Gorgolewski",
+   "given": "K. J."
   },
-  "container-title": "Scientific Data",
-  "DOI": "10.1038/sdata.2016.44",
-  "URL": "https://doi.org/10.1038/sdata.2016.44",
-  "note": "Brain Imaging Data Structure (BIDS) metadata and directory standard",
-  "keyword": "BIDS Standard, Metadata"
+  {
+   "family": "Auer",
+   "given": "T."
+  },
+  {
+   "family": "Calhoun",
+   "given": "V. D."
+  }
+ ],
+ "issued": {
+  "date-parts": [
+   [
+    2016
+   ]
+  ]
+ },
+ "container-title": "Scientific Data",
+ "DOI": "10.1038/sdata.2016.44",
+ "URL": "https://doi.org/10.1038/sdata.2016.44",
+ "note": "Brain Imaging Data Structure (BIDS) metadata and directory standard",
+ "keyword": "BIDS Standard, Metadata"
 }

@@ -1,37 +1,40 @@
 {
-  "equationId": "EQ-092",
-  "name": "Complex Morlet Wavelet Kernel and Time-Frequency Transform",
-  "domain": "Signal Processing",
-  "latex": "\\psi(t, f_0) = A \\exp\\left(-\\frac{t^2}{2\\sigma_t^2}\\right)\\exp(j2\\pi f_0 t), \\qquad \\sigma_t = \\frac{n_{\\mathrm{cycles}}}{2\\pi f_0}",
-  "mathmlPath": "exports/mathml/eq-092.mml",
-  "dimensionalCheck": {
-    "lhsUnit": "1/sqrt(s)",
-    "rhsUnit": "1/sqrt(s)",
-    "consistent": true
+ "schemaVersion": "1.1.0",
+ "equationId": "EQ-092",
+ "name": "Complex Morlet Wavelet Kernel and Time-Frequency Transform",
+ "domain": "Signal Processing",
+ "latex": "\\psi(t, f_0) = A \\exp\\left(-\\frac{t^2}{2\\sigma_t^2}\\right)\\exp(j2\\pi f_0 t), \\qquad \\sigma_t = \\frac{n_{\\mathrm{cycles}}}{2\\pi f_0}",
+ "description": "Multi-resolution wavelet scaling temporal bandwidth inversely with frequency f_0.",
+ "mathmlPath": "exports/mathml/eq-092.mml",
+ "dimensionalCheck": {
+  "lhsUnit": "1/sqrt(s)",
+  "rhsUnit": "1/sqrt(s)",
+  "consistent": true
+ },
+ "variables": [
+  {
+   "symbol": "f_0",
+   "latex": "f_{0}",
+   "meaning": "Center frequency",
+   "unit": "Hz"
   },
-  "variables": [
-    {
-      "symbol": "f_0",
-      "meaning": "Center frequency",
-      "unit": "Hz"
-    },
-    {
-      "symbol": "n_cycles",
-      "meaning": "Wavelet cycle number (~7)",
-      "unit": "dimensionless"
-    },
-    {
-      "symbol": "sigma_t",
-      "meaning": "Temporal Gaussian SD",
-      "unit": "s"
-    }
-  ],
-  "variableCount": 3,
-  "relatedModelIds": [
-    "MODEL-018"
-  ],
-  "references": [
-    "REF-TALLON-BAUDRY-1996"
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "symbol": "n_cycles",
+   "latex": "n_{\\mathrm{cycles}}",
+   "meaning": "Wavelet cycle number (~7)",
+   "unit": "dimensionless"
+  },
+  {
+   "symbol": "sigma_t",
+   "latex": "\\sigma_{t}",
+   "meaning": "Temporal Gaussian SD",
+   "unit": "s"
+  }
+ ],
+ "relatedModelIds": [
+  "MODEL-018"
+ ],
+ "references": [
+  "REF-TALLON-BAUDRY-1996"
+ ]
 }
