@@ -58,7 +58,7 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-35 | Phase 10: Analytics | DONE | 26 method pictures, steps and limit cards from the kernels; importer for signals, spikes, matrices, tables, BIDS, SWC and setups; 16 devices in 3D; channel comparison |
 | CP-36 | Phase 11: Knowledge and Research | DONE | typeset equations, graph views, dataset previews, validation evidence, glossary; examples and publishing (reports, slides, posters, figures) from a run |
 | CP-37 | Phase 12: Learn | DONE | 12 topics and 3 Digital Twin topics: lesson, quiz (90 questions), flashcards with repetition, 54 problems with answers calculated by the kernels, worksheets, English–Indonesian sheets, 12 wall charts |
-| CP-38 | Phases 13–14: About, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-38 | Phases 13–14: About, final QA | DONE | `/about` with design, checks and files; screenshots and share images taken from the app; every file in `public/assets` has a consumer (`npm run audit:assets`, in CI); stored runs of the 28 models checked in `tests/unit/assets.test.ts`; text contrast checked in all six themes in `tests/e2e/themes.spec.ts` |
 
 ---
 
@@ -86,12 +86,15 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-38 (asset integration, Phase 13)
+## State after CP-38 (asset integration finished)
 
-Phases 0–12 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
+All phases are committed on `feat/asset-integration`. A push to `main` publishes the site, so it needs the owner's approval.
 
-**Still open from earlier phases:**
-- `social/subroutes` (12), `social/showcase-*` (4) and `pwa/screenshots` (6) are mock-ups; replace them with real screenshots after the final build. `social/github-social-preview.png` has overlapping text.
-- `/about` is linked in the preferences menu and listed in the sitemap, but the page does not exist until Phase 13. Do not deploy before then.
+**Known limits:**
 - `SOLVER-HYBRID-SPIKE` and `SOLVER-FE` round the refractory period of MODEL-005 to whole time steps (rate error 3.2 % at dt = 1 ms; the default exact solver is not affected). Shown in the solver figure.
-- The repository has no LICENSE file, so the MIT line was removed from `CITATION.cff`. The owner has to choose a licence.
+- The exports for NEURON, Brian2, MATLAB/Octave, Julia, NeuroML and SBML were not run in those programs, because they are not installed on the build machine. The Python files that need only numpy, scipy and matplotlib can be run.
+- The 3D files are not compressed with Draco; no encoder was available.
+- WCAG 2.5.8 (target size) was not measured for every small control.
+- The repository has no LICENSE file, so `CITATION.cff` names no licence. The owner has to choose one.
+
+**After a change:** run the matching script in `scripts/assets/`, then `gen-docs.mjs`, `gen-engineering.mjs`, `gen-screens.mjs shots` and, if a page was added, `gen-routes.mjs`.

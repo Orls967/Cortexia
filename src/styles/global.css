@@ -994,3 +994,8 @@ label {
 /* Dark one-colour marks need a light ground in every theme. */
 img[src*="mono-dark"], img[src*="pinned-tab"] { background: #ffffff; }
 [data-theme='light-print'] .cx-scale-pill.active { color: var(--text-primary); }
+@media (max-width: 700px) {
+  .cx-main .cx-card > div:has(> label > .cx-select) { min-width: 0; max-width: 100%; }
+  .cx-main label:has(> .cx-select) { max-width: 100%; min-width: 0; flex-wrap: wrap; }
+  .cx-main .cx-select { max-width: 100%; min-width: 0; }
+}

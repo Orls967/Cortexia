@@ -1,7 +1,7 @@
 # Rencana Pemasangan Aset — CORTEXIA
 
 **Document ID:** `DOC-PM-007`  
-**Status:** Disetujui 2026-12-30, sedang dikerjakan  
+**Status:** Selesai 2027-01-01 di branch `feat/asset-integration`, belum dirilis ke `main`  
 **Last Updated:** 2026-12-30
 
 ---

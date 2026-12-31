@@ -64,7 +64,7 @@ This glossary establishes canonical definitions across neuroanatomy, cellular/mo
 | Term | Canonical Definition | Domain |
 |---|---|---|
 | **Universal Contextual Explanation System (UCES)** | Cross-platform architecture binding every inspectable UI element to a 3-tier explanation hierarchy: Hover Tooltip, Selection Inspector, and Dedicated Knowledge Page. | `UI/Data` |
-| **Work Environment** | One of CORTEXIA's five primary workflow views (`Explore`, `Laboratory`, `Analytics`, `Knowledge`, `Research`) integrating the 12 domain modules. | `UX` |
+| **Work Environment** | One of CORTEXIA's six primary workflow views (`Explore`, `Laboratory`, `Analytics`, `Knowledge`, `Research`, `Learn`) integrating the 12 domain modules. | `UX` |
 | **3D Visualization Studio** | One of four specialized WebGL/Three.js inspection contexts (`Whole Brain`, `Cellular`, `Synaptic & Molecular`, `Neural Network`). | `3D` |
 | **Reproducibility Manifest** | Immutable JSON record attached to every simulation run capturing model ID/version, parameters, initial conditions, solver, `dt`, PRNG seed, and dataset hash. | `Research` |
 
