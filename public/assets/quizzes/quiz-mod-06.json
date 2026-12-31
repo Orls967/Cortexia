@@ -71,7 +71,7 @@
    "options": [
     "Every node has the same number of links",
     "Any two nodes are joined by a short path",
-    "Neighbours of a node are often linked with each other",
+    "Neighbours of a node are often linked",
     "The network has no groups of nodes"
    ],
    "correctIndex": 2,
@@ -92,7 +92,7 @@
     "A correlation proves that a direct link was overlooked",
     "Correlated activity is always caused by measurement noise",
     "Activity can jump between regions through blood vessels",
-    "Both can receive the same input or be linked through other regions"
+    "Both can receive the same input from a third region"
    ],
    "correctIndex": 3,
    "rationale": "Functional connectivity is a statistical measure. It depends on the fibres but is not the same thing.",

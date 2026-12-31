@@ -2,6 +2,13 @@
 export const SITE = 'https://orls967.github.io/Cortexia';
 
 const M = 'social/', S = 'social/subroutes/';
+/** Topics of the Learn pages: [id, title, share image]. A test compares them with src/data/learnTopics.ts. */
+const LEARN = [
+  ['mod-01', 'Scales of the brain', 'og-cortexia-home.webp'], ['mod-02', 'Anatomy of the brain', 'og-mod02-neuroanatomy.png'], ['mod-03', 'Cells', 'og-mod03-cellular.png'], ['mod-04', 'Channels, receptors and transmitters', 'og-mod04-molecular.png'],
+  ['mod-05', 'Synapses and learning', 'og-mod05-synaptic.png'], ['mod-06', 'Circuits and brain networks', 'og-mod06-connectomics.png'], ['mod-07', 'Electrical signals and rhythms', 'og-mod07-neurophysiology.png'], ['mod-08', 'Models and simulation', 'og-mod08-comp-lab.png'],
+  ['mod-09', 'Senses, movement and body', 'og-mod09-systems.png'], ['mod-10', 'Mind and behaviour', 'og-mod10-cognitive.png'], ['mod-11', 'Analysis of signals', 'og-mod11-analytics.png'], ['mod-12', 'Sources and repeatable work', 'og-mod12-knowledge.png'],
+  ['twin-exp-040', 'Digital Twin: from a cell to a rhythm', 'og-digital-twin.png'], ['twin-exp-041', 'Digital Twin: learning a sequence', 'og-digital-twin.png'], ['twin-exp-042', 'Digital Twin: rhythms of the whole network', 'og-digital-twin.png'],
+];
 /** [route, title, description, share image] */
 export const PAGES = [
   ['', 'CORTEXIA: explore the brain and model its dynamics', 'A free neuroscience platform in the browser: 3D studios, 28 neuron and network models, signal analysis and a linked library. For learning and research, not for clinical use.', M + 'og-cortexia-home.png'],
@@ -37,6 +44,7 @@ export const PAGES = [
   ['research/examples', 'Ready-made experiments', 'Finished runs with notes and worksheets that open in your own workspace.', S + 'og-research-workspace.png'],
   ['research/publish', 'Report, slides or poster', 'Turn a simulation into a report, slides, a poster or a journal figure.', S + 'og-research-workspace.png'],
   ['learn', 'Learn neuroscience', 'Lessons, flashcards, quizzes and worksheets on every module.', M + 'og-research.png'],
+  ...LEARN.map(([id, title, image]) => [`learn/${id}`, `Learn: ${title}`, `${title}: a lesson with quiz, flashcards and a worksheet.`, M + image]),
   ['about', 'About CORTEXIA', 'What the platform contains, how it was checked, how to cite it, and files to download.', M + 'og-cortexia-home.webp'],
 ];
 

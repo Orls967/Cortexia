@@ -109,7 +109,7 @@
    "stem": "Why must the virtual lesion not be used to plan an operation?",
    "options": [
     "The calculation takes too long for a hospital",
-    "The network is synthetic and leaves out most properties of a real brain",
+    "The network is synthetic and simplified",
     "The network has more regions than a real brain",
     "The lesion can be undone in the program"
    ],

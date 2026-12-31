@@ -57,7 +57,8 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-34 | Phase 9: 17 system pathways in 2D, 3D and as ring diagrams; regions behind 11 mental functions; 11 classic tasks with trial lists and a player on the Cognition page | DONE | `gen-circuits.mjs systems`, `gen-circuits.mjs cognition`, `gen-systems.mjs`. Typical task results are synthetic and labelled so. |
 | CP-35 | Phase 10: Analytics | DONE | 26 method pictures, steps and limit cards from the kernels; importer for signals, spikes, matrices, tables, BIDS, SWC and setups; 16 devices in 3D; channel comparison |
 | CP-36 | Phase 11: Knowledge and Research | DONE | typeset equations, graph views, dataset previews, validation evidence, glossary; examples and publishing (reports, slides, posters, figures) from a run |
-| CP-37 | Phases 12–14: Learn, About, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-37 | Phase 12: Learn | DONE | 12 topics and 3 Digital Twin topics: lesson, quiz (90 questions), flashcards with repetition, 54 problems with answers calculated by the kernels, worksheets, English–Indonesian sheets, 12 wall charts |
+| CP-38 | Phases 13–14: About, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 
@@ -85,13 +86,12 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-37 (asset integration, Phase 12)
+## Resume point for CP-38 (asset integration, Phase 13)
 
-Phases 0–10 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
+Phases 0–12 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
 
 **Still open from earlier phases:**
 - `social/subroutes` (12), `social/showcase-*` (4) and `pwa/screenshots` (6) are mock-ups; replace them with real screenshots after the final build. `social/github-social-preview.png` has overlapping text.
-- `/learn` and `/about` are linked in the preferences menu and listed in the sitemap, but the pages do not exist until Phases 12 and 13. Do not deploy before then.
-- `/knowledge` does not read `?q=` yet (needed by the browser search entry).
+- `/about` is linked in the preferences menu and listed in the sitemap, but the page does not exist until Phase 13. Do not deploy before then.
 - `SOLVER-HYBRID-SPIKE` and `SOLVER-FE` round the refractory period of MODEL-005 to whole time steps (rate error 3.2 % at dt = 1 ms; the default exact solver is not affected). Shown in the solver figure.
 - The repository has no LICENSE file, so the MIT line was removed from `CITATION.cff`. The owner has to choose a licence.

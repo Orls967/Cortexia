@@ -93,7 +93,7 @@
     "The wrapped part has the most sodium channels",
     "Myelin pumps sodium along the axon",
     "The axon becomes thinner under the myelin",
-    "Less charge leaks out or is stored along the wrapped part"
+    "Less charge leaks out through the membrane"
    ],
    "correctIndex": 3,
    "rationale": "Myelin raises the membrane resistance and lowers its capacitance. The signal reaches the next node quickly, where channels renew it.",
@@ -112,7 +112,7 @@
     "Excitatory cell that contacts the dendrites of pyramidal cells",
     "Inhibitory cell that contacts only other inhibitory cells",
     "Glial cell that contacts blood vessels and synapses",
-    "Inhibitory cell that contacts the start of the axon of pyramidal cells"
+    "Inhibitory cell that contacts the start of axons"
    ],
    "correctIndex": 3,
    "rationale": "Its rows of synapses sit on the axon initial segment, the place where spikes begin. VIP cells are the ones that mainly contact other inhibitory cells.",

@@ -1,5 +1,6 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
 import { GUIDED_PATH, stepIndex } from '../../data/learningPath';
+import { LEARN_TOPICS } from '../../data/learnTopics';
 import { Link, NavLink, Outlet, useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { SCALES, SCALE_INFO } from '../../data/types';
 import { resolveEntityRoute } from '../../data/routeResolver';
@@ -24,6 +25,7 @@ const ENVIRONMENTS = [
   { key: 'analytics', label: 'Analytics', to: '/analytics/signals', icon: 'env-analytics' },
   { key: 'knowledge', label: 'Knowledge', to: '/knowledge', icon: 'env-knowledge' },
   { key: 'research', label: 'Research', to: '/research', icon: 'env-research' },
+  { key: 'learn', label: 'Learn', to: '/learn', icon: 'env-learn' },
 ] as const;
 
 const MODULE_ICON: Record<string, string> = { 'MOD-01': 'mod-01-observatory', 'MOD-02': 'mod-02-anatomy', 'MOD-03': 'mod-03-cellular', 'MOD-04': 'mod-04-molecular', 'MOD-05': 'mod-05-synaptic', 'MOD-06': 'mod-06-connectomics', 'MOD-07': 'mod-07-physiology', 'MOD-08': 'mod-08-lab', 'MOD-09': 'mod-09-systems', 'MOD-10': 'mod-10-cognitive', 'MOD-11': 'mod-11-analytics', 'MOD-12': 'mod-12-knowledge' };
@@ -69,6 +71,10 @@ const SUB_RAILS: Record<string, { label: string; to: string; tag: string }[]> = 
     { label: 'Ready-made Examples', to: '/research/examples', tag: 'EXP' },
     { label: 'Report, Slides, Poster', to: '/research/publish', tag: 'PUB' },
   ],
+  learn: [
+    { label: 'All topics', to: '/learn', tag: 'START' },
+    ...LEARN_TOPICS.map((t) => ({ label: t.title, to: `/learn/${t.id}`, tag: t.id.startsWith('mod') ? t.id.toUpperCase() : `EXP-${t.id.slice(-3)}` })),
+  ],
 };
 
 function currentEnv(pathname: string): keyof typeof SUB_RAILS {
@@ -76,6 +82,7 @@ function currentEnv(pathname: string): keyof typeof SUB_RAILS {
   if (pathname.startsWith('/analytics')) return 'analytics';
   if (pathname.startsWith('/knowledge')) return 'knowledge';
   if (pathname.startsWith('/research')) return 'research';
+  if (pathname.startsWith('/learn')) return 'learn';
   return 'explore';
 }
 
@@ -94,6 +101,13 @@ function NextStep({ pathname }: { pathname: string }) {
       </div>
     </nav>
   );
+}
+
+/** The lesson that belongs to the open page. The longest address wins, so each Digital Twin experiment finds its own topic. */
+function TopicLink({ pathname }: { pathname: string }) {
+  const root = (p: string) => (p.startsWith('/lab/digital-twin/') || p.startsWith('/explore/') ? p : `/${p.split('/')[1]}`);
+  const topic = LEARN_TOPICS.filter((t) => pathname === root(t.page) || pathname.startsWith(`${root(t.page)}/`)).sort((a, b) => root(b.page).length - root(a.page).length)[0];
+  return topic ? <p className="cx-topic-link">Lesson, quiz and flashcards for this page: <Link to={`/learn/${topic.id}`}>{topic.title}</Link></p> : null;
 }
 
 export function AppShell() {
@@ -125,6 +139,11 @@ export function AppShell() {
   useEffect(() => { if (jobStatus === 'COMPLETED') playEvent(useJobStatusStore.getState().progressLabel.startsWith('EXP-') ? 'twin-complete' : 'sim-job-complete'); }, [jobStatus]);
 
   const env = currentEnv(location.pathname);
+  // On narrow screens the bar scrolls sideways: keep the open environment in view.
+  useEffect(() => {
+    const link = document.querySelector<HTMLElement>('.cx-env-link.active'), nav = link?.parentElement;
+    if (link && nav) nav.scrollLeft = link.offsetLeft - nav.offsetLeft - (nav.clientWidth - link.clientWidth) / 2;
+  }, [env]);
   const railLinks = SUB_RAILS[env] ?? SUB_RAILS.explore!;
 
   // Sync URL ?inspect=<id> → store on load/navigation
@@ -289,7 +308,7 @@ export function AppShell() {
             <NavLink
               key={item.to + item.label}
               to={item.to}
-              end={item.to === '/lab' || item.to === '/knowledge' || item.to === '/research'}
+              end={item.to === '/lab' || item.to === '/knowledge' || item.to === '/research' || item.to === '/learn'}
               className={({ isActive }) => `cx-rail-link${isActive ? ' active' : ''}`}
               onClick={() => setMobileRailOpen(false)}
             >
@@ -311,6 +330,7 @@ export function AppShell() {
           <ErrorBoundary>
             <Outlet />
           </ErrorBoundary>
+          <TopicLink pathname={location.pathname} />
           <NextStep pathname={location.pathname} />
         </main>
 

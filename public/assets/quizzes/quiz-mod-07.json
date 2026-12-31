@@ -13,7 +13,7 @@
     "Sodium that flows in through open channels",
     "Calcium that binds to the membrane",
     "Glutamate that waits in the synaptic gap",
-    "Potassium that leaks out through open channels"
+    "Potassium that leaks out of the cell"
    ],
    "correctIndex": 3,
    "rationale": "At rest the membrane lets potassium through more than other ions, so the voltage lies near the potassium potential. The pump keeps up the concentration differences.",
@@ -91,7 +91,7 @@
     "Each pyramidal cell fires alone at exactly 40 Hz",
     "Inhibitory cells stay silent while pyramidal cells fire",
     "Slow potassium currents switch all cells off for seconds",
-    "Excitation triggers inhibition, and firing returns when inhibition fades"
+    "Excitation triggers inhibition, which then fades"
    ],
    "correctIndex": 3,
    "rationale": "The length of a cycle depends mainly on how long the inhibition lasts, about 10 to 25 ms.",

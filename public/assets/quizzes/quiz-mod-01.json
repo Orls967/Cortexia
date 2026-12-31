@@ -68,7 +68,7 @@
    "stem": "Which method measures the activity of single neurons?",
    "options": [
     "Functional MRI of the whole brain",
-    "Extracellular recording with a fine electrode",
+    "A fine electrode beside the cell",
     "EEG with electrodes on the scalp",
     "Diffusion MRI of white matter"
    ],
@@ -106,7 +106,7 @@
    "stem": "A drug changes one ion channel and memory gets worse. What does this show?",
    "options": [
     "Memory is stored inside this ion channel",
-    "The channel influences memory through several levels in between",
+    "It acts through several levels in between",
     "The channel has no function other than memory",
     "One channel is enough to explain memory"
    ],

@@ -92,7 +92,7 @@
     "The computer is not fast enough to pass numbers on",
     "The stages are sorted by name and not by scale",
     "Every stage must start with random settings",
-    "Some models use other quantities, so a stated assumption links them"
+    "Some models use different quantities"
    ],
    "correctIndex": 3,
    "rationale": "The page marks each link as mechanistic (one model feeds the next) or conceptual (an assumption translates).",
@@ -109,7 +109,7 @@
    "stem": "A single cell fires more easily in the model. Does the gamma rhythm of the network have to get stronger?",
    "options": [
     "Yes, because the network is the sum of its cells",
-    "No, it also depends on inhibition and on how cells are connected",
+    "No, inhibition and links also count",
     "Yes, because gamma comes from single cells",
     "No, because cells have no effect on the network"
    ],

@@ -17,6 +17,7 @@ const SystemsPage = lazy(() => import('../modules/m09-systems/SystemsPage').then
 const CognitivePage = lazy(() => import('../modules/m10-cognitive/CognitivePage').then((m) => ({ default: m.CognitivePage })));
 const AnalyticsPage = lazy(() => import('../modules/m11-analytics/AnalyticsPage').then((m) => ({ default: m.AnalyticsPage })));
 const KnowledgePage = lazy(() => import('../modules/m12-knowledge-library/KnowledgePage').then((m) => ({ default: m.KnowledgePage })));
+const LearnPage = lazy(() => import('../modules/m13-learn/LearnPage').then((m) => ({ default: m.LearnPage })));
 const ResearchPage = lazy(() => import('../modules/m12-knowledge-library/ResearchPage').then((m) => ({ default: m.ResearchPage })));
 
 const Loading = () => <div className="cx-banner cx-banner-cyan">Loading scientific module…</div>;
@@ -54,6 +55,9 @@ export function AppRoutes() {
 
             <Route path="/analytics" element={<Navigate to="/analytics/signals" replace />} />
             <Route path="/analytics/:workspace" element={<AnalyticsPage />} />
+
+            <Route path="/learn" element={<LearnPage />} />
+            <Route path="/learn/:topicId" element={<LearnPage />} />
 
             <Route path="/knowledge" element={<KnowledgePage section="browse" />} />
             <Route path="/knowledge/graph" element={<KnowledgePage section="graph" />} />

@@ -169,8 +169,8 @@ test.describe('CORTEXIA Full Application E2E, 3D Studios, UCES, Workers & Access
         return offenders.slice(0, 5);
       });
       expect(overflow, `clipped content on ${r}`).toEqual([]);
-      // All five environments stay reachable from the top bar.
-      for (const env of ['Explore', 'Laboratory', 'Analytics', 'Knowledge', 'Research']) {
+      // All environments stay reachable from the top bar.
+      for (const env of ['Explore', 'Laboratory', 'Analytics', 'Knowledge', 'Research', 'Learn']) {
         await expect(page.getByRole('navigation', { name: 'Work Environments' }).getByRole('link', { name: env, exact: true })).toBeAttached();
       }
     }

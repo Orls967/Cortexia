@@ -92,7 +92,7 @@
    "options": [
     "Weights fall to zero as soon as learning starts",
     "Synapses can only be strengthened once in life",
-    "Stronger synapses cause more activity, which strengthens them again",
+    "Stronger synapses cause more activity",
     "Activity has no influence on Hebbian synapses"
    ],
    "correctIndex": 2,
@@ -113,7 +113,7 @@
    "options": [
     "It has no effect, because no current flows",
     "It excites the cell, because chloride flows out",
-    "It reduces the effect of excitation without a change in voltage",
+    "It weakens excitation at the same voltage",
     "It strengthens excitation through a higher resistance"
    ],
    "correctIndex": 2,

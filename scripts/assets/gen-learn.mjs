@@ -12,7 +12,7 @@ import { QUIZZES } from './learn/quizzes.mjs';
 import { TOPICS, TWINS } from './learn/topics.mjs';
 import { WORKSHEETS } from './learn/worksheets.mjs';
 import { random } from './random.mjs';
-import { esc, LIGHT as T, para, r, text, textWidth, wrap } from './svg.mjs';
+import { esc, para, r, text, textWidth, wrap } from './svg.mjs';
 
 const SITE = 'https://orls967.github.io/Cortexia/', index = JSON.parse(readFileSync(join(ROOT, 'public/data/index.json'), 'utf8')).entities, byId = new Map(index.map((e) => [e[0], e])), all = [...TOPICS, ...TWINS];
 const save = (path, data) => { const f = join(ASSETS, path); mkdirSync(join(f, '..'), { recursive: true }); writeFileSync(f, typeof data === 'string' ? data : `${JSON.stringify(data, null, 1)}\n`); };
@@ -84,6 +84,14 @@ await withKernels(async (K) => {
 const LINK = (t) => ({ worksheet: `worksheets/${t.sheet}.pdf`, quiz: `quizzes/quiz-${t.id}.json`, cards: `flashcards/json/deck-${t.id}.json`, chart: `posters/wall-charts/${t.chart}.svg`, problems: `curriculum/problem-sets/pset-${t.track}-undergrad.json` });
 TOPICS.forEach((t, i) => save(`curriculum/syllabi/syllabus-${t.id}.json`, { schemaVersion: '2.0.0', topicId: t.id, week: i + 1, title: t.title, page: t.route, minutes: t.lesson.reduce((s, l) => s + l[2], 0), goals: t.goals, lesson: t.lesson.map(([activity, to, minutes]) => ({ activity, minutes, ...(to.startsWith('/') ? { page: to } : to ? { file: LINK(t)[to] } : {}) })),
   before: i ? `Topic ${i}: ${TOPICS[i - 1].title}` : 'No earlier knowledge is needed.', models: t.models.map(need), files: { quiz: LINK(t).quiz, flashcards: LINK(t).cards, anki: `flashcards/anki-tsv/deck-${t.id}.tsv`, quickSheet: `cheatsheets/bilingual/sheet-${t.id}-en-id.svg`, worksheet: LINK(t).worksheet, wallChart: LINK(t).chart, ...(t.track ? { problemSets: ['undergrad', 'graduate', 'research'].map((l) => `curriculum/problem-sets/pset-${t.track}-${l}.json`) } : {}) } }));
+
+/* What the app needs before it opens a topic. */
+writeFileSync(join(ROOT, 'src/data/learnTopics.ts'), `// Written by scripts/assets/gen-learn.mjs. Change scripts/assets/learn/topics.mjs and run the script again.
+export interface LearnTopic { id: string; title: string; page: string; minutes: number; goal: string; worksheet: string; charts: string[]; tracks: string[] }
+export const LEARN_TOPICS: LearnTopic[] = [
+${[...TOPICS.map((t) => ({ id: t.id, title: t.title, page: t.route, minutes: t.lesson.reduce((a, l) => a + l[2], 0), goal: t.goals[0], worksheet: t.sheet, charts: [t.chart, t.chart2].filter(Boolean), tracks: [t.track, t.track2].filter(Boolean) })), ...TWINS.map((t) => ({ id: t.id, title: t.title, page: t.route, minutes: 45, goal: WORKSHEETS.find((w) => w.file === t.sheet).goal, worksheet: t.sheet, charts: [], tracks: [] }))].map((t) => `  ${JSON.stringify(t)},`).join('\n')}
+];
+`);
 
 /* A4 pages: white for printing. */
 const W = 794, H = 1123, INK = '#0f172a', BLUE = '#0369a1', page = (label, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(label)}"><rect width="${W}" height="${H}" fill="#ffffff"/>${body}</svg>\n`;

@@ -10,7 +10,7 @@
    "difficulty": "easy",
    "stem": "What is a parameter sweep?",
    "options": [
-    "Many runs with one setting changed step by step",
+    "Many runs with one setting changed",
     "One long run with random settings",
     "A search for errors in the program",
     "A copy of a run with the same settings"
@@ -86,7 +86,7 @@
    "difficulty": "hard",
    "stem": "A model reproduces a recording very well. What may you conclude?",
    "options": [
-    "The mechanism is possible, but others may fit as well",
+    "The mechanism is possible, not proven",
     "The mechanism in the model is proven",
     "The model is right for all other conditions",
     "The recording was made without errors"
@@ -108,7 +108,7 @@
     "All variables change at the same speed",
     "The equations contain random numbers",
     "The solution does not depend on time",
-    "Very fast and very slow processes occur together"
+    "Fast and slow processes occur together"
    ],
    "correctIndex": 3,
    "rationale": "The fast part forces a simple solver to take tiny steps. Methods such as Rush–Larsen treat the gates with an exact formula and stay stable at larger steps.",

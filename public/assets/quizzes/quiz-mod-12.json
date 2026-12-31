@@ -10,7 +10,7 @@
    "difficulty": "easy",
    "stem": "What does the label “synthetic” on a data set mean?",
    "options": [
-    "A computer made the data, for example with a model",
+    "A computer made the data",
     "The data were measured in patients",
     "The data were copied without a source",
     "The data contain only text"
@@ -32,7 +32,7 @@
    "options": [
     "How accurate the measurements are",
     "How many people have used it",
-    "What you may do with it and how to credit it",
+    "What you may do with it",
     "Which program can open it"
    ],
    "correctIndex": 2,
@@ -69,7 +69,7 @@
    "stem": "What is BIDS?",
    "options": [
     "A program that analyses EEG recordings",
-    "An agreed way to name and arrange brain data files",
+    "An agreed order for brain data files",
     "A brain atlas with 180 regions per side",
     "A test that compares two groups"
    ],
@@ -109,7 +109,7 @@
     "It is a copy of the brain of one real person",
     "It can predict whether a person will have a seizure",
     "It contains every neuron of the human brain",
-    "It connects simplified models to show how scales depend on each other"
+    "It connects simplified models of several scales"
    ],
    "correctIndex": 3,
    "rationale": "It is made for learning. It has not been fitted to a person and must not be used for medical decisions.",

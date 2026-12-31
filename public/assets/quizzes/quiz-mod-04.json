@@ -110,7 +110,7 @@
    "difficulty": "hard",
    "stem": "GABA excites some young neurons. Why?",
    "options": [
-    "Their chloride concentration is high, so chloride flows out",
+    "Their cells contain much chloride, which flows out",
     "Their GABA receptors let sodium flow into the cell",
     "They have no GABA receptors, only glutamate receptors",
     "Their potassium pump works in the opposite direction"
