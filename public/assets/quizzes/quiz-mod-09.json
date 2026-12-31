@@ -1,131 +1,129 @@
 {
-  "quizId": "QUIZ-MOD-09",
-  "moduleId": "MOD-09",
-  "title": "Computational Modeling & Numerical Solver Engineering",
-  "scaleFocus": "L9",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-09-01",
-      "difficulty": "foundational",
-      "stem": "What is the global order of accuracy of classical fourth-order Runge-Kutta (RK4) integration?",
-      "options": [
-        "O(dt)",
-        "O(dt^2)",
-        "O(dt^4)",
-        "O(1/dt)"
-      ],
-      "correctIndex": 2,
-      "rationale": "RK4 evaluates four slope stages per step, achieving O(dt^4) global truncation error for smooth ODE systems.",
-      "linkedEntities": [
-        "MODEL-001"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    },
-    {
-      "id": "Q-MOD-09-02",
-      "difficulty": "foundational",
-      "stem": "Why does CORTEXIA execute all ODE, SNN, and FFT workloads inside Web Workers (ADR-006)?",
-      "options": [
-        "Because WebGL cannot draw lines",
-        "To keep the main browser UI thread responsive at 60 fps and avoid tab freezes",
-        "Because JavaScript lacks floating-point math on the main thread",
-        "To disable JSON validation"
-      ],
-      "correctIndex": 1,
-      "rationale": "Offloading compute loops to dedicated Worker threads prevents blocking user interaction and enables clean timeout recovery.",
-      "linkedEntities": [
-        "MODEL-021"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    },
-    {
-      "id": "Q-MOD-09-03",
-      "difficulty": "intermediate",
-      "stem": "What happens when Forward Euler is applied to Hodgkin-Huxley with an excessively large step size (e.g., dt = 0.25 ms)?",
-      "options": [
-        "Accuracy improves linearly",
-        "Stiff Na+ m-gate dynamics exceed the stability boundary, causing oscillations and NaN/Inf divergence (ERR_NUMERICAL_DIVERGENCE)",
-        "The solver automatically switches to quantum mechanics",
-        "Firing rate halves smoothly"
-      ],
-      "correctIndex": 1,
-      "rationale": "Fast gating time constants (~0.1 ms) violate Forward Euler's absolute stability condition |1 + λ dt| ≤ 1, leading to blow-up.",
-      "linkedEntities": [
-        "MODEL-001"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    },
-    {
-      "id": "Q-MOD-09-04",
-      "difficulty": "intermediate",
-      "stem": "Which numerical scheme is appropriate when integrating stochastic Langevin / Ornstein-Uhlenbeck membrane noise?",
-      "options": [
-        "Exact linear interpolation",
-        "Euler-Maruyama (scaling Wiener increments by sqrt(dt))",
-        "Zero-order hold without sqrt(dt)",
-        "Trapezoidal rule ignoring noise"
-      ],
-      "correctIndex": 1,
-      "rationale": "Brownian motion increments satisfy dW ~ N(0, dt), requiring sqrt(dt) scaling in Euler-Maruyama to preserve variance independently of dt.",
-      "linkedEntities": [
-        "MODEL-005"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    },
-    {
-      "id": "Q-MOD-09-05",
-      "difficulty": "advanced",
-      "stem": "Why does ADR-013 enforce explicit browser compute envelopes (maxUnits, maxDurationMs, minDtMs)?",
-      "options": [
-        "To artificially hide features",
-        "To guarantee predictable memory bounds, prevent OOM tab crashes, and transparently clamp sweeps before execution",
-        "Because biological brains only have 200 neurons",
-        "To prevent SVG export"
-      ],
-      "correctIndex": 1,
-      "rationale": "Browser tabs operate under strict JS heap and main-thread watchdog constraints; explicit envelopes protect stability while documenting abstraction limits.",
-      "linkedEntities": [
-        "MODEL-021"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-BRUNEL-2000"
-      ]
-    },
-    {
-      "id": "Q-MOD-09-06",
-      "difficulty": "advanced",
-      "stem": "When validating a biophysical simulator against reference traces, which metric captures spike-timing alignment better than raw voltage MSE?",
-      "options": [
-        "File size in bytes",
-        "Victor-Purpura / van Rossum distance or coincidence factor Γ alongside peak V_m and f-I error",
-        "Number of CSS classes",
-        "Alphabetical order of parameters"
-      ],
-      "correctIndex": 1,
-      "rationale": "Tiny phase shifts cause huge voltage MSE even when spike waveforms match; coincidence metrics + firing-rate/peak benchmarks provide robust verification.",
-      "linkedEntities": [
-        "MODEL-001"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-09",
+ "topicId": "mod-09",
+ "title": "Senses, movement and body",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-09-1",
+   "difficulty": "easy",
+   "stem": "Where do half of the fibres of each optic nerve cross to the other side?",
+   "options": [
+    "At the optic chiasm",
+    "In the lateral geniculate nucleus",
+    "In the primary visual cortex",
+    "In the superior colliculus"
+   ],
+   "correctIndex": 0,
+   "rationale": "The fibres from the nasal half of each retina cross. Each hemisphere therefore receives the opposite half of the visual field.",
+   "linkedEntities": [
+    "ANAT-CN-II",
+    "CIRC-019"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-09-2",
+   "difficulty": "easy",
+   "stem": "Where in the cochlea do high tones cause the strongest vibration?",
+   "options": [
+    "At the base, near the oval window",
+    "At the apex, far from the oval window",
+    "Equally strong along the whole length",
+    "Only in the bony wall around it"
+   ],
+   "correctIndex": 0,
+   "rationale": "The basilar membrane is narrow and stiff at the base. Low tones travel further to the wide, soft apex.",
+   "linkedEntities": [
+    "ANAT-COCHLEA-ORGAN-CORTI",
+    "SYS-AUDITORY"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-09-3",
+   "difficulty": "medium",
+   "stem": "Why do the fingertips take up so much space in the somatosensory cortex?",
+   "options": [
+    "Their skin is thicker than on the back",
+    "Their signals do not pass through the thalamus",
+    "They have many receptors with small receptive fields",
+    "They are moved by the largest muscles"
+   ],
+   "correctIndex": 2,
+   "rationale": "The map follows the density of receptors, not the size of the body part.",
+   "linkedEntities": [
+    "ANAT-POSTCENTRAL-GYRUS",
+    "SYS-SOMATOSENSORY"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-09-4",
+   "difficulty": "medium",
+   "stem": "Which visual stream guides the hand towards a cup?",
+   "options": [
+    "The dorsal stream to the parietal lobe",
+    "The ventral stream to the temporal lobe",
+    "The path from the retina to the clock nucleus",
+    "The path from the thalamus to the auditory cortex"
+   ],
+   "correctIndex": 0,
+   "rationale": "The dorsal stream deals with place and movement. The ventral stream recognises that it is a cup.",
+   "linkedEntities": [
+    "CIRC-020",
+    "CIRC-021"
+   ],
+   "references": [
+    "REF-FELLEMAN-VANESSEN-1991"
+   ]
+  },
+  {
+   "id": "Q-MOD-09-5",
+   "difficulty": "hard",
+   "stem": "What does the cerebellum compare to make movements smooth?",
+   "options": [
+    "The blood flow of the left side with that of the right side",
+    "The expected result of a movement with what the senses report",
+    "The length of a muscle with the length of its bone",
+    "The visual image with a memory of the same scene"
+   ],
+   "correctIndex": 1,
+   "rationale": "Climbing fibres report the error, and the synapses in the cerebellar cortex adjust. This is the leading idea; details are still studied.",
+   "linkedEntities": [
+    "CIRC-014",
+    "SYS-MOTOR"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-09-6",
+   "difficulty": "hard",
+   "stem": "Pain fibres cross in the spinal cord, but fibres for fine touch cross in the medulla. One side of the cord is cut. What is lost below the cut?",
+   "options": [
+    "Fine touch on the same side and pain on the opposite side",
+    "Fine touch and pain, both on the same side",
+    "Fine touch and pain, both on the opposite side",
+    "Fine touch on the opposite side and pain on the same side"
+   ],
+   "correctIndex": 0,
+   "rationale": "Fine touch runs up on the side where it entered. Pain has already crossed. The pattern is called Brown-Séquard syndrome.",
+   "linkedEntities": [
+    "CIRC-023",
+    "CIRC-024"
+   ],
+   "references": [
+    "REF-BASBAUM-2009"
+   ]
+  }
+ ]
 }

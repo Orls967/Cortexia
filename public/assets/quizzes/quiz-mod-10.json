@@ -1,127 +1,128 @@
 {
-  "quizId": "QUIZ-MOD-10",
-  "moduleId": "MOD-10",
-  "title": "Neural Signal Processing & Time-Series Analytics",
-  "scaleFocus": "L9",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-10-01",
-      "difficulty": "foundational",
-      "stem": "What is the Nyquist frequency for an EEG recording sampled at fs = 250 Hz?",
-      "options": [
-        "62.5 Hz",
-        "125 Hz",
-        "250 Hz",
-        "500 Hz"
-      ],
-      "correctIndex": 1,
-      "rationale": "By Nyquist-Shannon sampling theorem, f_Nyquist = fs / 2 = 125 Hz is the maximum unaliased frequency.",
-      "linkedEntities": [],
-      "linkedEquations": [
-        "EQ-089"
-      ],
-      "references": []
-    },
-    {
-      "id": "Q-MOD-10-02",
-      "difficulty": "foundational",
-      "stem": "Why is Welch's method preferred over a raw single-window periodogram for noisy EEG spectra?",
-      "options": [
-        "It doubles the sampling rate",
-        "Averaging overlapping tapered (Hann) segments dramatically reduces spectral variance",
-        "It eliminates the need for Fourier transforms",
-        "It only works on 1-second files"
-      ],
-      "correctIndex": 1,
-      "rationale": "Segment averaging trades modest frequency resolution for much cleaner variance reduction in stochastic neural spectra.",
-      "linkedEntities": [],
-      "linkedEquations": [
-        "EQ-090"
-      ],
-      "references": [
-        "REF-WELCH-1967"
-      ]
-    },
-    {
-      "id": "Q-MOD-10-03",
-      "difficulty": "intermediate",
-      "stem": "Why must time-series signals be bandpass-filtered into a narrow band before computing Phase-Locking Value (PLV) via Hilbert transform?",
-      "options": [
-        "Broadband multi-component signals lack a well-defined instantaneous phase",
-        "Hilbert transform only accepts integers",
-        "Filtering increases white noise",
-        "PLV requires DC offset > 100 mV"
-      ],
-      "correctIndex": 0,
-      "rationale": "Instantaneous phase from the analytic signal is physically meaningful only for narrowband monocomponent oscillations.",
-      "linkedEntities": [],
-      "linkedEquations": [
-        "EQ-101"
-      ],
-      "references": [
-        "REF-LACHAUX-1999"
-      ]
-    },
-    {
-      "id": "Q-MOD-10-04",
-      "difficulty": "intermediate",
-      "stem": "In Morlet wavelet time-frequency decomposition, increasing the cycle parameter n_cycles causes:",
-      "options": [
-        "Better temporal precision and worse frequency resolution",
-        "Better frequency precision and wider temporal smearing",
-        "Identical time and frequency resolution",
-        "Zero power at all frequencies"
-      ],
-      "correctIndex": 1,
-      "rationale": "Heisenberg-Gabor uncertainty imposes a direct tradeoff: more wavelet cycles narrow spectral bandwidth while lengthening temporal support.",
-      "linkedEntities": [],
-      "linkedEquations": [
-        "EQ-092"
-      ],
-      "references": [
-        "REF-TALLON-BAUDRY-1996"
-      ]
-    },
-    {
-      "id": "Q-MOD-10-05",
-      "difficulty": "advanced",
-      "stem": "How does zero-phase forward-backward filtering (`filtfilt`) differ from causal one-pass IIR filtering?",
-      "options": [
-        "It introduces double phase lag",
-        "It cancels phase distortion (zero phase shift) at the cost of non-causal boundary smearing",
-        "It removes all frequencies below 50 Hz",
-        "It converts EEG into spike times"
-      ],
-      "correctIndex": 1,
-      "rationale": "Applying the filter forward and backward yields zero phase delay (crucial for ERP latencies like P300), though unsuitable for strict causal real-time onset checks.",
-      "linkedEntities": [],
-      "linkedEquations": [
-        "EQ-087"
-      ],
-      "references": []
-    },
-    {
-      "id": "Q-MOD-10-06",
-      "difficulty": "advanced",
-      "stem": "Why can volume conduction inflate raw zero-lag EEG coherence or PLV between neighboring scalp electrodes?",
-      "options": [
-        "Because electrodes touch each other physically",
-        "A single deep cortical dipole projects instantaneously to multiple sensors; metrics like imaginary coherence or wPLI mitigate zero-lag mixing",
-        "Because EEG amplifiers store memory across hours",
-        "Because 10-20 caps use only 4 channels"
-      ],
-      "correctIndex": 1,
-      "rationale": "Quasi-static volume conduction creates spurious zero-phase-lag correlation; weighted Phase Lag Index (wPLI) discards zero-lag components.",
-      "linkedEntities": [],
-      "linkedEquations": [
-        "EQ-102"
-      ],
-      "references": [
-        "REF-LACHAUX-1999"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-10",
+ "topicId": "mod-10",
+ "title": "Mind and behaviour",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-10-1",
+   "difficulty": "easy",
+   "stem": "Which region is most important for new memories of events?",
+   "options": [
+    "Primary visual cortex",
+    "Hippocampus",
+    "Cerebellar vermis",
+    "Superior colliculus"
+   ],
+   "correctIndex": 1,
+   "rationale": "Damage on both sides prevents new event memories, while old skills and many old memories remain.",
+   "linkedEntities": [
+    "ANAT-HIPPOCAMPUS",
+    "COG-MEMORY-ENC-RET"
+   ],
+   "references": [
+    "REF-SQUIRE-2004"
+   ]
+  },
+  {
+   "id": "Q-MOD-10-2",
+   "difficulty": "easy",
+   "stem": "Dopamine cells fire strongly to an unexpected reward. What do they do when a fully expected reward arrives?",
+   "options": [
+    "They fire even more strongly",
+    "They stay near their normal rate",
+    "They stop firing for good",
+    "They fire before the reward is known"
+   ],
+   "correctIndex": 1,
+   "rationale": "They signal the difference between the reward received and the reward expected. If an expected reward fails to come, they pause.",
+   "linkedEntities": [
+    "MODEL-026",
+    "SYS-REWARD"
+   ],
+   "references": [
+    "REF-SCHULTZ-1997"
+   ]
+  },
+  {
+   "id": "Q-MOD-10-3",
+   "difficulty": "medium",
+   "stem": "What does working memory do?",
+   "options": [
+    "It stores facts and events for many years",
+    "It keeps a little information ready for use for seconds",
+    "It keeps skills such as riding a bicycle",
+    "It holds a full copy of what the eye sees"
+   ],
+   "correctIndex": 1,
+   "rationale": "Keeping a phone number in mind is an example. Frontal and parietal regions work together.",
+   "linkedEntities": [
+    "COG-WORKING-MEMORY"
+   ],
+   "references": [
+    "REF-BADDELEY-2003"
+   ]
+  },
+  {
+   "id": "Q-MOD-10-4",
+   "difficulty": "medium",
+   "stem": "Which network is more active when attention turns inwards, for example to memories?",
+   "options": [
+    "Dorsal attention network",
+    "Primary motor network",
+    "Primary auditory network",
+    "Default mode network"
+   ],
+   "correctIndex": 3,
+   "rationale": "It includes medial prefrontal, posterior cingulate and parietal regions. It becomes less active in many tasks that need attention to the outside.",
+   "linkedEntities": [
+    "CIRC-029",
+    "SYS-DEFAULT-MODE"
+   ],
+   "references": [
+    "REF-RAICHLE-2015"
+   ]
+  },
+  {
+   "id": "Q-MOD-10-5",
+   "difficulty": "hard",
+   "stem": "In the decision model by Wong and Wang, why does one group of cells win?",
+   "options": [
+    "Each group inhibits itself, and the groups excite each other",
+    "Both groups receive exactly the same amount of noise",
+    "Each group excites itself, and the groups inhibit each other",
+    "A separate group compares both and switches one off"
+   ],
+   "correctIndex": 2,
+   "rationale": "A small lead grows until one group reaches the threshold. Weak evidence takes longer and leads to more errors.",
+   "linkedEntities": [
+    "MODEL-019",
+    "MECH-052"
+   ],
+   "references": [
+    "REF-HUYS-2016"
+   ]
+  },
+  {
+   "id": "Q-MOD-10-6",
+   "difficulty": "hard",
+   "stem": "What do theories of consciousness such as global workspace and integrated information have in common?",
+   "options": [
+    "They all place consciousness in one small brain region",
+    "They have been proven with functional MRI experiments",
+    "They say that consciousness has nothing to do with the brain",
+    "They are tested against data, and none is generally accepted"
+   ],
+   "correctIndex": 3,
+   "rationale": "They make different predictions. Experiments that compare them directly have so far supported parts of each and not settled the question.",
+   "linkedEntities": [
+    "COG-CONSCIOUSNESS"
+   ],
+   "references": [
+    "REF-DEHAENE-CHANGEUX-2011",
+    "REF-TONONI-2016"
+   ]
+  }
+ ]
 }

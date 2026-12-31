@@ -1,131 +1,123 @@
 {
-  "quizId": "QUIZ-MOD-11",
-  "moduleId": "MOD-11",
-  "title": "Specialized Neuroscience Domains (Development, Glia, Vascular & Neurotech)",
-  "scaleFocus": "L7",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-11-01",
-      "difficulty": "foundational",
-      "stem": "Which cellular ensemble forms the neurovascular unit (NVU) governing the blood-brain barrier and functional hyperemia?",
-      "options": [
-        "Only red blood cells",
-        "Endothelial tight junctions, pericytes, astrocytic endfeet, and adjacent neurons/microglia",
-        "Schwann cells and bone marrow",
-        "Oligodendrocytes alone"
-      ],
-      "correctIndex": 1,
-      "rationale": "Coordinated signaling across endothelial cells, pericytes, astrocytes, and neurons regulates BBB permeability and local vasodilation.",
-      "linkedEntities": [
-        "DOM-VASC"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-11-02",
-      "difficulty": "foundational",
-      "stem": "During embryonic cortical development, how do newly born excitatory neurons migrate to form the six neocortical layers?",
-      "options": [
-        "Random diffusion through CSF",
-        "Inside-out radial migration along radial glial fibers (deep layers VI/V first, superficial layers II/III last)",
-        "Outside-in from Layer 1 downward",
-        "Retrograde migration from spinal cord"
-      ],
-      "correctIndex": 1,
-      "rationale": "Radial glia scaffold inside-out corticogenesis, with Reelin signaling at the marginal zone guiding layer lamination.",
-      "linkedEntities": [
-        "DOM-DEV"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-SILBEREIS-2016"
-      ]
-    },
-    {
-      "id": "Q-MOD-11-03",
-      "difficulty": "intermediate",
-      "stem": "What is the physiological basis of the fMRI BOLD signal modeled by Balloon-Windkessel dynamics?",
-      "options": [
-        "Direct measurement of single-neuron action potentials",
-        "Neurovascular overcompensation of regional cerebral blood flow reduces local paramagnetic deoxyhemoglobin, raising T2* signal",
-        "Magnetic fields of myelin lipids",
-        "Skull bone temperature"
-      ],
-      "correctIndex": 1,
-      "rationale": "Active synapses drive vasodilation exceeding O2 consumption increase, lowering deoxyhemoglobin concentration and producing the delayed hemodynamic response.",
-      "linkedEntities": [
-        "DOM-VASC"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-IADECOLA-2017"
-      ]
-    },
-    {
-      "id": "Q-MOD-11-04",
-      "difficulty": "intermediate",
-      "stem": "Which immune-derived CNS resident cells constantly survey parenchyma and prune complement-tagged synapses during development?",
-      "options": [
-        "Microglia",
-        "Astrocytes",
-        "Purkinje cells",
-        "Basket interneurons"
-      ],
-      "correctIndex": 0,
-      "rationale": "Microglia (yolk-sac derived macrophages) execute complement-mediated synaptic pruning and respond rapidly to injury.",
-      "linkedEntities": [
-        "DOM-IMMUNO"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-11-05",
-      "difficulty": "advanced",
-      "stem": "Why does noninvasive scalp EEG achieve millisecond temporal resolution but millimeter-to-centimeter spatial ambiguity?",
-      "options": [
-        "EEG measures oxygen diffusion",
-        "Postsynaptic current dipoles sum instantaneously, but the inverse problem across resistive skull/scalp layers is mathematically underdetermined",
-        "EEG only samples once per second",
-        "Scalp hair blocks magnetic fields"
-      ],
-      "correctIndex": 1,
-      "rationale": "Electrical fields propagate quasi-statically with zero lag, yet volume conduction through low-conductivity skull smears spatial topography.",
-      "linkedEntities": [
-        "DOM-TECH"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-BUZSAKI-2012"
-      ]
-    },
-    {
-      "id": "Q-MOD-11-06",
-      "difficulty": "advanced",
-      "stem": "How does adult neurogenesis in the mammalian brain compare across regions?",
-      "options": [
-        "Occurs uniformly across all 68 cortical gyri",
-        "Well-characterized in specialized niches (subgranular zone of hippocampal dentate gyrus), while extent in adult human neocortex remains strictly limited/debated",
-        "Replaces the entire brainstem annually",
-        "Only happens in Schwann cells"
-      ],
-      "correctIndex": 1,
-      "rationale": "Scientific consensus restricts robust adult neurogenesis to specialized niches like the dentate gyrus, with ongoing research on human rates.",
-      "linkedEntities": [
-        "DOM-NEUROGEN"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-SILBEREIS-2016"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-11",
+ "topicId": "mod-11",
+ "title": "Analysis of signals",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-11-1",
+   "difficulty": "easy",
+   "stem": "An EEG is recorded with 250 samples per second. What is the highest frequency it can show?",
+   "options": [
+    "62.5 Hz",
+    "250 Hz",
+    "125 Hz",
+    "500 Hz"
+   ],
+   "correctIndex": 2,
+   "rationale": "It is half of the sampling rate (Nyquist). Faster parts of the signal appear as false slow rhythms unless a filter removes them before sampling.",
+   "linkedEntities": [
+    "ANALYTIC-003"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  },
+  {
+   "id": "Q-MOD-11-2",
+   "difficulty": "easy",
+   "stem": "What does the coefficient of variation (CV) of the intervals between spikes measure?",
+   "options": [
+    "How irregular the spike train is",
+    "How many spikes there are per second",
+    "How high the spikes are",
+    "How well two cells are connected"
+   ],
+   "correctIndex": 0,
+   "rationale": "It is close to 0 for a regular train and close to 1 for a random (Poisson) train.",
+   "linkedEntities": [
+    "ANALYTIC-010"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  },
+  {
+   "id": "Q-MOD-11-3",
+   "difficulty": "medium",
+   "stem": "Why does Welch’s method split a signal into pieces?",
+   "options": [
+    "Each piece has a higher sampling rate",
+    "Short pieces show lower frequencies",
+    "The computer cannot store long signals",
+    "The average of many spectra is less noisy"
+   ],
+   "correctIndex": 3,
+   "rationale": "The price is a coarser frequency scale, because each piece is shorter than the whole signal.",
+   "linkedEntities": [
+    "ANALYTIC-004"
+   ],
+   "references": [
+    "REF-WELCH-1967"
+   ]
+  },
+  {
+   "id": "Q-MOD-11-4",
+   "difficulty": "medium",
+   "stem": "A Morlet wavelet gets more cycles. What changes?",
+   "options": [
+    "Time becomes sharper and frequency less sharp",
+    "Frequency becomes sharper and time less sharp",
+    "Both time and frequency become sharper",
+    "Only the height of the result changes"
+   ],
+   "correctIndex": 1,
+   "rationale": "A longer wavelet can tell close frequencies apart, but it covers more time.",
+   "linkedEntities": [
+    "ANALYTIC-006"
+   ],
+   "references": [
+    "REF-TALLON-BAUDRY-1996"
+   ]
+  },
+  {
+   "id": "Q-MOD-11-5",
+   "difficulty": "hard",
+   "stem": "Two neighbouring scalp electrodes show the same rhythm without any delay. What is the most likely simple explanation?",
+   "options": [
+    "Both record the same source in the brain",
+    "Two brain regions talk to each other",
+    "The amplifier is out of order",
+    "The rhythm comes from the electrodes"
+   ],
+   "correctIndex": 0,
+   "rationale": "The field of one source reaches many electrodes at the same moment. Measures that ignore zero delay, such as the weighted phase lag index, reduce this effect.",
+   "linkedEntities": [
+    "ANALYTIC-015"
+   ],
+   "references": [
+    "REF-LACHAUX-1999"
+   ]
+  },
+  {
+   "id": "Q-MOD-11-6",
+   "difficulty": "hard",
+   "stem": "You run 100 tests at the 5 % level, and there is no real effect anywhere. How many “significant” results do you expect?",
+   "options": [
+    "None",
+    "Exactly 1",
+    "About 50",
+    "About 5"
+   ],
+   "correctIndex": 3,
+   "rationale": "Chance alone gives 5 in 100. Methods such as Benjamini–Hochberg control the share of false findings.",
+   "linkedEntities": [
+    "ANALYTIC-024"
+   ],
+   "references": [
+    "REF-BENJAMINI-HOCHBERG-1995"
+   ]
+  }
+ ]
 }

@@ -1,50 +1,47 @@
 {
-  "syllabusId": "SYLLABUS-MOD-03",
-  "moduleId": "MOD-03",
-  "weekNumber": 3,
-  "title": "Membrane Biophysics & Ion Channel Electrophysiology",
-  "scaleFocus": "L3",
-  "primaryRoute": "/lab/MODEL-001",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L3.",
-    "Execute and perturb MODEL-001, MODEL-002, MODEL-003, MODEL-004 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-001",
-      "MODEL-002",
-      "MODEL-003",
-      "MODEL-004"
-    ],
-    "experiments": [
-      "EXP-001",
-      "EXP-002"
-    ],
-    "quiz": "quizzes/quiz-mod-03.json",
-    "flashcardsJson": "flashcards/json/deck-mod-03.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-03.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-001.ipynb",
-      "notebooks-ipynb/nb-model-002.ipynb",
-      "notebooks-ipynb/nb-model-003.ipynb",
-      "notebooks-ipynb/nb-model-004.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-03",
+ "week": 3,
+ "title": "Cells",
+ "page": "/explore/cellular",
+ "minutes": 70,
+ "goals": [
+  "Tell the main neurons and glial cells apart by their shape.",
+  "Explain what each part of a neuron does.",
+  "Explain why myelin makes signals faster."
+ ],
+ "lesson": [
+  {
+   "activity": "Look at five whole cells in 3D and compare their dendrites",
+   "minutes": 20,
+   "page": "/explore/cellular"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Worksheet: shape, transmitter and target of each cell",
+   "minutes": 30,
+   "file": "worksheets/ws-03-cellular-morphology-swc.pdf"
+  },
+  {
+   "activity": "Compare the signal with and without myelin",
+   "minutes": 10,
+   "page": "/explore/cellular"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-03.json"
+  }
+ ],
+ "before": "Topic 2: Anatomy of the brain",
+ "models": [
+  "MODEL-010"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-03.json",
+  "flashcards": "flashcards/json/deck-mod-03.json",
+  "anki": "flashcards/anki-tsv/deck-mod-03.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-03-en-id.svg",
+  "worksheet": "worksheets/ws-03-cellular-morphology-swc.pdf",
+  "wallChart": "posters/wall-charts/chart-30-cell-types-morphology-roster.svg"
+ }
 }

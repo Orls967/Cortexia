@@ -1,24 +1,23 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Digital Twin: learning a sequence
 #tags column:4
-#deck:CORTEXIA::TWIN-EXP-041
-What does EXP-041 test?	Coupled pipeline: STDP training under patterned stimulation strengthens recurrent CA3-like assemblies, increasing clustering coefficient and enabling cue-triggered pattern completion.	Hypothesis	cortexia twin exp-041
-Which variables are changed in EXP-041?	STDP A_plus / A_minus; Cue stimulation overlap	Design	cortexia twin exp-041
-Which outcomes are measured in EXP-041?	Synaptic weight modularity Q; Cue-evoked recall firing rate (Hz)	Design	cortexia twin exp-041
-What does Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP) describe?	Modifies synaptic weights based on millisecond pre- and postsynaptic spike timing differences with additive, multiplicative, or triplet rules.	Model	cortexia twin exp-041
-What does Multiplicative Homeostatic Synaptic Scaling Model describe?	Stabilizes mean neuronal firing rate around a biological set-point while preserving relative Hebbian weight differences.	Model	cortexia twin exp-041
-What does Rate-Based Hebbian, Oja PCA & BCM Plasticity Model describe?	Compares unstable correlation Hebbian learning against Oja multiplicative normalization (PCA) and BCM sliding-threshold selectivity.	Model	cortexia twin exp-041
-What does the Basic Rate-Based Correlation Hebbian Learning Rule state?	Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. | \tau_w \frac{dw_{ij}}{dt} = x_j y_i	Equation	cortexia twin exp-041
-What does the Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule state?	Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M). | \tau_w \frac{d\mathbf{w}}{dt} = y(y - \theta_M)\mathbf{x}, \qquad \tau_\theta \frac{d\theta_M}{dt} = y^2 - \theta_M	Equation	cortexia twin exp-041
-What does the Bi & Poo Pair-Based STDP Exponential Timing Window state?	Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. | \Delta w(\Delta t) = \begin{cases} +A_+(w)\exp(-\Delta t/\tau_+), & \Delta t = t_{\mathrm{post}} - t_{\mathrm{pre}} > 0 \\ -A_-(w)\exp(+\Delta t/\tau_-), & \Delta t < 0 \end{cases}	Equation	cortexia twin exp-041
-What does the Online Local Eligibility Trace ODEs for Pair STDP state?	Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. | \frac{dx_{\mathrm{pre}}}{dt} = -\frac{x_{\mathrm{pre}}}{\tau_+} + \sum_f \delta(t - t_{\mathrm{pre}}^{(f)}), \qquad \frac{dy_{\mathrm{post}}}{dt} = -\frac{y_{\mathrm{post}}}{\tau_-} + \sum_f \delta(t - t_{\mathrm{post}}^{(f)})	Equation	cortexia twin exp-041
-What does the Multiplicative Soft-Bound STDP Weight Dependence state?	State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions. | A_+(w) = \eta_+(w_{\max} - w), \qquad A_-(w) = \eta_-(w - w_{\min})	Equation	cortexia twin exp-041
-What does the Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule state?	Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP. | \Delta w_+^{\mathrm{triplet}} = x_{\mathrm{pre}}(t)\left(A_2^+ + A_3^+ y_{\mathrm{slow}}(t^-)\right)	Equation	cortexia twin exp-041
-What does the Turrigiano Multiplicative Homeostatic Synaptic Scaling state?	Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. | \tau_r \frac{d\bar{r}_i}{dt} = -\bar{r}_i + S_i(t), \qquad \tau_H \frac{dw_{ij}}{dt} = \gamma_H(r_{\mathrm{target}} - \bar{r}_i)w_{ij}	Equation	cortexia twin exp-041
-What does the Newman-Girvan Network Modularity Q state?	Measures segregation of a brain network into densely intra-connected modules relative to a null model. | Q = \frac{1}{2m}\sum_{i,j}\left[W_{ij} - \gamma_{\mathrm{res}}\frac{s_i s_j}{2m}\right]\delta(c_i, c_j)	Equation	cortexia twin exp-041
-What does the Mean Firing Rate and Gaussian-Smoothed Population Rate state?	Converts discrete point-process spike times into continuous firing-rate trajectories. | r_i = \frac{N_{\mathrm{sp}, i}}{T}, \qquad R_{\mathrm{pop}}(t) = \frac{1}{N}\sum_{i=1}^{N}\sum_{f} \frac{1}{\sqrt{2\pi}\sigma_K}\exp\left(-\frac{(t - t_i^{(f)})^2}{2\sigma_K^2}\right)	Equation	cortexia twin exp-041
-Why does Hippocampus Proper (Cornu Ammonis) matter in this experiment?	Executes auto-associative pattern completion (CA3) and sequence comparison/output routing (CA1).	Biology	cortexia twin exp-041
-Why does Dentate Gyrus (DG) matter in this experiment?	Performs sparse-coding expansion recoding and orthogonalization (pattern separation) of overlapping cortical inputs.	Biology	cortexia twin exp-041
-Why does Hippocampal CA3 Pyramidal Neuron matter in this experiment?	Drives auto-associative attractor pattern completion and initiates hippocampal sharp-wave ripples.	Biology	cortexia twin exp-041
-Why does NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B) matter in this experiment?	Heterotetrameric receptor requiring both glutamate binding and postsynaptic depolarization to expel extracellular Mg2+ block, gating Ca2+ influx for LTP/STDP.	Biology	cortexia twin exp-041
-Why does Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha) matter in this experiment?	Dodecameric holoenzyme comprising ~1–2% of total PSD protein; high-frequency Ca2+ influx triggers autonomous Thr286 phosphorylation, trapping GluA1 AMPARs at PSD-95 for LTP.	Biology	cortexia twin exp-041
+Stage 1, “STDP rule”: what goes in and what comes out?	In: A₊, A₋, τ₊, τ₋. Out: Asymmetric pair-based window applied online through pre/post traces.		cortexia twin-exp-041
+Stage 2, “Recurrent network training”: what goes in and what comes out?	In: Three overlapping cue groups presented as temporal sequences. Out: Bounded weight matrix W(t) ∈ [0, w_max].		cortexia twin-exp-041
+Stage 3, “Recall probe and network analytics”: what goes in and what comes out?	In: Partial cue (first 25% of each sequence), learned weights. Out: Recall fraction, directed strength, clustering of strong synapses.		cortexia twin-exp-041
+Stage 4, “Functional context”: what goes in and what comes out?	In: Before versus after training. Out: Scoped interpretation as pattern completion.		cortexia twin-exp-041
+What is the difference between a mechanistic and a conceptual link?	Mechanistic: the numbers of one stage feed the next model. Conceptual: a stated assumption translates between the stages.		cortexia twin-exp-041
+“Pattern completion” with the given settings: does it rise or fall after the change?	It rises from 0 to 0.911.		cortexia twin-exp-041
+“Spurious activation” with the given settings: does it rise or fall after the change?	It rises from 0 to 0.64.		cortexia twin-exp-041
+“Forward weight” with the given settings: does it rise or fall after the change?	It rises from 0.9 to 2 mV.		cortexia twin-exp-041
+“Backward weight” with the given settings: does it rise or fall after the change?	It falls from 0.9 to 0.0116 mV.		cortexia twin-exp-041
+“Directionality index” with the given settings: does it rise or fall after the change?	It rises from 0 to 0.989.		cortexia twin-exp-041
+“Reciprocal-pair asymmetry” with the given settings: does it rise or fall after the change?	It rises from 0 to 0.491.		cortexia twin-exp-041
+What is this: Basic Rate-Based Correlation Hebbian Learning Rule?	Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. Units: 1/ms.		cortexia twin-exp-041
+What is this: Bienenstock-Cooper-Munro Sliding-Threshold Plasticity Rule?	Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M). Units: 1/ms.		cortexia twin-exp-041
+What is this: Bi & Poo Pair-Based STDP Exponential Timing Window?	Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. Units: dimensionless.		cortexia twin-exp-041
+What is this: Online Local Eligibility Trace ODEs for Pair STDP?	Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. Units: 1/ms.		cortexia twin-exp-041
+What is this: Multiplicative Soft-Bound STDP Weight Dependence?	State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions. Units: dimensionless.		cortexia twin-exp-041
+What is this: Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule?	Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP. Units: dimensionless.		cortexia twin-exp-041
+What is this: Turrigiano Multiplicative Homeostatic Synaptic Scaling?	Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. Units: 1/ms.		cortexia twin-exp-041
+What is this: Newman-Girvan Network Modularity Q?	Measures segregation of a brain network into densely intra-connected modules relative to a null model. Units: dimensionless.		cortexia twin-exp-041

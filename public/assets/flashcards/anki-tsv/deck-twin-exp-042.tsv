@@ -1,24 +1,22 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Digital Twin: rhythms of the whole network
 #tags column:4
-#deck:CORTEXIA::TWIN-EXP-042
-What does EXP-042 test?	Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.	Hypothesis	cortexia twin exp-042
-Which variables are changed in EXP-042?	Global coupling G; Conduction velocity v (m/s)	Design	cortexia twin exp-042
-Which outcomes are measured in EXP-042?	Kuramoto order parameter R(t); Pairwise PLV matrix; SC-to-PLV correlation r	Design	cortexia twin exp-042
-What does Kuramoto Coupled Phase Oscillator Network describe?	Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph.	Model	cortexia twin exp-042
-What does Connectome Graph Diffusion & Structural-to-Functional Model describe?	Propagates activity over a parcellated structural connectome W, predicting functional connectivity FC and lesion robustness.	Model	cortexia twin exp-042
-What does the Kuramoto Coupled Phase Oscillator Network Equation state?	Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. | \frac{d\theta_i}{dt} = \omega_i + \frac{K}{N}\sum_{j=1}^{N} A_{ij} \sin\left(\theta_j(t - \tau_{ij}) - \theta_i(t)\right) + \sigma\xi_i(t)	Equation	cortexia twin exp-042
-What does the Kuramoto Complex Macroscopic Order Parameter state?	Centroid of phases on the complex unit circle quantifying global network synchronization. | R(t)\,e^{i\Psi(t)} = \frac{1}{N}\sum_{j=1}^{N} e^{i\theta_j(t)}	Equation	cortexia twin exp-042
-What does the Kuramoto Critical Coupling and Order Parameter Bifurcation state?	Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. | K_c = 2\gamma, \qquad R_{\infty}(K) = \sqrt{1 - \frac{K_c}{K}} \quad (K \ge K_c)	Equation	cortexia twin exp-042
-What does the Normalized Symmetric Graph Laplacian Matrix state?	Operator governing diffusive eigenmodes and heat propagation across a structural connectome. | \mathbf{L}_{\mathrm{sym}} = \mathbf{I} - \mathbf{D}^{-1/2}\mathbf{W}\mathbf{D}^{-1/2}, \qquad D_{ii} = \sum_{j=1}^N W_{ij}	Equation	cortexia twin exp-042
-What does the Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance state?	Predicts functional covariance and correlation matrix analytically from structural connectivity W. | \mathbf{C} = \frac{\sigma^2 \tau_x}{2}(\mathbf{I} - G\tilde{\mathbf{W}})^{-1}(\mathbf{I} - G\tilde{\mathbf{W}}^\top)^{-1}	Equation	cortexia twin exp-042
-What does the Node Degree and Weighted Node Strength state?	Fundamental local connectivity centrality of brain network node i. | k_i = \sum_{j=1}^N A_{ij}, \qquad s_i^{\mathrm{out}} = \sum_{j=1}^N W_{ij}, \qquad s_i^{\mathrm{in}} = \sum_{j=1}^N W_{ji}	Equation	cortexia twin exp-042
-What does the Watts-Strogatz Local and Global Clustering Coefficient state?	Fraction of a node's neighbors that are also directly connected to each other (cliquishness). | C_i = \frac{2t_i}{k_i(k_i - 1)}, \qquad t_i = \frac{1}{2}\sum_{j,h} A_{ij}A_{ih}A_{jh}, \qquad C = \frac{1}{N}\sum_{i=1}^N C_i	Equation	cortexia twin exp-042
-What does the Characteristic Path Length and Global Efficiency state?	Quantifies global functional integration capacity across connected and disconnected graphs. | L = \frac{1}{N(N-1)}\sum_{i \neq j} d_{ij}, \qquad E_{\mathrm{glob}} = \frac{1}{N(N-1)}\sum_{i \neq j} \frac{1}{d_{ij}}	Equation	cortexia twin exp-042
-What does the Node Betweenness Centrality state?	Identifies connector hubs acting as bridges along shortest communication paths. | b_i = \frac{1}{(N-1)(N-2)}\sum_{\substack{s \neq i \neq t \\ s \neq t}} \frac{\sigma_{st}(i)}{\sigma_{st}}	Equation	cortexia twin exp-042
-What does the Newman-Girvan Network Modularity Q state?	Measures segregation of a brain network into densely intra-connected modules relative to a null model. | Q = \frac{1}{2m}\sum_{i,j}\left[W_{ij} - \gamma_{\mathrm{res}}\frac{s_i s_j}{2m}\right]\delta(c_i, c_j)	Equation	cortexia twin exp-042
-What does the Phase-Locking Value (PLV) state?	Amplitude-independent measure of inter-site phase synchronization. | \mathrm{PLV}_{xy} = \left|\frac{1}{N_t}\sum_{n=1}^{N_t} \exp\left(j(\phi_x[n] - \phi_y[n])\right)\right| \in [0, 1]	Equation	cortexia twin exp-042
-What does the Magnitude-Squared Spectral Coherence state?	Frequency-resolved linear phase and amplitude coupling between two neural signals. | C_{xy}(f) = \frac{|P_{xy}(f)|^2}{P_{xx}(f)\,P_{yy}(f)} \in [0, 1]	Equation	cortexia twin exp-042
-Why does Corpus Callosum matter in this experiment?	Synchronizes and transfers sensorimotor and associative information between homotopic and heterotopic cortical areas.	Biology	cortexia twin exp-042
-Why does Thalamus matter in this experiment?	Gates and transforms sensory, motor, and associative cortico-thalamo-cortical information across wakefulness and sleep.	Biology	cortexia twin exp-042
-Why does Posterior Cingulate Cortex & Precuneus (PCC) matter in this experiment?	Core structural and functional connector hub of the Default Mode Network and episodic retrieval circuit.	Biology	cortexia twin exp-042
+Stage 1, “68-region connectome scaffold”: what goes in and what comes out?	In: 68-region Desikan–Killiany coordinates and synthetic distance-rule weights. Out: Normalized structural matrix W̃ and inter-regional distances d_ij.		cortexia twin-exp-042
+Stage 2, “Delay-coupled phase oscillators”: what goes in and what comes out?	In: Coupling gain G, conduction velocity v → τ_ij = d_ij / v. Out: 68 regional phase trajectories θ_i(t), order parameter R(t), mean field.		cortexia twin-exp-042
+Stage 3, “Spectral & PLV analytics”: what goes in and what comes out?	In: Steady-state phases θ_i(t) and population mean field. Out: Pairwise PLV matrix, Welch PSD, SC–PLV correlation r.		cortexia twin-exp-042
+Stage 4, “Systems oscillation context”: what goes in and what comes out?	In: Baseline versus coupled/delayed synchrony. Out: Scoped interpretation of structure-constrained functional phase locking.		cortexia twin-exp-042
+What is the difference between a mechanistic and a conceptual link?	Mechanistic: the numbers of one stage feed the next model. Conceptual: a stated assumption translates between the stages.		cortexia twin-exp-042
+“Mean order parameter ⟨R⟩” with the given settings: does it rise or fall after the change?	It rises from 0.28 to 0.962.		cortexia twin-exp-042
+“Mean pairwise PLV” with the given settings: does it rise or fall after the change?	It rises from 0.492 to 0.983.		cortexia twin-exp-042
+“SC–PLV Pearson correlation” with the given settings: does it rise or fall after the change?	It rises from 0.0218 to 0.269.		cortexia twin-exp-042
+“Alpha-band power (8–12 Hz)” with the given settings: does it rise or fall after the change?	It rises from 0.0397 to 0.449 a.u..		cortexia twin-exp-042
+“Mean conduction delay” with the given settings: does it rise or fall after the change?	It rises from 3.13 to 7.82 ms.		cortexia twin-exp-042
+What is this: Kuramoto Coupled Phase Oscillator Network Equation?	Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. Units: rad/s.		cortexia twin-exp-042
+What is this: Kuramoto Complex Macroscopic Order Parameter?	Centroid of phases on the complex unit circle quantifying global network synchronization. Units: dimensionless.		cortexia twin-exp-042
+What is this: Kuramoto Critical Coupling and Order Parameter Bifurcation?	Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. Units: dimensionless.		cortexia twin-exp-042
+What is this: Normalized Symmetric Graph Laplacian Matrix?	Operator governing diffusive eigenmodes and heat propagation across a structural connectome. Units: dimensionless.		cortexia twin-exp-042
+What is this: Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance?	Predicts functional covariance and correlation matrix analytically from structural connectivity W. Units: activity^2.		cortexia twin-exp-042
+What is this: Node Degree and Weighted Node Strength?	Fundamental local connectivity centrality of brain network node i. Units: dimensionless.		cortexia twin-exp-042
+What is this: Watts-Strogatz Local and Global Clustering Coefficient?	Fraction of a node's neighbors that are also directly connected to each other (cliquishness). Units: dimensionless.		cortexia twin-exp-042
+What is this: Characteristic Path Length and Global Efficiency?	Quantifies global functional integration capacity across connected and disconnected graphs. Units: steps.		cortexia twin-exp-042

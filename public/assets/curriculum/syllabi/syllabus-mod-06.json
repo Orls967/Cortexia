@@ -1,45 +1,53 @@
 {
-  "syllabusId": "SYLLABUS-MOD-06",
-  "moduleId": "MOD-06",
-  "weekNumber": 6,
-  "title": "Sensory, Motor & Autonomic Functional Systems",
-  "scaleFocus": "L6",
-  "primaryRoute": "/explore/systems",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L6.",
-    "Execute and perturb MODEL-017, MODEL-018 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-017",
-      "MODEL-018"
-    ],
-    "experiments": [
-      "EXP-029"
-    ],
-    "quiz": "quizzes/quiz-mod-06.json",
-    "flashcardsJson": "flashcards/json/deck-mod-06.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-06.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-017.ipynb",
-      "notebooks-ipynb/nb-model-018.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-06",
+ "week": 6,
+ "title": "Circuits and brain networks",
+ "page": "/explore/circuits",
+ "minutes": 80,
+ "goals": [
+  "Follow a signal through the layers of the cortex.",
+  "Calculate clustering and path length of a small network.",
+  "Tell fibre links and correlated activity apart."
+ ],
+ "lesson": [
+  {
+   "activity": "Follow the signal through the layers of the cortex",
+   "minutes": 15,
+   "page": "/explore/circuits"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Worksheet: from one cell to a small network",
+   "minutes": 35,
+   "file": "worksheets/ws-06-digital-twin-microcircuit.pdf"
+  },
+  {
+   "activity": "Problem set on brain networks, first level",
+   "minutes": 20,
+   "file": "curriculum/problem-sets/pset-track-06-connectome-undergrad.json"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-06.json"
+  }
+ ],
+ "before": "Topic 5: Synapses and learning",
+ "models": [
+  "MODEL-021",
+  "MODEL-028"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-06.json",
+  "flashcards": "flashcards/json/deck-mod-06.json",
+  "anki": "flashcards/anki-tsv/deck-mod-06.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-06-en-id.svg",
+  "worksheet": "worksheets/ws-06-digital-twin-microcircuit.pdf",
+  "wallChart": "posters/wall-charts/chart-graph-theory-connectomics-atlas.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-06-connectome-undergrad.json",
+   "curriculum/problem-sets/pset-track-06-connectome-graduate.json",
+   "curriculum/problem-sets/pset-track-06-connectome-research.json"
+  ]
+ }
 }

@@ -1,29 +1,19 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Sources and repeatable work
 #tags column:4
-#deck:CORTEXIA::MOD-12
-Give canonical value, unit & meaning of parameter PARAM-001 (C_m).	Specific Membrane Capacitance = 1.0 uF/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-002 (g_Na_max).	Maximum Sodium Conductance = 120.0 mS/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-003 (g_K_max).	Maximum Delayed-Rectifier Potassium Conductance = 36.0 mS/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-004 (g_L).	Membrane Leak Conductance = 0.3 mS/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-005 (E_Na).	Sodium Reversal Potential = 50.0 mV.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-006 (E_K).	Potassium Reversal Potential = -77.0 mV.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-007 (E_L).	Leak Reversal Potential = -54.387 mV.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-008 (T_celsius).	Operating Temperature = 6.3 degC.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-009 (C_m_ML).	Morris-Lecar Membrane Capacitance = 20.0 uF/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-010 (g_Ca_ML).	Morris-Lecar Calcium Conductance = 4.4 mS/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-011 (g_K_ML).	Morris-Lecar Potassium Conductance = 8.0 mS/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-012 (phi_ML).	Morris-Lecar Recovery Rate Scale = 0.04 1/ms.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-013 (g_A_max).	Connor-Stevens A-Current Conductance = 47.7 mS/cm^2.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-014 (E_A).	A-Current Reversal Potential = -75.0 mV.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-015 (a_FHN).	FitzHugh-Nagumo Offset Parameter a = 0.7 dimensionless.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-016 (b_FHN).	FitzHugh-Nagumo Slope Parameter b = 0.8 dimensionless.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-017 (eps_FHN).	FitzHugh-Nagumo Timescale Ratio epsilon = 0.08 dimensionless.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-018 (tau_m_LIF).	LIF Membrane Time Constant = 20.0 ms.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-019 (R_m_LIF).	LIF Membrane Input Resistance = 100.0 MOhm.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-020 (V_th_LIF).	LIF Spike Threshold Potential = -50.0 mV.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-021 (V_reset_LIF).	LIF Post-Spike Reset Potential = -65.0 mV.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-022 (tau_ref_LIF).	LIF Absolute Refractory Period = 2.0 ms.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-023 (C_m_COBA).	COBA-LIF Total Membrane Capacitance = 200.0 pF.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-024 (g_L_COBA).	COBA-LIF Leak Conductance = 10.0 nS.	Biophysical parameter	cortexia mod-12 parameters
-Give canonical value, unit & meaning of parameter PARAM-025 (a0_QIF).	QIF Quadratic Curvature Coefficient = 0.08 1/mV.	Biophysical parameter	cortexia mod-12 parameters
+What does “Source” mean?	Publication that supports a statement.	Indonesian: Sumber. Terbitan yang mendukung suatu pernyataan.	cortexia mod-12
+What does “Data set” mean?	Data that belong together, with a description.	Indonesian: Kumpulan data. Data yang saling terkait beserta keterangannya.	cortexia mod-12
+What does “Synthetic data” mean?	Data made by a computer, not measured.	Indonesian: Data sintetis. Data buatan komputer, bukan hasil pengukuran.	cortexia mod-12
+What does “Licence” mean?	Says what you may do with a work.	Indonesian: Lisensi. Menyatakan apa yang boleh dilakukan dengan suatu karya.	cortexia mod-12
+What does “Reproducible” mean?	Others get the same result with the same data and steps.	Indonesian: Dapat direproduksi. Orang lain mendapat hasil yang sama dengan data dan langkah yang sama.	cortexia mod-12
+What does “Knowledge graph” mean?	Entries and the named links between them.	Indonesian: Graf pengetahuan. Entri dan hubungan bernama di antaranya.	cortexia mod-12
+What does “Limitation” mean?	What a method or model cannot show.	Indonesian: Keterbatasan. Hal yang tidak bisa ditunjukkan metode atau model.	cortexia mod-12
+What does “Digital twin” mean?	Here: linked teaching models, not a copy of a person.	Indonesian: Kembaran digital. Di sini: model ajar yang saling terhubung, bukan salinan seseorang.	cortexia mod-12
+What does “Conductance-Based Model” mean?	Biophysical membrane model representing ionic currents via voltage- and time-dependent conductances g_i(V, t)(V - E_i) (e.g., Hodgkin–Huxley, Morris–Lecar).		cortexia mod-12
+What does “Nullcline” mean?	Curve in phase space where the time derivative of one state variable equals zero (dV/dt=0 or dw/dt=0); intersections identify fixed points.		cortexia mod-12
+What does “Mean-Field / Neural Mass Model” mean?	Coarse-grained differential equation system describing macroscopic mean firing rates or postsynaptic potentials of coupled excitatory/inhibitory populations (e.g., Wilson–Cowan, Jansen–Rit).		cortexia mod-12
+What does “Numerical Stiffness” mean?	Property of ODE systems where widely separated timescales (e.g., fast sodium activation m vs slow recovery n or exponential spike runaway) restrict explicit step stability.		cortexia mod-12
+What does “Convergence Order (O(hᵖ))” mean?	Rate at which numerical discretization error decreases as step size h → 0 (e.g., p=1 Forward Euler, p=4 classical RK4).		cortexia mod-12
+What does “Structural Connectivity (SC)” mean?	Physical anatomical axonal projections inferred from tract-tracing, microscopy, or diffusion MRI tractography. Distinct from functional connectivity.		cortexia mod-12
+What does “Functional Connectivity (FC)” mean?	Statistical dependency (correlation, coherence, phase-locking) between recorded or simulated neural time series across regions or electrodes; not direct proof of anatomical wiring or causality.		cortexia mod-12

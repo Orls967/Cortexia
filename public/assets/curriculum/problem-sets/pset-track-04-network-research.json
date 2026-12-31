@@ -1,44 +1,44 @@
 {
-  "problemSetId": "PSET-TRACK-04-NETWORK-RESEARCH",
-  "track": "track-04-network",
-  "trackTitle": "Balanced Spiking Networks",
-  "difficultyTier": "research",
-  "linkedModels": [
-    "MODEL-020",
-    "MODEL-021",
-    "MODEL-022"
-  ],
-  "estimatedMinutes": 120,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Research] Configure MODEL-020 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Research] Perturb the key conductance or coupling parameter by ±30% in MODEL-022, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Research] Write a concise epistemic critique stating two biological simplifications in MODEL-020 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-04-NETWORK-RESEARCH",
+ "track": "track-04-network",
+ "trackTitle": "Spiking networks",
+ "level": "research",
+ "topicId": "mod-06",
+ "linkedModels": [
+  "MODEL-020",
+  "MODEL-021",
+  "MODEL-022"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "The Vogels network learns with inhibitory synapses to fire at a target rate. How far is the final excitatory rate from the target of 5 Hz (preset “Self-organized E/I balance”), in percent of the target?",
+   "modelId": "MODEL-022",
+   "preset": "Self-organized E/I balance",
+   "answer": 5.1,
+   "unit": "%",
+   "tolerance": 2,
+   "solution": "Subtract the target from “Final excitatory rate” and divide by 5 Hz. A longer run comes closer."
+  },
+  {
+   "number": 2,
+   "task": "Switch the learning off (preset “Plasticity off”). What is the final excitatory rate now?",
+   "modelId": "MODEL-022",
+   "preset": "Plasticity off (control)",
+   "answer": 139.7,
+   "unit": "Hz",
+   "tolerance": 8.38,
+   "solution": "Without learning the inhibitory synapses stay weak and nothing holds the rate down."
+  },
+  {
+   "number": 3,
+   "task": "You run the Brunel network once and report a rate with three digits. What is missing?",
+   "goodAnswer": [
+    "Several seeds and the spread between them.",
+    "The model, all settings, the solver, the time step and the length of the run.",
+    "A check that the start of the run was left out of the average."
+   ]
+  }
+ ]
 }

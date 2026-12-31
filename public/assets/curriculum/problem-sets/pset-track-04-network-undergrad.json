@@ -1,44 +1,43 @@
 {
-  "problemSetId": "PSET-TRACK-04-NETWORK-UNDERGRAD",
-  "track": "track-04-network",
-  "trackTitle": "Balanced Spiking Networks",
-  "difficultyTier": "undergrad",
-  "linkedModels": [
-    "MODEL-020",
-    "MODEL-021",
-    "MODEL-022"
-  ],
-  "estimatedMinutes": 45,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Undergrad] Configure MODEL-020 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Undergrad] Perturb the key conductance or coupling parameter by ±30% in MODEL-022, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Undergrad] Write a concise epistemic critique stating two biological simplifications in MODEL-020 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-04-NETWORK-UNDERGRAD",
+ "track": "track-04-network",
+ "trackTitle": "Spiking networks",
+ "level": "undergrad",
+ "topicId": "mod-06",
+ "linkedModels": [
+  "MODEL-020",
+  "MODEL-021",
+  "MODEL-022"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A cell receives 1000 excitatory inputs that each fire at 5 Hz. How many input spikes arrive in 10 ms on average?",
+   "answer": 50,
+   "unit": "spikes",
+   "tolerance": 0.5,
+   "solution": "1000 · 5 per second · 0.01 s = 50."
+  },
+  {
+   "number": 2,
+   "task": "Open the Brunel network with the preset “Asynchronous irregular”. What is the average rate of the excitatory cells?",
+   "modelId": "MODEL-021",
+   "preset": "Asynchronous irregular (g = 5, η = 2)",
+   "answer": 45.3,
+   "unit": "Hz",
+   "tolerance": 2.26,
+   "solution": "Read “Mean excitatory rate”. Real cortical cells often fire more slowly; this preset drives the network with a strong external input."
+  },
+  {
+   "number": 3,
+   "task": "In the same run, how large is the coefficient of variation of the intervals between spikes?",
+   "modelId": "MODEL-021",
+   "preset": "Asynchronous irregular (g = 5, η = 2)",
+   "answer": 1.087,
+   "unit": "",
+   "tolerance": 0.0652,
+   "solution": "A value near 1 means that the cells fire as irregularly as a random process."
+  }
+ ]
 }

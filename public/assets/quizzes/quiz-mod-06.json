@@ -1,131 +1,128 @@
 {
-  "quizId": "QUIZ-MOD-06",
-  "moduleId": "MOD-06",
-  "title": "Sensory, Motor & Autonomic Functional Systems",
-  "scaleFocus": "L6",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-06-01",
-      "difficulty": "foundational",
-      "stem": "In the human visual system, where do nasal retinal ganglion cell axons decussate?",
-      "options": [
-        "Lateral geniculate nucleus (LGN)",
-        "Optic chiasm",
-        "Primary visual cortex V1",
-        "Superior colliculus"
-      ],
-      "correctIndex": 1,
-      "rationale": "Nasal hemiretinal fibers cross at the optic chiasm so each hemisphere processes the contralateral visual hemifield.",
-      "linkedEntities": [
-        "SYS-VISUAL"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-06-02",
-      "difficulty": "foundational",
-      "stem": "What distinguishes the dorsal ('where/how') and ventral ('what') cortical visual streams?",
-      "options": [
-        "Dorsal projects to posterior parietal cortex for spatial/visuomotor guidance; ventral projects to inferotemporal cortex for object recognition",
-        "Dorsal processes color only; ventral processes audition",
-        "Dorsal is exclusively subcortical",
-        "Ventral bypasses V1 entirely"
-      ],
-      "correctIndex": 0,
-      "rationale": "The two-stream architecture segregates visuomotor spatial transformations (parietal) from invariant object identity (temporal).",
-      "linkedEntities": [
-        "SYS-VISUAL"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-06-03",
-      "difficulty": "intermediate",
-      "stem": "How does the cochlea perform mechanical frequency decomposition (tonotopy) along the basilar membrane?",
-      "options": [
-        "High frequencies resonate at the stiff narrow base; low frequencies resonate at the wider flexible apex",
-        "All frequencies vibrate uniformly",
-        "Low frequencies resonate at the oval window",
-        "Hair cells filter sound only after reaching cortex"
-      ],
-      "correctIndex": 0,
-      "rationale": "Graded stiffness and width of the basilar membrane create a logarithmic place-frequency map preserved up to A1.",
-      "linkedEntities": [
-        "SYS-AUDITORY"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-06-04",
-      "difficulty": "intermediate",
-      "stem": "Which cerebellar loop function is central to smooth, calibrated motor execution?",
-      "options": [
-        "Direct muscle fiber contraction",
-        "Forward internal model prediction and climbing-fiber sensory error correction",
-        "Primary conscious decision making",
-        "Visual object naming"
-      ],
-      "correctIndex": 1,
-      "rationale": "The cerebellum compares efference copy predictions against sensory feedback to refine motor timing and gain.",
-      "linkedEntities": [
-        "SYS-MOTOR"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-06-05",
-      "difficulty": "advanced",
-      "stem": "In primary somatosensory cortex (S1), why do the lips and fingertips occupy disproportionately large cortical maps?",
-      "options": [
-        "They have thicker bones",
-        "Higher peripheral mechanoreceptor innervation density and smaller receptive fields yield cortical magnification",
-        "They receive direct olfactory input",
-        "They bypass the thalamus"
-      ],
-      "correctIndex": 1,
-      "rationale": "Cortical area reflects peripheral receptor density and behavioral resolution rather than raw body surface area.",
-      "linkedEntities": [
-        "SYS-SOMATOSENSORY"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-06-06",
-      "difficulty": "advanced",
-      "stem": "Which brainstem/hypothalamic axis orchestrates rapid sympathetic vs parasympathetic visceral balance?",
-      "options": [
-        "Primary visual cortex V1",
-        "Nucleus tractus solitarius (NTS), rostral ventrolateral medulla (RVLM), and hypothalamic PVN",
-        "Dentate gyrus",
-        "Corpus callosum"
-      ],
-      "correctIndex": 1,
-      "rationale": "Visceral afferents converge on NTS and coordinate autonomic outflow via RVLM (sympathetic) and dorsal motor vagus/nucleus ambiguus (parasympathetic).",
-      "linkedEntities": [
-        "SYS-AUTONOMIC"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-06",
+ "topicId": "mod-06",
+ "title": "Circuits and brain networks",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-06-1",
+   "difficulty": "easy",
+   "stem": "Which cortical layer receives most of the direct input from the sensory thalamus?",
+   "options": [
+    "Layer 1",
+    "Layer 2",
+    "Layer 4",
+    "Layer 5"
+   ],
+   "correctIndex": 2,
+   "rationale": "Layer 4 passes the signal to layers 2 and 3, which send it to layer 5. Layer 5 cells project out of the cortex.",
+   "linkedEntities": [
+    "CIRC-001",
+    "ANAT-NEOCORTEX-L456"
+   ],
+   "references": [
+    "REF-DOUGLAS-MARTIN-2004"
+   ]
+  },
+  {
+   "id": "Q-MOD-06-2",
+   "difficulty": "easy",
+   "stem": "What is the classic order of the loop through the hippocampus?",
+   "options": [
+    "Entorhinal cortex, CA1, CA3, dentate gyrus",
+    "Dentate gyrus, entorhinal cortex, CA1, CA3",
+    "Entorhinal cortex, dentate gyrus, CA3, CA1",
+    "CA3, dentate gyrus, entorhinal cortex, CA1"
+   ],
+   "correctIndex": 2,
+   "rationale": "The three synapses after the entorhinal cortex gave it the name trisynaptic circuit.",
+   "linkedEntities": [
+    "CIRC-007"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-06-3",
+   "difficulty": "medium",
+   "stem": "How does the direct pathway of the basal ganglia help a movement to start?",
+   "options": [
+    "It inhibits an output that holds the thalamus back",
+    "It excites the motor neurons in the spinal cord",
+    "It inhibits the thalamus without a relay",
+    "It blocks the release of dopamine in the striatum"
+   ],
+   "correctIndex": 0,
+   "rationale": "The internal pallidum constantly inhibits the thalamus. The direct pathway silences the pallidum and so releases the brake.",
+   "linkedEntities": [
+    "CIRC-011",
+    "CIRC-012"
+   ],
+   "references": [
+    "REF-ALEXANDER-1986"
+   ]
+  },
+  {
+   "id": "Q-MOD-06-4",
+   "difficulty": "medium",
+   "stem": "What does a high clustering coefficient mean?",
+   "options": [
+    "Every node has the same number of links",
+    "Any two nodes are joined by a short path",
+    "Neighbours of a node are often linked with each other",
+    "The network has no groups of nodes"
+   ],
+   "correctIndex": 2,
+   "rationale": "Small-world networks combine high clustering with short paths.",
+   "linkedEntities": [
+    "ANALYTIC-017",
+    "EQ-082"
+   ],
+   "references": [
+    "REF-WATTS-STROGATZ-1998"
+   ]
+  },
+  {
+   "id": "Q-MOD-06-5",
+   "difficulty": "hard",
+   "stem": "Two regions have no direct fibre link but their activity is strongly correlated. How can this be?",
+   "options": [
+    "A correlation proves that a direct link was overlooked",
+    "Correlated activity is always caused by measurement noise",
+    "Activity can jump between regions through blood vessels",
+    "Both can receive the same input or be linked through other regions"
+   ],
+   "correctIndex": 3,
+   "rationale": "Functional connectivity is a statistical measure. It depends on the fibres but is not the same thing.",
+   "linkedEntities": [
+    "MODEL-028",
+    "CIRC-033"
+   ],
+   "references": [
+    "REF-BULLMORE-2009"
+   ]
+  },
+  {
+   "id": "Q-MOD-06-6",
+   "difficulty": "hard",
+   "stem": "In Brunel’s network each inhibitory synapse is g times as strong as an excitatory one, and there are four times as many excitatory cells. Above which g does inhibition win?",
+   "options": [
+    "About 4",
+    "About 0.25",
+    "About 1",
+    "About 16"
+   ],
+   "correctIndex": 0,
+   "rationale": "Four times as many excitatory inputs are cancelled when each inhibitory input counts four times. Above this value the cells fire irregularly.",
+   "linkedEntities": [
+    "MODEL-021",
+    "MECH-042"
+   ],
+   "references": [
+    "REF-BRUNEL-2000"
+   ]
+  }
+ ]
 }

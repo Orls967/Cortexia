@@ -1,29 +1,30 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Synapses and learning
 #tags column:4
-#deck:CORTEXIA::MOD-05
-Describe the wiring & functional role of circuit Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6) (CIRC-001).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal) (CIRC-002).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket) (CIRC-003).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft) (CIRC-004).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite) (CIRC-005).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Lateral Surround Inhibition Motif (CIRC-006).	Canonical neural circuit motif.	Scale L5	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum) (CIRC-007).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft) (CIRC-008).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC) (CIRC-009).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Thalamocortical-Reticular (TC – TRN – Cortex) Loop (CIRC-010).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Basal Ganglia Direct ('Go') Motor Loop (CIRC-011).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Basal Ganglia Indirect ('No-Go') Suppressor Loop (CIRC-012).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Basal Ganglia Hyperdirect ('Global Stop') Cortico-Subthalamic Pathway (CIRC-013).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Cerebellar Cortico-Nuclear-Olivary Microzone Loop (CIRC-014).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC) (CIRC-015).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC) (CIRC-016).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum) (CIRC-017).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin) (CIRC-018).	Canonical neural circuit motif.	Scale L6	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1) (CIRC-019).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF) (CIRC-020).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT) (CIRC-021).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1) (CIRC-022).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway (CIRC-023).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Anterolateral Spinothalamic Pain & Temperature Pathway (CIRC-024).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
-Describe the wiring & functional role of circuit Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway (CIRC-025).	Canonical neural circuit motif.	Scale L7	cortexia mod-05 circuits
+What does “Synapse” mean?	Contact where one cell passes a signal to another.	Indonesian: Sinapsis. Titik kontak tempat satu sel meneruskan sinyal ke sel lain.	cortexia mod-05
+What does “Vesicle” mean?	Small bubble filled with transmitter.	Indonesian: Vesikel. Gelembung kecil berisi transmiter.	cortexia mod-05
+What does “EPSP” mean?	Small depolarisation caused by one input.	Indonesian: EPSP. Depolarisasi kecil akibat satu masukan.	cortexia mod-05
+What does “IPSP” mean?	Response that makes a spike less likely.	Indonesian: IPSP. Respons yang membuat potensial aksi lebih sulit terjadi.	cortexia mod-05
+What does “Magnesium block” mean?	Magnesium closes the NMDA channel at rest.	Indonesian: Blokade magnesium. Magnesium menutup kanal NMDA saat istirahat.	cortexia mod-05
+What does “LTP and LTD” mean?	Lasting growth and lasting loss of strength.	Indonesian: LTP dan LTD. Penguatan dan pelemahan yang bertahan lama.	cortexia mod-05
+What does “STDP” mean?	The order of spikes decides on growth or loss.	Indonesian: STDP. Urutan potensial aksi menentukan penguatan atau pelemahan.	cortexia mod-05
+What does “Synaptic scaling” mean?	All inputs change together to keep activity in range.	Indonesian: Penskalaan sinapsis. Semua masukan berubah bersama agar aktivitas tetap terjaga.	cortexia mod-05
+What is this: Presynaptic CaV2.1/2.2 Microdomain Calcium Influx?	Arriving action potential opens active-zone P/Q- and N-type Ca2+ channels, creating a localized 10–100 uM Ca2+ nanodomain.		cortexia mod-05
+What is this: SNARE Complex Zippering & Synaptotagmin-1 Vesicle Exocytosis?	Ca2+ binding to Synaptotagmin-1 C2 domains triggers full trans-SNARE zippering and fusion pore opening within a fraction of a millisecond.		cortexia mod-05
+What is this: Vesicular Endocytosis, Re-acidification & Neurotransmitter Refilling?	Clathrin/dynamin membrane retrieval followed by V-ATPase proton pumping and VGLUT/VGAT vesicular reloading.		cortexia mod-05
+What is this: Fast AMPA-Mediated Excitatory Postsynaptic Transmission?	Glutamate binding to postsynaptic AMPA receptors opens Na+/K+ channels (E_rev ~ 0 mV), generating rapid depolarizing EPSCs.		cortexia mod-05
+What is this: NMDA Receptor Coincidence Detection & Mg2+ Unblock?	Requires concurrent presynaptic glutamate and postsynaptic depolarization to expel Mg2+ and admit Ca2+ into the dendritic spine.		cortexia mod-05
+What is this: Fast GABA_A Hyperpolarizing and Shunting Inhibition?	GABA opens Cl-/HCO3- channels (E_GABA ~ -75 mV), hyperpolarizing the membrane and dividing excitatory input resistance (shunting).		cortexia mod-05
+What is this: Slow Metabotropic GABA_B & GIRK Potassium Inhibition?	GABA_B Gi/o beta-gamma subunits activate inwardly rectifying GIRK K+ channels and inhibit presynaptic CaV channels.		cortexia mod-05
+What is this: Electrical Gap-Junction Electrotonic Synchronization?	Direct ohmic current flow through Connexin-36 gap junctions phase-locks subthreshold potentials and spikes across coupled interneurons.		cortexia mod-05
+What is this: Dendritic Spatial and Temporal Synaptic Integration?	Summation of asynchronous/synchronous EPSPs and IPSPs along passive and active dendritic cable compartments.		cortexia mod-05
+What is this: Dendritic NMDA and Calcium Plateau Potentials?	Clustered synaptic input on a dendritic branch triggers regenerative local NMDA/CaV1.2 spikes that amplify somatic burst output.		cortexia mod-05
+What is this: Short-Term Synaptic Facilitation?	Closely spaced presynaptic spikes elevate residual terminal Ca2+, transiently boosting release probability u(t).		cortexia mod-05
+What is this: Short-Term Synaptic Depression?	High-frequency stimulation exhausts docked vesicles faster than tau_rec replenishment, reducing postsynaptic EPSC amplitude.		cortexia mod-05
+What is this: Retrograde Endocannabinoid Suppression of Synaptic Transmission?	Postsynaptic Ca2+ or mGluR1/5 activation synthesizes 2-AG, which diffuses retrogradely to presynaptic CB1 receptors to suppress transmitter release.		cortexia mod-05
+Which process is this? NMDAR Ca2+ influx activates CaMKII Thr286 autophosphorylation, phosphorylating TARPs and inserting GluA1/GluA2 AMPARs into the PSD.	Early Long-Term Potentiation.		cortexia mod-05
+What is this: Late Long-Term Potentiation?	Sustained synaptic stimulation recruits PKA/ERK nuclear signaling and CREB-mediated synthesis of plasticity proteins (Arc, BDNF, PSD-95).		cortexia mod-05
+Which process is this? Modest prolonged Ca2+ influx activates calcineurin (PP2B) and PP1, dephosphorylating AMPARs and driving clathrin-mediated endocytosis.	NMDA- and mGluR-Dependent Long-Term Depression.		cortexia mod-05
+What is this: Pair-Based & Triplet Spike-Timing-Dependent Plasticity?	Bidirectional synapse modification governed by the millisecond order and interval between presynaptic spike arrival and postsynaptic bAP.		cortexia mod-05
+What is this: Inhibitory Spike-Timing-Dependent Plasticity?	Activity-dependent modification of GABAergic I-to-E synapses that equalizes excitatory and inhibitory currents across cortical neurons.		cortexia mod-05

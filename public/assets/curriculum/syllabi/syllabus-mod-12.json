@@ -1,49 +1,53 @@
 {
-  "syllabusId": "SYLLABUS-MOD-12",
-  "moduleId": "MOD-12",
-  "weekNumber": 12,
-  "title": "Scientific Provenance, Knowledge Graphs & Digital Twins",
-  "scaleFocus": "L9",
-  "primaryRoute": "/knowledge",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L9.",
-    "Execute and perturb MODEL-001, MODEL-024, MODEL-028 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-001",
-      "MODEL-024",
-      "MODEL-028"
-    ],
-    "experiments": [
-      "EXP-040",
-      "EXP-041",
-      "EXP-042"
-    ],
-    "quiz": "quizzes/quiz-mod-12.json",
-    "flashcardsJson": "flashcards/json/deck-mod-12.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-12.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-001.ipynb",
-      "notebooks-ipynb/nb-model-024.ipynb",
-      "notebooks-ipynb/nb-model-028.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-12",
+ "week": 12,
+ "title": "Sources and repeatable work",
+ "page": "/knowledge",
+ "minutes": 80,
+ "goals": [
+  "Trace a statement back to its publication.",
+  "Say whether data were measured, calculated or invented for practice.",
+  "Save a run so that others can repeat it."
+ ],
+ "lesson": [
+  {
+   "activity": "Follow one entry through the knowledge graph to its source",
+   "minutes": 15,
+   "page": "/knowledge/graph"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Worksheet: repeat a run and compare the numbers",
+   "minutes": 35,
+   "file": "worksheets/ws-08-knowledge-graph-reproducibility.pdf"
+  },
+  {
+   "activity": "Turn the run into a short report",
+   "minutes": 20,
+   "page": "/research/publish"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-12.json"
+  }
+ ],
+ "before": "Topic 11: Analysis of signals",
+ "models": [
+  "MODEL-001",
+  "MODEL-024"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-12.json",
+  "flashcards": "flashcards/json/deck-mod-12.json",
+  "anki": "flashcards/anki-tsv/deck-mod-12.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-12-en-id.svg",
+  "worksheet": "worksheets/ws-08-knowledge-graph-reproducibility.pdf",
+  "wallChart": "posters/wall-charts/chart-cortexia-master-architecture-poster.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-05-plasticity-undergrad.json",
+   "curriculum/problem-sets/pset-track-05-plasticity-graduate.json",
+   "curriculum/problem-sets/pset-track-05-plasticity-research.json"
+  ]
+ }
 }

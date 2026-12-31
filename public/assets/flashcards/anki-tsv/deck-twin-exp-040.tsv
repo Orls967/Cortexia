@@ -1,25 +1,24 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Digital Twin: from a cell to a rhythm
 #tags column:4
-#deck:CORTEXIA::TWIN-EXP-040
-What does EXP-040 test?	Coupled pipeline: lowering pyramidal adaptation/leak conductance increases single-cell f-I gain, elevating recurrent AMPA/GABA drive and shifting E/I microcircuit gamma power.	Hypothesis	cortexia twin exp-040
-Which variables are changed in EXP-040?	Pyramidal leak g_L / adaptation a; Inhibitory synaptic decay tau_d_GABAA	Design	cortexia twin exp-040
-Which outcomes are measured in EXP-040?	Single-cell rheobase (pA); Microcircuit firing rate (Hz); Gamma PSD power (30-80 Hz)	Design	cortexia twin exp-040
-What does Hodgkin-Huxley Conductance-Based Membrane Model describe?	Space-clamped squid giant axon membrane patch with voltage-gated Na+, K+, and leak channels.	Model	cortexia twin exp-040
-What does Adaptive Exponential Integrate-and-Fire (AdEx) describe?	Captures exponential Na+ spike initiation and subthreshold/spike-triggered adaptation across cortical cell classes.	Model	cortexia twin exp-040
-What does Brunel Sparse Balanced Recurrent E/I Spiking Network describe?	Reproduces Asynchronous Irregular (AI), Synchronous Regular (SR), and Synchronous Irregular (SI) cortical microcircuit states.	Model	cortexia twin exp-040
-What does the Hodgkin-Huxley Master Membrane Balance Equation state?	Four-variable conductance-based differential equation for squid giant axon excitability. | C_m \frac{dV}{dt} = I_{\mathrm{ext}}(t) - \bar{g}_{Na} m^3 h (V - E_{Na}) - \bar{g}_K n^4 (V - E_K) - \bar{g}_L (V - E_L)	Equation	cortexia twin exp-040
-What does the Hodgkin-Huxley Sodium Current state?	Fast inward regeneratively activating and inactivating sodium current. | I_{Na} = \bar{g}_{Na} m^3 h (V - E_{Na})	Equation	cortexia twin exp-040
-What does the Hodgkin-Huxley Ohmic Leak Current state?	Voltage-independent background chloride/potassium leak current. | I_L = \bar{g}_L (V - E_L)	Equation	cortexia twin exp-040
-What does the Q10 Temperature Scaling Factor for Channel Kinetics state?	Arrhenius-like thermal acceleration of channel opening and closing rates. | \phi_T = Q_{10}^{(T - T_0)/10}	Equation	cortexia twin exp-040
-What does the Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE state?	Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w. | C_m \frac{dV}{dt} = -g_L(V - E_L) + g_L \Delta_T \exp\left(\frac{V - V_T}{\Delta_T}\right) - w + I_{\mathrm{ext}}(t)	Equation	cortexia twin exp-040
-What does the AdEx Adaptation Current ODE and Spike Jump state?	Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments. | \tau_w \frac{dw}{dt} = a(V - E_L) - w, \qquad V \ge V_{\mathrm{peak}} \implies V \leftarrow V_{\mathrm{reset}}, \ w \leftarrow w + b	Equation	cortexia twin exp-040
-What does the Bi-Exponential Difference-of-Exponentials Synaptic Conductance state?	Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay. | g_{\mathrm{syn}}(t) = \bar{g}_{\mathrm{syn}} \mathcal{N} \left[\exp\left(-\frac{\Delta t}{\tau_d}\right) - \exp\left(-\frac{\Delta t}{\tau_r}\right)\right] \Theta(\Delta t)	Equation	cortexia twin exp-040
-What does the Brunel Balanced Recurrent E/I Network Synaptic Drive state?	Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. | R I_{\mathrm{syn}, i}(t) = \tau_m J_E \sum_{j \in \mathcal{E}_i}\sum_f \delta(t - t_j^{(f)} - D) - \tau_m g J_E \sum_{k \in \mathcal{I}_i}\sum_f \delta(t - t_k^{(f)} - D)	Equation	cortexia twin exp-040
-What does the Balanced Network Mean and Variance of Synaptic Input state?	Diffusion approximation showing how g > 4 cancels mean drift while maintaining large fluctuations. | \mu_V = \tau_m J_E (C_E \nu_E - g C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}}), \qquad \sigma_V^2 = \tau_m J_E^2 (C_E \nu_E + g^2 C_I \nu_I + C_{\mathrm{ext}}\nu_{\mathrm{ext}})	Equation	cortexia twin exp-040
-What does the Welch Averaged Modified Periodogram Power Spectral Density (PSD) state?	Variance-reduced spectral power estimator averaging windowed periodograms across overlapped segments. | \hat{P}_{xx}(f_k) = \frac{1}{K f_s L U}\sum_{m=1}^{K}\left|\sum_{n=0}^{L-1} w[n]\,x_m[n]\,e^{-j2\pi kn/L}\right|^2	Equation	cortexia twin exp-040
-What does the Golomb-Rinzel Population Voltage Synchrony Index (chi) state?	Zero-lag network synchrony index scaling from O(N^-1/2) in asynchronous states to 1 in full synchrony. | \chi = \sqrt{\frac{\sigma_{V_{\mathrm{pop}}}^2}{\frac{1}{N}\sum_{i=1}^{N}\sigma_{V_i}^2}} \in [0, 1]	Equation	cortexia twin exp-040
-Why does Parvalbumin (PV+) Fast-Spiking Basket Interneuron matter in this experiment?	Delivers rapid, powerful perisomatic inhibition; paces 30–80 Hz PING gamma oscillations and enforces narrow coincidence windows.	Biology	cortexia twin exp-040
-Why does GABA_A Ionotropic Chloride Receptor Channel matter in this experiment?	Pentameric Cys-loop ligand-gated Cl- channel mediating fast phasic (synaptic) and tonic (extrasynaptic) hyperpolarizing and shunting inhibition.	Biology	cortexia twin exp-040
-Why does AMPA Ionotropic Glutamate Receptor (GluA1–GluA4) matter in this experiment?	Tetrameric glutamate-gated cation channel mediating fast excitatory postsynaptic currents (rise ~0.4 ms, decay ~2 ms); dynamic PSD trafficking underlies LTP/LTD expression.	Biology	cortexia twin exp-040
-Why does Voltage-Gated Sodium Channel NaV1.1 matter in this experiment?	Rapid voltage-activated Na+ channel enriched on fast-spiking PV+ GABAergic interneuron axons; sustains high-frequency inhibitory firing.	Biology	cortexia twin exp-040
+Stage 1, “Cellular excitability”: what goes in and what comes out?	In: Leak conductance g_L and adaptation a. Out: Rheobase and f–I gain of one AdEx cell.		cortexia twin-exp-040
+Stage 2, “Synaptic kernels”: what goes in and what comes out?	In: Spikes of every cell. Out: AMPA (τ = 5 ms) and GABA_A conductances.		cortexia twin-exp-040
+Stage 3, “E/I microcircuit”: what goes in and what comes out?	In: The same AdEx parameters in 800 excitatory cells, 200 inhibitory cells, sparse random wiring. Out: Spike raster, population rates, mean synaptic current.		cortexia twin-exp-040
+Stage 4, “Signal analytics”: what goes in and what comes out?	In: Raster and LFP proxy. Out: Rates, CV of ISI, synchrony χ, gamma-band power.		cortexia twin-exp-040
+Stage 5, “Functional context”: what goes in and what comes out?	In: Baseline versus intervention differences. Out: Scoped educational interpretation.		cortexia twin-exp-040
+What is the difference between a mechanistic and a conceptual link?	Mechanistic: the numbers of one stage feed the next model. Conceptual: a stated assumption translates between the stages.		cortexia twin-exp-040
+“Single-cell rheobase” with the given settings: does it rise or fall after the change?	It falls from 627 to 518 pA.		cortexia twin-exp-040
+“Single-cell f–I gain” with the given settings: does it rise or fall after the change?	It falls from 104 to 102 Hz/nA.		cortexia twin-exp-040
+“Excitatory population rate” with the given settings: does it rise or fall after the change?	It rises from 6.06 to 8.68 Hz.		cortexia twin-exp-040
+“Inhibitory population rate” with the given settings: does it rise or fall after the change?	It rises from 48.2 to 64.3 Hz.		cortexia twin-exp-040
+“CV of inter-spike intervals” with the given settings: does it rise or fall after the change?	It falls from 0.728 to 0.683.		cortexia twin-exp-040
+“Synchrony index χ” with the given settings: does it rise or fall after the change?	It rises from 0.309 to 0.387.		cortexia twin-exp-040
+What is this: Hodgkin-Huxley Master Membrane Balance Equation?	Four-variable conductance-based differential equation for squid giant axon excitability. Units: uA/cm^2.		cortexia twin-exp-040
+What is this: Hodgkin-Huxley Sodium Current?	Fast inward regeneratively activating and inactivating sodium current. Units: uA/cm^2.		cortexia twin-exp-040
+What is this: Hodgkin-Huxley Ohmic Leak Current?	Voltage-independent background chloride/potassium leak current. Units: uA/cm^2.		cortexia twin-exp-040
+What is this: Q10 Temperature Scaling Factor for Channel Kinetics?	Arrhenius-like thermal acceleration of channel opening and closing rates. Units: dimensionless.		cortexia twin-exp-040
+What is this: Adaptive Exponential Integrate-and-Fire Voltage ODE?	Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w. Units: pA.		cortexia twin-exp-040
+What is this: AdEx Adaptation Current ODE and Spike Jump?	Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments. Units: pA/ms.		cortexia twin-exp-040
+What is this: Bi-Exponential Difference-of-Exponentials Synaptic Conductance?	Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay. Units: nS.		cortexia twin-exp-040
+What is this: Brunel Balanced Recurrent E/I Network Synaptic Drive?	Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. Units: mV*ms.		cortexia twin-exp-040

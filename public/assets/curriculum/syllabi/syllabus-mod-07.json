@@ -1,48 +1,54 @@
 {
-  "syllabusId": "SYLLABUS-MOD-07",
-  "moduleId": "MOD-07",
-  "weekNumber": 7,
-  "title": "Oscillations, Neural Mass Models & Whole-Brain Connectomics",
-  "scaleFocus": "L7",
-  "primaryRoute": "/explore/connectomics",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L7.",
-    "Execute and perturb MODEL-018, MODEL-027, MODEL-028 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-018",
-      "MODEL-027",
-      "MODEL-028"
-    ],
-    "experiments": [
-      "EXP-036",
-      "EXP-041"
-    ],
-    "quiz": "quizzes/quiz-mod-07.json",
-    "flashcardsJson": "flashcards/json/deck-mod-07.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-07.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-018.ipynb",
-      "notebooks-ipynb/nb-model-027.ipynb",
-      "notebooks-ipynb/nb-model-028.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-07",
+ "week": 7,
+ "title": "Electrical signals and rhythms",
+ "page": "/explore/physiology",
+ "minutes": 65,
+ "goals": [
+  "Explain each phase of the action potential.",
+  "Calculate a membrane time constant.",
+  "Match EEG rhythms with frequencies and states."
+ ],
+ "lesson": [
+  {
+   "activity": "Look at the phases of the action potential and listen to the rhythms",
+   "minutes": 20,
+   "page": "/explore/physiology"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Problem set on single neurons, first level",
+   "minutes": 25,
+   "file": "curriculum/problem-sets/pset-track-01-neuron-undergrad.json"
+  },
+  {
+   "activity": "Order the EEG bands with the poster",
+   "minutes": 10,
+   "file": "posters/wall-charts/chart-eeg-frequency-bands-and-states.svg"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-07.json"
+  }
+ ],
+ "before": "Topic 6: Circuits and brain networks",
+ "models": [
+  "MODEL-001",
+  "MODEL-005",
+  "MODEL-018"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-07.json",
+  "flashcards": "flashcards/json/deck-mod-07.json",
+  "anki": "flashcards/anki-tsv/deck-mod-07.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-07-en-id.svg",
+  "worksheet": "worksheets/ws-04-hodgkin-huxley-threshold-ttx.pdf",
+  "wallChart": "posters/wall-charts/chart-eeg-frequency-bands-and-states.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-01-neuron-undergrad.json",
+   "curriculum/problem-sets/pset-track-01-neuron-graduate.json",
+   "curriculum/problem-sets/pset-track-01-neuron-research.json"
+  ]
+ }
 }

@@ -1,43 +1,53 @@
 {
-  "syllabusId": "SYLLABUS-MOD-11",
-  "moduleId": "MOD-11",
-  "weekNumber": 11,
-  "title": "Specialized Research Domains & Open Datasets",
-  "scaleFocus": "L7",
-  "primaryRoute": "/research",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L7.",
-    "Execute and perturb MODEL-025 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-025"
-    ],
-    "experiments": [
-      "EXP-035"
-    ],
-    "quiz": "quizzes/quiz-mod-11.json",
-    "flashcardsJson": "flashcards/json/deck-mod-11.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-11.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-025.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-11",
+ "week": 11,
+ "title": "Analysis of signals",
+ "page": "/analytics/signals",
+ "minutes": 80,
+ "goals": [
+  "Read a power spectrum and a spectrogram.",
+  "Describe how regular a spike train is.",
+  "Avoid false findings from many tests."
+ ],
+ "lesson": [
+  {
+   "activity": "Filter the example EEG and find its rhythm",
+   "minutes": 20,
+   "page": "/analytics/signals"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Worksheet: spectrum, wavelet and spike statistics",
+   "minutes": 35,
+   "file": "worksheets/ws-07-signal-spectral-spike-analytics.pdf"
+  },
+  {
+   "activity": "Problem set on populations, first level",
+   "minutes": 15,
+   "file": "curriculum/problem-sets/pset-track-03-population-undergrad.json"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-11.json"
+  }
+ ],
+ "before": "Topic 10: Mind and behaviour",
+ "models": [
+  "MODEL-018",
+  "MODEL-027"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-11.json",
+  "flashcards": "flashcards/json/deck-mod-11.json",
+  "anki": "flashcards/anki-tsv/deck-mod-11.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-11-en-id.svg",
+  "worksheet": "worksheets/ws-07-signal-spectral-spike-analytics.pdf",
+  "wallChart": "posters/wall-charts/chart-eeg-frequency-bands-and-states.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-03-population-undergrad.json",
+   "curriculum/problem-sets/pset-track-03-population-graduate.json",
+   "curriculum/problem-sets/pset-track-03-population-research.json"
+  ]
+ }
 }

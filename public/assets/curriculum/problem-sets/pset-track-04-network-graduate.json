@@ -1,44 +1,43 @@
 {
-  "problemSetId": "PSET-TRACK-04-NETWORK-GRADUATE",
-  "track": "track-04-network",
-  "trackTitle": "Balanced Spiking Networks",
-  "difficultyTier": "graduate",
-  "linkedModels": [
-    "MODEL-020",
-    "MODEL-021",
-    "MODEL-022"
-  ],
-  "estimatedMinutes": 75,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Graduate] Configure MODEL-020 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Graduate] Perturb the key conductance or coupling parameter by ±30% in MODEL-022, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Graduate] Write a concise epistemic critique stating two biological simplifications in MODEL-020 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-04-NETWORK-GRADUATE",
+ "track": "track-04-network",
+ "trackTitle": "Spiking networks",
+ "level": "graduate",
+ "topicId": "mod-06",
+ "linkedModels": [
+  "MODEL-020",
+  "MODEL-021",
+  "MODEL-022"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "An excitatory synapse causes 0.1 mV, and a cell has 1000 of them. There are 250 inhibitory synapses that are g = 5 times as strong. All cells fire at 10 Hz and τ = 20 ms. How large is the average recurrent input?",
+   "answer": -5,
+   "unit": "mV",
+   "tolerance": 0.1,
+   "solution": "μ = τ · ν · (C_E · J − C_I · g · J) = 0.02 s · 10 Hz · (100 − 125) mV. The sum is negative: inhibition wins, because 5 is larger than 4."
+  },
+  {
+   "number": 2,
+   "task": "How many times higher is the excitatory rate in the preset “Synchronous regular” than in “Asynchronous irregular”?",
+   "modelId": "MODEL-021",
+   "preset": "Synchronous regular (g = 3, η = 2)",
+   "answer": 7.328,
+   "unit": "",
+   "tolerance": 0.44,
+   "solution": "With g = 3 excitation wins. The cells fire very fast. The refractory period of 2 ms sets an upper limit of 500 Hz."
+  },
+  {
+   "number": 3,
+   "task": "A synfire chain has a delay of 1.5 ms per layer. Which delay per layer do you measure with the preset “Strong synchronous packet”?",
+   "modelId": "MODEL-020",
+   "preset": "Strong synchronous packet",
+   "answer": 1.543,
+   "unit": "ms",
+   "tolerance": 0.0771,
+   "solution": "It is only a little longer than the synaptic delay, because the many inputs of a packet bring the cells to threshold within a fraction of a millisecond."
+  }
+ ]
 }

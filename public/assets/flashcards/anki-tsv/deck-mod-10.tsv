@@ -1,29 +1,29 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Mind and behaviour
 #tags column:4
-#deck:CORTEXIA::MOD-10
-When and how is analytics method Zero-Phase Butterworth IIR Bandpass/Lowpass/Highpass/Notch Filter (ANALYTIC-001) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Linear-Phase Windowed-Sinc FIR Digital Filter (ANALYTIC-002) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Discrete Fourier Transform (DFT / Radix-2 FFT) (ANALYTIC-003) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Welch Averaged Modified Periodogram Power Spectral Density (PSD) (ANALYTIC-004) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Short-Time Fourier Transform (STFT) Time-Frequency Spectrogram (ANALYTIC-005) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Complex Morlet Wavelet Time-Frequency Decomposition (ANALYTIC-006) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Event-Related Potential (ERP) Time-Locked Trial Averaging (ANALYTIC-007) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Signal Preprocessing, Common Average Reference & Artifact Rejection Pipeline (ANALYTIC-008) applied?	Neural analytics method.	Domain: SIGNAL_PROCESSING	cortexia mod-10 analytics
-When and how is analytics method Spike Train Raster & Gaussian-Kernel Population Firing Rate (ANALYTIC-009) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Inter-Spike Interval (ISI) Histogram, CV_ISI & Local CV2 (ANALYTIC-010) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Fano Factor Spike-Count Variability Analysis (ANALYTIC-011) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Peri-Stimulus Time Histogram (PSTH) (ANALYTIC-012) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Spike-Triggered Average (STA) Linear Filter Estimation (ANALYTIC-013) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Spike-Train Cross-Correlogram (CCG) & Auto-Correlogram (ACG) (ANALYTIC-014) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Population Synchrony (chi), Phase-Locking Value (PLV) & Coherence (ANALYTIC-015) applied?	Neural analytics method.	Domain: SPIKE_TRAIN_ANALYTICS	cortexia mod-10 analytics
-When and how is analytics method Node Degree, In/Out Strength & Density Distribution (ANALYTIC-016) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
-When and how is analytics method Clustering Coefficient, Triangles & Node Betweenness Centrality (ANALYTIC-017) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
-When and how is analytics method Characteristic Path Length, Global Efficiency & Small-Worldness (sigma_SW) (ANALYTIC-018) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
-When and how is analytics method Newman-Girvan Modularity Q, Community Detection & Lesion Robustness (ANALYTIC-019) applied?	Neural analytics method.	Domain: NETWORK_SCIENCE	cortexia mod-10 analytics
-When and how is analytics method Descriptive Statistics, Quantiles & Parametric Distribution Fitting (ANALYTIC-020) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
-When and how is analytics method Pearson Linear & Spearman Rank Correlation Matrix (ANALYTIC-021) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
-When and how is analytics method Ordinary Least Squares (OLS) Regression & Residual Diagnostics (ANALYTIC-022) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
-When and how is analytics method Nonparametric Bootstrap Confidence Interval Estimation (ANALYTIC-023) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
-When and how is analytics method Two-Sample Permutation Test & Benjamini-Hochberg FDR Correction (ANALYTIC-024) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
-When and how is analytics method Nonlinear Least-Squares Parameter Estimation & Local Sensitivity Index (ANALYTIC-025) applied?	Neural analytics method.	Domain: STATISTICAL_INFERENCE	cortexia mod-10 analytics
+What does “Working memory” mean?	Keeps a little information ready for seconds.	Indonesian: Memori kerja. Menyimpan sedikit informasi siap pakai selama beberapa detik.	cortexia mod-10
+What does “Episodic memory” mean?	Memory of events with time and place.	Indonesian: Memori episodik. Ingatan tentang peristiwa beserta waktu dan tempatnya.	cortexia mod-10
+What does “Attention” mean?	Selects what is processed further.	Indonesian: Atensi (perhatian). Memilih apa yang diproses lebih lanjut.	cortexia mod-10
+What does “Prediction error” mean?	Difference between received and expected.	Indonesian: Galat prediksi. Selisih antara yang diterima dan yang diharapkan.	cortexia mod-10
+What does “Evidence” mean?	Information that speaks for one choice.	Indonesian: Bukti. Informasi yang mendukung satu pilihan.	cortexia mod-10
+What does “Default mode network” mean?	Active when attention turns inwards.	Indonesian: Jaringan mode bawaan. Aktif ketika perhatian tertuju ke dalam diri.	cortexia mod-10
+What does “Reaction time” mean?	Time from the signal to the response.	Indonesian: Waktu reaksi. Waktu dari sinyal sampai respons.	cortexia mod-10
+What does “Theory” mean?	Explanation that makes predictions which can be tested.	Indonesian: Teori. Penjelasan yang menghasilkan prediksi yang bisa diuji.	cortexia mod-10
+What is this: Episodic Memory Encoding & Retrieval?	Distributed hippocampal-entorhinal-neocortical encoding and cue-triggered retrieval of event memories.		cortexia mod-10
+What is this: Long-Term Memory Systems?	Multi-system taxonomy distinguishing medial-temporal declarative memory from striatal procedural and amygdala/cerebellar conditioning.		cortexia mod-10
+What is this: Working Memory Maintenance & Manipulation?	Active short-term maintenance and executive manipulation of information across frontoparietal-thalamic-striatal loops.		cortexia mod-10
+What is this: Goal-Directed Dorsal & Stimulus-Driven Ventral Attention?	Selective prioritization and reorienting of sensory processing across dorsal FEF-IPS and ventral TPJ-insular networks.		cortexia mod-10
+What is this: Hierarchical Sensory Perception & Predictive Inference?	Integration of bottom-up sensory feature cascades with top-down cortical predictions across sensory hierarchies.		cortexia mod-10
+Which function or process is this? Accumulation of noisy sensory and reward evidence toward an action threshold across parietal, prefrontal, and basal ganglia circuits.	Perceptual & Value-Based Decision-Making.		cortexia mod-10
+What is this: Multi-Mechanism Neural Learning?	Complementary unsupervised cortical, supervised cerebellar, and dopamine-reinforcement basal ganglia learning architectures.		cortexia mod-10
+What is this: Dual-Stream Speech & Language Comprehension/Production?	Distributed perisylvian language architecture coupling ventral lexical-semantic streams with dorsal auditory-motor streams.		cortexia mod-10
+What is this: Affective Construction & Cognitive Emotion Regulation?	Distributed valuation, interoception, and prefrontal cognitive reappraisal of emotional responses.		cortexia mod-10
+What is this: Cognitive Control, Conflict Monitoring & Response Inhibition?	Executive rule maintenance, dACC conflict detection, and hyperdirect rIFG-STN motor braking.		cortexia mod-10
+What is this: Scientific Theories of Consciousness?	Active scientific theories (Global Neuronal Workspace, Integrated Information Theory, Predictive Processing) modeling conscious access and phenomenology across distributed thalamocortical networks.		cortexia mod-10
+What is this: Mesocorticolimbic Reward, Valuation & Reinforcement System?	Computes dopaminergic reward prediction errors and subjective action values across VTA, ventral striatum, and orbitofrontal cortex.		cortexia mod-10
+What is this: Declarative & Spatial Memory Consolidation System?	Complementary medial temporal and neocortical network encoding rapid episodic traces and replaying them into distributed long-term storage.		cortexia mod-10
+What is this: Default Mode & Internal Mentation Network System?	Distributed medial-parietal, prefrontal, and medial-temporal network supporting autobiographical recollection, future simulation, and conceptual integration.		cortexia mod-10
+What is this: Dopamine-Modulated Three-Factor Corticostriatal Plasticity?	Coincident pre/post activity sets a decaying synaptic eligibility flag that converts into LTP or LTD only when gated by phasic dopamine RPE.		cortexia mod-10
+Which function or process is this? Volume transmission of NE (LC), ACh (basal forebrain), DA (VTA), and 5-HT (raphe) shifts neuronal f-I gain, M-current adaptation, and E/I ratio.	Ascending Monoaminergic & Cholinergic Gain Modulation.		cortexia mod-10
+What is this: Persistent NMDA Reverberation & Attractor Decision Competition?	Slow NMDA decay (100 ms) sustains delay-period firing while shared interneuron inhibition forces winner-take-all choice commitment.		cortexia mod-10

@@ -1,43 +1,47 @@
 {
-  "syllabusId": "SYLLABUS-MOD-02",
-  "moduleId": "MOD-02",
-  "weekNumber": 2,
-  "title": "Cellular & Glial Neurobiology",
-  "scaleFocus": "L4",
-  "primaryRoute": "/explore/cellular",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L4.",
-    "Execute and perturb MODEL-010 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-010"
-    ],
-    "experiments": [
-      "EXP-018"
-    ],
-    "quiz": "quizzes/quiz-mod-02.json",
-    "flashcardsJson": "flashcards/json/deck-mod-02.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-02.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-010.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-02",
+ "week": 2,
+ "title": "Anatomy of the brain",
+ "page": "/explore/anatomy",
+ "minutes": 75,
+ "goals": [
+  "Name the lobes and the main deep structures.",
+  "Read MNI coordinates and the three cutting planes.",
+  "Follow a fibre bundle from one region to another."
+ ],
+ "lesson": [
+  {
+   "activity": "Turn and cut the 3D brain, switch the skull and the lobes on and off",
+   "minutes": 20,
+   "page": "/explore/anatomy"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Worksheet: find five structures and note their coordinates",
+   "minutes": 30,
+   "file": "worksheets/ws-02-neuroanatomy-mni-orientation.pdf"
+  },
+  {
+   "activity": "Name structures from memory with the flashcards",
+   "minutes": 15,
+   "file": "flashcards/json/deck-mod-02.json"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-02.json"
+  }
+ ],
+ "before": "Topic 1: Scales of the brain",
+ "models": [
+  "MODEL-028"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-02.json",
+  "flashcards": "flashcards/json/deck-mod-02.json",
+  "anki": "flashcards/anki-tsv/deck-mod-02.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-02-en-id.svg",
+  "worksheet": "worksheets/ws-02-neuroanatomy-mni-orientation.pdf",
+  "wallChart": "posters/wall-charts/chart-12-cranial-nerves-clinical-matrix.svg"
+ }
 }

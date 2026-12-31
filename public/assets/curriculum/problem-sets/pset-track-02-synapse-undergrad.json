@@ -1,44 +1,44 @@
 {
-  "problemSetId": "PSET-TRACK-02-SYNAPSE-UNDERGRAD",
-  "track": "track-02-synapse",
-  "trackTitle": "Synaptic Transmission & STP",
-  "difficultyTier": "undergrad",
-  "linkedModels": [
-    "MODEL-013",
-    "MODEL-014",
-    "MODEL-016"
-  ],
-  "estimatedMinutes": 45,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Undergrad] Configure MODEL-013 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Undergrad] Perturb the key conductance or coupling parameter by ±30% in MODEL-016, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Undergrad] Write a concise epistemic critique stating two biological simplifications in MODEL-013 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-02-SYNAPSE-UNDERGRAD",
+ "track": "track-02-synapse",
+ "trackTitle": "Synapses",
+ "level": "undergrad",
+ "topicId": "mod-05",
+ "linkedModels": [
+  "MODEL-012",
+  "MODEL-013",
+  "MODEL-014",
+  "MODEL-016"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A synapse has a conductance of 2 nS and a reversal potential of 0 mV. How large is its current when the cell is held at −70 mV?",
+   "answer": -140,
+   "unit": "pA",
+   "tolerance": 1.4,
+   "solution": "I = g · (V − E) = 2 nS · (−70 mV − 0 mV) = −140 pA. The minus sign means that positive charge flows in."
+  },
+  {
+   "number": 2,
+   "task": "An alpha function has the time constant 2 ms. How long after its start does it reach its peak?",
+   "modelId": "MODEL-012",
+   "preset": "Excitatory conductance (voltage clamp)",
+   "answer": 2,
+   "unit": "ms",
+   "tolerance": 0.1,
+   "solution": "g(t) = (t/τ) · e^(1 − t/τ) has its maximum at t = τ. Compare with “Time to peak” in the Lab."
+  },
+  {
+   "number": 3,
+   "task": "Open the short-term plasticity model with the preset “Depression-dominated”. What is the ratio of the second to the first response?",
+   "modelId": "MODEL-016",
+   "preset": "Depression-dominated (L5 pyramidal → pyramidal)",
+   "answer": 0.2995,
+   "unit": "",
+   "tolerance": 0.00599,
+   "solution": "Read “Paired-pulse ratio”. A value below 1 means depression: fewer vesicles are ready at the second spike."
+  }
+ ]
 }

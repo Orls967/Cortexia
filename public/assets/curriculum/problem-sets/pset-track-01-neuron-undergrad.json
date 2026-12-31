@@ -1,44 +1,42 @@
 {
-  "problemSetId": "PSET-TRACK-01-NEURON-UNDERGRAD",
-  "track": "track-01-neuron",
-  "trackTitle": "Single Neuron Excitability",
-  "difficultyTier": "undergrad",
-  "linkedModels": [
-    "MODEL-001",
-    "MODEL-002",
-    "MODEL-010"
-  ],
-  "estimatedMinutes": 45,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Undergrad] Configure MODEL-001 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Undergrad] Perturb the key conductance or coupling parameter by ±30% in MODEL-010, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Undergrad] Write a concise epistemic critique stating two biological simplifications in MODEL-001 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-01-NEURON-UNDERGRAD",
+ "track": "track-01-neuron",
+ "trackTitle": "Single neurons",
+ "level": "undergrad",
+ "topicId": "mod-07",
+ "linkedModels": [
+  "MODEL-001",
+  "MODEL-005",
+  "MODEL-009",
+  "MODEL-010"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A neuron has 140 mM potassium inside and 4 mM outside. Calculate the Nernst potential of potassium at 37 °C.",
+   "answer": -95.02,
+   "unit": "mV",
+   "tolerance": 1.9,
+   "solution": "E = (RT/F) · ln(out/in) = 26.7 mV · ln(4/140). The result is negative because potassium flows out and leaves negative charge behind."
+  },
+  {
+   "number": 2,
+   "task": "A membrane has a resistance of 100 MΩ and a time constant of 20 ms. How large is its capacitance?",
+   "answer": 200,
+   "unit": "pF",
+   "tolerance": 2,
+   "solution": "τ = R · C, so C = 20 ms / 100 MΩ = 200 pF."
+  },
+  {
+   "number": 3,
+   "task": "Open the Hodgkin–Huxley model and choose the preset “Repetitive firing (10 µA/cm²)”. How many spikes do you count in the run?",
+   "modelId": "MODEL-001",
+   "preset": "Repetitive firing (10 µA/cm²)",
+   "answer": 7,
+   "unit": "spikes",
+   "tolerance": 0,
+   "solution": "Read “Spike count” in the results. A constant current above threshold makes this model fire in a regular rhythm."
+  }
+ ]
 }

@@ -1,44 +1,44 @@
 {
-  "problemSetId": "PSET-TRACK-02-SYNAPSE-RESEARCH",
-  "track": "track-02-synapse",
-  "trackTitle": "Synaptic Transmission & STP",
-  "difficultyTier": "research",
-  "linkedModels": [
-    "MODEL-013",
-    "MODEL-014",
-    "MODEL-016"
-  ],
-  "estimatedMinutes": 120,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Research] Configure MODEL-013 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Research] Perturb the key conductance or coupling parameter by ±30% in MODEL-016, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Research] Write a concise epistemic critique stating two biological simplifications in MODEL-013 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-02-SYNAPSE-RESEARCH",
+ "track": "track-02-synapse",
+ "trackTitle": "Synapses",
+ "level": "research",
+ "topicId": "mod-05",
+ "linkedModels": [
+  "MODEL-012",
+  "MODEL-013",
+  "MODEL-014",
+  "MODEL-016"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "Use the preset “Depression-dominated”. At which spike rate (10, 20, 40, 60, 80 or 100 Hz) does the last response of the train first drop below 15 % of the first one?",
+   "modelId": "MODEL-016",
+   "answer": 20,
+   "unit": "Hz",
+   "tolerance": 0,
+   "solution": "Sweep the train rate. The faster the spikes come, the less time there is to refill the vesicles (recovery 800 ms)."
+  },
+  {
+   "number": 2,
+   "task": "What is the paired-pulse ratio of the preset “Facilitation-dominated”?",
+   "modelId": "MODEL-016",
+   "preset": "Facilitation-dominated (pyramidal → SST Martinotti)",
+   "answer": 1.238,
+   "unit": "",
+   "tolerance": 0.0248,
+   "solution": "The release probability starts low and grows with each spike, so the second response is larger."
+  },
+  {
+   "number": 3,
+   "task": "A colleague finds a paired-pulse ratio of 1.0 and says the synapse has no short-term plasticity. Give a counter-argument and a test.",
+   "goodAnswer": [
+    "Facilitation and depression can cancel each other at one interval.",
+    "Suggests other intervals or a longer train.",
+    "Mentions that changes of the receptors can also alter the ratio."
+   ]
+  }
+ ]
 }

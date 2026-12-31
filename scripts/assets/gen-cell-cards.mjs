@@ -6,24 +6,15 @@ import { FIRING, GENES, PASSIVE, PRESENCE, ULTRA } from './content-cells.mjs';
 import { ASSETS, ROOT, withKernels } from './kernels.mjs';
 import { badge, FRONT, human, legend, line, project, range } from './plates.mjs';
 import { readGlb } from './raster.mjs';
+import { CELL_COLORS as COL, drawing, swc } from './swc-draw.mjs';
 import { DARK as T, figure, para, plot, r, text, wrap } from './svg.mjs';
 
 const raw = JSON.parse(readFileSync(join(ROOT, 'registries/cellular-entities/cellular-entities.json'), 'utf8')), CELLS = Array.isArray(raw) ? raw : raw.items;
 const NAMES = { 'atlas-2d/cells-2d': (f) => f.replace('cell-', 'cell-2d-'), 'cards/cell-sholl': (f) => `${f}-sholl`, 'cards/cell-markers': (f) => `markers-${f}`, 'cards/cell-electrophysiology': (f) => `${f}-ephys` };
 const made = {}, put = (dir, slug, o, body) => { const file = NAMES[dir]?.(slug) ?? slug; writeFileSync(join(ASSETS, dir, `${file}.svg`), figure(o, body)); (made[dir] ??= new Set()).add(`${file}.svg`); };
-const COL = { 1: '#f59e0b', 2: '#06b6d4', 3: '#a855f7', 4: '#f43f5e', 5: '#34d399' }, KIND = { 1: 'Cell body', 2: 'Axon (cut short)', 3: 'Dendrites', 4: 'Apical dendrite', 5: 'Processes' };
-const swc = (slug) => readFileSync(join(ASSETS, `models/swc/cell-${slug.toLowerCase()}.swc`), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#')).map((l) => l.trim().split(/\s+/).map(Number));
+const KIND = { 1: 'Cell body', 2: 'Axon (cut short)', 3: 'Dendrites', 4: 'Apical dendrite', 5: 'Processes' };
 const nice = (v) => { const m = 10 ** Math.floor(Math.log10(v)); return (v / m >= 5 ? 5 : v / m >= 2 ? 2 : 1) * m; }, um = (v) => (v >= 1000 ? `${v / 1000} mm` : `${v} µm`);
 const CAT = { EXCITATORY_NEURON: 'Excitatory neuron', INHIBITORY_INTERNEURON: 'Inhibitory neuron', SENSORY_MOTOR_NEURON: 'Sensory or motor neuron', MODULATORY_NEURON: 'Modulatory neuron', CNS_GLIA: 'Glia', PNS_GLIA: 'Glia', SUBCELLULAR_COMPARTMENT: 'Part of a cell' };
-/** Tree seen from the front (or from above for the flat ganglion cell), fitted into w x h. */
-function drawing(rows, slug, x, y, w, h, thick = 1) {
-  const top = slug === 'RETINAL-GANGLION', f = (q) => (top ? [q[2], q[4], q[3]] : [q[2], -q[3], q[4]]), by = new Map(rows.map((q) => [q[0], q])), P = rows.map(f), R0 = rows[0][5], xs = P.map((p) => p[0]), ys = P.map((p) => p[1]), x0 = Math.min(...xs, P[0][0] - R0), x1 = Math.max(...xs, P[0][0] + R0), y0 = Math.min(...ys, P[0][1] - R0), y1 = Math.max(...ys, P[0][1] + R0);
-  const k = Math.min(w / (x1 - x0), h / (y1 - y0)), ox = x + (w - (x1 - x0) * k) / 2 - x0 * k, oy = y + (h - (y1 - y0) * k) / 2 - y0 * k, at = (q) => { const p = f(q); return [ox + p[0] * k, oy + p[1] * k]; };
-  const g = {}; for (const q of rows) { const p = by.get(q[6]); if (!p) continue; const a = at(p), b = at(q), s = `M${r(a[0])} ${r(a[1])}L${r(b[0])} ${r(b[1])}`, wd = Math.max(1.1, Math.min(9, q[5] * 2 * k * thick)).toFixed(1); ((g[q[1]] ??= {})[wd] ??= []).push(s); }
-  let svg = ''; for (const t of [2, 5, 3, 4]) for (const [wd, d] of Object.entries(g[t] ?? {})) svg += `<path d="${d.join('')}" fill="none" stroke="${COL[t]}" stroke-width="${wd}" stroke-linecap="round"/>`;
-  const c = at(rows[0]), sr = Math.max(4, rows[0][5] * k); if (rows[0][1] === 1) svg += slug.includes('PYRAMIDAL') ? `<path d="M${r(c[0])} ${r(c[1] - sr * 1.35)}L${r(c[0] + sr * 1.1)} ${r(c[1] + sr * 0.8)}Q${r(c[0])} ${r(c[1] + sr * 1.25)} ${r(c[0] - sr * 1.1)} ${r(c[1] + sr * 0.8)}Z" fill="${COL[1]}" stroke="${COL[1]}" stroke-linejoin="round" stroke-width="2"/>` : `<circle cx="${r(c[0])}" cy="${r(c[1])}" r="${r(sr)}" fill="${COL[1]}"/>`;
-  return { svg, k, c, types: Object.keys(g).map(Number) };
-}
 const scale = (x, y, k, max) => { const v = nice(max / k); return line(`M${r(x)} ${r(y)}h${r(v * k)}`, T.text, 3) + text(x, y - 8, um(v), { size: 12 }); };
 function measure(rows) {
   const by = new Map(rows.map((q) => [q[0], q])), s0 = rows[0], kids = new Map(); let len = 0, reach = 0, all = 0; for (const q of rows) if (q[6] > 0) kids.set(q[6], (kids.get(q[6]) ?? 0) + 1);

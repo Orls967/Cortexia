@@ -1,44 +1,44 @@
 {
-  "problemSetId": "PSET-TRACK-05-PLASTICITY-GRADUATE",
-  "track": "track-05-plasticity",
-  "trackTitle": "Synaptic Plasticity & RL",
-  "difficultyTier": "graduate",
-  "linkedModels": [
-    "MODEL-023",
-    "MODEL-024",
-    "MODEL-026"
-  ],
-  "estimatedMinutes": 75,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Graduate] Configure MODEL-023 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Graduate] Perturb the key conductance or coupling parameter by ±30% in MODEL-026, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Graduate] Write a concise epistemic critique stating two biological simplifications in MODEL-023 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-05-PLASTICITY-GRADUATE",
+ "track": "track-05-plasticity",
+ "trackTitle": "Learning",
+ "level": "graduate",
+ "topicId": "mod-05",
+ "linkedModels": [
+  "MODEL-023",
+  "MODEL-024",
+  "MODEL-025",
+  "MODEL-026"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A₊ = 0.01, τ₊ = 16.8 ms, A₋ = 0.0105, τ₋ = 33.7 ms. How large is the total area of the learning window (in ms)?",
+   "modelId": "MODEL-024",
+   "answer": -0.1859,
+   "unit": "ms",
+   "tolerance": 0.00558,
+   "solution": "A₊τ₊ − A₋τ₋ = 0.168 − 0.354. The area is negative, so random spikes weaken the synapse on average."
+  },
+  {
+   "number": 2,
+   "task": "In TD learning with γ = 0.95 and steps of 100 ms, a cue comes 1000 ms before a reward of 1. Which value does the cue get after long training?",
+   "modelId": "MODEL-026",
+   "answer": 0.5987,
+   "unit": "",
+   "tolerance": 0.0239,
+   "solution": "The value shrinks by γ in each step: 0.95¹⁰. The Lab shows the same number as “Theoretical cue response”."
+  },
+  {
+   "number": 3,
+   "task": "With Oja’s rule and α = 1, what length does the weight vector reach?",
+   "modelId": "MODEL-023",
+   "preset": "Oja: principal component extraction",
+   "answer": 1,
+   "unit": "",
+   "tolerance": 0.02,
+   "solution": "The rule keeps |w|² at 1/α. Without this term (Hebb) the weights grow until they hit the limit."
+  }
+ ]
 }

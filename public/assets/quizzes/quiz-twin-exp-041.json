@@ -1,141 +1,127 @@
 {
-  "quizId": "QUIZ-TWIN-EXP-041",
-  "moduleId": "TWIN-EXP-041",
-  "title": "Digital Twin Assessment · STDP Associative Memory & Recall (EXP-041)",
-  "scaleFocus": "L5-L8",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-TWIN-EXP-041-01",
-      "difficulty": "foundational",
-      "stem": "What phenomenon allows a recurrent CA3/cortical attractor network to reconstruct an entire stored memory from a noisy 70% cue?",
-      "options": [
-        "Saltatory conduction",
-        "Pattern completion via recurrent excitatory auto-associative weights",
-        "Lateral inhibition in retina",
-        "Blood-brain barrier transport"
-      ],
-      "correctIndex": 1,
-      "rationale": "Strengthened recurrent weights among co-active engram neurons pull partial or noisy states into the stored attractor basin.",
-      "linkedEntities": [
-        "MODEL-024"
-      ],
-      "linkedEquations": [
-        "EQ-069"
-      ],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-TWIN-EXP-041-02",
-      "difficulty": "foundational",
-      "stem": "What happens in a classical Hopfield/auto-associative network when storage load α = P/N exceeds critical capacity (~0.138)?",
-      "options": [
-        "Recall improves indefinitely",
-        "Catastrophic crosstalk causes a phase transition to spurious spin-glass states and recall collapse",
-        "Neurons stop firing permanently",
-        "Weights become imaginary"
-      ],
-      "correctIndex": 1,
-      "rationale": "Interference across overlapping patterns overwhelms the signal-to-noise ratio above α_c ≈ 0.138, causing blackout.",
-      "linkedEntities": [
-        "MODEL-024"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    },
-    {
-      "id": "Q-TWIN-EXP-041-03",
-      "difficulty": "intermediate",
-      "stem": "How does sparsifying neural representations (coding level f ≪ 0.5, as in dentate gyrus / CA3) impact memory capacity?",
-      "options": [
-        "Reduces capacity tenfold",
-        "Greatly increases pattern storage capacity and reduces cross-pattern interference (pattern separation)",
-        "Prevents STDP from occurring",
-        "Requires infinite synapses"
-      ],
-      "correctIndex": 1,
-      "rationale": "Sparse orthogonalized patterns overlap minimally, allowing orders-of-magnitude more memories per synapse.",
-      "linkedEntities": [
-        "CIRC-007"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-TWIN-EXP-041-04",
-      "difficulty": "intermediate",
-      "stem": "Why is balanced A_- · τ_- slightly greater than A_+ · τ_+ often used in cortical STDP rules?",
-      "options": [
-        "To ensure all weights diverge to +infinity",
-        "To create mild net depression for uncorrelated Poisson spikes, preventing runaway potentiation while preserving causal sequence learning",
-        "To eliminate LTD",
-        "To invert spike polarity"
-      ],
-      "correctIndex": 1,
-      "rationale": "Slight integral dominance of LTD keeps spontaneous uncorrelated activity self-limiting while strongly correlated causal inputs still potentiate.",
-      "linkedEntities": [
-        "MODEL-024"
-      ],
-      "linkedEquations": [
-        "EQ-069"
-      ],
-      "references": [
-        "REF-BI-POO-1998"
-      ]
-    },
-    {
-      "id": "Q-TWIN-EXP-041-05",
-      "difficulty": "advanced",
-      "stem": "During offline NREM sleep consolidation, how does hippocampal-neocortical replay interact with STDP?",
-      "options": [
-        "It erases all cortical synapses",
-        "Compressed sequential CA3/CA1 bursts repeatedly co-activate linked cortical ensembles within the ~20 ms STDP LTP window",
-        "It replaces glutamate with myelin",
-        "It disables NMDA receptors"
-      ],
-      "correctIndex": 1,
-      "rationale": "Time-compressed (~10×) replay aligns sequential spike pairs inside the millisecond window needed for NMDA-dependent STDP consolidation.",
-      "linkedEntities": [
-        "MODEL-024",
-        "CIRC-007"
-      ],
-      "linkedEquations": [
-        "EQ-069"
-      ],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-TWIN-EXP-041-06",
-      "difficulty": "advanced",
-      "stem": "Which homeostatic mechanism works alongside STDP in EXP-041 to keep attractor recall basins well-formed over long learning runs?",
-      "options": [
-        "Synaptic scaling / heterosynaptic weight normalization",
-        "Increasing solver dt to 10 ms",
-        "Removing all inhibitory interneurons",
-        "Shutting off external cues"
-      ],
-      "correctIndex": 0,
-      "rationale": "Weight normalization and multiplicative scaling prevent winner-take-all dominance by a single over-trained engram.",
-      "linkedEntities": [
-        "MODEL-025",
-        "MODEL-024"
-      ],
-      "linkedEquations": [
-        "EQ-073"
-      ],
-      "references": [
-        "REF-TURRIGIANO-2008"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-TWIN-EXP-041",
+ "topicId": "twin-exp-041",
+ "title": "Digital Twin: learning a sequence",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-TWIN-EXP-041-1",
+   "difficulty": "easy",
+   "stem": "What is changed by the training in this experiment?",
+   "options": [
+    "Number of cells",
+    "Strength of synapses",
+    "Length of axons",
+    "Size of the brain"
+   ],
+   "correctIndex": 1,
+   "rationale": "Synapses between cells that fire in the trained order become stronger.",
+   "linkedEntities": [
+    "EXP-041",
+    "MODEL-024"
+   ],
+   "references": [
+    "REF-BI-POO-1998"
+   ]
+  },
+  {
+   "id": "Q-TWIN-EXP-041-2",
+   "difficulty": "easy",
+   "stem": "What does pattern completion mean?",
+   "options": [
+    "A new pattern replaces an old one",
+    "Two similar patterns are kept apart",
+    "Part of a pattern is enough to recall all of it",
+    "A pattern is repeated until it is learned"
+   ],
+   "correctIndex": 2,
+   "rationale": "It is the task often given to CA3, whose cells excite each other. Keeping similar patterns apart is called pattern separation.",
+   "linkedEntities": [
+    "CELL-PYRAMIDAL-CA3",
+    "EXP-041"
+   ],
+   "references": [
+    "REF-SQUIRE-2004"
+   ]
+  },
+  {
+   "id": "Q-TWIN-EXP-041-3",
+   "difficulty": "medium",
+   "stem": "A sequence A, B, C is trained with a timing rule. Which connection grows most?",
+   "options": [
+    "From B to A",
+    "From C to A",
+    "From A to A",
+    "From A to B"
+   ],
+   "correctIndex": 3,
+   "rationale": "A fires before B, so the synapse from A to B gets the order “before, after”. The weights point in the direction of the sequence.",
+   "linkedEntities": [
+    "MODEL-024",
+    "MECH-035"
+   ],
+   "references": [
+    "REF-BI-POO-1998"
+   ]
+  },
+  {
+   "id": "Q-TWIN-EXP-041-4",
+   "difficulty": "medium",
+   "stem": "In the rule used here the total weakening is a little larger than the total strengthening. Why is this useful?",
+   "options": [
+    "Random spikes then strengthen all synapses",
+    "Random spikes then weaken synapses slightly",
+    "All weights then stay exactly the same",
+    "Only inhibitory cells can then learn"
+   ],
+   "correctIndex": 1,
+   "rationale": "Synapses without a meaningful order lose strength, and activity does not run away.",
+   "linkedEntities": [
+    "MODEL-024"
+   ],
+   "references": [
+    "REF-GERSTNER-2014"
+   ]
+  },
+  {
+   "id": "Q-TWIN-EXP-041-5",
+   "difficulty": "hard",
+   "stem": "What limits how many patterns such a network can hold?",
+   "options": [
+    "Each synapse can be used only once",
+    "Patterns overlap and disturb each other",
+    "Every pattern needs its own network",
+    "The cells run out of transmitter"
+   ],
+   "correctIndex": 1,
+   "rationale": "With too many patterns recall fails. Patterns with few active cells overlap less, so more of them fit.",
+   "linkedEntities": [
+    "EXP-041"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  },
+  {
+   "id": "Q-TWIN-EXP-041-6",
+   "difficulty": "hard",
+   "stem": "The recall works in the model. What does this say about real memory?",
+   "options": [
+    "Human memory is now fully explained by this rule",
+    "Every memory is stored in a line of excitatory cells",
+    "The mechanism could work; whether brains use it needs experiments",
+    "The model shows where a certain memory is stored"
+   ],
+   "correctIndex": 2,
+   "rationale": "The model shows that a simple rule is sufficient, not that the brain uses exactly this rule.",
+   "linkedEntities": [
+    "EXP-041",
+    "COG-LEARNING"
+   ],
+   "references": [
+    "REF-HUYS-2016"
+   ]
+  }
+ ]
 }

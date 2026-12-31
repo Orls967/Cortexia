@@ -1,29 +1,29 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Anatomy of the brain
 #tags column:4
-#deck:CORTEXIA::MOD-02
-What characterizes the cell type Neocortical Layer 2/3 Pyramidal Neuron (CELL-PYRAMIDAL-L23)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Neocortical Layer 5 Thick-Tufted Pyramidal Neuron (CELL-PYRAMIDAL-L5)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Neocortical Layer 4 Spiny Stellate Neuron (CELL-STELLATE-L4)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Neocortical Layer 6 Corticothalamic Pyramidal Neuron (CELL-PYRAMIDAL-L6)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Hippocampal CA1 Pyramidal Neuron (CELL-PYRAMIDAL-CA1)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Hippocampal CA3 Pyramidal Neuron (CELL-PYRAMIDAL-CA3)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Dentate Gyrus Granule Neuron (CELL-GRANULE-DG)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Parvalbumin (PV+) Fast-Spiking Basket Interneuron (CELL-INTERNEURON-PV-BASKET)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron (CELL-INTERNEURON-PV-CHANDELIER)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Somatostatin (SST+) Martinotti Interneuron (CELL-INTERNEURON-SST)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type VIP+ Disinhibitory Interneuron (CELL-INTERNEURON-VIP)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Cerebellar Purkinje Neuron (CELL-PURKINJE)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Cerebellar Granule Neuron (CELL-GRANULE-CEREB)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Cerebellar Golgi Interneuron (CELL-GOLGI-CEREB)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN) (CELL-MSN-D1)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN) (CELL-MSN-D2)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Spinal Alpha Motor Neuron (CELL-MOTOR-ALPHA)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Dorsal Root Ganglion Pseudounipolar Sensory Neuron (CELL-SENSORY-DRG)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Retinal Ganglion Cell (M, P & Melanopsin ipRGC) (CELL-RETINAL-GANGLION)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Thalamocortical Relay Neuron (CELL-THALAMOCORTICAL-RELAY)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Thalamic Reticular Nucleus (TRN) GABAergic Neuron (CELL-TRN-GABA)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Midbrain Dopaminergic Neuron (VTA & SNc) (CELL-DOPAMINE-VTA-SNC)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Protoplasmic Astrocyte (Gray Matter) (CELL-ASTROCYTE-PROTOPLASMIC)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Fibrous Astrocyte (White Matter) (CELL-ASTROCYTE-FIBROUS)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
-What characterizes the cell type Myelinating Oligodendrocyte (CELL-OLIGODENDROCYTE)?	Canonical neural cell type.	Primary scale L3	cortexia mod-02 cellular
+What does “Lobe” mean?	One of the large parts of the cortex.	Indonesian: Lobus. Salah satu bagian besar korteks.	cortexia mod-02
+What does “Gyrus and sulcus” mean?	A fold of the cortex and the groove beside it.	Indonesian: Girus dan sulkus. Lipatan korteks dan alur di sebelahnya.	cortexia mod-02
+What does “Grey matter” mean?	Tissue with many cell bodies.	Indonesian: Substansia grisea. Jaringan yang berisi banyak badan sel.	cortexia mod-02
+What does “White matter” mean?	Tissue with bundles of myelinated axons.	Indonesian: Substansia alba. Jaringan yang berisi berkas akson bermielin.	cortexia mod-02
+What does “Sagittal plane” mean?	A cut that divides left from right.	Indonesian: Bidang sagital. Potongan yang memisahkan kiri dan kanan.	cortexia mod-02
+What does “Coronal plane” mean?	A cut that divides front from back.	Indonesian: Bidang koronal. Potongan yang memisahkan depan dan belakang.	cortexia mod-02
+What does “MNI coordinates” mean?	x to the right, y to the front, z upwards, in mm.	Indonesian: Koordinat MNI. x ke kanan, y ke depan, z ke atas, dalam mm.	cortexia mod-02
+What does “Cranial nerve” mean?	One of 12 pairs of nerves that leave the brain directly.	Indonesian: Saraf kranial. Salah satu dari 12 pasang saraf yang keluar langsung dari otak.	cortexia mod-02
+What is the Frontal Lobe?	Anterior cerebral lobe rostral to the central sulcus and superior to the lateral sulcus.		cortexia mod-02
+What is the Parietal Lobe?	Dorsoposterior cerebral lobe bounded by the central sulcus rostrally and parieto-occipital sulcus caudally.		cortexia mod-02
+What is the Temporal Lobe?	Ventrolateral cerebral lobe inferior to the lateral (Sylvian) fissure.		cortexia mod-02
+Which structure is this? Posterior cerebral lobe surrounding the calcarine sulcus.	Occipital Lobe.		cortexia mod-02
+What is the Insular Cortex?	Deep cerebral cortex buried within the floor of the lateral sulcus and covered by frontal/parietal/temporal opercula.		cortexia mod-02
+What is the Precentral Gyrus?	Frontal gyrus immediately anterior to the central sulcus corresponding to Brodmann Area 4.		cortexia mod-02
+What is the Postcentral Gyrus?	Parietal gyrus immediately posterior to the central sulcus encompassing Brodmann Areas 3a, 3b, 1, and 2.		cortexia mod-02
+What is the Hippocampus Proper?	Three-layered archicortical structure subdivided into CA3, CA2, and CA1 fields along the hippocampal transverse axis.		cortexia mod-02
+What is the Amygdaloid Complex?	Almond-shaped nuclear complex in the anteromedial temporal lobe comprising basolateral, central, and corticomedial groups.		cortexia mod-02
+Which structure is this? Paired egg-shaped diencephalic nuclear complex subdivided by the internal medullary lamina into anterior, medial, and lateral nuclear groups.	Thalamus.		cortexia mod-02
+What is the Hypothalamus?	Ventral diencephalic nuclear complex forming the floor and lower walls of the third ventricle above the pituitary gland.		cortexia mod-02
+What is the Striatum?	Primary input stage of the basal ganglia encompassing caudate nucleus, putamen, and ventral striatum (nucleus accumbens).		cortexia mod-02
+What is the Substantia Nigra?	Midbrain nuclear complex divided into dopaminergic pars compacta (SNc, nigrostriatal pathway) and GABAergic pars reticulata (SNr).		cortexia mod-02
+Which structure is this? Posterior fossa hindbrain structure containing >50% of all human brain neurons, divided into vermis, paravermis, hemispheres, and flocculonodular lobe.	Cerebellum.		cortexia mod-02
+What is the Pons?	Middle brainstem division between midbrain and medulla containing basis pontis nuclei and pontine tegmentum.		cortexia mod-02
+Which structure is this? Caudal brainstem segment continuous with the spinal cord at the foramen magnum, housing pyramids, olives, and CN IX–XII.	Medulla Oblongata.		cortexia mod-02
+What is the Fornix?	C-shaped efferent/afferent fiber bundle arching from the hippocampal subiculum/CA1 to the mammillary bodies, septal nuclei, and anterior thalamus.		cortexia mod-02

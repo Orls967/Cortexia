@@ -1,370 +1,111 @@
 {
-  "deckId": "DECK-TWIN-EXP-041",
-  "title": "TWIN EXP-041 · Pair STDP, Directed Weights and Recall",
-  "cardCount": 20,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck built from the CORTEXIA registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-TWIN-EXP-041-01",
-      "front": "What does EXP-041 test?",
-      "back": "Coupled pipeline: STDP training under patterned stimulation strengthens recurrent CA3-like assemblies, increasing clustering coefficient and enabling cue-triggered pattern completion.",
-      "hint": "Hypothesis",
-      "scale": "L5",
-      "entityId": "EXP-041",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-02",
-      "front": "Which variables are changed in EXP-041?",
-      "back": "STDP A_plus / A_minus; Cue stimulation overlap",
-      "hint": "Design",
-      "scale": "L5",
-      "entityId": "EXP-041",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-03",
-      "front": "Which outcomes are measured in EXP-041?",
-      "back": "Synaptic weight modularity Q; Cue-evoked recall firing rate (Hz)",
-      "hint": "Design",
-      "scale": "L5",
-      "entityId": "EXP-041",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-04",
-      "front": "What does Pair-Based & Triplet Spike-Timing-Dependent Plasticity (STDP) describe?",
-      "back": "Modifies synaptic weights based on millisecond pre- and postsynaptic spike timing differences with additive, multiplicative, or triplet rules.",
-      "hint": "Model",
-      "scale": "L4",
-      "entityId": "MODEL-024",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-05",
-      "front": "What does Multiplicative Homeostatic Synaptic Scaling Model describe?",
-      "back": "Stabilizes mean neuronal firing rate around a biological set-point while preserving relative Hebbian weight differences.",
-      "hint": "Model",
-      "scale": "L4",
-      "entityId": "MODEL-025",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-06",
-      "front": "What does Rate-Based Hebbian, Oja PCA & BCM Plasticity Model describe?",
-      "back": "Compares unstable correlation Hebbian learning against Oja multiplicative normalization (PCA) and BCM sliding-threshold selectivity.",
-      "hint": "Model",
-      "scale": "L4",
-      "entityId": "MODEL-023",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-07",
-      "front": "What does the Basic Rate-Based Correlation Hebbian Learning Rule state?",
-      "back": "Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. | \\tau_w \\frac{dw_{ij}}{dt} = x_j y_i",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-066",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-08",
-      "front": "What does the Bienenstock-Cooper-Munro (BCM) Sliding-Threshold Plasticity Rule state?",
-      "back": "Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M). | \\tau_w \\frac{d\\mathbf{w}}{dt} = y(y - \\theta_M)\\mathbf{x}, \\qquad \\tau_\\theta \\frac{d\\theta_M}{dt} = y^2 - \\theta_M",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-068",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-09",
-      "front": "What does the Bi & Poo Pair-Based STDP Exponential Timing Window state?",
-      "back": "Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. | \\Delta w(\\Delta t) = \\begin{cases} +A_+(w)\\exp(-\\Delta t/\\tau_+), & \\Delta t = t_{\\mathrm{post}} - t_{\\mathrm{pre}} > 0 \\\\ -A_-(w)\\exp(+\\Delta t/\\tau_-), & \\Delta t < 0 \\end{cases}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-069",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-10",
-      "front": "What does the Online Local Eligibility Trace ODEs for Pair STDP state?",
-      "back": "Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. | \\frac{dx_{\\mathrm{pre}}}{dt} = -\\frac{x_{\\mathrm{pre}}}{\\tau_+} + \\sum_f \\delta(t - t_{\\mathrm{pre}}^{(f)}), \\qquad \\frac{dy_{\\mathrm{post}}}{dt} = -\\frac{y_{\\mathrm{post}}}{\\tau_-} + \\sum_f \\delta(t - t_{\\mathrm{post}}^{(f)})",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-070",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-11",
-      "front": "What does the Multiplicative Soft-Bound STDP Weight Dependence state?",
-      "back": "State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions. | A_+(w) = \\eta_+(w_{\\max} - w), \\qquad A_-(w) = \\eta_-(w - w_{\\min})",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-071",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-12",
-      "front": "What does the Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule state?",
-      "back": "Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP. | \\Delta w_+^{\\mathrm{triplet}} = x_{\\mathrm{pre}}(t)\\left(A_2^+ + A_3^+ y_{\\mathrm{slow}}(t^-)\\right)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-072",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-13",
-      "front": "What does the Turrigiano Multiplicative Homeostatic Synaptic Scaling state?",
-      "back": "Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. | \\tau_r \\frac{d\\bar{r}_i}{dt} = -\\bar{r}_i + S_i(t), \\qquad \\tau_H \\frac{dw_{ij}}{dt} = \\gamma_H(r_{\\mathrm{target}} - \\bar{r}_i)w_{ij}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-073",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-14",
-      "front": "What does the Newman-Girvan Network Modularity Q state?",
-      "back": "Measures segregation of a brain network into densely intra-connected modules relative to a null model. | Q = \\frac{1}{2m}\\sum_{i,j}\\left[W_{ij} - \\gamma_{\\mathrm{res}}\\frac{s_i s_j}{2m}\\right]\\delta(c_i, c_j)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-085",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-15",
-      "front": "What does the Mean Firing Rate and Gaussian-Smoothed Population Rate state?",
-      "back": "Converts discrete point-process spike times into continuous firing-rate trajectories. | r_i = \\frac{N_{\\mathrm{sp}, i}}{T}, \\qquad R_{\\mathrm{pop}}(t) = \\frac{1}{N}\\sum_{i=1}^{N}\\sum_{f} \\frac{1}{\\sqrt{2\\pi}\\sigma_K}\\exp\\left(-\\frac{(t - t_i^{(f)})^2}{2\\sigma_K^2}\\right)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-094",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-16",
-      "front": "Why does Hippocampus Proper (Cornu Ammonis) matter in this experiment?",
-      "back": "Executes auto-associative pattern completion (CA3) and sequence comparison/output routing (CA1).",
-      "hint": "Biology",
-      "scale": "L7",
-      "entityId": "ANAT-HIPPOCAMPUS",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-17",
-      "front": "Why does Dentate Gyrus (DG) matter in this experiment?",
-      "back": "Performs sparse-coding expansion recoding and orthogonalization (pattern separation) of overlapping cortical inputs.",
-      "hint": "Biology",
-      "scale": "L6",
-      "entityId": "ANAT-DENTATE-GYRUS",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-18",
-      "front": "Why does Hippocampal CA3 Pyramidal Neuron matter in this experiment?",
-      "back": "Drives auto-associative attractor pattern completion and initiates hippocampal sharp-wave ripples.",
-      "hint": "Biology",
-      "scale": "L3",
-      "entityId": "CELL-PYRAMIDAL-CA3",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-19",
-      "front": "Why does NMDA Coincidence-Detector Glutamate Receptor (GluN1/GluN2A-B) matter in this experiment?",
-      "back": "Heterotetrameric receptor requiring both glutamate binding and postsynaptic depolarization to expel extracellular Mg2+ block, gating Ca2+ influx for LTP/STDP.",
-      "hint": "Biology",
-      "scale": "L1",
-      "entityId": "MOL-REC-NMDAR",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-041-20",
-      "front": "Why does Ca2+/Calmodulin-Dependent Protein Kinase II (CaMKII-Alpha) matter in this experiment?",
-      "back": "Dodecameric holoenzyme comprising ~1–2% of total PSD protein; high-frequency Ca2+ influx triggers autonomous Thr286 phosphorylation, trapping GluA1 AMPARs at PSD-95 for LTP.",
-      "hint": "Biology",
-      "scale": "L1",
-      "entityId": "MOL-SIG-CAMKII",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-041"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-TWIN-EXP-041",
+ "topicId": "twin-exp-041",
+ "title": "Digital Twin: learning a sequence",
+ "cards": [
+  {
+   "cardId": "FC-TWIN-EXP-041-01",
+   "front": "Stage 1, “STDP rule”: what goes in and what comes out?",
+   "back": "In: A₊, A₋, τ₊, τ₋. Out: Asymmetric pair-based window applied online through pre/post traces."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-02",
+   "front": "Stage 2, “Recurrent network training”: what goes in and what comes out?",
+   "back": "In: Three overlapping cue groups presented as temporal sequences. Out: Bounded weight matrix W(t) ∈ [0, w_max]."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-03",
+   "front": "Stage 3, “Recall probe and network analytics”: what goes in and what comes out?",
+   "back": "In: Partial cue (first 25% of each sequence), learned weights. Out: Recall fraction, directed strength, clustering of strong synapses."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-04",
+   "front": "Stage 4, “Functional context”: what goes in and what comes out?",
+   "back": "In: Before versus after training. Out: Scoped interpretation as pattern completion."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-05",
+   "front": "What is the difference between a mechanistic and a conceptual link?",
+   "back": "Mechanistic: the numbers of one stage feed the next model. Conceptual: a stated assumption translates between the stages."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-06",
+   "front": "“Pattern completion” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0 to 0.911."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-07",
+   "front": "“Spurious activation” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0 to 0.64."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-08",
+   "front": "“Forward weight” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0.9 to 2 mV."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-09",
+   "front": "“Backward weight” with the given settings: does it rise or fall after the change?",
+   "back": "It falls from 0.9 to 0.0116 mV."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-10",
+   "front": "“Directionality index” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0 to 0.989."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-11",
+   "front": "“Reciprocal-pair asymmetry” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0 to 0.491."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-12",
+   "front": "What is this: Basic Rate-Based Correlation Hebbian Learning Rule?",
+   "back": "Synaptic weight grows proportionally to correlated pre- and postsynaptic firing. Units: 1/ms.",
+   "entityId": "EQ-066"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-13",
+   "front": "What is this: Bienenstock-Cooper-Munro Sliding-Threshold Plasticity Rule?",
+   "back": "Activity-dependent crossover threshold theta_M between LTD (y < theta_M) and LTP (y > theta_M). Units: 1/ms.",
+   "entityId": "EQ-068"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-14",
+   "front": "What is this: Bi & Poo Pair-Based STDP Exponential Timing Window?",
+   "back": "Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD. Units: dimensionless.",
+   "entityId": "EQ-069"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-15",
+   "front": "What is this: Online Local Eligibility Trace ODEs for Pair STDP?",
+   "back": "Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories. Units: 1/ms.",
+   "entityId": "EQ-070"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-16",
+   "front": "What is this: Multiplicative Soft-Bound STDP Weight Dependence?",
+   "back": "State-dependent scaling that smoothly bounds synaptic weights and produces unimodal weight distributions. Units: dimensionless.",
+   "entityId": "EQ-071"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-17",
+   "front": "What is this: Pfister-Gerstner Triplet STDP Postsynaptic Slow Trace Rule?",
+   "back": "Captures firing-rate dependence of STDP where high-frequency post-pre-post triplets favor LTP. Units: dimensionless.",
+   "entityId": "EQ-072"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-18",
+   "front": "What is this: Turrigiano Multiplicative Homeostatic Synaptic Scaling?",
+   "back": "Globally scales all incoming excitatory synapses multiplicatively to maintain target firing rate. Units: 1/ms.",
+   "entityId": "EQ-073"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-041-19",
+   "front": "What is this: Newman-Girvan Network Modularity Q?",
+   "back": "Measures segregation of a brain network into densely intra-connected modules relative to a null model. Units: dimensionless.",
+   "entityId": "EQ-085"
+  }
+ ]
 }

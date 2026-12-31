@@ -1,135 +1,123 @@
 {
-  "quizId": "QUIZ-MOD-08",
-  "moduleId": "MOD-08",
-  "title": "Cognitive Systems, Decision-Making & Neuromodulation",
-  "scaleFocus": "L8",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-08-01",
-      "difficulty": "foundational",
-      "stem": "In reinforcement learning models of midbrain dopamine (MODEL-026), phasic VTA/SNc bursts best encode:",
-      "options": [
-        "Absolute reward magnitude only",
-        "Temporal-difference reward prediction error (TD-RPE, δ_t)",
-        "Primary visual edge orientation",
-        "Muscle spindle length"
-      ],
-      "correctIndex": 1,
-      "rationale": "Dopaminergic neurons fire positively for better-than-expected outcomes, remain at baseline for fully predicted rewards, and pause for omitted rewards.",
-      "linkedEntities": [
-        "MODEL-026"
-      ],
-      "linkedEquations": [
-        "EQ-074"
-      ],
-      "references": [
-        "REF-SCHULTZ-1997"
-      ]
-    },
-    {
-      "id": "Q-MOD-08-02",
-      "difficulty": "foundational",
-      "stem": "Which resting-state network is classically anti-correlated with the Dorsal Attention Network (DAN) during externally focused tasks?",
-      "options": [
-        "Visual Network",
-        "Default Mode Network (DMN)",
-        "Somatomotor Network",
-        "Cerebellar Network"
-      ],
-      "correctIndex": 1,
-      "rationale": "DMN (mPFC, PCC/precuneus) activates during self-referential thought and deactivates when DAN engages external visuospatial attention.",
-      "linkedEntities": [
-        "DOM-COMP"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-RAICHLE-2015"
-      ]
-    },
-    {
-      "id": "Q-MOD-08-03",
-      "difficulty": "intermediate",
-      "stem": "In the Wong-Wang two-pool recurrent attractor model (MODEL-019), how does evidence accumulation produce perceptual decisions?",
-      "options": [
-        "Via linear averaging without feedback",
-        "Strong recurrent excitation (w_+) amplifies noisy evidence while shared inhibition drives winner-take-all competition toward a decision bound",
-        "By randomly selecting one cortical lobe",
-        "Through synaptic pruning during the trial"
-      ],
-      "correctIndex": 1,
-      "rationale": "Recurrent excitation slows integration timescale while mutual inhibition enforces categorical commitment and accounts for speed-accuracy tradeoffs.",
-      "linkedEntities": [
-        "MODEL-019"
-      ],
-      "linkedEquations": [
-        "EQ-058"
-      ],
-      "references": [
-        "REF-GERSTNER-2014"
-      ]
-    },
-    {
-      "id": "Q-MOD-08-04",
-      "difficulty": "intermediate",
-      "stem": "Which neuromodulator originating in the locus coeruleus regulates cortical gain, arousal, and exploration-exploitation balance?",
-      "options": [
-        "Norepinephrine (noradrenaline)",
-        "GABA",
-        "Glycine",
-        "Histamine"
-      ],
-      "correctIndex": 0,
-      "rationale": "Phasic vs tonic LC-norepinephrine firing modulates neural responsivity (gain) according to the adaptive gain theory.",
-      "linkedEntities": [
-        "DOM-MOD"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-08-05",
-      "difficulty": "advanced",
-      "stem": "In hierarchical predictive coding frameworks, what signals flow along feedback (top-down) vs feedforward (bottom-up) cortical projections?",
-      "options": [
-        "Feedback conveys sensory noise; feedforward conveys motor commands",
-        "Feedback conveys generative predictions; feedforward conveys precision-weighted prediction errors",
-        "Both convey identical raw pixel intensities",
-        "Feedback uses electrical synapses only"
-      ],
-      "correctIndex": 1,
-      "rationale": "Deep-layer feedback predictions suppress predictable lower-level activity, allowing superficial layers to forward unexplained prediction errors.",
-      "linkedEntities": [
-        "DOM-THEORY"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-FRISTON-2010"
-      ]
-    },
-    {
-      "id": "Q-MOD-08-06",
-      "difficulty": "advanced",
-      "stem": "Why does working memory persistence in dorsolateral prefrontal cortex require carefully balanced E/I reverberation or synaptic facilitation?",
-      "options": [
-        "Because single-neuron membrane time constants (~10–20 ms) are far shorter than multi-second delay intervals",
-        "Because PFC lacks pyramidal neurons",
-        "Because blood flow stops during working memory",
-        "Because PFC axons are unmyelinated"
-      ],
-      "correctIndex": 0,
-      "rationale": "Sustained recurrent excitation or activity-silent calcium-mediated short-term facilitation bridges millisecond biophysics to multi-second retention.",
-      "linkedEntities": [
-        "MODEL-019"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-GERSTNER-2014"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-08",
+ "topicId": "mod-08",
+ "title": "Models and simulation",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-08-1",
+   "difficulty": "easy",
+   "stem": "What is a parameter sweep?",
+   "options": [
+    "Many runs with one setting changed step by step",
+    "One long run with random settings",
+    "A search for errors in the program",
+    "A copy of a run with the same settings"
+   ],
+   "correctIndex": 0,
+   "rationale": "It shows how the result depends on the setting, for example the firing rate as a function of the current.",
+   "linkedEntities": [
+    "MODEL-001"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  },
+  {
+   "id": "Q-MOD-08-2",
+   "difficulty": "easy",
+   "stem": "The leaky integrate-and-fire model has no sodium channels. How does it make a spike?",
+   "options": [
+    "It adds a sodium current near the threshold",
+    "It switches to the Hodgkin–Huxley model",
+    "It keeps the voltage above zero",
+    "It resets the voltage when a threshold is reached"
+   ],
+   "correctIndex": 3,
+   "rationale": "The spike itself is a rule, not a result of the equations. This makes the model fast, but its spikes have no shape.",
+   "linkedEntities": [
+    "MODEL-005"
+   ],
+   "references": [
+    "REF-ABBOTT-1999"
+   ]
+  },
+  {
+   "id": "Q-MOD-08-3",
+   "difficulty": "medium",
+   "stem": "You halve the time step of a fourth-order method (RK4). By which factor does the error shrink?",
+   "options": [
+    "About 16",
+    "About 2",
+    "About 4",
+    "About 8"
+   ],
+   "correctIndex": 0,
+   "rationale": "The error grows with the step to the power of four, and 2⁴ = 16. For the simple Euler method the factor is 2.",
+   "linkedEntities": [
+    "VAL-CABLE-001"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  },
+  {
+   "id": "Q-MOD-08-4",
+   "difficulty": "medium",
+   "stem": "Why do you write down the seed of a run with random noise?",
+   "options": [
+    "The same seed gives exactly the same noise again",
+    "The seed decides how strong the noise is",
+    "A run without a seed contains no noise",
+    "A larger seed makes the result more accurate"
+   ],
+   "correctIndex": 0,
+   "rationale": "With the model, settings, solver, time step and seed anyone can repeat the run.",
+   "linkedEntities": [
+    "MODEL-021"
+   ],
+   "references": [
+    "REF-MCDOUGAL-2017"
+   ]
+  },
+  {
+   "id": "Q-MOD-08-5",
+   "difficulty": "hard",
+   "stem": "A model reproduces a recording very well. What may you conclude?",
+   "options": [
+    "The mechanism is possible, but others may fit as well",
+    "The mechanism in the model is proven",
+    "The model is right for all other conditions",
+    "The recording was made without errors"
+   ],
+   "correctIndex": 0,
+   "rationale": "Different mechanisms can give the same curve. A good test is a prediction for a new condition.",
+   "linkedEntities": [
+    "ANALYTIC-026"
+   ],
+   "references": [
+    "REF-GERSTNER-2014"
+   ]
+  },
+  {
+   "id": "Q-MOD-08-6",
+   "difficulty": "hard",
+   "stem": "What makes a system of equations “stiff”?",
+   "options": [
+    "All variables change at the same speed",
+    "The equations contain random numbers",
+    "The solution does not depend on time",
+    "Very fast and very slow processes occur together"
+   ],
+   "correctIndex": 3,
+   "rationale": "The fast part forces a simple solver to take tiny steps. Methods such as Rush–Larsen treat the gates with an exact formula and stay stable at larger steps.",
+   "linkedEntities": [
+    "MODEL-001"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  }
+ ]
 }

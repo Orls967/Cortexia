@@ -1,132 +1,123 @@
 {
-  "quizId": "QUIZ-MOD-01",
-  "moduleId": "MOD-01",
-  "title": "Whole-Brain Neuroanatomy & Spatial Orientation",
-  "scaleFocus": "L7",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-01-01",
-      "difficulty": "foundational",
-      "stem": "Which anatomical coordinate convention defines +X Right, +Y Anterior, and +Z Superior in neuroimaging atlases?",
-      "options": [
-        "RAS+",
-        "LPS+",
-        "Talairach-Left",
-        "FIPAT-Ventral"
-      ],
-      "correctIndex": 0,
-      "rationale": "RAS+ (+Right, +Anterior, +Superior) is the standard neuroimaging convention used by MNI152 and Three.js stereotaxic viewers.",
-      "linkedEntities": [
-        "ANAT-CNS"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DESIKAN-2006"
-      ]
-    },
-    {
-      "id": "Q-MOD-01-02",
-      "difficulty": "foundational",
-      "stem": "How many cortical parcels (across left and right hemispheres) comprise the canonical Desikan-Killiany atlas in CORTEXIA?",
-      "options": [
-        "34",
-        "68",
-        "180",
-        "360"
-      ],
-      "correctIndex": 1,
-      "rationale": "The Desikan-Killiany parcellation defines 34 gyral regions per hemisphere, totaling 68 bilateral cortical parcels.",
-      "linkedEntities": [
-        "ANAT-TELENCEPHALON"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DESIKAN-2006"
-      ]
-    },
-    {
-      "id": "Q-MOD-01-03",
-      "difficulty": "intermediate",
-      "stem": "Which structure separates the frontal lobe from the parietal lobe on the lateral cortical convexity?",
-      "options": [
-        "Sylvian (lateral) fissure",
-        "Parieto-occipital sulcus",
-        "Central sulcus (of Rolando)",
-        "Calcarine sulcus"
-      ],
-      "correctIndex": 2,
-      "rationale": "The central sulcus forms the canonical boundary between the precentral gyrus (frontal) and postcentral gyrus (parietal).",
-      "linkedEntities": [
-        "ANAT-FRONTAL-LOBE",
-        "ANAT-PARIETAL-LOBE"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-01-04",
-      "difficulty": "intermediate",
-      "stem": "Which dural/meningeal compartment contains cerebrospinal fluid (CSF) bathing cortical vessels?",
-      "options": [
-        "Epidural space",
-        "Subdural space",
-        "Subarachnoid space",
-        "Pial basement membrane"
-      ],
-      "correctIndex": 2,
-      "rationale": "CSF circulates from the fourth ventricle through the foramina of Magendie and Luschka into the subarachnoid space.",
-      "linkedEntities": [
-        "ANAT-VENTRICULAR-SYSTEM"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-01-05",
-      "difficulty": "advanced",
-      "stem": "Why does CORTEXIA attach a distributed-network disclaimer to every single-region anatomical detail page?",
-      "options": [
-        "Because cortical volume cannot be rendered in WebGL",
-        "Because complex cognition emerges from multi-region networks rather than isolated phrenological localization",
-        "Because Desikan-Killiany lacks subcortical labels",
-        "Because MRI resolution is below 1 cm"
-      ],
-      "correctIndex": 1,
-      "rationale": "Modern systems neuroscience rejects strict single-region phrenology; cognitive functions emerge from dynamic distributed circuits.",
-      "linkedEntities": [
-        "ANAT-NERVOUS-SYSTEM"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-TNA-FIPAT"
-      ]
-    },
-    {
-      "id": "Q-MOD-01-06",
-      "difficulty": "advanced",
-      "stem": "Which deep white-matter commissural tract is the primary interhemispheric conduit linking homologous cortical areas?",
-      "options": [
-        "Internal capsule",
-        "Corpus callosum",
-        "Arcuate fasciculus",
-        "Uncinate fasciculus"
-      ],
-      "correctIndex": 1,
-      "rationale": "The corpus callosum contains ~200 million axons connecting homologous left and right neocortical regions.",
-      "linkedEntities": [
-        "ANAT-CORPUS-CALLOSUM"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-01",
+ "topicId": "mod-01",
+ "title": "Scales of the brain",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-01-1",
+   "difficulty": "easy",
+   "stem": "About how many times larger is a human brain (15 cm) than a synapse (1 µm)?",
+   "options": [
+    "150 times",
+    "1500 times",
+    "150 000 times",
+    "15 000 times"
+   ],
+   "correctIndex": 2,
+   "rationale": "15 cm is 0.15 m and 1 µm is 0.000 001 m. The ratio is 150 000. No single microscope or model covers this whole range.",
+   "linkedEntities": [
+    "ANAT-ENCEPHALON"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-01-2",
+   "difficulty": "easy",
+   "stem": "Which of these events is the fastest?",
+   "options": [
+    "One cycle of the alpha rhythm",
+    "A change in blood flow after activity",
+    "Opening of a sodium channel",
+    "Growth of a new dendritic spine"
+   ],
+   "correctIndex": 2,
+   "rationale": "A sodium channel opens within a fraction of a millisecond. An alpha cycle takes about 100 ms, a blood flow response seconds, and spine growth minutes to hours.",
+   "linkedEntities": [
+    "MOL-CH-NAV1-6"
+   ],
+   "references": [
+    "REF-HILLE-2001"
+   ]
+  },
+  {
+   "id": "Q-MOD-01-3",
+   "difficulty": "medium",
+   "stem": "Put these in order from small to large.",
+   "options": [
+    "Synapse, channel, neuron, cortical area",
+    "Channel, neuron, synapse, cortical area",
+    "Neuron, channel, cortical area, synapse",
+    "Channel, synapse, neuron, cortical area"
+   ],
+   "correctIndex": 3,
+   "rationale": "A channel measures about 10 nm, a synapse 1 µm, a cell body 10 to 20 µm and a cortical area centimetres.",
+   "linkedEntities": [
+    "CELL-PYRAMIDAL-L5"
+   ],
+   "references": [
+    "REF-KANDEL-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-01-4",
+   "difficulty": "medium",
+   "stem": "Which method measures the activity of single neurons?",
+   "options": [
+    "Functional MRI of the whole brain",
+    "Extracellular recording with a fine electrode",
+    "EEG with electrodes on the scalp",
+    "Diffusion MRI of white matter"
+   ],
+   "correctIndex": 1,
+   "rationale": "A fine electrode near a cell picks up its spikes. fMRI and EEG add up the activity of very many cells, and diffusion MRI shows fibre directions, not activity.",
+   "linkedEntities": [
+    "DOM-TECH"
+   ],
+   "references": [
+    "REF-BUZSAKI-2012"
+   ]
+  },
+  {
+   "id": "Q-MOD-01-5",
+   "difficulty": "hard",
+   "stem": "Why does a model of a whole brain region usually not contain every ion channel?",
+   "options": [
+    "Ion channels do not influence brain regions",
+    "A model keeps only the detail that its question needs",
+    "Channels are too slow to matter at that scale",
+    "The properties of channels are still unknown"
+   ],
+   "correctIndex": 1,
+   "rationale": "Channels do matter, but a model of 68 regions would have billions of them. A mean-field model replaces them with a few averaged quantities and loses detail on purpose.",
+   "linkedEntities": [
+    "MODEL-018"
+   ],
+   "references": [
+    "REF-BREAKSPEAR-2017"
+   ]
+  },
+  {
+   "id": "Q-MOD-01-6",
+   "difficulty": "hard",
+   "stem": "A drug changes one ion channel and memory gets worse. What does this show?",
+   "options": [
+    "Memory is stored inside this ion channel",
+    "The channel influences memory through several levels in between",
+    "The channel has no function other than memory",
+    "One channel is enough to explain memory"
+   ],
+   "correctIndex": 1,
+   "rationale": "The effect passes through cells, synapses and networks. A change at one scale is not the same as an explanation at another scale.",
+   "linkedEntities": [
+    "COG-MEMORY-LT"
+   ],
+   "references": [
+    "REF-SQUIRE-2004"
+   ]
+  }
+ ]
 }

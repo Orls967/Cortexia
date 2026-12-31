@@ -1,43 +1,40 @@
 {
-  "problemSetId": "PSET-TRACK-06-CONNECTOME-RESEARCH",
-  "track": "track-06-connectome",
-  "trackTitle": "Whole-Brain Connectomics",
-  "difficultyTier": "research",
-  "linkedModels": [
-    "MODEL-027",
-    "MODEL-028"
-  ],
-  "estimatedMinutes": 120,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Research] Configure MODEL-027 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Research] Perturb the key conductance or coupling parameter by ±30% in MODEL-028, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Research] Write a concise epistemic critique stating two biological simplifications in MODEL-027 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-06-CONNECTOME-RESEARCH",
+ "track": "track-06-connectome",
+ "trackTitle": "Brain networks",
+ "level": "research",
+ "topicId": "mod-06",
+ "linkedModels": [
+  "MODEL-027",
+  "MODEL-028"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "Delays: two regions are 90 mm apart, and signals travel at 6 m/s. By how many degrees does a 10 Hz rhythm shift on the way?",
+   "answer": 54,
+   "unit": "°",
+   "tolerance": 1.08,
+   "solution": "0.09 m / 6 m/s = 15 ms. One 10 Hz cycle lasts 100 ms, so 15 ms is 54°. At 40 Hz it would be 216°."
+  },
+  {
+   "number": 2,
+   "task": "Change the coupling G of the intact network from 0.65 to 0.3. How large is the correlation between links and functional connectivity then?",
+   "modelId": "MODEL-028",
+   "answer": 0.2971,
+   "unit": "",
+   "tolerance": 0.0238,
+   "solution": "Weak coupling lets the noise of each region dominate. The finite length of the run limits how exactly the correlation can be measured."
+  },
+  {
+   "number": 3,
+   "task": "The network of this model is synthetic. Which conclusions remain valid for real brains, and which do not?",
+   "goodAnswer": [
+    "General rules of networks remain: hubs matter for short paths.",
+    "Statements about a certain region or a patient do not remain.",
+    "Says which data would be needed: diffusion MRI, functional MRI and several people."
+   ]
+  }
+ ]
 }

@@ -1,460 +1,164 @@
 {
-  "deckId": "DECK-MOD-07",
-  "title": "MOD-07 · Neural Oscillations, Mass Models & Connectomics",
-  "cardCount": 25,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-MOD-07-01",
-      "front": "What drives physiological mechanism Delayed-Rectifier Potassium Repolarization & Afterhyperpolarization (MECH-009)?",
-      "back": "Slowly activating Kv channels (n^4) conduct outward K+ current to restore resting potential and produce an undershoot toward E_K.",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-009",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-02",
-      "front": "What drives physiological mechanism Absolute and Relative Refractory Periods (MECH-010)?",
-      "back": "NaV inactivation prevents immediate re-excitation (absolute), while residual elevated g_K elevates threshold (relative).",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-010",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-03",
-      "front": "What drives physiological mechanism Anodal Break (Post-Inhibitory Rebound) Excitation (MECH-011)?",
-      "back": "Prolonged hyperpolarization removes baseline NaV inactivation (increases h) and lowers Kv activation (n), triggering a rebound spike upon release.",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-011",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-04",
-      "front": "What drives physiological mechanism Axon Initial Segment (AIS) Spike Initiation (MECH-012)?",
-      "back": "High NaV1.6 density and electrical isolation at the distal AIS make it the lowest-threshold site for action potential initiation.",
-      "hint": "Scale L2",
-      "scale": "L2",
-      "entityId": "MECH-012",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-05",
-      "front": "What drives physiological mechanism Unmyelinated Continuous Cable Conduction (MECH-013)?",
-      "back": "Local circuit axial currents continuously depolarize adjacent unmyelinated membrane segments with velocity proportional to sqrt(diameter).",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-013",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-06",
-      "front": "What drives physiological mechanism Myelinated Saltatory Conduction Across Nodes of Ranvier (MECH-014)?",
-      "back": "Low-capacitance myelin internodes guide fast electrotonic current between NaV1.6-dense Nodes of Ranvier, saving metabolic energy.",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-014",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-07",
-      "front": "What drives physiological mechanism Action Potential Backpropagation into Dendrites (bAP) (MECH-015)?",
-      "back": "Somatic spikes actively propagate retrogradely into apical/basal dendrites via NaV1.2 channels to provide the postsynaptic timing signal for STDP.",
-      "hint": "Scale L2",
-      "scale": "L2",
-      "entityId": "MECH-015",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-08",
-      "front": "What drives physiological mechanism Type I (SNIC) vs Type II (Hopf) Neuronal Excitability (MECH-016)?",
-      "back": "Dynamical bifurcation mechanism distinguishing continuous zero-frequency onset (integrators) from discontinuous finite-frequency onset (resonators).",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-016",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-09",
-      "front": "What drives physiological mechanism Spike-Frequency Adaptation (M-Current & AHP Channels) (MECH-017)?",
-      "back": "Gradual slowing of firing rate during sustained current injection mediated by Kv7 (I_M) and Ca2+-activated SK/BK potassium currents.",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-017",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-10",
-      "front": "What drives physiological mechanism Thalamocortical Low-Threshold CaV3.1 T-Current Bursting (MECH-018)?",
-      "back": "Hyperpolarization de-inactivates T-type Ca2+ channels, generating a slow Ca2+ crown capped by a high-frequency burst of Na+/K+ spikes.",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-018",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-11",
-      "front": "What drives physiological mechanism Presynaptic CaV2.1/2.2 Microdomain Calcium Influx (MECH-019)?",
-      "back": "Arriving action potential opens active-zone P/Q- and N-type Ca2+ channels, creating a localized 10–100 uM Ca2+ nanodomain.",
-      "hint": "Scale L2",
-      "scale": "L2",
-      "entityId": "MECH-019",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-12",
-      "front": "What drives physiological mechanism SNARE Complex Zippering & Synaptotagmin-1 Vesicle Exocytosis (MECH-020)?",
-      "back": "Ca2+ binding to Synaptotagmin-1 C2 domains triggers full trans-SNARE zippering and fusion pore opening within a fraction of a millisecond.",
-      "hint": "Scale L1",
-      "scale": "L1",
-      "entityId": "MECH-020",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-13",
-      "front": "What drives physiological mechanism Vesicular Endocytosis, Re-acidification & Neurotransmitter Refilling (MECH-021)?",
-      "back": "Clathrin/dynamin membrane retrieval followed by V-ATPase proton pumping and VGLUT/VGAT vesicular reloading.",
-      "hint": "Scale L2",
-      "scale": "L2",
-      "entityId": "MECH-021",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-14",
-      "front": "What drives physiological mechanism Fast AMPA-Mediated Excitatory Postsynaptic Transmission (EPSP) (MECH-022)?",
-      "back": "Glutamate binding to postsynaptic AMPA receptors opens Na+/K+ channels (E_rev ~ 0 mV), generating rapid depolarizing EPSCs.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-022",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-15",
-      "front": "What drives physiological mechanism NMDA Receptor Coincidence Detection & Mg2+ Unblock (MECH-023)?",
-      "back": "Requires concurrent presynaptic glutamate and postsynaptic depolarization to expel Mg2+ and admit Ca2+ into the dendritic spine.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-023",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-16",
-      "front": "What drives physiological mechanism Fast GABA_A Hyperpolarizing and Shunting Inhibition (IPSP) (MECH-024)?",
-      "back": "GABA opens Cl-/HCO3- channels (E_GABA ~ -75 mV), hyperpolarizing the membrane and dividing excitatory input resistance (shunting).",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-024",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-17",
-      "front": "What drives physiological mechanism Slow Metabotropic GABA_B & GIRK Potassium Inhibition (MECH-025)?",
-      "back": "GABA_B Gi/o beta-gamma subunits activate inwardly rectifying GIRK K+ channels and inhibit presynaptic CaV channels.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-025",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-18",
-      "front": "What drives physiological mechanism Electrical Gap-Junction Electrotonic Synchronization (MECH-026)?",
-      "back": "Direct ohmic current flow through Connexin-36 gap junctions phase-locks subthreshold potentials and spikes across coupled interneurons.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-026",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-19",
-      "front": "What drives physiological mechanism Dendritic Spatial and Temporal Synaptic Integration (MECH-027)?",
-      "back": "Summation of asynchronous/synchronous EPSPs and IPSPs along passive and active dendritic cable compartments.",
-      "hint": "Scale L3",
-      "scale": "L3",
-      "entityId": "MECH-027",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-20",
-      "front": "What drives physiological mechanism Dendritic NMDA and Calcium Plateau Potentials (MECH-028)?",
-      "back": "Clustered synaptic input on a dendritic branch triggers regenerative local NMDA/CaV1.2 spikes that amplify somatic burst output.",
-      "hint": "Scale L2",
-      "scale": "L2",
-      "entityId": "MECH-028",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-21",
-      "front": "What drives physiological mechanism Short-Term Synaptic Facilitation (Residual Ca2+ Accumulation) (MECH-029)?",
-      "back": "Closely spaced presynaptic spikes elevate residual terminal Ca2+, transiently boosting release probability u(t).",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-029",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-22",
-      "front": "What drives physiological mechanism Short-Term Synaptic Depression (Readily Releasable Pool Depletion) (MECH-030)?",
-      "back": "High-frequency stimulation exhausts docked vesicles faster than tau_rec replenishment, reducing postsynaptic EPSC amplitude.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-030",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-23",
-      "front": "What drives physiological mechanism Retrograde Endocannabinoid Suppression of Synaptic Transmission (DSI/DSE) (MECH-031)?",
-      "back": "Postsynaptic Ca2+ or mGluR1/5 activation synthesizes 2-AG, which diffuses retrogradely to presynaptic CB1 receptors to suppress transmitter release.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-031",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-24",
-      "front": "What drives physiological mechanism Early Long-Term Potentiation (E-LTP via CaMKII & AMPAR Insertion) (MECH-032)?",
-      "back": "NMDAR Ca2+ influx activates CaMKII Thr286 autophosphorylation, phosphorylating TARPs and inserting GluA1/GluA2 AMPARs into the PSD.",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-032",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-07-25",
-      "front": "What drives physiological mechanism Late Long-Term Potentiation (L-LTP via PKA/MAPK/CREB Transcription) (MECH-033)?",
-      "back": "Sustained synaptic stimulation recruits PKA/ERK nuclear signaling and CREB-mediated synthesis of plasticity proteins (Arc, BDNF, PSD-95).",
-      "hint": "Scale L4",
-      "scale": "L4",
-      "entityId": "MECH-033",
-      "tags": [
-        "cortexia",
-        "mod-07",
-        "oscillations"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-MOD-07",
+ "topicId": "mod-07",
+ "title": "Electrical signals and rhythms",
+ "cards": [
+  {
+   "cardId": "FC-MOD-07-01",
+   "front": "What does “Resting potential” mean?",
+   "back": "Voltage of a cell without input, about −70 mV.",
+   "hint": "Indonesian: Potensial istirahat. Tegangan sel tanpa masukan, sekitar −70 mV."
+  },
+  {
+   "cardId": "FC-MOD-07-02",
+   "front": "What does “Action potential” mean?",
+   "back": "Short electrical pulse that travels along the axon.",
+   "hint": "Indonesian: Potensial aksi. Pulsa listrik singkat yang merambat di sepanjang akson."
+  },
+  {
+   "cardId": "FC-MOD-07-03",
+   "front": "What does “Threshold” mean?",
+   "back": "Voltage above which a spike starts.",
+   "hint": "Indonesian: Ambang. Tegangan yang memicu potensial aksi."
+  },
+  {
+   "cardId": "FC-MOD-07-04",
+   "front": "What does “Refractory period” mean?",
+   "back": "Short time after a spike without a new spike.",
+   "hint": "Indonesian: Periode refrakter. Waktu singkat setelah potensial aksi, saat potensial aksi baru tidak bisa muncul."
+  },
+  {
+   "cardId": "FC-MOD-07-05",
+   "front": "What does “Depolarisation” mean?",
+   "back": "The voltage becomes less negative.",
+   "hint": "Indonesian: Depolarisasi. Tegangan menjadi kurang negatif."
+  },
+  {
+   "cardId": "FC-MOD-07-06",
+   "front": "What does “Time constant” mean?",
+   "back": "How quickly the voltage follows a current.",
+   "hint": "Indonesian: Konstanta waktu. Seberapa cepat tegangan mengikuti arus."
+  },
+  {
+   "cardId": "FC-MOD-07-07",
+   "front": "What does “Alpha rhythm” mean?",
+   "back": "8 to 12 Hz, strong with closed eyes.",
+   "hint": "Indonesian: Ritme alfa. 8 sampai 12 Hz, kuat saat mata tertutup."
+  },
+  {
+   "cardId": "FC-MOD-07-08",
+   "front": "What does “Gamma rhythm” mean?",
+   "back": "Above 30 Hz, made by excitation and fast inhibition.",
+   "hint": "Indonesian: Ritme gama. Di atas 30 Hz, dibentuk oleh eksitasi dan inhibisi cepat."
+  },
+  {
+   "cardId": "FC-MOD-07-09",
+   "front": "What is this: Resting Membrane Potential Generation?",
+   "back": "Establishment of negative intracellular potential (-65 to -75 mV) via K2P leak channels and Na+/K+-ATPase gradients.",
+   "entityId": "MECH-001"
+  },
+  {
+   "cardId": "FC-MOD-07-10",
+   "front": "What is this: Nernst Electrochemical Equilibrium Balance?",
+   "back": "Thermodynamic balance between concentration gradient diffusion and electrical drift across a selective pore.",
+   "entityId": "MECH-002"
+  },
+  {
+   "cardId": "FC-MOD-07-11",
+   "front": "What is this: Electrogenic Na+/K+-ATPase Active Ion Pumping?",
+   "back": "ATP-hydrolyzing extrusion of 3 Na+ for 2 K+ imported, maintaining ionic driving forces after spike trains.",
+   "entityId": "MECH-003"
+  },
+  {
+   "cardId": "FC-MOD-07-12",
+   "front": "What is this: Chloride Homeostasis & Developmental GABA Polarity Shift?",
+   "back": "Upregulation of KCC2 chloride extrusion lowers internal [Cl-], converting GABA_A responses from depolarizing to hyperpolarizing.",
+   "entityId": "MECH-004"
+  },
+  {
+   "cardId": "FC-MOD-07-13",
+   "front": "What is this: Membrane Capacitive Charging & RC Low-Pass Filtering?",
+   "back": "Lipid bilayer capacitance integrates current inputs with characteristic time constant tau_m = R_m * C_m.",
+   "entityId": "MECH-005"
+  },
+  {
+   "cardId": "FC-MOD-07-14",
+   "front": "What is this: Voltage-Sensor S4 Helix Translocation?",
+   "back": "Outward movement of positively charged arginine residues in S4 segments upon depolarization opens voltage-gated channel pores.",
+   "entityId": "MECH-006"
+  },
+  {
+   "cardId": "FC-MOD-07-15",
+   "front": "What is this: Action Potential Threshold & Regenerative Na+ Upstroke?",
+   "back": "Positive Hodgkin cycle where depolarization opens NaV m-gates, driving rapid inward I_Na toward E_Na.",
+   "entityId": "MECH-007"
+  },
+  {
+   "cardId": "FC-MOD-07-16",
+   "front": "Which process is this? Intracellular III-IV linker IFM motif occludes the inner NaV pore shortly after activation, terminating the AP peak.",
+   "back": "Fast Sodium Channel Inactivation.",
+   "entityId": "MECH-008"
+  },
+  {
+   "cardId": "FC-MOD-07-17",
+   "front": "What is this: Delayed-Rectifier Potassium Repolarization & Afterhyperpolarization?",
+   "back": "Slowly activating Kv channels (n^4) conduct outward K+ current to restore resting potential and produce an undershoot toward E_K.",
+   "entityId": "MECH-009"
+  },
+  {
+   "cardId": "FC-MOD-07-18",
+   "front": "What is this: Absolute and Relative Refractory Periods?",
+   "back": "NaV inactivation prevents immediate re-excitation (absolute), while residual elevated g_K elevates threshold (relative).",
+   "entityId": "MECH-010"
+  },
+  {
+   "cardId": "FC-MOD-07-19",
+   "front": "What is this: Anodal Break Excitation?",
+   "back": "Prolonged hyperpolarization removes baseline NaV inactivation (increases h) and lowers Kv activation (n), triggering a rebound spike upon release.",
+   "entityId": "MECH-011"
+  },
+  {
+   "cardId": "FC-MOD-07-20",
+   "front": "What is this: Axon Initial Segment Spike Initiation?",
+   "back": "High NaV1.6 density and electrical isolation at the distal AIS make it the lowest-threshold site for action potential initiation.",
+   "entityId": "MECH-012"
+  },
+  {
+   "cardId": "FC-MOD-07-21",
+   "front": "What is this: Unmyelinated Continuous Cable Conduction?",
+   "back": "Local circuit axial currents continuously depolarize adjacent unmyelinated membrane segments with velocity proportional to sqrt(diameter).",
+   "entityId": "MECH-013"
+  },
+  {
+   "cardId": "FC-MOD-07-22",
+   "front": "What is this: Myelinated Saltatory Conduction Across Nodes of Ranvier?",
+   "back": "Low-capacitance myelin internodes guide fast electrotonic current between NaV1.6-dense Nodes of Ranvier, saving metabolic energy.",
+   "entityId": "MECH-014"
+  },
+  {
+   "cardId": "FC-MOD-07-23",
+   "front": "What is this: Pyramidal-Interneuron Network Gamma Rhythm Generation?",
+   "back": "Pyramidal volley recruits fast-spiking PV+ basket cells whose GABA_A decay (~8–15 ms) paces the next window of pyramidal firing.",
+   "entityId": "MECH-043"
+  },
+  {
+   "cardId": "FC-MOD-07-24",
+   "front": "What is this: Thalamocortical Alpha & Sleep Spindle Generation?",
+   "back": "Reciprocal loop between thalamocortical relay neurons, GABAergic TRN neurons, and cortical Layer 4/6 columns.",
+   "entityId": "MECH-044"
+  },
+  {
+   "cardId": "FC-MOD-07-25",
+   "front": "What is this: Hippocampal Theta-Gamma Phase-Amplitude Coupling & Sharp-Wave Ripples?",
+   "back": "Medial septal theta phase modulates local gamma bursts during active encoding; CA3 recurrent bursts drive high-frequency ripples during offline consolidation.",
+   "entityId": "MECH-045"
+  },
+  {
+   "cardId": "FC-MOD-07-26",
+   "front": "What is this: Collective Phase Synchronization of Coupled Neural Oscillators?",
+   "back": "Transition from incoherent phase drift to macroscopic phase locking when coupling strength K exceeds frequency dispersion 2*gamma.",
+   "entityId": "MECH-046"
+  }
+ ]
 }

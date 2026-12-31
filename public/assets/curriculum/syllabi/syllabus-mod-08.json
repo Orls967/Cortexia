@@ -1,45 +1,54 @@
 {
-  "syllabusId": "SYLLABUS-MOD-08",
-  "moduleId": "MOD-08",
-  "weekNumber": 8,
-  "title": "Cognitive Systems, Decision-Making & Neuromodulation",
-  "scaleFocus": "L8",
-  "primaryRoute": "/explore/cognitive",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L8.",
-    "Execute and perturb MODEL-019, MODEL-026 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-019",
-      "MODEL-026"
-    ],
-    "experiments": [
-      "EXP-033"
-    ],
-    "quiz": "quizzes/quiz-mod-08.json",
-    "flashcardsJson": "flashcards/json/deck-mod-08.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-08.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-019.ipynb",
-      "notebooks-ipynb/nb-model-026.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-08",
+ "week": 8,
+ "title": "Models and simulation",
+ "page": "/lab/MODEL-001",
+ "minutes": 70,
+ "goals": [
+  "Change one setting at a time and describe the effect.",
+  "Choose a time step and check that it is small enough.",
+  "Name what a model leaves out."
+ ],
+ "lesson": [
+  {
+   "activity": "Run two presets of one model and compare them",
+   "minutes": 15,
+   "page": "/lab/MODEL-001"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Sweep the current and draw the firing rate",
+   "minutes": 20,
+   "page": "/lab/MODEL-001"
+  },
+  {
+   "activity": "Problem set on spiking networks, first level",
+   "minutes": 25,
+   "file": "curriculum/problem-sets/pset-track-04-network-undergrad.json"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-08.json"
+  }
+ ],
+ "before": "Topic 7: Electrical signals and rhythms",
+ "models": [
+  "MODEL-001",
+  "MODEL-005",
+  "MODEL-021"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-08.json",
+  "flashcards": "flashcards/json/deck-mod-08.json",
+  "anki": "flashcards/anki-tsv/deck-mod-08.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-08-en-id.svg",
+  "worksheet": "worksheets/ws-04-hodgkin-huxley-threshold-ttx.pdf",
+  "wallChart": "posters/wall-charts/chart-28-models-periodic-table.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-04-network-undergrad.json",
+   "curriculum/problem-sets/pset-track-04-network-graduate.json",
+   "curriculum/problem-sets/pset-track-04-network-research.json"
+  ]
+ }
 }

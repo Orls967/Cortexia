@@ -1,370 +1,106 @@
 {
-  "deckId": "DECK-TWIN-EXP-042",
-  "title": "TWIN EXP-042 · Connectome Coupling, Delays and Phase Locking",
-  "cardCount": 20,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck built from the CORTEXIA registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-TWIN-EXP-042-01",
-      "front": "What does EXP-042 test?",
-      "back": "Coupled pipeline: global coupling G and conduction velocity v across a 68-region connectome generate metastable alpha/gamma phase-locking (PLV) analyzed in the Signal Analytics suite.",
-      "hint": "Hypothesis",
-      "scale": "L8",
-      "entityId": "EXP-042",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-02",
-      "front": "Which variables are changed in EXP-042?",
-      "back": "Global coupling G; Conduction velocity v (m/s)",
-      "hint": "Design",
-      "scale": "L8",
-      "entityId": "EXP-042",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-03",
-      "front": "Which outcomes are measured in EXP-042?",
-      "back": "Kuramoto order parameter R(t); Pairwise PLV matrix; SC-to-PLV correlation r",
-      "hint": "Design",
-      "scale": "L8",
-      "entityId": "EXP-042",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-04",
-      "front": "What does Kuramoto Coupled Phase Oscillator Network describe?",
-      "back": "Models emergence of macroscopic phase synchronization and metastability across coupled neural oscillators on a graph.",
-      "hint": "Model",
-      "scale": "L8",
-      "entityId": "MODEL-027",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-05",
-      "front": "What does Connectome Graph Diffusion & Structural-to-Functional Model describe?",
-      "back": "Propagates activity over a parcellated structural connectome W, predicting functional connectivity FC and lesion robustness.",
-      "hint": "Model",
-      "scale": "L8",
-      "entityId": "MODEL-028",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-06",
-      "front": "What does the Kuramoto Coupled Phase Oscillator Network Equation state?",
-      "back": "Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. | \\frac{d\\theta_i}{dt} = \\omega_i + \\frac{K}{N}\\sum_{j=1}^{N} A_{ij} \\sin\\left(\\theta_j(t - \\tau_{ij}) - \\theta_i(t)\\right) + \\sigma\\xi_i(t)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-060",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-07",
-      "front": "What does the Kuramoto Complex Macroscopic Order Parameter state?",
-      "back": "Centroid of phases on the complex unit circle quantifying global network synchronization. | R(t)\\,e^{i\\Psi(t)} = \\frac{1}{N}\\sum_{j=1}^{N} e^{i\\theta_j(t)}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-061",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-08",
-      "front": "What does the Kuramoto Critical Coupling and Order Parameter Bifurcation state?",
-      "back": "Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. | K_c = 2\\gamma, \\qquad R_{\\infty}(K) = \\sqrt{1 - \\frac{K_c}{K}} \\quad (K \\ge K_c)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-062",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-09",
-      "front": "What does the Normalized Symmetric Graph Laplacian Matrix state?",
-      "back": "Operator governing diffusive eigenmodes and heat propagation across a structural connectome. | \\mathbf{L}_{\\mathrm{sym}} = \\mathbf{I} - \\mathbf{D}^{-1/2}\\mathbf{W}\\mathbf{D}^{-1/2}, \\qquad D_{ii} = \\sum_{j=1}^N W_{ij}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-079",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-10",
-      "front": "What does the Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance state?",
-      "back": "Predicts functional covariance and correlation matrix analytically from structural connectivity W. | \\mathbf{C} = \\frac{\\sigma^2 \\tau_x}{2}(\\mathbf{I} - G\\tilde{\\mathbf{W}})^{-1}(\\mathbf{I} - G\\tilde{\\mathbf{W}}^\\top)^{-1}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-080",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-11",
-      "front": "What does the Node Degree and Weighted Node Strength state?",
-      "back": "Fundamental local connectivity centrality of brain network node i. | k_i = \\sum_{j=1}^N A_{ij}, \\qquad s_i^{\\mathrm{out}} = \\sum_{j=1}^N W_{ij}, \\qquad s_i^{\\mathrm{in}} = \\sum_{j=1}^N W_{ji}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-081",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-12",
-      "front": "What does the Watts-Strogatz Local and Global Clustering Coefficient state?",
-      "back": "Fraction of a node's neighbors that are also directly connected to each other (cliquishness). | C_i = \\frac{2t_i}{k_i(k_i - 1)}, \\qquad t_i = \\frac{1}{2}\\sum_{j,h} A_{ij}A_{ih}A_{jh}, \\qquad C = \\frac{1}{N}\\sum_{i=1}^N C_i",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-082",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-13",
-      "front": "What does the Characteristic Path Length and Global Efficiency state?",
-      "back": "Quantifies global functional integration capacity across connected and disconnected graphs. | L = \\frac{1}{N(N-1)}\\sum_{i \\neq j} d_{ij}, \\qquad E_{\\mathrm{glob}} = \\frac{1}{N(N-1)}\\sum_{i \\neq j} \\frac{1}{d_{ij}}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-083",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-14",
-      "front": "What does the Node Betweenness Centrality state?",
-      "back": "Identifies connector hubs acting as bridges along shortest communication paths. | b_i = \\frac{1}{(N-1)(N-2)}\\sum_{\\substack{s \\neq i \\neq t \\\\ s \\neq t}} \\frac{\\sigma_{st}(i)}{\\sigma_{st}}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-084",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-15",
-      "front": "What does the Newman-Girvan Network Modularity Q state?",
-      "back": "Measures segregation of a brain network into densely intra-connected modules relative to a null model. | Q = \\frac{1}{2m}\\sum_{i,j}\\left[W_{ij} - \\gamma_{\\mathrm{res}}\\frac{s_i s_j}{2m}\\right]\\delta(c_i, c_j)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-085",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-16",
-      "front": "What does the Phase-Locking Value (PLV) state?",
-      "back": "Amplitude-independent measure of inter-site phase synchronization. | \\mathrm{PLV}_{xy} = \\left|\\frac{1}{N_t}\\sum_{n=1}^{N_t} \\exp\\left(j(\\phi_x[n] - \\phi_y[n])\\right)\\right| \\in [0, 1]",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-101",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-17",
-      "front": "What does the Magnitude-Squared Spectral Coherence state?",
-      "back": "Frequency-resolved linear phase and amplitude coupling between two neural signals. | C_{xy}(f) = \\frac{|P_{xy}(f)|^2}{P_{xx}(f)\\,P_{yy}(f)} \\in [0, 1]",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-102",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-18",
-      "front": "Why does Corpus Callosum matter in this experiment?",
-      "back": "Synchronizes and transfers sensorimotor and associative information between homotopic and heterotopic cortical areas.",
-      "hint": "Biology",
-      "scale": "L7",
-      "entityId": "ANAT-CORPUS-CALLOSUM",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-19",
-      "front": "Why does Thalamus matter in this experiment?",
-      "back": "Gates and transforms sensory, motor, and associative cortico-thalamo-cortical information across wakefulness and sleep.",
-      "hint": "Biology",
-      "scale": "L7",
-      "entityId": "ANAT-THALAMUS",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-042-20",
-      "front": "Why does Posterior Cingulate Cortex & Precuneus (PCC) matter in this experiment?",
-      "back": "Core structural and functional connector hub of the Default Mode Network and episodic retrieval circuit.",
-      "hint": "Biology",
-      "scale": "L7",
-      "entityId": "ANAT-PCC",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-042"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-TWIN-EXP-042",
+ "topicId": "twin-exp-042",
+ "title": "Digital Twin: rhythms of the whole network",
+ "cards": [
+  {
+   "cardId": "FC-TWIN-EXP-042-01",
+   "front": "Stage 1, “68-region connectome scaffold”: what goes in and what comes out?",
+   "back": "In: 68-region Desikan–Killiany coordinates and synthetic distance-rule weights. Out: Normalized structural matrix W̃ and inter-regional distances d_ij."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-02",
+   "front": "Stage 2, “Delay-coupled phase oscillators”: what goes in and what comes out?",
+   "back": "In: Coupling gain G, conduction velocity v → τ_ij = d_ij / v. Out: 68 regional phase trajectories θ_i(t), order parameter R(t), mean field."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-03",
+   "front": "Stage 3, “Spectral & PLV analytics”: what goes in and what comes out?",
+   "back": "In: Steady-state phases θ_i(t) and population mean field. Out: Pairwise PLV matrix, Welch PSD, SC–PLV correlation r."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-04",
+   "front": "Stage 4, “Systems oscillation context”: what goes in and what comes out?",
+   "back": "In: Baseline versus coupled/delayed synchrony. Out: Scoped interpretation of structure-constrained functional phase locking."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-05",
+   "front": "What is the difference between a mechanistic and a conceptual link?",
+   "back": "Mechanistic: the numbers of one stage feed the next model. Conceptual: a stated assumption translates between the stages."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-06",
+   "front": "“Mean order parameter ⟨R⟩” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0.28 to 0.962."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-07",
+   "front": "“Mean pairwise PLV” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0.492 to 0.983."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-08",
+   "front": "“SC–PLV Pearson correlation” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0.0218 to 0.269."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-09",
+   "front": "“Alpha-band power (8–12 Hz)” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0.0397 to 0.449 a.u.."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-10",
+   "front": "“Mean conduction delay” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 3.13 to 7.82 ms."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-11",
+   "front": "What is this: Kuramoto Coupled Phase Oscillator Network Equation?",
+   "back": "Weakly coupled limit-cycle oscillators interacting via sinusoidal phase differences and tract delays. Units: rad/s.",
+   "entityId": "EQ-060"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-12",
+   "front": "What is this: Kuramoto Complex Macroscopic Order Parameter?",
+   "back": "Centroid of phases on the complex unit circle quantifying global network synchronization. Units: dimensionless.",
+   "entityId": "EQ-061"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-13",
+   "front": "What is this: Kuramoto Critical Coupling and Order Parameter Bifurcation?",
+   "back": "Exact analytical pitchfork bifurcation of macroscopic synchrony for Lorentzian frequency spread. Units: dimensionless.",
+   "entityId": "EQ-062"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-14",
+   "front": "What is this: Normalized Symmetric Graph Laplacian Matrix?",
+   "back": "Operator governing diffusive eigenmodes and heat propagation across a structural connectome. Units: dimensionless.",
+   "entityId": "EQ-079"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-15",
+   "front": "What is this: Linearized Connectome Ornstein-Uhlenbeck Spatial Autoregressive Covariance?",
+   "back": "Predicts functional covariance and correlation matrix analytically from structural connectivity W. Units: activity^2.",
+   "entityId": "EQ-080"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-16",
+   "front": "What is this: Node Degree and Weighted Node Strength?",
+   "back": "Fundamental local connectivity centrality of brain network node i. Units: dimensionless.",
+   "entityId": "EQ-081"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-17",
+   "front": "What is this: Watts-Strogatz Local and Global Clustering Coefficient?",
+   "back": "Fraction of a node's neighbors that are also directly connected to each other (cliquishness). Units: dimensionless.",
+   "entityId": "EQ-082"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-042-18",
+   "front": "What is this: Characteristic Path Length and Global Efficiency?",
+   "back": "Quantifies global functional integration capacity across connected and disconnected graphs. Units: steps.",
+   "entityId": "EQ-083"
+  }
+ ]
 }

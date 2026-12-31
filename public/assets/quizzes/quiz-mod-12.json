@@ -1,127 +1,124 @@
 {
-  "quizId": "QUIZ-MOD-12",
-  "moduleId": "MOD-12",
-  "title": "Scientific Provenance, Knowledge Graphs & Epistemic Rigor",
-  "scaleFocus": "L9",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-12-01",
-      "difficulty": "foundational",
-      "stem": "What are the three mandatory tiers of CORTEXIA's Universal Contextual Explanation System (UCES, ADR-002)?",
-      "options": [
-        "Banner, Footer, Cookie Modal",
-        "Hover Tooltip, Click Inspector Drawer, and Dedicated Detail Page",
-        "Login, Payment, Checkout",
-        "Console Log, Alert, Crash Screen"
-      ],
-      "correctIndex": 1,
-      "rationale": "Every scientific entity across all 17 UI classes must support concise Hover preview, structured Inspector details, and full Detail Page lineage.",
-      "linkedEntities": [
-        "ANAT-NERVOUS-SYSTEM"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-TNA-FIPAT"
-      ]
-    },
-    {
-      "id": "Q-MOD-12-02",
-      "difficulty": "foundational",
-      "stem": "What does the epistemic badge `SYNTHETIC_SIMULATION` communicate to a CORTEXIA user?",
-      "options": [
-        "Clinical patient MRI data",
-        "Data generated mathematically by a documented computational model for education/benchmarking, not empirical human clinical measurements",
-        "Unverified rumor",
-        "Hardware error"
-      ],
-      "correctIndex": 1,
-      "rationale": "Explicit provenance badges prevent conflating mathematical toy/biophysical simulations with empirical clinical or neuroimaging cohorts.",
-      "linkedEntities": [
-        "MODEL-001"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DAYAN-2001"
-      ]
-    },
-    {
-      "id": "Q-MOD-12-03",
-      "difficulty": "intermediate",
-      "stem": "Why does ADR-014 enforce a Zero-Fabrication Quantitative Target Policy?",
-      "options": [
-        "To keep charts empty",
-        "To report exact audited registry counts (e.g., 616 UCES entities, 774 KG nodes, 3,451 edges) without padding or duplicating records to hit round numbers",
-        "To limit the platform to 10 files",
-        "To disable citations"
-      ],
-      "correctIndex": 1,
-      "rationale": "Scientific credibility requires reporting real audited metrics rather than inflating registries with synthetic filler entries.",
-      "linkedEntities": [
-        "ANAT-NERVOUS-SYSTEM"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-TNA-FIPAT"
-      ]
-    },
-    {
-      "id": "Q-MOD-12-04",
-      "difficulty": "intermediate",
-      "stem": "How many nodes and typed directed edges exist in the audited CORTEXIA v1.0.0 Knowledge Graph?",
-      "options": [
-        "100 nodes / 200 edges",
-        "774 nodes / 3,451 edges",
-        "50,000 nodes / 1 edge",
-        "12 nodes / 12 edges"
-      ],
-      "correctIndex": 1,
-      "rationale": "The canonical `knowledge-graph.json` links 774 typed entities across 3,451 semantic relationships.",
-      "linkedEntities": [
-        "ANAT-NERVOUS-SYSTEM"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-TNA-FIPAT"
-      ]
-    },
-    {
-      "id": "Q-MOD-12-05",
-      "difficulty": "advanced",
-      "stem": "What is the purpose of exporting the Knowledge Graph in GraphML, GEXF, and JSON-LD formats?",
-      "options": [
-        "To increase repository disk usage",
-        "To guarantee interoperability with Gephi, Cytoscape, NetworkX, and Semantic Web tooling without proprietary lock-in",
-        "To replace React components",
-        "To encrypt the bibliography"
-      ],
-      "correctIndex": 1,
-      "rationale": "Open standard graph serialization enables external scholars and students to audit topology, modularity, and provenance independently.",
-      "linkedEntities": [
-        "ANAT-NERVOUS-SYSTEM"
-      ],
-      "linkedEquations": [],
-      "references": []
-    },
-    {
-      "id": "Q-MOD-12-06",
-      "difficulty": "advanced",
-      "stem": "Under ADR-010 (Educational Digital Twin Boundaries), which claim is strictly prohibited across CORTEXIA?",
-      "options": [
-        "Modeling a 68-region Kuramoto phase-synchronization proxy",
-        "Claiming whole-human-brain emulation, clinical diagnostic validity, or personalized patient medical prediction",
-        "Perturbing Hodgkin-Huxley Na+ conductance in a browser worker",
-        "Comparing pre- and post-lesion graph efficiency"
-      ],
-      "correctIndex": 1,
-      "rationale": "CORTEXIA digital twins are explicitly scoped educational abstractions and must never claim clinical or whole-brain completeness.",
-      "linkedEntities": [
-        "MODEL-028"
-      ],
-      "linkedEquations": [],
-      "references": []
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-12",
+ "topicId": "mod-12",
+ "title": "Sources and repeatable work",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-12-1",
+   "difficulty": "easy",
+   "stem": "What does the label “synthetic” on a data set mean?",
+   "options": [
+    "A computer made the data, for example with a model",
+    "The data were measured in patients",
+    "The data were copied without a source",
+    "The data contain only text"
+   ],
+   "correctIndex": 0,
+   "rationale": "Synthetic data are useful for practice and for tests, because the true answer is known. They say nothing about real people.",
+   "linkedEntities": [
+    "DSET-017",
+    "DSET-019"
+   ],
+   "references": [
+    "REF-MCDOUGAL-2017"
+   ]
+  },
+  {
+   "id": "Q-MOD-12-2",
+   "difficulty": "easy",
+   "stem": "What does the licence of a data set tell you?",
+   "options": [
+    "How accurate the measurements are",
+    "How many people have used it",
+    "What you may do with it and how to credit it",
+    "Which program can open it"
+   ],
+   "correctIndex": 2,
+   "rationale": "CC BY 4.0, for example, allows reuse if you name the source. CC0 has no conditions.",
+   "linkedEntities": [
+    "DSET-003"
+   ],
+   "references": [
+    "REF-MARKIEWICZ-2021"
+   ]
+  },
+  {
+   "id": "Q-MOD-12-3",
+   "difficulty": "medium",
+   "stem": "What belongs in a report so that others can repeat a simulation?",
+   "options": [
+    "A picture of the result and the date",
+    "Model, all settings, solver, time step and seed",
+    "The name of the model and the author",
+    "The result with as many digits as possible"
+   ],
+   "correctIndex": 1,
+   "rationale": "With this information the run can be repeated exactly. A picture alone is not enough.",
+   "linkedEntities": [
+    "MODEL-001"
+   ],
+   "references": [
+    "REF-MCDOUGAL-2017"
+   ]
+  },
+  {
+   "id": "Q-MOD-12-4",
+   "difficulty": "medium",
+   "stem": "What is BIDS?",
+   "options": [
+    "A program that analyses EEG recordings",
+    "An agreed way to name and arrange brain data files",
+    "A brain atlas with 180 regions per side",
+    "A test that compares two groups"
+   ],
+   "correctIndex": 1,
+   "rationale": "When all studies use the same folder structure, people and programs find the files without asking.",
+   "linkedEntities": [
+    "ANALYTIC-007"
+   ],
+   "references": [
+    "REF-GORGOLEWSKI-2016"
+   ]
+  },
+  {
+   "id": "Q-MOD-12-5",
+   "difficulty": "hard",
+   "stem": "Structure A and function B are linked in the knowledge graph as “works with”. What does this link say?",
+   "options": [
+    "A is the only cause of B",
+    "They are active or needed together",
+    "A has fibres that lead to B",
+    "A and B are two names for one thing"
+   ],
+   "correctIndex": 1,
+   "rationale": "Each kind of link has its own meaning. This one does not prove a fibre connection or a cause.",
+   "linkedEntities": [
+    "CIRC-033"
+   ],
+   "references": [
+    "REF-SPORNS-2005"
+   ]
+  },
+  {
+   "id": "Q-MOD-12-6",
+   "difficulty": "hard",
+   "stem": "Which statement about the Digital Twin in Cortexia is right?",
+   "options": [
+    "It is a copy of the brain of one real person",
+    "It can predict whether a person will have a seizure",
+    "It contains every neuron of the human brain",
+    "It connects simplified models to show how scales depend on each other"
+   ],
+   "correctIndex": 3,
+   "rationale": "It is made for learning. It has not been fitted to a person and must not be used for medical decisions.",
+   "linkedEntities": [
+    "EXP-040"
+   ],
+   "references": [
+    "REF-SANZ-LEON-2013"
+   ]
+  }
+ ]
 }

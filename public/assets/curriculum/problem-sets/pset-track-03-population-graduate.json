@@ -1,44 +1,43 @@
 {
-  "problemSetId": "PSET-TRACK-03-POPULATION-GRADUATE",
-  "track": "track-03-population",
-  "trackTitle": "Populations & Brain Rhythms",
-  "difficultyTier": "graduate",
-  "linkedModels": [
-    "MODEL-017",
-    "MODEL-018",
-    "MODEL-027"
-  ],
-  "estimatedMinutes": 75,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Graduate] Configure MODEL-017 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Graduate] Perturb the key conductance or coupling parameter by ±30% in MODEL-027, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Graduate] Write a concise epistemic critique stating two biological simplifications in MODEL-017 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-03-POPULATION-GRADUATE",
+ "track": "track-03-population",
+ "trackTitle": "Populations and rhythms",
+ "level": "graduate",
+ "topicId": "mod-07",
+ "linkedModels": [
+  "MODEL-017",
+  "MODEL-018",
+  "MODEL-027"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "Kuramoto oscillators have frequencies with a Lorentz distribution of half width γ = 1 rad/s. Above which coupling K do they start to synchronise?",
+   "modelId": "MODEL-027",
+   "answer": 2,
+   "unit": "rad/s",
+   "tolerance": 0.02,
+   "solution": "For this distribution K_c = 2γ."
+  },
+  {
+   "number": 2,
+   "task": "Which order parameter R does the theory predict for K = 4 rad/s and γ = 1 rad/s?",
+   "modelId": "MODEL-027",
+   "preset": "Above critical coupling (K = 2 K_c)",
+   "answer": 0.7071,
+   "unit": "",
+   "tolerance": 0.0141,
+   "solution": "R = √(1 − K_c/K) = √0.5. The simulated value differs a little, because the model has a finite number of oscillators."
+  },
+  {
+   "number": 3,
+   "task": "Which order parameter do you expect on average from 100 oscillators without any coupling?",
+   "modelId": "MODEL-027",
+   "answer": 0.08862,
+   "unit": "",
+   "tolerance": 0.0133,
+   "solution": "Random phases do not cancel completely. The average of R is about √(π/(4N)) = 0.089. A value of this size is therefore no sign of synchrony."
+  }
+ ]
 }

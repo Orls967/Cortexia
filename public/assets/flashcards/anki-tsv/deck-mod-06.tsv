@@ -1,29 +1,29 @@
 #separator:tab
 #html:false
+#deck:Cortexia::Circuits and brain networks
 #tags column:4
-#deck:CORTEXIA::MOD-06
-Explain functional brain system Hypothalamic-Pituitary Neuroendocrine & Stress Axis System (SYS-NEUROENDOCRINE).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Visual System (SYS-VISUAL).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Auditory System (SYS-AUDITORY).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Somatosensory System (SYS-SOMATOSENSORY).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Vestibular Balance & Gaze Stabilization System (SYS-VESTIBULAR).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Olfactory Chemosensory System (SYS-OLFACTORY).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Gustatory & Viscerosensory Taste System (SYS-GUSTATORY).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Somatic Voluntary & Subcortical Motor Control System (SYS-MOTOR).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Autonomic Nervous System (Sympathetic, Parasympathetic & Enteric) (SYS-AUTONOMIC).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Nociceptive & Descending Pain Modulation System (SYS-PAIN).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Sleep, Wakefulness & Circadian Arousal System (SYS-SLEEP).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Emotion, Threat Valuation & Affective Regulation System (SYS-EMOTION).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Mesocorticolimbic Reward, Valuation & Reinforcement System (SYS-REWARD).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Declarative & Spatial Memory Consolidation System (SYS-MEMORY-CONSOLIDATION).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Dual-Stream Speech & Language System (SYS-LANGUAGE).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Frontoparietal Executive Control & Attention System (SYS-EXECUTIVE-CONTROL).		Scale L9	cortexia mod-06 systems
-Explain functional brain system Default Mode & Internal Mentation Network System (SYS-DEFAULT-MODE).		Scale L9	cortexia mod-06 systems
-Explain physiological mechanism Resting Membrane Potential Generation (MECH-001).	Establishment of negative intracellular potential (-65 to -75 mV) via K2P leak channels and Na+/K+-ATPase gradients.	Scale L2	cortexia mod-06 mechanisms
-Explain physiological mechanism Nernst Electrochemical Equilibrium Balance (MECH-002).	Thermodynamic balance between concentration gradient diffusion and electrical drift across a selective pore.	Scale L1	cortexia mod-06 mechanisms
-Explain physiological mechanism Electrogenic Na+/K+-ATPase Active Ion Pumping (MECH-003).	ATP-hydrolyzing extrusion of 3 Na+ for 2 K+ imported, maintaining ionic driving forces after spike trains.	Scale L1	cortexia mod-06 mechanisms
-Explain physiological mechanism Chloride Homeostasis & Developmental GABA Polarity Shift (NKCC1 to KCC2) (MECH-004).	Upregulation of KCC2 chloride extrusion lowers internal [Cl-], converting GABA_A responses from depolarizing to hyperpolarizing.	Scale L1	cortexia mod-06 mechanisms
-Explain physiological mechanism Membrane Capacitive Charging & RC Low-Pass Filtering (MECH-005).	Lipid bilayer capacitance integrates current inputs with characteristic time constant tau_m = R_m * C_m.	Scale L2	cortexia mod-06 mechanisms
-Explain physiological mechanism Voltage-Sensor S4 Helix Translocation (MECH-006).	Outward movement of positively charged arginine residues in S4 segments upon depolarization opens voltage-gated channel pores.	Scale L1	cortexia mod-06 mechanisms
-Explain physiological mechanism Action Potential Threshold & Regenerative Na+ Upstroke (MECH-007).	Positive Hodgkin cycle where depolarization opens NaV m-gates, driving rapid inward I_Na toward E_Na.	Scale L3	cortexia mod-06 mechanisms
-Explain physiological mechanism Fast Sodium Channel Inactivation (Ball-and-Chain h-Gate) (MECH-008).	Intracellular III-IV linker IFM motif occludes the inner NaV pore shortly after activation, terminating the AP peak.	Scale L1	cortexia mod-06 mechanisms
+What does “Excitation” mean?	Input that makes a spike more likely.	Indonesian: Eksitasi (perangsangan). Masukan yang membuat potensial aksi lebih mudah terjadi.	cortexia mod-06
+What does “Inhibition” mean?	Input that makes a spike less likely.	Indonesian: Inhibisi (penghambatan). Masukan yang membuat potensial aksi lebih sulit terjadi.	cortexia mod-06
+What does “Node and link” mean?	A part of a network and its connection.	Indonesian: Simpul dan tautan. Bagian jaringan dan hubungannya.	cortexia mod-06
+What does “Hub” mean?	Node with very many links.	Indonesian: Hub (simpul pusat). Simpul dengan sangat banyak tautan.	cortexia mod-06
+What does “Clustering” mean?	Neighbours of a node are linked with each other.	Indonesian: Pengelompokan. Tetangga suatu simpul juga saling terhubung.	cortexia mod-06
+What does “Path length” mean?	Number of steps between two nodes.	Indonesian: Panjang lintasan. Jumlah langkah di antara dua simpul.	cortexia mod-06
+What does “Structural connectivity” mean?	Fibres between regions.	Indonesian: Konektivitas struktural. Serabut di antara wilayah.	cortexia mod-06
+What does “Functional connectivity” mean?	Similar activity over time. It proves no direct link.	Indonesian: Konektivitas fungsional. Aktivitas yang mirip dari waktu ke waktu. Bukan bukti hubungan langsung.	cortexia mod-06
+What does this circuit do: Canonical Neocortical Laminar Microcircuit?	Canonical vertical and recurrent processing loop across the six layers of mammalian neocortex.		cortexia mod-06
+What does this circuit do: Feedback PING Gamma Microcircuit?	Reciprocal excitation-inhibition loop generating 30–80 Hz gamma oscillations.		cortexia mod-06
+What does this circuit do: Cortical Disinhibitory Motif?	Releases pyramidal apical dendrites from SST+ inhibition during attentional and behavioral engagement.		cortexia mod-06
+Which circuit is this? Sequential perforant path, mossy fiber, and Schaffer collateral loop mediating episodic pattern separation and completion.	Hippocampal Trisynaptic Circuit.		cortexia mod-06
+What does this circuit do: Papez Extended Episodic Memory Circuit?	Medial limbic loop linking hippocampal output through diencephalon and cingulate cortex back to parahippocampal cortex.		cortexia mod-06
+What does this circuit do: Basal Ganglia Direct Motor Loop?	Striatal D1 dMSNs inhibit GPi/SNr, transiently disinhibiting VL/VA motor thalamus to initiate selected actions.		cortexia mod-06
+What does this circuit do: Basal Ganglia Hyperdirect Cortico-Subthalamic Pathway?	Fast monosynaptic prefrontal/premotor projection to STN that rapidly elevates GPi output to cancel ongoing responses.		cortexia mod-06
+What does this circuit do: Amygdala Fear Conditioning & Prefrontal Extinction Circuit?	BLA associates sensory cues with threat to drive CeA-PAG defensive outputs; vmPFC recruits intercalated GABA cells for extinction.		cortexia mod-06
+What does this circuit do: Nigrostriatal Dopaminergic Motor Pathway?	Modulates dorsal striatal D1 and D2 medium spiny neuron excitability to invigorate movement.		cortexia mod-06
+What does this circuit do: Retinogeniculate-Striate Visual Pathway?	Primary retinotopic visual pathway conveying magnocellular, parvocellular, and koniocellular channels to primary visual cortex.		cortexia mod-06
+What does this circuit do: Ventral Object Recognition Stream?	Hierarchical form, color, face, and invariant object recognition pathway along occipitotemporal cortex.		cortexia mod-06
+What does this circuit do: Dorsal Column-Medial Lemniscus Fine Touch & Proprioceptive Pathway?	Three-neuron ascending pathway for discriminative touch, vibration, and conscious proprioception.		cortexia mod-06
+What does this circuit do: Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway?	Top-down opioidergic and monoaminergic pain-gating circuit inhibiting nociceptive transmission in Rexed Laminae I/II.		cortexia mod-06
+Which circuit is this? Stabilizes retinal images during head rotation via <10 ms counter-rotation of the eyes, calibrated by cerebellar Purkinje plasticity.	Vestibulo-Ocular Reflex Three-Neuron Arc & Floccular Loop.		cortexia mod-06
+What does this circuit do: Default Mode Network?	Intrinsic large-scale functional network active during autobiographical memory, prospection, and internal mentation.		cortexia mod-06
+What does this circuit do: Dorsal and Ventral Attention Networks?	Coordinates top-down goal-directed spatial orienting (dorsal) with stimulus-driven circuit-breaking reorienting (ventral).		cortexia mod-06
+What does this circuit do: Whole-Brain Parcellated Structural Connectome Graph?	Macroscopic anatomical white-matter graph exhibiting small-world clustering, modular communities, and rich-club connector hubs.		cortexia mod-06

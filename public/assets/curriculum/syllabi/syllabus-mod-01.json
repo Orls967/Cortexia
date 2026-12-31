@@ -1,43 +1,46 @@
 {
-  "syllabusId": "SYLLABUS-MOD-01",
-  "moduleId": "MOD-01",
-  "weekNumber": 1,
-  "title": "Whole-Brain Neuroanatomy & Spatial Orientation",
-  "scaleFocus": "L7",
-  "primaryRoute": "/explore/anatomy",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L7.",
-    "Execute and perturb MODEL-028 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-028"
-    ],
-    "experiments": [
-      "EXP-038"
-    ],
-    "quiz": "quizzes/quiz-mod-01.json",
-    "flashcardsJson": "flashcards/json/deck-mod-01.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-01.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-028.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-01",
+ "week": 1,
+ "title": "Scales of the brain",
+ "page": "/explore/observatory",
+ "minutes": 70,
+ "goals": [
+  "Put parts and processes of the brain in order of size and speed.",
+  "Choose a method or a model that fits a scale.",
+  "Explain why a change at one scale does not explain another scale by itself."
+ ],
+ "lesson": [
+  {
+   "activity": "Watch the journey through the nine scales",
+   "minutes": 20,
+   "page": "/explore/observatory"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Fill in the worksheet: size and speed of nine examples",
+   "minutes": 25,
+   "file": "worksheets/ws-01-observatory-scales.pdf"
+  },
+  {
+   "activity": "Compare your answers and discuss: which scale is missing in the news about the brain?",
+   "minutes": 15
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-01.json"
+  }
+ ],
+ "before": "No earlier knowledge is needed.",
+ "models": [
+  "MODEL-018"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-01.json",
+  "flashcards": "flashcards/json/deck-mod-01.json",
+  "anki": "flashcards/anki-tsv/deck-mod-01.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-01-en-id.svg",
+  "worksheet": "worksheets/ws-01-observatory-scales.pdf",
+  "wallChart": "posters/wall-charts/chart-nine-scale-brain-hierarchy.svg"
+ }
 }

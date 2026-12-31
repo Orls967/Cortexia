@@ -1,43 +1,40 @@
 {
-  "problemSetId": "PSET-TRACK-06-CONNECTOME-UNDERGRAD",
-  "track": "track-06-connectome",
-  "trackTitle": "Whole-Brain Connectomics",
-  "difficultyTier": "undergrad",
-  "linkedModels": [
-    "MODEL-027",
-    "MODEL-028"
-  ],
-  "estimatedMinutes": 45,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Undergrad] Configure MODEL-027 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Undergrad] Perturb the key conductance or coupling parameter by ±30% in MODEL-028, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Undergrad] Write a concise epistemic critique stating two biological simplifications in MODEL-027 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-06-CONNECTOME-UNDERGRAD",
+ "track": "track-06-connectome",
+ "trackTitle": "Brain networks",
+ "level": "undergrad",
+ "topicId": "mod-06",
+ "linkedModels": [
+  "MODEL-027",
+  "MODEL-028"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A network has 68 nodes. How many different pairs of nodes are there?",
+   "answer": 2278,
+   "unit": "pairs",
+   "tolerance": 0,
+   "solution": "N · (N − 1) / 2, because the pair A–B is the same as B–A."
+  },
+  {
+   "number": 2,
+   "task": "A node has 6 neighbours, and 5 of the possible links among them exist. How large is its clustering coefficient?",
+   "answer": 0.3333,
+   "unit": "",
+   "tolerance": 0.00333,
+   "solution": "6 neighbours can form 15 pairs. C = 5/15."
+  },
+  {
+   "number": 3,
+   "task": "Open the connectome model with the preset “Intact synthetic connectome”. How strongly does functional connectivity follow the links (correlation)?",
+   "modelId": "MODEL-028",
+   "preset": "Intact synthetic connectome",
+   "answer": 0.6148,
+   "unit": "",
+   "tolerance": 0.0369,
+   "solution": "Read “SC–FC correlation” (structure–function). It is well below 1: the links shape the activity, but do not fix it."
+  }
+ ]
 }

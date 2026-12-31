@@ -1,460 +1,164 @@
 {
-  "deckId": "DECK-MOD-05",
-  "title": "MOD-05 · Local Microcircuits & Canonical Pathways",
-  "cardCount": 25,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-MOD-05-01",
-      "front": "Describe the wiring & functional role of circuit Canonical Neocortical Laminar Microcircuit (L4 -> L2/3 -> L5 -> L6) (CIRC-001).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L5",
-      "scale": "L5",
-      "entityId": "CIRC-001",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-02",
-      "front": "Describe the wiring & functional role of circuit Feedforward Perisomatic Inhibition Motif (Thalamus/Cortex -> PV+ Basket -> Pyramidal) (CIRC-002).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L5",
-      "scale": "L5",
-      "entityId": "CIRC-002",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-03",
-      "front": "Describe the wiring & functional role of circuit Feedback (Recurrent) PING Gamma Microcircuit (Pyramidal <-> PV+ Basket) (CIRC-003).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L5",
-      "scale": "L5",
-      "entityId": "CIRC-003",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-04",
-      "front": "Describe the wiring & functional role of circuit Apical Dendritic Feedback Inhibition Motif (Pyramidal -> SST+ Martinotti -> L1 Tuft) (CIRC-004).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L5",
-      "scale": "L5",
-      "entityId": "CIRC-004",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-05",
-      "front": "Describe the wiring & functional role of circuit Cortical Disinhibitory Motif (VIP+ -> SST+ -> Pyramidal Dendrite) (CIRC-005).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L5",
-      "scale": "L5",
-      "entityId": "CIRC-005",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-06",
-      "front": "Describe the wiring & functional role of circuit Lateral Surround Inhibition Motif (CIRC-006).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L5",
-      "scale": "L5",
-      "entityId": "CIRC-006",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-07",
-      "front": "Describe the wiring & functional role of circuit Hippocampal Trisynaptic Circuit (EC -> DG -> CA3 -> CA1 -> Subiculum) (CIRC-007).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-007",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-08",
-      "front": "Describe the wiring & functional role of circuit Temporoammonic Direct Entorhinal-CA1 Pathway (EC L3 -> CA1 Distal Tuft) (CIRC-008).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-008",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-09",
-      "front": "Describe the wiring & functional role of circuit Papez Extended Episodic Memory Circuit (Hippocampus -> Fornix -> Mammillary -> Anterior Thalamus -> Cingulate -> EC) (CIRC-009).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-009",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-10",
-      "front": "Describe the wiring & functional role of circuit Thalamocortical-Reticular (TC – TRN – Cortex) Loop (CIRC-010).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-010",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-11",
-      "front": "Describe the wiring & functional role of circuit Basal Ganglia Direct ('Go') Motor Loop (CIRC-011).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-011",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-12",
-      "front": "Describe the wiring & functional role of circuit Basal Ganglia Indirect ('No-Go') Suppressor Loop (CIRC-012).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-012",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-13",
-      "front": "Describe the wiring & functional role of circuit Basal Ganglia Hyperdirect ('Global Stop') Cortico-Subthalamic Pathway (CIRC-013).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-013",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-14",
-      "front": "Describe the wiring & functional role of circuit Cerebellar Cortico-Nuclear-Olivary Microzone Loop (CIRC-014).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-014",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-15",
-      "front": "Describe the wiring & functional role of circuit Amygdala Fear Conditioning & Prefrontal Extinction Circuit (BLA -> CeA / vmPFC) (CIRC-015).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-015",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-16",
-      "front": "Describe the wiring & functional role of circuit Mesocorticolimbic Dopamine Reward Pathway (VTA -> NAc & PFC) (CIRC-016).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-016",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-17",
-      "front": "Describe the wiring & functional role of circuit Nigrostriatal Dopaminergic Motor Pathway (SNc -> Dorsal Striatum) (CIRC-017).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-017",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-18",
-      "front": "Describe the wiring & functional role of circuit Hypothalamic Sleep-Wake Flip-Flop Switch (VLPO <-> Monoaminergic Nuclei + Orexin) (CIRC-018).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L6",
-      "scale": "L6",
-      "entityId": "CIRC-018",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-19",
-      "front": "Describe the wiring & functional role of circuit Retinogeniculate-Striate Visual Pathway (Retina -> CN II -> LGN -> V1) (CIRC-019).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-019",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-20",
-      "front": "Describe the wiring & functional role of circuit Dorsal ('Where/How') Visuomotor Stream (V1 -> V2 -> MT/V5 -> Parietal IPS/FEF) (CIRC-020).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-020",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-21",
-      "front": "Describe the wiring & functional role of circuit Ventral ('What') Object Recognition Stream (V1 -> V2 -> V4 -> Fusiform/IT) (CIRC-021).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-021",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-22",
-      "front": "Describe the wiring & functional role of circuit Ascending Binaural Auditory Pathway (Cochlea -> CN VIII -> SOC -> IC -> MGN -> A1) (CIRC-022).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-022",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-23",
-      "front": "Describe the wiring & functional role of circuit Dorsal Column-Medial Lemniscus (DCML) Fine Touch & Proprioceptive Pathway (CIRC-023).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-023",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-24",
-      "front": "Describe the wiring & functional role of circuit Anterolateral Spinothalamic Pain & Temperature Pathway (CIRC-024).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-024",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-05-25",
-      "front": "Describe the wiring & functional role of circuit Descending PAG-RVM-Dorsal Horn Endogenous Analgesia Pathway (CIRC-025).",
-      "back": "Canonical neural circuit motif.",
-      "hint": "Scale L7",
-      "scale": "L7",
-      "entityId": "CIRC-025",
-      "tags": [
-        "cortexia",
-        "mod-05",
-        "circuits"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-MOD-05",
+ "topicId": "mod-05",
+ "title": "Synapses and learning",
+ "cards": [
+  {
+   "cardId": "FC-MOD-05-01",
+   "front": "What does “Synapse” mean?",
+   "back": "Contact where one cell passes a signal to another.",
+   "hint": "Indonesian: Sinapsis. Titik kontak tempat satu sel meneruskan sinyal ke sel lain."
+  },
+  {
+   "cardId": "FC-MOD-05-02",
+   "front": "What does “Vesicle” mean?",
+   "back": "Small bubble filled with transmitter.",
+   "hint": "Indonesian: Vesikel. Gelembung kecil berisi transmiter."
+  },
+  {
+   "cardId": "FC-MOD-05-03",
+   "front": "What does “EPSP” mean?",
+   "back": "Small depolarisation caused by one input.",
+   "hint": "Indonesian: EPSP. Depolarisasi kecil akibat satu masukan."
+  },
+  {
+   "cardId": "FC-MOD-05-04",
+   "front": "What does “IPSP” mean?",
+   "back": "Response that makes a spike less likely.",
+   "hint": "Indonesian: IPSP. Respons yang membuat potensial aksi lebih sulit terjadi."
+  },
+  {
+   "cardId": "FC-MOD-05-05",
+   "front": "What does “Magnesium block” mean?",
+   "back": "Magnesium closes the NMDA channel at rest.",
+   "hint": "Indonesian: Blokade magnesium. Magnesium menutup kanal NMDA saat istirahat."
+  },
+  {
+   "cardId": "FC-MOD-05-06",
+   "front": "What does “LTP and LTD” mean?",
+   "back": "Lasting growth and lasting loss of strength.",
+   "hint": "Indonesian: LTP dan LTD. Penguatan dan pelemahan yang bertahan lama."
+  },
+  {
+   "cardId": "FC-MOD-05-07",
+   "front": "What does “STDP” mean?",
+   "back": "The order of spikes decides on growth or loss.",
+   "hint": "Indonesian: STDP. Urutan potensial aksi menentukan penguatan atau pelemahan."
+  },
+  {
+   "cardId": "FC-MOD-05-08",
+   "front": "What does “Synaptic scaling” mean?",
+   "back": "All inputs change together to keep activity in range.",
+   "hint": "Indonesian: Penskalaan sinapsis. Semua masukan berubah bersama agar aktivitas tetap terjaga."
+  },
+  {
+   "cardId": "FC-MOD-05-09",
+   "front": "What is this: Presynaptic CaV2.1/2.2 Microdomain Calcium Influx?",
+   "back": "Arriving action potential opens active-zone P/Q- and N-type Ca2+ channels, creating a localized 10–100 uM Ca2+ nanodomain.",
+   "entityId": "MECH-019"
+  },
+  {
+   "cardId": "FC-MOD-05-10",
+   "front": "What is this: SNARE Complex Zippering & Synaptotagmin-1 Vesicle Exocytosis?",
+   "back": "Ca2+ binding to Synaptotagmin-1 C2 domains triggers full trans-SNARE zippering and fusion pore opening within a fraction of a millisecond.",
+   "entityId": "MECH-020"
+  },
+  {
+   "cardId": "FC-MOD-05-11",
+   "front": "What is this: Vesicular Endocytosis, Re-acidification & Neurotransmitter Refilling?",
+   "back": "Clathrin/dynamin membrane retrieval followed by V-ATPase proton pumping and VGLUT/VGAT vesicular reloading.",
+   "entityId": "MECH-021"
+  },
+  {
+   "cardId": "FC-MOD-05-12",
+   "front": "What is this: Fast AMPA-Mediated Excitatory Postsynaptic Transmission?",
+   "back": "Glutamate binding to postsynaptic AMPA receptors opens Na+/K+ channels (E_rev ~ 0 mV), generating rapid depolarizing EPSCs.",
+   "entityId": "MECH-022"
+  },
+  {
+   "cardId": "FC-MOD-05-13",
+   "front": "What is this: NMDA Receptor Coincidence Detection & Mg2+ Unblock?",
+   "back": "Requires concurrent presynaptic glutamate and postsynaptic depolarization to expel Mg2+ and admit Ca2+ into the dendritic spine.",
+   "entityId": "MECH-023"
+  },
+  {
+   "cardId": "FC-MOD-05-14",
+   "front": "What is this: Fast GABA_A Hyperpolarizing and Shunting Inhibition?",
+   "back": "GABA opens Cl-/HCO3- channels (E_GABA ~ -75 mV), hyperpolarizing the membrane and dividing excitatory input resistance (shunting).",
+   "entityId": "MECH-024"
+  },
+  {
+   "cardId": "FC-MOD-05-15",
+   "front": "What is this: Slow Metabotropic GABA_B & GIRK Potassium Inhibition?",
+   "back": "GABA_B Gi/o beta-gamma subunits activate inwardly rectifying GIRK K+ channels and inhibit presynaptic CaV channels.",
+   "entityId": "MECH-025"
+  },
+  {
+   "cardId": "FC-MOD-05-16",
+   "front": "What is this: Electrical Gap-Junction Electrotonic Synchronization?",
+   "back": "Direct ohmic current flow through Connexin-36 gap junctions phase-locks subthreshold potentials and spikes across coupled interneurons.",
+   "entityId": "MECH-026"
+  },
+  {
+   "cardId": "FC-MOD-05-17",
+   "front": "What is this: Dendritic Spatial and Temporal Synaptic Integration?",
+   "back": "Summation of asynchronous/synchronous EPSPs and IPSPs along passive and active dendritic cable compartments.",
+   "entityId": "MECH-027"
+  },
+  {
+   "cardId": "FC-MOD-05-18",
+   "front": "What is this: Dendritic NMDA and Calcium Plateau Potentials?",
+   "back": "Clustered synaptic input on a dendritic branch triggers regenerative local NMDA/CaV1.2 spikes that amplify somatic burst output.",
+   "entityId": "MECH-028"
+  },
+  {
+   "cardId": "FC-MOD-05-19",
+   "front": "What is this: Short-Term Synaptic Facilitation?",
+   "back": "Closely spaced presynaptic spikes elevate residual terminal Ca2+, transiently boosting release probability u(t).",
+   "entityId": "MECH-029"
+  },
+  {
+   "cardId": "FC-MOD-05-20",
+   "front": "What is this: Short-Term Synaptic Depression?",
+   "back": "High-frequency stimulation exhausts docked vesicles faster than tau_rec replenishment, reducing postsynaptic EPSC amplitude.",
+   "entityId": "MECH-030"
+  },
+  {
+   "cardId": "FC-MOD-05-21",
+   "front": "What is this: Retrograde Endocannabinoid Suppression of Synaptic Transmission?",
+   "back": "Postsynaptic Ca2+ or mGluR1/5 activation synthesizes 2-AG, which diffuses retrogradely to presynaptic CB1 receptors to suppress transmitter release.",
+   "entityId": "MECH-031"
+  },
+  {
+   "cardId": "FC-MOD-05-22",
+   "front": "Which process is this? NMDAR Ca2+ influx activates CaMKII Thr286 autophosphorylation, phosphorylating TARPs and inserting GluA1/GluA2 AMPARs into the PSD.",
+   "back": "Early Long-Term Potentiation.",
+   "entityId": "MECH-032"
+  },
+  {
+   "cardId": "FC-MOD-05-23",
+   "front": "What is this: Late Long-Term Potentiation?",
+   "back": "Sustained synaptic stimulation recruits PKA/ERK nuclear signaling and CREB-mediated synthesis of plasticity proteins (Arc, BDNF, PSD-95).",
+   "entityId": "MECH-033"
+  },
+  {
+   "cardId": "FC-MOD-05-24",
+   "front": "Which process is this? Modest prolonged Ca2+ influx activates calcineurin (PP2B) and PP1, dephosphorylating AMPARs and driving clathrin-mediated endocytosis.",
+   "back": "NMDA- and mGluR-Dependent Long-Term Depression.",
+   "entityId": "MECH-034"
+  },
+  {
+   "cardId": "FC-MOD-05-25",
+   "front": "What is this: Pair-Based & Triplet Spike-Timing-Dependent Plasticity?",
+   "back": "Bidirectional synapse modification governed by the millisecond order and interval between presynaptic spike arrival and postsynaptic bAP.",
+   "entityId": "MECH-035"
+  },
+  {
+   "cardId": "FC-MOD-05-26",
+   "front": "What is this: Inhibitory Spike-Timing-Dependent Plasticity?",
+   "back": "Activity-dependent modification of GABAergic I-to-E synapses that equalizes excitatory and inhibitory currents across cortical neurons.",
+   "entityId": "MECH-036"
+  }
+ ]
 }

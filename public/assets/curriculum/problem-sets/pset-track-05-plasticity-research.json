@@ -1,44 +1,45 @@
 {
-  "problemSetId": "PSET-TRACK-05-PLASTICITY-RESEARCH",
-  "track": "track-05-plasticity",
-  "trackTitle": "Synaptic Plasticity & RL",
-  "difficultyTier": "research",
-  "linkedModels": [
-    "MODEL-023",
-    "MODEL-024",
-    "MODEL-026"
-  ],
-  "estimatedMinutes": 120,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Research] Configure MODEL-023 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Research] Perturb the key conductance or coupling parameter by ±30% in MODEL-026, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Research] Write a concise epistemic critique stating two biological simplifications in MODEL-023 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-05-PLASTICITY-RESEARCH",
+ "track": "track-05-plasticity",
+ "trackTitle": "Learning",
+ "level": "research",
+ "topicId": "mod-05",
+ "linkedModels": [
+  "MODEL-023",
+  "MODEL-024",
+  "MODEL-025",
+  "MODEL-026"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "Run the preset “Pre before post” with Δt = +40 ms instead of +10 ms. What share of the original weight change is left?",
+   "modelId": "MODEL-024",
+   "answer": 0.1524,
+   "unit": "",
+   "tolerance": 0.0122,
+   "solution": "For single pairs the ratio is e^(−30/16.8) = 0.17. Pairs of neighbouring repetitions also interact a little, so the simulated value can differ."
+  },
+  {
+   "number": 2,
+   "task": "Half of the rewards are left out at random (preset “Partial reinforcement”). How large is the average response to a reward that does arrive, late in training?",
+   "modelId": "MODEL-026",
+   "preset": "Partial reinforcement (p = 0.5)",
+   "answer": 0.5244,
+   "unit": "",
+   "tolerance": 0.08,
+   "solution": "The model learns to expect about 0.5. A reward of 1 is therefore always a positive surprise of about 0.5, however long the training lasts."
+  },
+  {
+   "number": 3,
+   "task": "A timing rule from a dish is used to explain learning in a living animal. List what may be different.",
+   "goodAnswer": [
+    "Firing patterns are irregular and not neat pairs.",
+    "Calcium, dopamine and other signals change the rule.",
+    "Synapses far from the cell body see another voltage.",
+    "Proposes an experiment in the animal."
+   ]
+  }
+ ]
 }

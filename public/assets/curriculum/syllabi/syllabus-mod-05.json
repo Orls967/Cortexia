@@ -1,48 +1,54 @@
 {
-  "syllabusId": "SYLLABUS-MOD-05",
-  "moduleId": "MOD-05",
-  "weekNumber": 5,
-  "title": "Local Microcircuits & Balanced Spiking Networks",
-  "scaleFocus": "L5",
-  "primaryRoute": "/lab/MODEL-021",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L5.",
-    "Execute and perturb MODEL-020, MODEL-021, MODEL-022 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-020",
-      "MODEL-021",
-      "MODEL-022"
-    ],
-    "experiments": [
-      "EXP-025",
-      "EXP-026"
-    ],
-    "quiz": "quizzes/quiz-mod-05.json",
-    "flashcardsJson": "flashcards/json/deck-mod-05.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-05.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-020.ipynb",
-      "notebooks-ipynb/nb-model-021.ipynb",
-      "notebooks-ipynb/nb-model-022.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-05",
+ "week": 5,
+ "title": "Synapses and learning",
+ "page": "/explore/synapses",
+ "minutes": 85,
+ "goals": [
+  "Describe the steps from a spike to a response in the next cell.",
+  "Explain what the NMDA receptor needs to open.",
+  "Predict from the timing of spikes whether a synapse grows or shrinks."
+ ],
+ "lesson": [
+  {
+   "activity": "Go through the steps of transmission in 3D",
+   "minutes": 15,
+   "page": "/explore/synapses"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Worksheet: measure the timing window",
+   "minutes": 35,
+   "file": "worksheets/ws-05-synaptic-transmission-stdp.pdf"
+  },
+  {
+   "activity": "Problem set on synapses, first level",
+   "minutes": 25,
+   "file": "curriculum/problem-sets/pset-track-02-synapse-undergrad.json"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-05.json"
+  }
+ ],
+ "before": "Topic 4: Channels, receptors and transmitters",
+ "models": [
+  "MODEL-014",
+  "MODEL-016",
+  "MODEL-024"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-05.json",
+  "flashcards": "flashcards/json/deck-mod-05.json",
+  "anki": "flashcards/anki-tsv/deck-mod-05.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-05-en-id.svg",
+  "worksheet": "worksheets/ws-05-synaptic-transmission-stdp.pdf",
+  "wallChart": "posters/wall-charts/chart-synaptic-plasticity-timescales.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-02-synapse-undergrad.json",
+   "curriculum/problem-sets/pset-track-02-synapse-graduate.json",
+   "curriculum/problem-sets/pset-track-02-synapse-research.json"
+  ]
+ }
 }

@@ -1,44 +1,45 @@
 {
-  "problemSetId": "PSET-TRACK-01-NEURON-GRADUATE",
-  "track": "track-01-neuron",
-  "trackTitle": "Single Neuron Excitability",
-  "difficultyTier": "graduate",
-  "linkedModels": [
-    "MODEL-001",
-    "MODEL-002",
-    "MODEL-010"
-  ],
-  "estimatedMinutes": 75,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Graduate] Configure MODEL-001 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Graduate] Perturb the key conductance or coupling parameter by ±30% in MODEL-010, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Graduate] Write a concise epistemic critique stating two biological simplifications in MODEL-001 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-01-NEURON-GRADUATE",
+ "track": "track-01-neuron",
+ "trackTitle": "Single neurons",
+ "level": "graduate",
+ "topicId": "mod-07",
+ "linkedModels": [
+  "MODEL-001",
+  "MODEL-005",
+  "MODEL-009",
+  "MODEL-010"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A leaky integrate-and-fire cell rests at −70 mV and has its threshold at −50 mV. Its resistance is 100 MΩ. Which constant current just reaches the threshold?",
+   "modelId": "MODEL-005",
+   "answer": 200,
+   "unit": "pA",
+   "tolerance": 2,
+   "solution": "In the steady state V = E + R · I. The current is 20 mV / 100 MΩ = 200 pA. The Lab shows it as “Rheobase”."
+  },
+  {
+   "number": 2,
+   "task": "The same cell receives 300 pA. It resets to −65 mV and pauses 2 ms after each spike; its time constant is 20 ms. Calculate the firing rate.",
+   "modelId": "MODEL-005",
+   "preset": "Suprathreshold step (300 pA)",
+   "answer": 49.2,
+   "unit": "Hz",
+   "tolerance": 0.984,
+   "solution": "T = t_ref + τ · ln((RI − V_reset) / (RI − V_th)) with voltages measured from rest: 2 + 20 · ln(25/10) = 20.3 ms. The rate is 1/T."
+  },
+  {
+   "number": 3,
+   "task": "A dendrite has the length constant λ = 250 µm, is 500 µm long and is closed at the far end. Which fraction of the voltage at the start is left at the end?",
+   "modelId": "MODEL-010",
+   "preset": "Steady current at the proximal end",
+   "answer": 0.2658,
+   "unit": "",
+   "tolerance": 0.00532,
+   "solution": "V(L)/V(0) = 1 / cosh(L/λ) = 1 / cosh(2). An infinitely long cable would leave only e⁻² = 0.135."
+  }
+ ]
 }

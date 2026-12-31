@@ -1,45 +1,53 @@
 {
-  "syllabusId": "SYLLABUS-MOD-10",
-  "moduleId": "MOD-10",
-  "weekNumber": 10,
-  "title": "Neural Signal Processing & Time-Series Analytics",
-  "scaleFocus": "L9",
-  "primaryRoute": "/analytics/signals",
-  "estimatedMinutes": 90,
-  "bloomObjectives": [
-    "Explain core biological structures and computational abstractions at scale L9.",
-    "Execute and perturb MODEL-018, MODEL-027 inside CORTEXIA Computational Lab.",
-    "Critically distinguish educational model assumptions from empirical clinical claims (ADR-010)."
-  ],
-  "linkedAssets": {
-    "models": [
-      "MODEL-018",
-      "MODEL-027"
-    ],
-    "experiments": [
-      "EXP-031"
-    ],
-    "quiz": "quizzes/quiz-mod-10.json",
-    "flashcardsJson": "flashcards/json/deck-mod-10.json",
-    "flashcardsAnkiTsv": "flashcards/anki-tsv/deck-mod-10.tsv",
-    "notebooks": [
-      "notebooks-ipynb/nb-model-018.ipynb",
-      "notebooks-ipynb/nb-model-027.ipynb"
-    ]
+ "schemaVersion": "2.0.0",
+ "topicId": "mod-10",
+ "week": 10,
+ "title": "Mind and behaviour",
+ "page": "/explore/cognition",
+ "minutes": 70,
+ "goals": [
+  "Describe memory, attention and decisions as the work of networks.",
+  "Explain the prediction error of dopamine cells.",
+  "Tell accepted findings from open questions."
+ ],
+ "lesson": [
+  {
+   "activity": "Do one of the classic tasks and look at your result",
+   "minutes": 20,
+   "page": "/explore/cognition"
   },
-  "rubric100Points": [
-    {
-      "criterion": "Conceptual & UCES Terminology Mastery",
-      "points": 30
-    },
-    {
-      "criterion": "Reproducible Parameter-Sweep Simulation & Export",
-      "points": 40
-    },
-    {
-      "criterion": "Formative Quiz Score (>= 70%) & Epistemic Reflection",
-      "points": 30
-    }
-  ],
-  "schemaVersion": "1.0.0"
+  {
+   "activity": "Run the decision model with easy and hard evidence",
+   "minutes": 20,
+   "page": "/lab/MODEL-019"
+  },
+  {
+   "activity": "Problem set on learning, first level",
+   "minutes": 20,
+   "file": "curriculum/problem-sets/pset-track-05-plasticity-undergrad.json"
+  },
+  {
+   "activity": "Take the quiz",
+   "minutes": 10,
+   "file": "quizzes/quiz-mod-10.json"
+  }
+ ],
+ "before": "Topic 9: Senses, movement and body",
+ "models": [
+  "MODEL-019",
+  "MODEL-026"
+ ],
+ "files": {
+  "quiz": "quizzes/quiz-mod-10.json",
+  "flashcards": "flashcards/json/deck-mod-10.json",
+  "anki": "flashcards/anki-tsv/deck-mod-10.tsv",
+  "quickSheet": "cheatsheets/bilingual/sheet-mod-10-en-id.svg",
+  "worksheet": "worksheets/ws-05-synaptic-transmission-stdp.pdf",
+  "wallChart": "posters/wall-charts/chart-synaptic-plasticity-timescales.svg",
+  "problemSets": [
+   "curriculum/problem-sets/pset-track-05-plasticity-undergrad.json",
+   "curriculum/problem-sets/pset-track-05-plasticity-graduate.json",
+   "curriculum/problem-sets/pset-track-05-plasticity-research.json"
+  ]
+ }
 }

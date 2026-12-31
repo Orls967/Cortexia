@@ -1,44 +1,43 @@
 {
-  "problemSetId": "PSET-TRACK-01-NEURON-RESEARCH",
-  "track": "track-01-neuron",
-  "trackTitle": "Single Neuron Excitability",
-  "difficultyTier": "research",
-  "linkedModels": [
-    "MODEL-001",
-    "MODEL-002",
-    "MODEL-010"
-  ],
-  "estimatedMinutes": 120,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Research] Configure MODEL-001 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Research] Perturb the key conductance or coupling parameter by ±30% in MODEL-010, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Research] Write a concise epistemic critique stating two biological simplifications in MODEL-001 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-01-NEURON-RESEARCH",
+ "track": "track-01-neuron",
+ "trackTitle": "Single neurons",
+ "level": "research",
+ "topicId": "mod-07",
+ "linkedModels": [
+  "MODEL-001",
+  "MODEL-005",
+  "MODEL-009",
+  "MODEL-010"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "Find the smallest constant current that makes the Hodgkin–Huxley model fire at least 5 spikes in a 200 ms run. Search in steps of 0.1 µA/cm².",
+   "modelId": "MODEL-001",
+   "answer": 6.3,
+   "unit": "µA/cm²",
+   "tolerance": 0.126,
+   "solution": "Use the sweep in the Lab. Just below this current the cell fires once or a few times and then stays silent, so ask for several spikes and not for one."
+  },
+  {
+   "number": 2,
+   "task": "By which factor does the firing rate change when you raise the temperature from 6.3 °C to 12.3 °C at 10 µA/cm² (run of 200 ms)?",
+   "modelId": "MODEL-001",
+   "answer": 1.727,
+   "unit": "",
+   "tolerance": 0.0864,
+   "solution": "All gates move φ = 3^((T − 6.3)/10) = 1.93 times faster. The rate rises less than that, because charging the membrane does not depend on φ."
+  },
+  {
+   "number": 3,
+   "task": "Two models fire at the same rate for one current. Design a test that tells them apart.",
+   "goodAnswer": [
+    "Names a second condition: another current, a short pulse, noise or a drug.",
+    "States a different prediction for each model before the test.",
+    "Says which result would speak against each model."
+   ]
+  }
+ ]
 }

@@ -1,460 +1,91 @@
 {
-  "deckId": "DECK-MOD-12",
-  "title": "MOD-12 · Governing Parameters, Validation & Epistemic Governance",
-  "cardCount": 25,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-MOD-12-01",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-001 (C_m).",
-      "back": "Specific Membrane Capacitance = 1.0 uF/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-001",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-02",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-002 (g_Na_max).",
-      "back": "Maximum Sodium Conductance = 120.0 mS/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-002",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-03",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-003 (g_K_max).",
-      "back": "Maximum Delayed-Rectifier Potassium Conductance = 36.0 mS/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-003",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-04",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-004 (g_L).",
-      "back": "Membrane Leak Conductance = 0.3 mS/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-004",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-05",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-005 (E_Na).",
-      "back": "Sodium Reversal Potential = 50.0 mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-005",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-06",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-006 (E_K).",
-      "back": "Potassium Reversal Potential = -77.0 mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-006",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-07",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-007 (E_L).",
-      "back": "Leak Reversal Potential = -54.387 mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-007",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-08",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-008 (T_celsius).",
-      "back": "Operating Temperature = 6.3 degC.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-008",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-09",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-009 (C_m_ML).",
-      "back": "Morris-Lecar Membrane Capacitance = 20.0 uF/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-009",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-10",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-010 (g_Ca_ML).",
-      "back": "Morris-Lecar Calcium Conductance = 4.4 mS/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-010",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-11",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-011 (g_K_ML).",
-      "back": "Morris-Lecar Potassium Conductance = 8.0 mS/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-011",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-12",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-012 (phi_ML).",
-      "back": "Morris-Lecar Recovery Rate Scale = 0.04 1/ms.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-012",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-13",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-013 (g_A_max).",
-      "back": "Connor-Stevens A-Current Conductance = 47.7 mS/cm^2.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-013",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-14",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-014 (E_A).",
-      "back": "A-Current Reversal Potential = -75.0 mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-014",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-15",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-015 (a_FHN).",
-      "back": "FitzHugh-Nagumo Offset Parameter a = 0.7 dimensionless.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-015",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-16",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-016 (b_FHN).",
-      "back": "FitzHugh-Nagumo Slope Parameter b = 0.8 dimensionless.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-016",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-17",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-017 (eps_FHN).",
-      "back": "FitzHugh-Nagumo Timescale Ratio epsilon = 0.08 dimensionless.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-017",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-18",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-018 (tau_m_LIF).",
-      "back": "LIF Membrane Time Constant = 20.0 ms.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-018",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-19",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-019 (R_m_LIF).",
-      "back": "LIF Membrane Input Resistance = 100.0 MOhm.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-019",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-20",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-020 (V_th_LIF).",
-      "back": "LIF Spike Threshold Potential = -50.0 mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-020",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-21",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-021 (V_reset_LIF).",
-      "back": "LIF Post-Spike Reset Potential = -65.0 mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-021",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-22",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-022 (tau_ref_LIF).",
-      "back": "LIF Absolute Refractory Period = 2.0 ms.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-022",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-23",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-023 (C_m_COBA).",
-      "back": "COBA-LIF Total Membrane Capacitance = 200.0 pF.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-023",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-24",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-024 (g_L_COBA).",
-      "back": "COBA-LIF Leak Conductance = 10.0 nS.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-024",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-12-25",
-      "front": "Give canonical value, unit & meaning of parameter PARAM-025 (a0_QIF).",
-      "back": "QIF Quadratic Curvature Coefficient = 0.08 1/mV.",
-      "hint": "Biophysical parameter",
-      "scale": "L3",
-      "entityId": "PARAM-025",
-      "tags": [
-        "cortexia",
-        "mod-12",
-        "parameters"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-MOD-12",
+ "topicId": "mod-12",
+ "title": "Sources and repeatable work",
+ "cards": [
+  {
+   "cardId": "FC-MOD-12-01",
+   "front": "What does “Source” mean?",
+   "back": "Publication that supports a statement.",
+   "hint": "Indonesian: Sumber. Terbitan yang mendukung suatu pernyataan."
+  },
+  {
+   "cardId": "FC-MOD-12-02",
+   "front": "What does “Data set” mean?",
+   "back": "Data that belong together, with a description.",
+   "hint": "Indonesian: Kumpulan data. Data yang saling terkait beserta keterangannya."
+  },
+  {
+   "cardId": "FC-MOD-12-03",
+   "front": "What does “Synthetic data” mean?",
+   "back": "Data made by a computer, not measured.",
+   "hint": "Indonesian: Data sintetis. Data buatan komputer, bukan hasil pengukuran."
+  },
+  {
+   "cardId": "FC-MOD-12-04",
+   "front": "What does “Licence” mean?",
+   "back": "Says what you may do with a work.",
+   "hint": "Indonesian: Lisensi. Menyatakan apa yang boleh dilakukan dengan suatu karya."
+  },
+  {
+   "cardId": "FC-MOD-12-05",
+   "front": "What does “Reproducible” mean?",
+   "back": "Others get the same result with the same data and steps.",
+   "hint": "Indonesian: Dapat direproduksi. Orang lain mendapat hasil yang sama dengan data dan langkah yang sama."
+  },
+  {
+   "cardId": "FC-MOD-12-06",
+   "front": "What does “Knowledge graph” mean?",
+   "back": "Entries and the named links between them.",
+   "hint": "Indonesian: Graf pengetahuan. Entri dan hubungan bernama di antaranya."
+  },
+  {
+   "cardId": "FC-MOD-12-07",
+   "front": "What does “Limitation” mean?",
+   "back": "What a method or model cannot show.",
+   "hint": "Indonesian: Keterbatasan. Hal yang tidak bisa ditunjukkan metode atau model."
+  },
+  {
+   "cardId": "FC-MOD-12-08",
+   "front": "What does “Digital twin” mean?",
+   "back": "Here: linked teaching models, not a copy of a person.",
+   "hint": "Indonesian: Kembaran digital. Di sini: model ajar yang saling terhubung, bukan salinan seseorang."
+  },
+  {
+   "cardId": "FC-MOD-12-09",
+   "front": "What does “Conductance-Based Model” mean?",
+   "back": "Biophysical membrane model representing ionic currents via voltage- and time-dependent conductances g_i(V, t)(V - E_i) (e.g., Hodgkin–Huxley, Morris–Lecar)."
+  },
+  {
+   "cardId": "FC-MOD-12-10",
+   "front": "What does “Nullcline” mean?",
+   "back": "Curve in phase space where the time derivative of one state variable equals zero (dV/dt=0 or dw/dt=0); intersections identify fixed points."
+  },
+  {
+   "cardId": "FC-MOD-12-11",
+   "front": "What does “Mean-Field / Neural Mass Model” mean?",
+   "back": "Coarse-grained differential equation system describing macroscopic mean firing rates or postsynaptic potentials of coupled excitatory/inhibitory populations (e.g., Wilson–Cowan, Jansen–Rit)."
+  },
+  {
+   "cardId": "FC-MOD-12-12",
+   "front": "What does “Numerical Stiffness” mean?",
+   "back": "Property of ODE systems where widely separated timescales (e.g., fast sodium activation m vs slow recovery n or exponential spike runaway) restrict explicit step stability."
+  },
+  {
+   "cardId": "FC-MOD-12-13",
+   "front": "What does “Convergence Order (O(hᵖ))” mean?",
+   "back": "Rate at which numerical discretization error decreases as step size h → 0 (e.g., p=1 Forward Euler, p=4 classical RK4)."
+  },
+  {
+   "cardId": "FC-MOD-12-14",
+   "front": "What does “Structural Connectivity (SC)” mean?",
+   "back": "Physical anatomical axonal projections inferred from tract-tracing, microscopy, or diffusion MRI tractography. Distinct from functional connectivity."
+  },
+  {
+   "cardId": "FC-MOD-12-15",
+   "front": "What does “Functional Connectivity (FC)” mean?",
+   "back": "Statistical dependency (correlation, coherence, phase-locking) between recorded or simulated neural time series across regions or electrodes; not direct proof of anatomical wiring or causality."
+  }
+ ]
 }

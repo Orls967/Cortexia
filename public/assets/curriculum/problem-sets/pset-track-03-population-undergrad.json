@@ -1,44 +1,43 @@
 {
-  "problemSetId": "PSET-TRACK-03-POPULATION-UNDERGRAD",
-  "track": "track-03-population",
-  "trackTitle": "Populations & Brain Rhythms",
-  "difficultyTier": "undergrad",
-  "linkedModels": [
-    "MODEL-017",
-    "MODEL-018",
-    "MODEL-027"
-  ],
-  "estimatedMinutes": 45,
-  "problems": [
-    {
-      "number": 1,
-      "prompt": "[Undergrad] Configure MODEL-017 in CORTEXIA Lab, sweep the primary drive parameter across 10 steps, and quantify onset threshold and peak steady response.",
-      "derivationHint": "Inspect governing equations via MathML / Symbolic AST and check default solver step stability.",
-      "expectedNumericalCheck": {
-        "solver": "SOLVER-RK4",
-        "tolerancePct": 5.0
-      },
-      "commonPitfall": "Using Forward Euler at dt > maxSafeDtMs induces artificial overshoot or ERR_NUMERICAL_DIVERGENCE."
-    },
-    {
-      "number": 2,
-      "prompt": "[Undergrad] Perturb the key conductance or coupling parameter by ±30% in MODEL-027, export the trace CSV, and verify reproducibility using the companion SciPy/Jupyter script.",
-      "derivationHint": "Compare normalized relative shift against the 1D parameter sensitivity curve (W6-02).",
-      "expectedNumericalCheck": {
-        "seedFixed": true,
-        "csvExportVerified": true
-      },
-      "commonPitfall": "Forgetting to hold the deterministic PRNG seed constant when comparing stochastic runs."
-    },
-    {
-      "number": 3,
-      "prompt": "[Undergrad] Write a concise epistemic critique stating two biological simplifications in MODEL-017 that prohibit clinical diagnostic extrapolation (ADR-010).",
-      "derivationHint": "Cross-check the model's assumptions and validityDomain fields in the UCES Inspector.",
-      "expectedNumericalCheck": {
-        "epistemicCitationRequired": true
-      },
-      "commonPitfall": "Equating single-compartment or mean-field educational proxies with clinical patient telemetry."
-    }
-  ],
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "2.0.0",
+ "problemSetId": "PSET-TRACK-03-POPULATION-UNDERGRAD",
+ "track": "track-03-population",
+ "trackTitle": "Populations and rhythms",
+ "level": "undergrad",
+ "topicId": "mod-07",
+ "linkedModels": [
+  "MODEL-017",
+  "MODEL-018",
+  "MODEL-027"
+ ],
+ "problems": [
+  {
+   "number": 1,
+   "task": "A rhythm has a period of 25 ms. What is its frequency?",
+   "answer": 40,
+   "unit": "Hz",
+   "tolerance": 0.4,
+   "solution": "1 / 0.025 s = 40 Hz. This lies in the gamma band."
+  },
+  {
+   "number": 2,
+   "task": "Open the Jansen–Rit model with the preset “Alpha rhythm”. At which frequency is the peak of the spectrum?",
+   "modelId": "MODEL-018",
+   "preset": "Alpha rhythm (C = 135)",
+   "answer": 10.74,
+   "unit": "Hz",
+   "tolerance": 0.645,
+   "solution": "Read “Spectral peak”. The loops between pyramidal cells and interneurons produce a rhythm in the alpha band."
+  },
+  {
+   "number": 3,
+   "task": "Open the Wilson–Cowan model with the preset “Limit-cycle oscillation”. What is its frequency?",
+   "modelId": "MODEL-017",
+   "preset": "Limit-cycle oscillation",
+   "answer": 6.93,
+   "unit": "Hz",
+   "tolerance": 0.208,
+   "solution": "Excitation drives inhibition, and inhibition stops excitation. The time constants of 10 and 20 ms set the speed."
+  }
+ ]
 }

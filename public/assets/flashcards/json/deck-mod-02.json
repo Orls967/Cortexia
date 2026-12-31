@@ -1,460 +1,158 @@
 {
-  "deckId": "DECK-MOD-02",
-  "title": "MOD-02 · Cellular & Glial Neurobiology",
-  "cardCount": 25,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck grounded in CORTEXIA v1.0.0 registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-MOD-02-01",
-      "front": "What characterizes the cell type Neocortical Layer 2/3 Pyramidal Neuron (CELL-PYRAMIDAL-L23)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-PYRAMIDAL-L23",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-02",
-      "front": "What characterizes the cell type Neocortical Layer 5 Thick-Tufted Pyramidal Neuron (CELL-PYRAMIDAL-L5)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-PYRAMIDAL-L5",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-03",
-      "front": "What characterizes the cell type Neocortical Layer 4 Spiny Stellate Neuron (CELL-STELLATE-L4)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-STELLATE-L4",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-04",
-      "front": "What characterizes the cell type Neocortical Layer 6 Corticothalamic Pyramidal Neuron (CELL-PYRAMIDAL-L6)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-PYRAMIDAL-L6",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-05",
-      "front": "What characterizes the cell type Hippocampal CA1 Pyramidal Neuron (CELL-PYRAMIDAL-CA1)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-PYRAMIDAL-CA1",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-06",
-      "front": "What characterizes the cell type Hippocampal CA3 Pyramidal Neuron (CELL-PYRAMIDAL-CA3)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-PYRAMIDAL-CA3",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-07",
-      "front": "What characterizes the cell type Dentate Gyrus Granule Neuron (CELL-GRANULE-DG)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-GRANULE-DG",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-08",
-      "front": "What characterizes the cell type Parvalbumin (PV+) Fast-Spiking Basket Interneuron (CELL-INTERNEURON-PV-BASKET)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-INTERNEURON-PV-BASKET",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-09",
-      "front": "What characterizes the cell type Parvalbumin (PV+) Chandelier (Axo-Axonic) Interneuron (CELL-INTERNEURON-PV-CHANDELIER)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-INTERNEURON-PV-CHANDELIER",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-10",
-      "front": "What characterizes the cell type Somatostatin (SST+) Martinotti Interneuron (CELL-INTERNEURON-SST)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-INTERNEURON-SST",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-11",
-      "front": "What characterizes the cell type VIP+ Disinhibitory Interneuron (CELL-INTERNEURON-VIP)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-INTERNEURON-VIP",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-12",
-      "front": "What characterizes the cell type Cerebellar Purkinje Neuron (CELL-PURKINJE)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-PURKINJE",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-13",
-      "front": "What characterizes the cell type Cerebellar Granule Neuron (CELL-GRANULE-CEREB)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-GRANULE-CEREB",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-14",
-      "front": "What characterizes the cell type Cerebellar Golgi Interneuron (CELL-GOLGI-CEREB)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-GOLGI-CEREB",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-15",
-      "front": "What characterizes the cell type Striatal Direct-Pathway D1 Medium Spiny Neuron (dMSN) (CELL-MSN-D1)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-MSN-D1",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-16",
-      "front": "What characterizes the cell type Striatal Indirect-Pathway D2 Medium Spiny Neuron (iMSN) (CELL-MSN-D2)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-MSN-D2",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-17",
-      "front": "What characterizes the cell type Spinal Alpha Motor Neuron (CELL-MOTOR-ALPHA)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-MOTOR-ALPHA",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-18",
-      "front": "What characterizes the cell type Dorsal Root Ganglion Pseudounipolar Sensory Neuron (CELL-SENSORY-DRG)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-SENSORY-DRG",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-19",
-      "front": "What characterizes the cell type Retinal Ganglion Cell (M, P & Melanopsin ipRGC) (CELL-RETINAL-GANGLION)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-RETINAL-GANGLION",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-20",
-      "front": "What characterizes the cell type Thalamocortical Relay Neuron (CELL-THALAMOCORTICAL-RELAY)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-THALAMOCORTICAL-RELAY",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-21",
-      "front": "What characterizes the cell type Thalamic Reticular Nucleus (TRN) GABAergic Neuron (CELL-TRN-GABA)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-TRN-GABA",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-22",
-      "front": "What characterizes the cell type Midbrain Dopaminergic Neuron (VTA & SNc) (CELL-DOPAMINE-VTA-SNC)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-DOPAMINE-VTA-SNC",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-23",
-      "front": "What characterizes the cell type Protoplasmic Astrocyte (Gray Matter) (CELL-ASTROCYTE-PROTOPLASMIC)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-ASTROCYTE-PROTOPLASMIC",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-24",
-      "front": "What characterizes the cell type Fibrous Astrocyte (White Matter) (CELL-ASTROCYTE-FIBROUS)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-ASTROCYTE-FIBROUS",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-MOD-02-25",
-      "front": "What characterizes the cell type Myelinating Oligodendrocyte (CELL-OLIGODENDROCYTE)?",
-      "back": "Canonical neural cell type.",
-      "hint": "Primary scale L3",
-      "scale": "L3",
-      "entityId": "CELL-OLIGODENDROCYTE",
-      "tags": [
-        "cortexia",
-        "mod-02",
-        "cellular"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-MOD-02",
+ "topicId": "mod-02",
+ "title": "Anatomy of the brain",
+ "cards": [
+  {
+   "cardId": "FC-MOD-02-01",
+   "front": "What does “Lobe” mean?",
+   "back": "One of the large parts of the cortex.",
+   "hint": "Indonesian: Lobus. Salah satu bagian besar korteks."
+  },
+  {
+   "cardId": "FC-MOD-02-02",
+   "front": "What does “Gyrus and sulcus” mean?",
+   "back": "A fold of the cortex and the groove beside it.",
+   "hint": "Indonesian: Girus dan sulkus. Lipatan korteks dan alur di sebelahnya."
+  },
+  {
+   "cardId": "FC-MOD-02-03",
+   "front": "What does “Grey matter” mean?",
+   "back": "Tissue with many cell bodies.",
+   "hint": "Indonesian: Substansia grisea. Jaringan yang berisi banyak badan sel."
+  },
+  {
+   "cardId": "FC-MOD-02-04",
+   "front": "What does “White matter” mean?",
+   "back": "Tissue with bundles of myelinated axons.",
+   "hint": "Indonesian: Substansia alba. Jaringan yang berisi berkas akson bermielin."
+  },
+  {
+   "cardId": "FC-MOD-02-05",
+   "front": "What does “Sagittal plane” mean?",
+   "back": "A cut that divides left from right.",
+   "hint": "Indonesian: Bidang sagital. Potongan yang memisahkan kiri dan kanan."
+  },
+  {
+   "cardId": "FC-MOD-02-06",
+   "front": "What does “Coronal plane” mean?",
+   "back": "A cut that divides front from back.",
+   "hint": "Indonesian: Bidang koronal. Potongan yang memisahkan depan dan belakang."
+  },
+  {
+   "cardId": "FC-MOD-02-07",
+   "front": "What does “MNI coordinates” mean?",
+   "back": "x to the right, y to the front, z upwards, in mm.",
+   "hint": "Indonesian: Koordinat MNI. x ke kanan, y ke depan, z ke atas, dalam mm."
+  },
+  {
+   "cardId": "FC-MOD-02-08",
+   "front": "What does “Cranial nerve” mean?",
+   "back": "One of 12 pairs of nerves that leave the brain directly.",
+   "hint": "Indonesian: Saraf kranial. Salah satu dari 12 pasang saraf yang keluar langsung dari otak."
+  },
+  {
+   "cardId": "FC-MOD-02-09",
+   "front": "What is the Frontal Lobe?",
+   "back": "Anterior cerebral lobe rostral to the central sulcus and superior to the lateral sulcus.",
+   "entityId": "ANAT-FRONTAL-LOBE"
+  },
+  {
+   "cardId": "FC-MOD-02-10",
+   "front": "What is the Parietal Lobe?",
+   "back": "Dorsoposterior cerebral lobe bounded by the central sulcus rostrally and parieto-occipital sulcus caudally.",
+   "entityId": "ANAT-PARIETAL-LOBE"
+  },
+  {
+   "cardId": "FC-MOD-02-11",
+   "front": "What is the Temporal Lobe?",
+   "back": "Ventrolateral cerebral lobe inferior to the lateral (Sylvian) fissure.",
+   "entityId": "ANAT-TEMPORAL-LOBE"
+  },
+  {
+   "cardId": "FC-MOD-02-12",
+   "front": "Which structure is this? Posterior cerebral lobe surrounding the calcarine sulcus.",
+   "back": "Occipital Lobe.",
+   "entityId": "ANAT-OCCIPITAL-LOBE"
+  },
+  {
+   "cardId": "FC-MOD-02-13",
+   "front": "What is the Insular Cortex?",
+   "back": "Deep cerebral cortex buried within the floor of the lateral sulcus and covered by frontal/parietal/temporal opercula.",
+   "entityId": "ANAT-INSULAR-LOBE"
+  },
+  {
+   "cardId": "FC-MOD-02-14",
+   "front": "What is the Precentral Gyrus?",
+   "back": "Frontal gyrus immediately anterior to the central sulcus corresponding to Brodmann Area 4.",
+   "entityId": "ANAT-PRECENTRAL-GYRUS"
+  },
+  {
+   "cardId": "FC-MOD-02-15",
+   "front": "What is the Postcentral Gyrus?",
+   "back": "Parietal gyrus immediately posterior to the central sulcus encompassing Brodmann Areas 3a, 3b, 1, and 2.",
+   "entityId": "ANAT-POSTCENTRAL-GYRUS"
+  },
+  {
+   "cardId": "FC-MOD-02-16",
+   "front": "What is the Hippocampus Proper?",
+   "back": "Three-layered archicortical structure subdivided into CA3, CA2, and CA1 fields along the hippocampal transverse axis.",
+   "entityId": "ANAT-HIPPOCAMPUS"
+  },
+  {
+   "cardId": "FC-MOD-02-17",
+   "front": "What is the Amygdaloid Complex?",
+   "back": "Almond-shaped nuclear complex in the anteromedial temporal lobe comprising basolateral, central, and corticomedial groups.",
+   "entityId": "ANAT-AMYGDALA"
+  },
+  {
+   "cardId": "FC-MOD-02-18",
+   "front": "Which structure is this? Paired egg-shaped diencephalic nuclear complex subdivided by the internal medullary lamina into anterior, medial, and lateral nuclear groups.",
+   "back": "Thalamus.",
+   "entityId": "ANAT-THALAMUS"
+  },
+  {
+   "cardId": "FC-MOD-02-19",
+   "front": "What is the Hypothalamus?",
+   "back": "Ventral diencephalic nuclear complex forming the floor and lower walls of the third ventricle above the pituitary gland.",
+   "entityId": "ANAT-HYPOTHALAMUS"
+  },
+  {
+   "cardId": "FC-MOD-02-20",
+   "front": "What is the Striatum?",
+   "back": "Primary input stage of the basal ganglia encompassing caudate nucleus, putamen, and ventral striatum (nucleus accumbens).",
+   "entityId": "ANAT-STRIATUM"
+  },
+  {
+   "cardId": "FC-MOD-02-21",
+   "front": "What is the Substantia Nigra?",
+   "back": "Midbrain nuclear complex divided into dopaminergic pars compacta (SNc, nigrostriatal pathway) and GABAergic pars reticulata (SNr).",
+   "entityId": "ANAT-SUBSTANTIA-NIGRA"
+  },
+  {
+   "cardId": "FC-MOD-02-22",
+   "front": "Which structure is this? Posterior fossa hindbrain structure containing >50% of all human brain neurons, divided into vermis, paravermis, hemispheres, and flocculonodular lobe.",
+   "back": "Cerebellum.",
+   "entityId": "ANAT-CEREBELLUM"
+  },
+  {
+   "cardId": "FC-MOD-02-23",
+   "front": "What is the Pons?",
+   "back": "Middle brainstem division between midbrain and medulla containing basis pontis nuclei and pontine tegmentum.",
+   "entityId": "ANAT-PONS"
+  },
+  {
+   "cardId": "FC-MOD-02-24",
+   "front": "Which structure is this? Caudal brainstem segment continuous with the spinal cord at the foramen magnum, housing pyramids, olives, and CN IX–XII.",
+   "back": "Medulla Oblongata.",
+   "entityId": "ANAT-MEDULLA-OBLONGATA"
+  },
+  {
+   "cardId": "FC-MOD-02-25",
+   "front": "What is the Fornix?",
+   "back": "C-shaped efferent/afferent fiber bundle arching from the hippocampal subiculum/CA1 to the mammillary bodies, septal nuclei, and anterior thalamus.",
+   "entityId": "ANAT-FORNIX"
+  }
+ ]
 }

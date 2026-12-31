@@ -1,388 +1,116 @@
 {
-  "deckId": "DECK-TWIN-EXP-040",
-  "title": "TWIN EXP-040 · Excitability, Synapses and Microcircuit Synchrony",
-  "cardCount": 21,
-  "algorithm": "SM-2",
-  "schemaVersion": "1.0.0",
-  "educationalDisclaimer": "Spaced-repetition study deck built from the CORTEXIA registries; non-clinical.",
-  "cards": [
-    {
-      "cardId": "FC-TWIN-EXP-040-01",
-      "front": "What does EXP-040 test?",
-      "back": "Coupled pipeline: lowering pyramidal adaptation/leak conductance increases single-cell f-I gain, elevating recurrent AMPA/GABA drive and shifting E/I microcircuit gamma power.",
-      "hint": "Hypothesis",
-      "scale": "L5",
-      "entityId": "EXP-040",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-02",
-      "front": "Which variables are changed in EXP-040?",
-      "back": "Pyramidal leak g_L / adaptation a; Inhibitory synaptic decay tau_d_GABAA",
-      "hint": "Design",
-      "scale": "L5",
-      "entityId": "EXP-040",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-03",
-      "front": "Which outcomes are measured in EXP-040?",
-      "back": "Single-cell rheobase (pA); Microcircuit firing rate (Hz); Gamma PSD power (30-80 Hz)",
-      "hint": "Design",
-      "scale": "L5",
-      "entityId": "EXP-040",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-04",
-      "front": "What does Hodgkin-Huxley Conductance-Based Membrane Model describe?",
-      "back": "Space-clamped squid giant axon membrane patch with voltage-gated Na+, K+, and leak channels.",
-      "hint": "Model",
-      "scale": "L3",
-      "entityId": "MODEL-001",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-05",
-      "front": "What does Adaptive Exponential Integrate-and-Fire (AdEx) describe?",
-      "back": "Captures exponential Na+ spike initiation and subthreshold/spike-triggered adaptation across cortical cell classes.",
-      "hint": "Model",
-      "scale": "L3",
-      "entityId": "MODEL-008",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-06",
-      "front": "What does Brunel Sparse Balanced Recurrent E/I Spiking Network describe?",
-      "back": "Reproduces Asynchronous Irregular (AI), Synchronous Regular (SR), and Synchronous Irregular (SI) cortical microcircuit states.",
-      "hint": "Model",
-      "scale": "L5",
-      "entityId": "MODEL-021",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-07",
-      "front": "What does the Hodgkin-Huxley Master Membrane Balance Equation state?",
-      "back": "Four-variable conductance-based differential equation for squid giant axon excitability. | C_m \\frac{dV}{dt} = I_{\\mathrm{ext}}(t) - \\bar{g}_{Na} m^3 h (V - E_{Na}) - \\bar{g}_K n^4 (V - E_K) - \\bar{g}_L (V - E_L)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-011",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-08",
-      "front": "What does the Hodgkin-Huxley Sodium Current state?",
-      "back": "Fast inward regeneratively activating and inactivating sodium current. | I_{Na} = \\bar{g}_{Na} m^3 h (V - E_{Na})",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-012",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-09",
-      "front": "What does the Hodgkin-Huxley Ohmic Leak Current state?",
-      "back": "Voltage-independent background chloride/potassium leak current. | I_L = \\bar{g}_L (V - E_L)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-014",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-10",
-      "front": "What does the Q10 Temperature Scaling Factor for Channel Kinetics state?",
-      "back": "Arrhenius-like thermal acceleration of channel opening and closing rates. | \\phi_T = Q_{10}^{(T - T_0)/10}",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-020",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-11",
-      "front": "What does the Adaptive Exponential Integrate-and-Fire (AdEx) Voltage ODE state?",
-      "back": "Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w. | C_m \\frac{dV}{dt} = -g_L(V - E_L) + g_L \\Delta_T \\exp\\left(\\frac{V - V_T}{\\Delta_T}\\right) - w + I_{\\mathrm{ext}}(t)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-034",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-12",
-      "front": "What does the AdEx Adaptation Current ODE and Spike Jump state?",
-      "back": "Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments. | \\tau_w \\frac{dw}{dt} = a(V - E_L) - w, \\qquad V \\ge V_{\\mathrm{peak}} \\implies V \\leftarrow V_{\\mathrm{reset}}, \\ w \\leftarrow w + b",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-035",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-13",
-      "front": "What does the Bi-Exponential Difference-of-Exponentials Synaptic Conductance state?",
-      "back": "Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay. | g_{\\mathrm{syn}}(t) = \\bar{g}_{\\mathrm{syn}} \\mathcal{N} \\left[\\exp\\left(-\\frac{\\Delta t}{\\tau_d}\\right) - \\exp\\left(-\\frac{\\Delta t}{\\tau_r}\\right)\\right] \\Theta(\\Delta t)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-042",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-14",
-      "front": "What does the Brunel Balanced Recurrent E/I Network Synaptic Drive state?",
-      "back": "Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. | R I_{\\mathrm{syn}, i}(t) = \\tau_m J_E \\sum_{j \\in \\mathcal{E}_i}\\sum_f \\delta(t - t_j^{(f)} - D) - \\tau_m g J_E \\sum_{k \\in \\mathcal{I}_i}\\sum_f \\delta(t - t_k^{(f)} - D)",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-063",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-15",
-      "front": "What does the Balanced Network Mean and Variance of Synaptic Input state?",
-      "back": "Diffusion approximation showing how g > 4 cancels mean drift while maintaining large fluctuations. | \\mu_V = \\tau_m J_E (C_E \\nu_E - g C_I \\nu_I + C_{\\mathrm{ext}}\\nu_{\\mathrm{ext}}), \\qquad \\sigma_V^2 = \\tau_m J_E^2 (C_E \\nu_E + g^2 C_I \\nu_I + C_{\\mathrm{ext}}\\nu_{\\mathrm{ext}})",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-064",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-16",
-      "front": "What does the Welch Averaged Modified Periodogram Power Spectral Density (PSD) state?",
-      "back": "Variance-reduced spectral power estimator averaging windowed periodograms across overlapped segments. | \\hat{P}_{xx}(f_k) = \\frac{1}{K f_s L U}\\sum_{m=1}^{K}\\left|\\sum_{n=0}^{L-1} w[n]\\,x_m[n]\\,e^{-j2\\pi kn/L}\\right|^2",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-090",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-17",
-      "front": "What does the Golomb-Rinzel Population Voltage Synchrony Index (chi) state?",
-      "back": "Zero-lag network synchrony index scaling from O(N^-1/2) in asynchronous states to 1 in full synchrony. | \\chi = \\sqrt{\\frac{\\sigma_{V_{\\mathrm{pop}}}^2}{\\frac{1}{N}\\sum_{i=1}^{N}\\sigma_{V_i}^2}} \\in [0, 1]",
-      "hint": "Equation",
-      "scale": "L5",
-      "entityId": "EQ-100",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-18",
-      "front": "Why does Parvalbumin (PV+) Fast-Spiking Basket Interneuron matter in this experiment?",
-      "back": "Delivers rapid, powerful perisomatic inhibition; paces 30–80 Hz PING gamma oscillations and enforces narrow coincidence windows.",
-      "hint": "Biology",
-      "scale": "L3",
-      "entityId": "CELL-INTERNEURON-PV-BASKET",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-19",
-      "front": "Why does GABA_A Ionotropic Chloride Receptor Channel matter in this experiment?",
-      "back": "Pentameric Cys-loop ligand-gated Cl- channel mediating fast phasic (synaptic) and tonic (extrasynaptic) hyperpolarizing and shunting inhibition.",
-      "hint": "Biology",
-      "scale": "L1",
-      "entityId": "MOL-REC-GABAA",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-20",
-      "front": "Why does AMPA Ionotropic Glutamate Receptor (GluA1–GluA4) matter in this experiment?",
-      "back": "Tetrameric glutamate-gated cation channel mediating fast excitatory postsynaptic currents (rise ~0.4 ms, decay ~2 ms); dynamic PSD trafficking underlies LTP/LTD expression.",
-      "hint": "Biology",
-      "scale": "L1",
-      "entityId": "MOL-REC-AMPAR",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    },
-    {
-      "cardId": "FC-TWIN-EXP-040-21",
-      "front": "Why does Voltage-Gated Sodium Channel NaV1.1 matter in this experiment?",
-      "back": "Rapid voltage-activated Na+ channel enriched on fast-spiking PV+ GABAergic interneuron axons; sustains high-frequency inhibitory firing.",
-      "hint": "Biology",
-      "scale": "L1",
-      "entityId": "MOL-CH-NAV1-1",
-      "tags": [
-        "cortexia",
-        "twin",
-        "exp-040"
-      ],
-      "sm2Default": {
-        "easeFactor": 2.5,
-        "intervalDays": 1,
-        "repetitions": 0
-      }
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "deckId": "DECK-TWIN-EXP-040",
+ "topicId": "twin-exp-040",
+ "title": "Digital Twin: from a cell to a rhythm",
+ "cards": [
+  {
+   "cardId": "FC-TWIN-EXP-040-01",
+   "front": "Stage 1, “Cellular excitability”: what goes in and what comes out?",
+   "back": "In: Leak conductance g_L and adaptation a. Out: Rheobase and f–I gain of one AdEx cell."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-02",
+   "front": "Stage 2, “Synaptic kernels”: what goes in and what comes out?",
+   "back": "In: Spikes of every cell. Out: AMPA (τ = 5 ms) and GABA_A conductances."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-03",
+   "front": "Stage 3, “E/I microcircuit”: what goes in and what comes out?",
+   "back": "In: The same AdEx parameters in 800 excitatory cells, 200 inhibitory cells, sparse random wiring. Out: Spike raster, population rates, mean synaptic current."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-04",
+   "front": "Stage 4, “Signal analytics”: what goes in and what comes out?",
+   "back": "In: Raster and LFP proxy. Out: Rates, CV of ISI, synchrony χ, gamma-band power."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-05",
+   "front": "Stage 5, “Functional context”: what goes in and what comes out?",
+   "back": "In: Baseline versus intervention differences. Out: Scoped educational interpretation."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-06",
+   "front": "What is the difference between a mechanistic and a conceptual link?",
+   "back": "Mechanistic: the numbers of one stage feed the next model. Conceptual: a stated assumption translates between the stages."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-07",
+   "front": "“Single-cell rheobase” with the given settings: does it rise or fall after the change?",
+   "back": "It falls from 627 to 518 pA."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-08",
+   "front": "“Single-cell f–I gain” with the given settings: does it rise or fall after the change?",
+   "back": "It falls from 104 to 102 Hz/nA."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-09",
+   "front": "“Excitatory population rate” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 6.06 to 8.68 Hz."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-10",
+   "front": "“Inhibitory population rate” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 48.2 to 64.3 Hz."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-11",
+   "front": "“CV of inter-spike intervals” with the given settings: does it rise or fall after the change?",
+   "back": "It falls from 0.728 to 0.683."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-12",
+   "front": "“Synchrony index χ” with the given settings: does it rise or fall after the change?",
+   "back": "It rises from 0.309 to 0.387."
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-13",
+   "front": "What is this: Hodgkin-Huxley Master Membrane Balance Equation?",
+   "back": "Four-variable conductance-based differential equation for squid giant axon excitability. Units: uA/cm^2.",
+   "entityId": "EQ-011"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-14",
+   "front": "What is this: Hodgkin-Huxley Sodium Current?",
+   "back": "Fast inward regeneratively activating and inactivating sodium current. Units: uA/cm^2.",
+   "entityId": "EQ-012"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-15",
+   "front": "What is this: Hodgkin-Huxley Ohmic Leak Current?",
+   "back": "Voltage-independent background chloride/potassium leak current. Units: uA/cm^2.",
+   "entityId": "EQ-014"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-16",
+   "front": "What is this: Q10 Temperature Scaling Factor for Channel Kinetics?",
+   "back": "Arrhenius-like thermal acceleration of channel opening and closing rates. Units: dimensionless.",
+   "entityId": "EQ-020"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-17",
+   "front": "What is this: Adaptive Exponential Integrate-and-Fire Voltage ODE?",
+   "back": "Combines passive leak, exponential Na+ spike initiation, and slow adaptation current w. Units: pA.",
+   "entityId": "EQ-034"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-18",
+   "front": "What is this: AdEx Adaptation Current ODE and Spike Jump?",
+   "back": "Couples subthreshold voltage-dependent adaptation with discrete post-spike AHP increments. Units: pA/ms.",
+   "entityId": "EQ-035"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-19",
+   "front": "What is this: Bi-Exponential Difference-of-Exponentials Synaptic Conductance?",
+   "back": "Separately parameterizes rapid transmitter binding rise and slower unbinding/deactivation decay. Units: nS.",
+   "entityId": "EQ-042"
+  },
+  {
+   "cardId": "FC-TWIN-EXP-040-20",
+   "front": "What is this: Brunel Balanced Recurrent E/I Network Synaptic Drive?",
+   "back": "Sparse recurrent excitatory and inhibitory delta-current drive controlling AI vs SR network states. Units: mV*ms.",
+   "entityId": "EQ-063"
+  }
+ ]
 }

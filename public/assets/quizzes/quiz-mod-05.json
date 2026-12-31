@@ -1,133 +1,130 @@
 {
-  "quizId": "QUIZ-MOD-05",
-  "moduleId": "MOD-05",
-  "title": "Local Microcircuits & Canonical Cortical Motifs",
-  "scaleFocus": "L5",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-05-01",
-      "difficulty": "foundational",
-      "stem": "In the canonical six-layer neocortical microcircuit, which layer is the principal recipient of core thalamocortical sensory input?",
-      "options": [
-        "Layer 1",
-        "Layer 2/3",
-        "Layer 4",
-        "Layer 6"
-      ],
-      "correctIndex": 2,
-      "rationale": "Granular Layer 4 spiny stellate and star pyramidal neurons receive primary feedforward thalamic relay axons.",
-      "linkedEntities": [
-        "CIRC-001"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-DOUGLAS-MARTIN-2004"
-      ]
-    },
-    {
-      "id": "Q-MOD-05-02",
-      "difficulty": "foundational",
-      "stem": "What is the primary projection target of Layer 5 thick-tufted pyramidal neurons?",
-      "options": [
-        "Only Layer 1 interneurons",
-        "Subcortical targets including brainstem, superior colliculus, striatum, and spinal cord",
-        "Olfactory bulb only",
-        "Retinal photoreceptors"
-      ],
-      "correctIndex": 1,
-      "rationale": "Layer 5 pyramidal tract (PT) neurons form the main subcortical motor and descending output of neocortex.",
-      "linkedEntities": [
-        "CELL-PYRAMIDAL-L5"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-05-03",
-      "difficulty": "intermediate",
-      "stem": "In the hippocampal trisynaptic loop, what is the canonical feedforward sequence of excitatory projections?",
-      "options": [
-        "CA1 → CA3 → DG",
-        "EC → Dentate Gyrus → CA3 → CA1",
-        "Subiculum → DG → EC → CA3",
-        "CA3 → EC → DG → CA1"
-      ],
-      "correctIndex": 1,
-      "rationale": "Perforant path (EC→DG), mossy fibers (DG→CA3), and Schaffer collaterals (CA3→CA1) form the classic trisynaptic pathway.",
-      "linkedEntities": [
-        "CIRC-007"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-05-04",
-      "difficulty": "intermediate",
-      "stem": "In the Brunel (2000) E-I spiking network (MODEL-021), which regime best approximates awake cortical irregular spiking?",
-      "options": [
-        "Synchronous Regular (SR)",
-        "Asynchronous Irregular (AI) achieved under inhibition-dominated balance (g > 4)",
-        "Complete quiescence",
-        "Deterministic 500 Hz phase-lock"
-      ],
-      "correctIndex": 1,
-      "rationale": "When recurrent inhibition outweighs excitation (g > 4) with sufficient external drive, balanced fluctuations generate realistic AI spiking (CV ≈ 1).",
-      "linkedEntities": [
-        "MODEL-021"
-      ],
-      "linkedEquations": [
-        "EQ-063"
-      ],
-      "references": [
-        "REF-BRUNEL-2000"
-      ]
-    },
-    {
-      "id": "Q-MOD-05-05",
-      "difficulty": "advanced",
-      "stem": "How do the direct (D1) and indirect (D2) basal ganglia pathways exert opposing influences on thalamocortical motor drive?",
-      "options": [
-        "Both directly excite spinal motor neurons",
-        "Direct pathway disinhibits thalamus (GPi inhibition); indirect pathway increases GPi inhibition of thalamus via GPe–STN",
-        "Direct pathway uses acetylcholine; indirect uses serotonin",
-        "They act exclusively during sleep"
-      ],
-      "correctIndex": 1,
-      "rationale": "D1 MSNs inhibit GPi/SNr (releasing thalamus from tonic inhibition), whereas D2 MSNs suppress GPe, disinhibiting STN to amplify GPi brake.",
-      "linkedEntities": [
-        "CIRC-011"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-05-06",
-      "difficulty": "advanced",
-      "stem": "Why do hippocampal CA1 sharp-wave ripples (150–250 Hz) occur predominantly during quiet wakefulness and NREM sleep?",
-      "options": [
-        "Because acetylcholine is maximal",
-        "Reduced cholinergic tone disinhibits CA3 recurrent collaterals, driving synchronous CA3→CA1 replay bursts",
-        "Because cortical blood flow stops",
-        "Because Na+ channels shut off"
-      ],
-      "correctIndex": 1,
-      "rationale": "Low subcortical acetylcholine releases CA3 recurrent auto-associative networks to replay compressed sequential engrams into CA1.",
-      "linkedEntities": [
-        "CIRC-007"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-05",
+ "topicId": "mod-05",
+ "title": "Synapses and learning",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-05-1",
+   "difficulty": "easy",
+   "stem": "Which ion starts the release of transmitter at a nerve ending?",
+   "options": [
+    "Calcium",
+    "Sodium",
+    "Chloride",
+    "Magnesium"
+   ],
+   "correctIndex": 0,
+   "rationale": "The action potential opens calcium channels next to the vesicles. Calcium binds to synaptotagmin, and the vesicles fuse with the membrane.",
+   "linkedEntities": [
+    "MECH-019",
+    "MOL-VES-SYT1"
+   ],
+   "references": [
+    "REF-SUDHOF-2013"
+   ]
+  },
+  {
+   "id": "Q-MOD-05-2",
+   "difficulty": "easy",
+   "stem": "What blocks the NMDA receptor at the resting potential?",
+   "options": [
+    "A magnesium ion in the channel",
+    "A calcium ion at the glutamate site",
+    "A closed gap junction beside it",
+    "A lack of glutamate in the gap"
+   ],
+   "correctIndex": 0,
+   "rationale": "Depolarisation pushes magnesium out. The channel therefore needs two things at once: glutamate and a depolarised cell.",
+   "linkedEntities": [
+    "MOL-REC-NMDAR",
+    "MECH-023"
+   ],
+   "references": [
+    "REF-TRAYNELIS-2010"
+   ]
+  },
+  {
+   "id": "Q-MOD-05-3",
+   "difficulty": "medium",
+   "stem": "A synapse releases a large share of its vesicles at the first spike. What happens at a second spike shortly after?",
+   "options": [
+    "The second response is smaller",
+    "The second response is larger",
+    "Both responses are the same size",
+    "The second spike gives no release"
+   ],
+   "correctIndex": 0,
+   "rationale": "Fewer vesicles are ready. This is short-term depression. Synapses with a low release probability often show facilitation instead.",
+   "linkedEntities": [
+    "MECH-030",
+    "MODEL-016"
+   ],
+   "references": [
+    "REF-TSODYKS-1997"
+   ]
+  },
+  {
+   "id": "Q-MOD-05-4",
+   "difficulty": "medium",
+   "stem": "The presynaptic cell fires 10 ms before the postsynaptic cell, many times. What does the classic timing rule predict?",
+   "options": [
+    "The synapse gets weaker",
+    "The synapse does not change",
+    "The synapse gets stronger",
+    "The synapse changes its transmitter"
+   ],
+   "correctIndex": 2,
+   "rationale": "“Before” supports a causal link and strengthens the synapse. The reverse order weakens it.",
+   "linkedEntities": [
+    "MECH-035",
+    "MODEL-024"
+   ],
+   "references": [
+    "REF-BI-POO-1998"
+   ]
+  },
+  {
+   "id": "Q-MOD-05-5",
+   "difficulty": "hard",
+   "stem": "Why do learning rules such as Hebb’s need a second process that keeps weights in check?",
+   "options": [
+    "Weights fall to zero as soon as learning starts",
+    "Synapses can only be strengthened once in life",
+    "Stronger synapses cause more activity, which strengthens them again",
+    "Activity has no influence on Hebbian synapses"
+   ],
+   "correctIndex": 2,
+   "rationale": "This positive loop would run away. Synaptic scaling, or a threshold that moves with activity (BCM), keeps activity in range.",
+   "linkedEntities": [
+    "MECH-038",
+    "MODEL-025"
+   ],
+   "references": [
+    "REF-TURRIGIANO-2008",
+    "REF-BCM-1982"
+   ]
+  },
+  {
+   "id": "Q-MOD-05-6",
+   "difficulty": "hard",
+   "stem": "What does shunting inhibition do when the cell is already at the reversal potential of GABA-A?",
+   "options": [
+    "It has no effect, because no current flows",
+    "It excites the cell, because chloride flows out",
+    "It reduces the effect of excitation without a change in voltage",
+    "It strengthens excitation through a higher resistance"
+   ],
+   "correctIndex": 2,
+   "rationale": "Open channels lower the input resistance. An excitatory current then causes a smaller voltage change.",
+   "linkedEntities": [
+    "MECH-024",
+    "MODEL-013"
+   ],
+   "references": [
+    "REF-DAYAN-2001"
+   ]
+  }
+ ]
 }

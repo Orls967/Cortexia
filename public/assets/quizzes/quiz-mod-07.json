@@ -1,141 +1,126 @@
 {
-  "quizId": "QUIZ-MOD-07",
-  "moduleId": "MOD-07",
-  "title": "Oscillations, Neural Mass Models & Whole-Brain Connectomics",
-  "scaleFocus": "L7",
-  "passingScore": 0.7,
-  "epistemicNote": "Educational formative assessment grounded in CORTEXIA v1.0.0 verified registries; non-clinical.",
-  "schemaVersion": "1.0.0",
-  "questions": [
-    {
-      "id": "Q-MOD-07-01",
-      "difficulty": "foundational",
-      "stem": "In the Kuramoto model (MODEL-027), what does an order parameter R ≈ 1 indicate?",
-      "options": [
-        "Complete incoherence across oscillators",
-        "High global phase synchronization across cortical nodes",
-        "Zero coupling strength K = 0",
-        "Numerical divergence"
-      ],
-      "correctIndex": 1,
-      "rationale": "R = |(1/N) Σ exp(i θ_j)| ranges from 0 (desynchronized phases) to 1 (identical phase alignment).",
-      "linkedEntities": [
-        "MODEL-027"
-      ],
-      "linkedEquations": [
-        "EQ-061"
-      ],
-      "references": [
-        "REF-KURAMOTO-1984"
-      ]
-    },
-    {
-      "id": "Q-MOD-07-02",
-      "difficulty": "foundational",
-      "stem": "What frequency band characterizes the posterior eyes-closed resting human alpha rhythm?",
-      "options": [
-        "0.5–4 Hz",
-        "4–7 Hz",
-        "8–12 Hz",
-        "30–80 Hz"
-      ],
-      "correctIndex": 2,
-      "rationale": "Occipital-parietal alpha oscillations (8–12 Hz) peak during relaxed eyes-closed wakefulness and attenuate upon visual engagement.",
-      "linkedEntities": [
-        "MODEL-018"
-      ],
-      "linkedEquations": [],
-      "references": [
-        "REF-KANDEL-2021"
-      ]
-    },
-    {
-      "id": "Q-MOD-07-03",
-      "difficulty": "intermediate",
-      "stem": "What does the Jansen-Rit neural mass model (MODEL-018) combine to generate realistic cortical alpha and evoked potentials?",
-      "options": [
-        "Three interacting populations: pyramidal cells, excitatory interneurons, and inhibitory interneurons",
-        "Single Na+ ion channels",
-        "100,000 binary perceptrons",
-        "Vascular smooth muscle only"
-      ],
-      "correctIndex": 0,
-      "rationale": "Feedback loops between pyramidal cells and excitatory/inhibitory interneuron populations reproduce EEG alpha rhythms and epileptiform spikes.",
-      "linkedEntities": [
-        "MODEL-018"
-      ],
-      "linkedEquations": [
-        "EQ-055"
-      ],
-      "references": [
-        "REF-JANSEN-RIT-1995"
-      ]
-    },
-    {
-      "id": "Q-MOD-07-04",
-      "difficulty": "intermediate",
-      "stem": "What is a 'rich-club' in human structural brain connectomics?",
-      "options": [
-        "Regions with the lowest metabolic rate",
-        "A subset of high-degree hub regions (e.g., precuneus, superior frontal) more densely interconnected with each other than expected by chance",
-        "Only cerebellar lobules",
-        "Peripheral spinal ganglia"
-      ],
-      "correctIndex": 1,
-      "rationale": "Rich-club hubs form a central high-capacity communication backbone; ablating them sharply reduces global efficiency E_glob.",
-      "linkedEntities": [
-        "MODEL-028"
-      ],
-      "linkedEquations": [
-        "EQ-081"
-      ],
-      "references": [
-        "REF-BULLMORE-2009"
-      ]
-    },
-    {
-      "id": "Q-MOD-07-05",
-      "difficulty": "advanced",
-      "stem": "Why is structural connectivity (SC) not identical to functional connectivity (FC)?",
-      "options": [
-        "SC is measured in Hz while FC is in meters",
-        "FC reflects dynamic statistical dependencies shaped by multi-step polysynaptic paths, conduction delays, and brain state atop the SC scaffold",
-        "FC ignores cortical regions",
-        "SC changes every 10 ms"
-      ],
-      "correctIndex": 1,
-      "rationale": "Two regions with no direct white-matter tract can still exhibit high FC via indirect network pathways and shared neuromodulatory state.",
-      "linkedEntities": [
-        "MODEL-028"
-      ],
-      "linkedEquations": [
-        "EQ-080"
-      ],
-      "references": [
-        "REF-BULLMORE-2009"
-      ]
-    },
-    {
-      "id": "Q-MOD-07-06",
-      "difficulty": "advanced",
-      "stem": "What does high metastability SD(R(t)) signify in whole-brain coupled oscillator dynamics?",
-      "options": [
-        "Rigid epileptic hypersynchrony",
-        "Flexible transient integration and segregation between functional sub-networks near criticality",
-        "Complete cortical silence",
-        "Solver step-size overflow"
-      ],
-      "correctIndex": 1,
-      "rationale": "Operating near the critical coupling transition maximizes dynamic repertoire (metastability), enabling rapid switching among resting-state networks.",
-      "linkedEntities": [
-        "MODEL-027"
-      ],
-      "linkedEquations": [
-        "EQ-061"
-      ],
-      "references": [
-        "REF-BREAKSPEAR-2017"
-      ]
-    }
-  ]
+ "schemaVersion": "2.0.0",
+ "quizId": "QUIZ-MOD-07",
+ "topicId": "mod-07",
+ "title": "Electrical signals and rhythms",
+ "passingScore": 0.7,
+ "questions": [
+  {
+   "id": "Q-MOD-07-1",
+   "difficulty": "easy",
+   "stem": "What mainly sets the resting potential of a neuron?",
+   "options": [
+    "Sodium that flows in through open channels",
+    "Calcium that binds to the membrane",
+    "Glutamate that waits in the synaptic gap",
+    "Potassium that leaks out through open channels"
+   ],
+   "correctIndex": 3,
+   "rationale": "At rest the membrane lets potassium through more than other ions, so the voltage lies near the potassium potential. The pump keeps up the concentration differences.",
+   "linkedEntities": [
+    "MECH-001",
+    "MECH-003"
+   ],
+   "references": [
+    "REF-HODGKIN-KATZ-1949"
+   ]
+  },
+  {
+   "id": "Q-MOD-07-2",
+   "difficulty": "easy",
+   "stem": "What ends the rising phase of an action potential?",
+   "options": [
+    "Sodium channels open and potassium channels close",
+    "The pump removes all sodium from the cell",
+    "Calcium channels let chloride into the cell",
+    "Sodium channels inactivate and potassium channels open"
+   ],
+   "correctIndex": 3,
+   "rationale": "Both changes push the voltage back down. The pump is far too slow to do this within a millisecond.",
+   "linkedEntities": [
+    "MECH-008",
+    "MECH-009"
+   ],
+   "references": [
+    "REF-HH-1952"
+   ]
+  },
+  {
+   "id": "Q-MOD-07-3",
+   "difficulty": "medium",
+   "stem": "Why can a neuron not fire again directly after a spike, however strong the input is?",
+   "options": [
+    "All sodium has left the cell",
+    "Most sodium channels are still inactivated",
+    "The membrane has lost its capacitance",
+    "The potassium channels are blocked"
+   ],
+   "correctIndex": 1,
+   "rationale": "This is the absolute refractory period. In the relative period that follows, a stronger input can trigger a spike.",
+   "linkedEntities": [
+    "MECH-010"
+   ],
+   "references": [
+    "REF-HH-1952"
+   ]
+  },
+  {
+   "id": "Q-MOD-07-4",
+   "difficulty": "medium",
+   "stem": "Which rhythm is strongest at the back of the head when a relaxed person closes their eyes?",
+   "options": [
+    "Delta, 0.5 to 4 Hz",
+    "Theta, 4 to 8 Hz",
+    "Alpha, 8 to 12 Hz",
+    "Gamma, above 30 Hz"
+   ],
+   "correctIndex": 2,
+   "rationale": "It drops when the eyes open. Delta is strongest in deep sleep.",
+   "linkedEntities": [
+    "MECH-044"
+   ],
+   "references": [
+    "REF-BUZSAKI-2012"
+   ]
+  },
+  {
+   "id": "Q-MOD-07-5",
+   "difficulty": "hard",
+   "stem": "How do pyramidal cells and fast inhibitory cells make a gamma rhythm together?",
+   "options": [
+    "Each pyramidal cell fires alone at exactly 40 Hz",
+    "Inhibitory cells stay silent while pyramidal cells fire",
+    "Slow potassium currents switch all cells off for seconds",
+    "Excitation triggers inhibition, and firing returns when inhibition fades"
+   ],
+   "correctIndex": 3,
+   "rationale": "The length of a cycle depends mainly on how long the inhibition lasts, about 10 to 25 ms.",
+   "linkedEntities": [
+    "MECH-043",
+    "CIRC-003"
+   ],
+   "references": [
+    "REF-BUZSAKI-2012"
+   ]
+  },
+  {
+   "id": "Q-MOD-07-6",
+   "difficulty": "hard",
+   "stem": "What does the EEG on the scalp mainly record?",
+   "options": [
+    "Action potentials of single cells below the electrode",
+    "Changes in the oxygen content of the blood",
+    "Synaptic currents of many pyramidal cells at the same time",
+    "Currents of glial cells in the white matter"
+   ],
+   "correctIndex": 2,
+   "rationale": "Pyramidal cells stand side by side, so their currents add up. Action potentials are too short and too local to be seen on the scalp.",
+   "linkedEntities": [
+    "DOM-TECH"
+   ],
+   "references": [
+    "REF-BUZSAKI-2012"
+   ]
+  }
+ ]
 }
