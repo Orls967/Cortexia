@@ -993,3 +993,4 @@ label {
 .cx-about .cx-table tbody th { background: none; position: static; font-weight: 500; }
 /* Dark one-colour marks need a light ground in every theme. */
 img[src*="mono-dark"], img[src*="pinned-tab"] { background: #ffffff; }
+[data-theme='light-print'] .cx-scale-pill.active { color: var(--text-primary); }
