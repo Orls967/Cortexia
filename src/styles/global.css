@@ -911,3 +911,29 @@ label {
 .cx-task-screen { display: block; width: 100%; height: 100%; font-family: inherit; }
 .cx-task-start { position: absolute; inset: 0; display: grid; place-items: center; }
 .cx-task kbd { margin-left: 6px; padding: 0 5px; border: 1px solid currentColor; border-radius: 4px; font-size: 11px; opacity: 0.75; }
+
+/* Knowledge library */
+.cx-kg-map { width: 100%; background: var(--bg-surface-deep); border-radius: var(--radius-md); }
+.cx-link { background: none; border: none; padding: 0; color: var(--accent-ice-blue); font: inherit; font-weight: 600; text-align: left; cursor: pointer; }
+.cx-legend-grid, .cx-legend-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 13px; }
+.cx-legend-grid { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }
+.cx-legend-grid li { display: flex; align-items: center; gap: 10px; }
+.cx-legend-grid img { width: 34px; height: 34px; }
+.cx-legend-list li { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cx-formula { background: var(--bg-surface-deep); padding: 8px; border-radius: var(--radius-md); overflow-x: auto; }
+.cx-badge-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.cx-badge-row img { height: 24px; width: auto; }
+.cx-seal-row { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.cx-seal { height: 30px; width: auto; }
+.cx-glossary { margin: 0; display: grid; gap: 14px; }
+.cx-glossary dt { font-weight: 700; }
+.cx-glossary dd { margin: 2px 0 0; max-width: 78ch; color: var(--text-secondary); }
+.cx-glossary dd .cx-library-groups { margin: 6px 0; }
+.cx-form-row { display: flex; flex-direction: column; gap: 4px; font-size: 13px; }
+.cx-publish-preview { width: 100%; max-height: 640px; object-fit: contain; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); }
+.cx-publish-text { max-height: 560px; padding: 12px; margin: 0; font-size: 12px; white-space: pre-wrap; }
+.cx-scene-poster { position: relative; display: grid; place-items: center; min-height: 320px; background: #0a0e17; border-radius: var(--radius-md); overflow: hidden; }
+.cx-scene-poster img { width: 100%; max-width: 760px; height: auto; opacity: 0.75; }
+.cx-scene-poster span { position: absolute; top: 12px; left: 12px; }
+.cx-library-groups > .cx-note { align-self: center; }
+.cx-card-title .cx-entity-chip { white-space: nowrap; flex-shrink: 0; }

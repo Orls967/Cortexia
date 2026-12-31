@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { Link, useParams } from 'react-router-dom';
 import { VisualLibrary } from '../../components/media/VisualLibrary';
 import { EntityRef } from '../../components/ui/EntityRef';
@@ -103,7 +104,7 @@ export function SystemsPage() {
             </div>
           </div>
 
-          <Suspense fallback={<div className="cx-banner">Loading Studio A System Highlights…</div>}>
+          <Suspense fallback={<ScenePoster id="ASSET-BRAIN-WHOLE" />}>
             <StudioABrain highlightIds={active.coreStructureIds} height={430} compact />
           </Suspense>
         </div>

@@ -61,10 +61,13 @@ const SUB_RAILS: Record<string, { label: string; to: string; tag: string }[]> = 
     { label: 'Dataset Catalog', to: '/knowledge/datasets', tag: 'DSET-*' },
     { label: 'Validation Reports', to: '/knowledge/validation', tag: 'VAL-*' },
     { label: 'Scientific References', to: '/knowledge/references', tag: 'REF-*' },
+    { label: 'Glossary', to: '/knowledge/glossary', tag: 'A–Z' },
   ],
   research: [
     { label: 'Runs & Comparisons', to: '/research', tag: 'RUN-*' },
     { label: 'Research Notebooks', to: '/research/notebook', tag: 'NB' },
+    { label: 'Ready-made Examples', to: '/research/examples', tag: 'EXP' },
+    { label: 'Report, Slides, Poster', to: '/research/publish', tag: 'PUB' },
   ],
 };
 

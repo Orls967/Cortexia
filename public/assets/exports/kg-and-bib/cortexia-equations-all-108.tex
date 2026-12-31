@@ -325,7 +325,7 @@ $y_{k}$: Postsynaptic membrane potential [mV]; $A$: Max EPSP/IPSP amplitude [mV]
 \subsection*{Jansen-Rit Population Firing-Rate Sigmoid (EQ-056)}
 Converts net somatic membrane depolarization into mean population spike rate.
 \[ \mathrm{Sigm}(v) = \frac{2e_0}{1 + \exp[r(v_0 - v)]} \]
-$\text{2e\_0}$: Maximum firing rate (5 Hz) [Hz]; $v_{0}$: PSP at half-max rate (6 mV) [mV]; $r$: Steepness (0.56 mV\^{}-1) [1/mV].
+$2e_0$: Maximum firing rate (5 Hz) [Hz]; $v_{0}$: PSP at half-max rate (6 mV) [mV]; $r$: Steepness (0.56 mV\^{}-1) [1/mV].
 
 \subsection*{Jansen-Rit Pyramidal EEG Dipole Proxy Signal (EQ-057)}
 Net pyramidal apical-soma transmembrane potential proxy proportional to local EEG/VEP.
@@ -383,7 +383,7 @@ $\theta_{M}$: Modification threshold [Hz\^{}2]; $\tau_{\theta}$: Threshold slidi
 \subsection*{Bi \& Poo Pair-Based STDP Exponential Timing Window (EQ-069)}
 Causal pre-before-post spiking induces exponential LTP; anti-causal post-before-pre induces LTD.
 \[ \Delta w(\Delta t) = \begin{cases} +A_+(w)\exp(-\Delta t/\tau_+), & \Delta t = t_{\mathrm{post}} - t_{\mathrm{pre}} > 0 \\ -A_-(w)\exp(+\Delta t/\tau_-), & \Delta t < 0 \end{cases} \]
-$\Delta_{t}$: Post minus pre spike time [ms]; $\tau_{+}$: LTP time constant (16.8 ms) [ms]; $\tau_{-}$: LTD time constant (33.7 ms) [ms].
+$\Delta t$: Post minus pre spike time [ms]; $\tau_{+}$: LTP time constant (16.8 ms) [ms]; $\tau_{-}$: LTD time constant (33.7 ms) [ms].
 
 \subsection*{Online Local Eligibility Trace ODEs for Pair STDP (EQ-070)}
 Local synaptic traces enabling O(1) event-driven STDP weight updates without storing spike histories.
@@ -450,7 +450,7 @@ $\sigma_{\mathrm{st}}$: Total shortest paths from s to t [dimensionless]; $\sigm
 \subsection*{Newman-Girvan Network Modularity Q (EQ-085)}
 Measures segregation of a brain network into densely intra-connected modules relative to a null model.
 \[ Q = \frac{1}{2m}\sum_{i,j}\left[W_{ij} - \gamma_{\mathrm{res}}\frac{s_i s_j}{2m}\right]\delta(c_i, c_j) \]
-$Q$: Modularity quality index [dimensionless]; $c_{i}$: Community assignment of node i [dimensionless]; $\text{2m}$: Total edge weight [dimensionless].
+$Q$: Modularity quality index [dimensionless]; $c_{i}$: Community assignment of node i [dimensionless]; $2m$: Total edge weight [dimensionless].
 
 \subsection*{Humphries-Gurney Small-Worldness Index (sigma\_SW) (EQ-086)}
 Ratio of normalized clustering to normalized path length benchmarked against degree-preserving random graphs.

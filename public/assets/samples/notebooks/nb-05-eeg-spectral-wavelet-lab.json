@@ -9,8 +9,8 @@
    "linkedRunIds": [],
    "linkedEntityIds": [
     "MODEL-018",
-    "ANALYTIC-WELCH-PSD",
-    "ANALYTIC-MORLET-TF",
+    "ANALYTIC-004",
+    "ANALYTIC-006",
     "DSET-015"
    ],
    "content": "# Worksheet: rhythm in an EEG signal\n\n**Question.** At which frequency does the signal repeat?\n\n1. Open `/analytics/import` and choose an EEG example.\n2. Look at the power spectrum and find the highest peak.\n3. Compare the peak with eyes open and eyes closed.\n4. Run `/lab/MODEL-018` and look for the same peak in the simulated EEG.\n\n| Signal | Peak (Hz) | Band |\n|---|---|---|\n| Example, eyes closed | | |\n| Example, eyes open | | |\n| Model, C = 135 | 10.74 | alpha |\n\nThe share of power between 8 and 12 Hz is 0.8889 with C = 135 and 0.1794 with C = 68.",

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { useNavigate, useParams } from 'react-router-dom';
 import { ModelOutputViews } from '../../components/charts/ModelOutputViews';
 import { formatNum } from '../../components/charts/palette';
@@ -217,7 +218,7 @@ export function DigitalTwinPage() {
             </button>
           </div>
           {twin.id === 'EXP-042' && (
-            <Suspense fallback={<div className="cx-banner">Loading 3D Connectome Oscillations…</div>}>
+            <Suspense fallback={<ScenePoster id="ASSET-NET-CONNECTOME-68" />}>
               <StudioDNetwork mode="connectome68" nodeActivity={nodeActivity} height={360} />
             </Suspense>
           )}

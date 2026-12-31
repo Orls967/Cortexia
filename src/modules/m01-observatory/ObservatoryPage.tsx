@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { GUIDED_PATH } from '../../data/learningPath';
 import { Link } from 'react-router-dom';
 import { EntityRef } from '../../components/ui/EntityRef';
@@ -213,7 +214,7 @@ export function ObservatoryPage() {
             </button>
           </div>
           {show3D ? (
-            <Suspense fallback={<div className="cx-banner">Loading 3D Brain Studio…</div>}>
+            <Suspense fallback={<ScenePoster id="ASSET-BRAIN-WHOLE" />}>
               <StudioABrain height={590} compact />
             </Suspense>
           ) : (

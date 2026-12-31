@@ -17,7 +17,7 @@ await withKernels(async (K) => {
 
   const hh = [['Control', record('RUN-HH-CONTROL', 'MODEL-001', 'step10')], ['Sodium channels blocked by 80 % (TTX)', record('RUN-HH-TTX', 'MODEL-001', 'step10', { params: { g_Na_max: 24 } })], ['Potassium channels blocked by 75 % (TEA)', record('RUN-HH-TEA', 'MODEL-001', 'step10', { params: { g_K_max: 9 } })]];
   const hhCols = [['spikeCount', 'Spikes'], ['firingRateHz', 'Rate (Hz)'], ['peakVoltageMv', 'Peak (mV)'], ['minVoltageMv', 'Lowest voltage (mV)']];
-  bundle('samples/bundles/starter-hh-ttx-tea-pharmacology.cortexia.json', hh.map((q) => q[1]), [note('nb-starter-hh-ttx-tea-pharmacology', 'What happens when a channel is blocked?', ['MODEL-001', 'EXP-001', 'MOL-CH-NAV'], hh.map((q) => q[1].runId), `# What happens when a channel is blocked?\n\nThree runs of the same membrane with the same current (10 µA/cm²). Only one conductance changes.\n\n${table(hh, hhCols)}\n\n**Read it like this**\n\n- Without enough sodium channels the membrane cannot fire.\n- With few potassium channels the spikes are higher and follow each other faster, and the voltage falls less deeply after each one.\n\n**Try next:** press Reproduce on a run, change the block, and find the smallest sodium conductance that still gives a spike.`)]);
+  bundle('samples/bundles/starter-hh-ttx-tea-pharmacology.cortexia.json', hh.map((q) => q[1]), [note('nb-starter-hh-ttx-tea-pharmacology', 'What happens when a channel is blocked?', ['MODEL-001', 'EXP-001', 'MOL-CH-NAV1-6'], hh.map((q) => q[1].runId), `# What happens when a channel is blocked?\n\nThree runs of the same membrane with the same current (10 µA/cm²). Only one conductance changes.\n\n${table(hh, hhCols)}\n\n**Read it like this**\n\n- Without enough sodium channels the membrane cannot fire.\n- With few potassium channels the spikes are higher and follow each other faster, and the voltage falls less deeply after each one.\n\n**Try next:** press Reproduce on a run, change the block, and find the smallest sodium conductance that still gives a spike.`)]);
 
   const izh = ['RS', 'IB', 'CH', 'FS', 'LTS'].map((p) => [M('MODEL-009').presets.find((q) => q.id === p).name ?? M('MODEL-009').presets.find((q) => q.id === p).label, record(`RUN-IZH-${p}`, 'MODEL-009', p)]);
   const izhCols = [['spikeCount', 'Spikes'], ['firingRateHz', 'Rate (Hz)'], ['cvIsi', 'CV of intervals'], ['adaptationRatio', 'Last interval ÷ first interval']];
@@ -82,7 +82,7 @@ for (const [th, c] of [['dark', NIGHT], ['light', INK]]) {
 }
 const FM = ['# {{TITLE}}', '**{{AUTHOR}}**, {{DATE}}'], SECT = (code) => `## Question
 
-Write one sentence: what did you want to find out?
+{{QUESTION}}
 
 ## Model and settings
 
@@ -94,7 +94,7 @@ Write one sentence: what did you want to find out?
 ${code}
 ## What the numbers mean
 
-Explain the result in your own words. Mention the units.
+{{CONCLUSION}}
 
 ## Limits
 
@@ -127,7 +127,7 @@ State the question, the model, the main number and what it means. Use at most 15
 \end{abstract}
 
 \section{Introduction}
-What did you want to find out, and why?
+{{QUESTION}}
 
 \section{Methods}
 The simulation was run with Cortexia (\url{{{LINK}}}).
@@ -138,6 +138,7 @@ The simulation was run with Cortexia (\url{{{LINK}}}).
 % \begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figure.pdf}\caption{Activity over time.}\end{figure}
 
 \section{Discussion}
+{{CONCLUSION}}
 {{NOTES}}
 Name one thing that the model leaves out. The result is for teaching and research, not for medical use.
 
@@ -161,7 +162,7 @@ put('templates/publication/slides-beamer-cortexia.tex', String.raw`\documentclas
 \begin{document}
 \frame{\titlepage}
 \begin{frame}{Question}
-  What did you want to find out? Write one sentence.
+  {{QUESTION}}
 \end{frame}
 \begin{frame}{Model and settings}
   \footnotesize
@@ -174,7 +175,7 @@ put('templates/publication/slides-beamer-cortexia.tex', String.raw`\documentclas
 \end{frame}
 \begin{frame}{What it means}
   \begin{itemize}
-    \item The main number, in words.
+    \item {{CONCLUSION}}
     \item What the model leaves out.
     \item What you would try next.
   \end{itemize}
@@ -185,7 +186,7 @@ put('templates/publication/slides-beamer-cortexia.tex', String.raw`\documentclas
 \end{frame}
 \end{document}
 `);
-put('templates/publication/slides-marp-reveal-deck.md', `---\nmarp: true\npaginate: true\nbackgroundColor: "#0a0e17"\ncolor: "#f1f5f9"\nstyle: |\n  h1, h2 { color: #38bdf8; }\n  table { font-size: 0.7em; background: transparent; }\n  th, td { background: #0f172a; border-color: #334155; }\n---\n\n# {{TITLE}}\n\n{{AUTHOR}}, {{DATE}}\n\n---\n\n## Question\n\nWhat did you want to find out? Write one sentence.\n\n---\n\n## Model and settings\n\n{{SETUP}}\n\n---\n\n## Result\n\n{{RESULTS}}\n\n---\n\n## What it means\n\n- The main number, in words.\n- What the model leaves out.\n- What you would try next.\n\n---\n\n## Source\n\n{{REFERENCE}}\n\nSimulated with Cortexia, {{LINK}}. For teaching and research, not for medical use.\n`);
+put('templates/publication/slides-marp-reveal-deck.md', `---\nmarp: true\npaginate: true\nbackgroundColor: "#0a0e17"\ncolor: "#f1f5f9"\nstyle: |\n  h1, h2 { color: #38bdf8; }\n  table { font-size: 0.7em; background: transparent; }\n  th, td { background: #0f172a; border-color: #334155; }\n---\n\n# {{TITLE}}\n\n{{AUTHOR}}, {{DATE}}\n\n---\n\n## Question\n\n{{QUESTION}}\n\n---\n\n## Model and settings\n\n{{SETUP}}\n\n---\n\n## Result\n\n{{RESULTS}}\n\n---\n\n## What it means\n\n- {{CONCLUSION}}\n- What the model leaves out.\n- What you would try next.\n\n---\n\n## Source\n\n{{REFERENCE}}\n\nSimulated with Cortexia, {{LINK}}. For teaching and research, not for medical use.\n`);
 put('templates/publication/slides-cortexia-theme.css', `:root { color-scheme: dark; }\n* { box-sizing: border-box; }\nhtml { scroll-snap-type: y mandatory; }\nbody { margin: 0; font: 26px/1.5 Inter, system-ui, sans-serif; background: #0a0e17; color: #f1f5f9; }\n.slide { min-height: 100vh; padding: 6vh 8vw; display: flex; flex-direction: column; justify-content: center; scroll-snap-align: start; border-bottom: 1px solid #1e293b; }\nh1 { font-size: 2.2em; line-height: 1.15; margin: 0 0 0.4em; color: #38bdf8; }\nh2 { font-size: 1.5em; margin: 0 0 0.6em; color: #38bdf8; }\ntable { border-collapse: collapse; font-size: 0.75em; }\nth, td { text-align: left; padding: 0.35em 0.9em; border-bottom: 1px solid #334155; }\nth { color: #94a3b8; font-weight: 600; }\nfigure { margin: 0; } figure svg { width: 100%; height: auto; max-height: 60vh; }\n.small { font-size: 0.7em; color: #cbd5e1; }\n@media print { .slide { min-height: 0; height: 100vh; break-after: page; } @page { size: 1280px 720px; margin: 0; } }\n`);
-put('templates/publication/slides-standalone-lecture.html', `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{{TITLE}}</title>\n<link rel="stylesheet" href="slides-cortexia-theme.css">\n</head>\n<body>\n<section class="slide"><h1>{{TITLE}}</h1><p>{{AUTHOR}}, {{DATE}}</p></section>\n<section class="slide"><h2>Question</h2><p>What did you want to find out? Write one sentence.</p></section>\n<section class="slide"><h2>Model and settings</h2>{{SETUP}}</section>\n<section class="slide"><h2>Result</h2>{{RESULTS}}<figure>{{FIGURE}}</figure></section>\n<section class="slide"><h2>What it means</h2><ul><li>The main number, in words.</li><li>What the model leaves out.</li><li>What you would try next.</li></ul></section>\n<section class="slide"><h2>Source</h2><p>{{REFERENCE}}</p><p class="small">Simulated with Cortexia, {{LINK}}. For teaching and research, not for medical use.</p></section>\n<script>\naddEventListener('keydown', (e) => { const d = { ArrowRight: 1, PageDown: 1, ' ': 1, ArrowLeft: -1, PageUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const s = [...document.querySelectorAll('.slide')], i = s.findIndex((x) => x.getBoundingClientRect().top > -innerHeight / 2); s[Math.max(0, Math.min(s.length - 1, i + d))].scrollIntoView(); });\n</script>\n</body>\n</html>\n`);
+put('templates/publication/slides-standalone-lecture.html', `<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<title>{{TITLE}}</title>\n<link rel="stylesheet" href="slides-cortexia-theme.css">\n</head>\n<body>\n<section class="slide"><h1>{{TITLE}}</h1><p>{{AUTHOR}}, {{DATE}}</p></section>\n<section class="slide"><h2>Question</h2><p>{{QUESTION}}</p></section>\n<section class="slide"><h2>Model and settings</h2>{{SETUP}}</section>\n<section class="slide"><h2>Result</h2>{{RESULTS}}<figure>{{FIGURE}}</figure></section>\n<section class="slide"><h2>What it means</h2><ul><li>{{CONCLUSION}}</li><li>What the model leaves out.</li><li>What you would try next.</li></ul></section>\n<section class="slide"><h2>Source</h2><p>{{REFERENCE}}</p><p class="small">Simulated with Cortexia, {{LINK}}. For teaching and research, not for medical use.</p></section>\n<script>\naddEventListener('keydown', (e) => { const d = { ArrowRight: 1, PageDown: 1, ' ': 1, ArrowLeft: -1, PageUp: -1 }[e.key]; if (!d) return; e.preventDefault(); const s = [...document.querySelectorAll('.slide')], i = s.findIndex((x) => x.getBoundingClientRect().top > -innerHeight / 2); s[Math.max(0, Math.min(s.length - 1, i + d))].scrollIntoView(); });\n</script>\n</body>\n</html>\n`);
 console.log('research files done');

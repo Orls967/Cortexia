@@ -4,7 +4,7 @@
 
 ## Question
 
-Write one sentence: what did you want to find out?
+{{QUESTION}}
 
 ## Model and settings
 
@@ -16,7 +16,7 @@ Write one sentence: what did you want to find out?
 
 ## What the numbers mean
 
-Explain the result in your own words. Mention the units.
+{{CONCLUSION}}
 
 ## Limits
 

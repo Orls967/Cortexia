@@ -1,13 +1,18 @@
-import { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { lazy, Suspense, useState } from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
 import { TraceCanvasPlot } from '../../components/charts/TraceCanvasPlot';
 import { formatNum } from '../../components/charts/palette';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { ProvenanceBadge } from '../../components/ui/ProvenanceBadge';
 import { useLabStore } from '../../stores/labStore';
 import { getCachedRunOutput, useResearchStore } from '../../stores/researchStore';
+import { StarterPanel } from './StarterPanel';
 
-export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' }) {
+// The models behind the templates are only needed on this tab.
+const PublishPanel = lazy(() => import('./PublishPanel').then((m) => ({ default: m.PublishPanel })));
+const TABS = [['runs', '/research', 'Runs'], ['notebook', '/research/notebook', 'Notebooks'], ['examples', '/research/examples', 'Start from an example'], ['publish', '/research/publish', 'Report, slides or poster']] as const;
+
+export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' | 'examples' | 'publish' }) {
   const runs = useResearchStore((s) => s.runs);
   const compareRunIds = useResearchStore((s) => s.compareRunIds);
   const notebooks = useResearchStore((s) => s.notebooks);
@@ -28,7 +33,8 @@ export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' }) {
   const [newTitle, setNewTitle] = useState('');
   const [importMsg, setImportMsg] = useState<string | null>(null);
 
-  const activeNb = notebooks.find((n) => n.id === activeNotebookId) ?? notebooks[0];
+  const { notebookId } = useParams();
+  const activeNb = notebooks.find((n) => n.id === notebookId) ?? notebooks.find((n) => n.id === activeNotebookId) ?? notebooks[0];
   const comparedRuns = runs.filter((r) => compareRunIds.includes(r.runId));
 
   const downloadBundle = () => {
@@ -66,7 +72,7 @@ export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' }) {
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
         <div>
           <span className="cx-badge tabular" style={{ color: 'var(--accent-ice-blue)' }}>ENV-05 · RESEARCH & REPRODUCIBILITY WORKSPACE</span>
-          <h1 style={{ margin: '4px 0 2px', fontSize: 20 }}>Experiment History, Multi-Run Comparison, Notebooks & Reproducible Manifests</h1>
+          <h1 style={{ margin: '4px 0 2px', fontSize: 20 }}>Experiment history, comparison and notebooks</h1>
         </div>
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
           <button type="button" className="cx-btn cx-btn-primary" onClick={downloadBundle}>
@@ -97,20 +103,19 @@ export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' }) {
 
       {importMsg && <div className="cx-banner cx-banner-cyan">{importMsg}</div>}
 
-      <div style={{ display: 'flex', gap: 6 }}>
-        <button type="button" className={`cx-btn${tab === 'runs' ? ' cx-btn-primary' : ''}`} onClick={() => navigate('/research')}>
-          Experiment Runs & Comparison ({runs.length})
-        </button>
-        <button type="button" className={`cx-btn${tab === 'notebook' ? ' cx-btn-primary' : ''}`} onClick={() => navigate('/research/notebook')}>
-          Research Notebooks ({notebooks.length})
-        </button>
-      </div>
+      <nav className="cx-library-groups" aria-label="Research workspace">
+        {TABS.map(([id, to, name]) => <button key={id} type="button" aria-pressed={tab === id} className={`cx-btn${tab === id ? ' cx-btn-primary' : ''}`} onClick={() => navigate(to)}>{name}{id === 'runs' ? ` (${runs.length})` : id === 'notebook' ? ` (${notebooks.length})` : ''}</button>)}
+      </nav>
+
+      {tab === 'examples' && <StarterPanel />}
+      {tab === 'publish' && <Suspense fallback={<div className="cx-banner">Loading…</div>}><PublishPanel /></Suspense>}
 
       {tab === 'runs' && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           {runs.length === 0 ? (
             <div className="cx-banner cx-banner-cyan">
-              No experiment runs recorded yet in this session. Execute any model in the Computational Neuroscience Lab to capture deterministic manifests, seeds, and metrics automatically.
+              No runs yet. Run a model in the Lab and it appears here with its settings and results, or{' '}
+              <button type="button" className="cx-btn cx-btn-sm" onClick={() => navigate('/research/examples')}>start from an example</button>
             </div>
           ) : (
             <div className="cx-card" style={{ overflowX: 'auto' }}>
@@ -207,7 +212,7 @@ export function ResearchPage({ tab = 'runs' }: { tab?: 'runs' | 'notebook' }) {
                 type="button"
                 className={`cx-btn${nb.id === activeNb.id ? ' cx-btn-primary' : ''}`}
                 style={{ justifyContent: 'space-between' }}
-                onClick={() => setActiveNotebook(nb.id)}
+                onClick={() => { setActiveNotebook(nb.id); if (notebookId) navigate('/research/notebook'); }}
               >
                 <span>{nb.title}</span>
                 <span className="tabular" style={{ fontSize: 10 }}>{nb.updatedAt.slice(0, 10)}</span>

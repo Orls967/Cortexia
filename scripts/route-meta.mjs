@@ -31,8 +31,11 @@ export const PAGES = [
   ['knowledge/datasets', 'Datasets', '22 public and synthetic datasets with source, licence and a preview.', S + 'og-knowledge-datasets.png'],
   ['knowledge/validation', 'Validation cases', '19 cases that compare the simulators with known results.', S + 'og-knowledge-validation.png'],
   ['knowledge/references', 'References', '82 publications behind the content, with links to the explanations that cite them.', S + 'og-knowledge-references.png'],
+  ['knowledge/glossary', 'Glossary', 'Short definitions of the words that Cortexia uses.', M + 'og-mod12-knowledge.png'],
   ['research', 'Research workspace', 'Keep your runs, compare them and export a file that reproduces them.', S + 'og-research-workspace.png'],
   ['research/notebook', 'Research notebooks', 'Write a hypothesis, attach parameters and results, and export the notebook.', S + 'og-research-notebooks.png'],
+  ['research/examples', 'Ready-made experiments', 'Finished runs with notes and worksheets that open in your own workspace.', S + 'og-research-workspace.png'],
+  ['research/publish', 'Report, slides or poster', 'Turn a simulation into a report, slides, a poster or a journal figure.', S + 'og-research-workspace.png'],
   ['learn', 'Learn neuroscience', 'Lessons, flashcards, quizzes and worksheets on every module.', M + 'og-research.png'],
   ['about', 'About CORTEXIA', 'What the platform contains, how it was checked, how to cite it, and files to download.', M + 'og-cortexia-home.webp'],
 ];

@@ -56,7 +56,8 @@ This file is the resume point and execution audit log for Phase 1 implementation
 | CP-33 | Phase 8: mechanisms, experiments, solver, model and parameter pictures from the kernels; 12 calculators; physiology page with rhythms, sounds and EEG layouts; Lab guide, experiment shelf, setup import, replay and comparison; Digital Twin figures | DONE | `gen-mechanisms`, `gen-experiments`, `gen-numerics`, `gen-lab-cards`, `gen-eeg`, `gen-widgets`, `gen-twin-pipelines`. New stimuli in the kernel: chirp, burst-train, poisson. Fixed: a direct link to `/lab/MODEL-xxx` ran the wrong model; action potential stages pointed to the wrong mechanisms. |
 | CP-34 | Phase 9: 17 system pathways in 2D, 3D and as ring diagrams; regions behind 11 mental functions; 11 classic tasks with trial lists and a player on the Cognition page | DONE | `gen-circuits.mjs systems`, `gen-circuits.mjs cognition`, `gen-systems.mjs`. Typical task results are synthetic and labelled so. |
 | CP-35 | Phase 10: Analytics | DONE | 26 method pictures, steps and limit cards from the kernels; importer for signals, spikes, matrices, tables, BIDS, SWC and setups; 16 devices in 3D; channel comparison |
-| CP-36 | Phases 11–14: mount assets page by page, final QA | OPEN | audit must report 0 files without a consumer |
+| CP-36 | Phase 11: Knowledge and Research | DONE | typeset equations, graph views, dataset previews, validation evidence, glossary; examples and publishing (reports, slides, posters, figures) from a run |
+| CP-37 | Phases 12–14: Learn, About, final QA | OPEN | audit must report 0 files without a consumer |
 
 ---
 
@@ -84,7 +85,7 @@ This file is the resume point and execution audit log for Phase 1 implementation
 
 ---
 
-## Resume point for CP-36 (asset integration, Phase 11)
+## Resume point for CP-37 (asset integration, Phase 12)
 
 Phases 0–10 are committed. For every next phase: open a contact sheet of the folders first, because many files hold a template instead of real content; rebuild those from the kernels, registries or 3D files at the same paths, then mount them.
 

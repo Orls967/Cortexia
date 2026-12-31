@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { Link, useParams } from 'react-router-dom';
 import { CurvePlot } from '../../components/charts/CurvePlot';
 import { EntityRef } from '../../components/ui/EntityRef';
@@ -53,7 +54,7 @@ export function SynapticPage() {
         </div>
       </div>
 
-      <Suspense fallback={<div className="cx-banner">Loading Studio C Synaptic Scene…</div>}>
+      <Suspense fallback={<ScenePoster id="ASSET-CHEMICAL-SYNAPSE-3D" />}>
         <StudioCSynaptic initialMode="chemical" height={410} />
       </Suspense>
 

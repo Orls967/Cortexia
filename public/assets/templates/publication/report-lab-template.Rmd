@@ -7,7 +7,7 @@ output: html_document
 
 ## Question
 
-Write one sentence: what did you want to find out?
+{{QUESTION}}
 
 ## Model and settings
 
@@ -26,7 +26,7 @@ for (name in names(run)[-1]) plot(run[[1]], run[[name]], type = "l", xlab = name
 
 ## What the numbers mean
 
-Explain the result in your own words. Mention the units.
+{{CONCLUSION}}
 
 ## Limits
 

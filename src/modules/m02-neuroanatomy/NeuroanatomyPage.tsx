@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { Link, useParams } from 'react-router-dom';
 import { AssetImage } from '../../components/media/AssetImage';
 import { EntityMedia } from '../../components/media/EntityMedia';
@@ -118,7 +119,7 @@ export function NeuroanatomyPage() {
 
         {/* Center Studio A + Selected Structure Metadata */}
         <div style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-          <Suspense fallback={<div className="cx-banner">Loading Whole Brain Studio A…</div>}>
+          <Suspense fallback={<ScenePoster id="ASSET-BRAIN-WHOLE" />}>
             <StudioABrain height={430} />
           </Suspense>
 

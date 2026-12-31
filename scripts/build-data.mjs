@@ -1,9 +1,10 @@
 // Builds the static runtime data bundle (public/data/) from the authoritative Phase 0 registries.
 // The registries stay the single source of truth; nothing here invents scientific content.
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
+import { readFileSync, readdirSync, writeFileSync, mkdirSync, rmSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildAssetIndex, loadAltText } from './asset-index.mjs';
+import { readGlossary } from './glossary.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const reg = (p) => JSON.parse(readFileSync(join(root, 'registries', p), 'utf8'));
@@ -12,6 +13,10 @@ rmSync(out, { recursive: true, force: true });
 mkdirSync(join(out, 'expl'), { recursive: true });
 mkdirSync(join(out, 'reg'), { recursive: true });
 const write = (p, data) => writeFileSync(join(out, p), JSON.stringify(data));
+
+const glossary = readGlossary(root), glossaryCards = readdirSync(join(root, 'public/assets/cards/glossary')).sort();
+if (glossary.length !== glossaryCards.length) throw new Error(`${glossary.length} glossary terms but ${glossaryCards.length} cards. Run node scripts/assets/gen-library.mjs`);
+write('glossary.json', glossary.map((g, i) => ({ ...g, card: `cards/glossary/${glossaryCards[i]}` })));
 
 const registries = {
   anatomy: reg('anatomical-entities/anatomical-entities.json').items,

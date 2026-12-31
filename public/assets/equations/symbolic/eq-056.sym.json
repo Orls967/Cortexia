@@ -14,7 +14,7 @@
  "variables": [
   {
    "symbol": "2e_0",
-   "latex": "\\text{2e\\_0}",
+   "latex": "2e_0",
    "meaning": "Maximum firing rate (5 Hz)",
    "unit": "Hz"
   },

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { useParams } from 'react-router-dom';
 import { EntityRef } from '../../components/ui/EntityRef';
 import { MathFormula } from '../../components/ui/MathFormula';
@@ -189,7 +190,7 @@ export function MolecularPage() {
       {tab === 'transmitters' && <TransmitterPanel systems={NT_SYSTEMS} />}
 
       {tab === 'studio' && (
-        <Suspense fallback={<div className="cx-banner">Loading Studio C…</div>}>
+        <Suspense fallback={<ScenePoster id="ASSET-ION-CHANNELS-GATING-3D" />}>
           <StudioCSynaptic initialMode="channels" height={450} />
         </Suspense>
       )}

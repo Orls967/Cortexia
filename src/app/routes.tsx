@@ -64,10 +64,13 @@ export function AppRoutes() {
             <Route path="/knowledge/datasets/:datasetId" element={<KnowledgePage section="datasets" />} />
             <Route path="/knowledge/validation" element={<KnowledgePage section="validation" />} />
             <Route path="/knowledge/references" element={<KnowledgePage section="references" />} />
+            <Route path="/knowledge/glossary" element={<KnowledgePage section="glossary" />} />
             <Route path="/knowledge/:entityId" element={<KnowledgePage section="entity" />} />
 
             <Route path="/research" element={<ResearchPage tab="runs" />} />
             <Route path="/research/notebook" element={<ResearchPage tab="notebook" />} />
+            <Route path="/research/examples" element={<ResearchPage tab="examples" />} />
+            <Route path="/research/publish" element={<ResearchPage tab="publish" />} />
             <Route path="/research/notebook/:notebookId" element={<ResearchPage tab="notebook" />} />
 
             <Route path="*" element={<NotFoundPage />} />

@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { Link, useParams } from 'react-router-dom';
 import { HeatmapCanvas } from '../../components/charts/HeatmapCanvas';
 import { EntityRef } from '../../components/ui/EntityRef';
@@ -96,7 +97,7 @@ export function ConnectomicsPage() {
       </div>
 
       <div className="cx-grid-2">
-        <Suspense fallback={<div className="cx-banner">Loading Studio D Network…</div>}>
+        <Suspense fallback={<ScenePoster id="ASSET-NET-CONNECTOME-68" />}>
           <StudioDNetwork mode="connectome68" externalGraph={layer === 'dk68' ? null : activeGraph} height={380} dashed={info.dashed ?? false} />
         </Suspense>
         {matrix && (

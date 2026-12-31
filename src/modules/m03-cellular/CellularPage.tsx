@@ -1,4 +1,5 @@
 import { lazy, Suspense, useEffect, useMemo, useState } from 'react';
+import { ScenePoster } from '../../components/media/ScenePoster';
 import { Link, useParams } from 'react-router-dom';
 import { EntityMedia } from '../../components/media/EntityMedia';
 import { VisualLibrary } from '../../components/media/VisualLibrary';
@@ -114,7 +115,7 @@ export function CellularPage() {
             <button type="button" aria-pressed={mode === 'cell'} className={`cx-btn cx-btn-sm${mode === 'cell' ? ' cx-btn-primary' : ''}`} onClick={() => setView('cell')}>Whole cell</button>
           </div>
           {mode === 'cell' ? (active && <WholeCell key={active.id} id={active.id} name={active.canonicalName} height={400} />) : (
-            <Suspense fallback={<div className="cx-banner">Loading Cellular Studio B…</div>}>
+            <Suspense fallback={<ScenePoster id="ASSET-NEURON-PYRAMIDAL-3D" />}>
               {studioCell !== activeId && active && <p className="cx-note" style={{ margin: 0 }}>This scene shows a similar cell. Choose “Whole cell” for the shape of the {active.canonicalName}.</p>}
               <StudioBCellular cellId={studioCell} onSelectCell={(id) => setChosenId(id)} height={400} />
             </Suspense>

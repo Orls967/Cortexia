@@ -17,7 +17,7 @@ style: |
 
 ## Question
 
-What did you want to find out? Write one sentence.
+{{QUESTION}}
 
 ---
 
@@ -35,7 +35,7 @@ What did you want to find out? Write one sentence.
 
 ## What it means
 
-- The main number, in words.
+- {{CONCLUSION}}
 - What the model leaves out.
 - What you would try next.
 

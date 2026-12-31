@@ -27,8 +27,11 @@
   <url><loc>https://orls967.github.io/Cortexia/knowledge/datasets</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/knowledge/validation</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/knowledge/references</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/knowledge/glossary</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/research</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/research/notebook</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/research/examples</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://orls967.github.io/Cortexia/research/publish</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/learn</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://orls967.github.io/Cortexia/about</loc><changefreq>monthly</changefreq></url>
 </urlset>

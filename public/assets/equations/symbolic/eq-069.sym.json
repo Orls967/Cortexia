@@ -14,7 +14,7 @@
  "variables": [
   {
    "symbol": "Delta_t",
-   "latex": "\\Delta_{t}",
+   "latex": "\\Delta t",
    "meaning": "Post minus pre spike time",
    "unit": "ms"
   },

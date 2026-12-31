@@ -11,7 +11,7 @@ jupyter: python3
 
 ## Question
 
-Write one sentence: what did you want to find out?
+{{QUESTION}}
 
 ## Model and settings
 
@@ -36,7 +36,7 @@ plt.tight_layout()
 
 ## What the numbers mean
 
-Explain the result in your own words. Mention the units.
+{{CONCLUSION}}
 
 ## Limits
 
