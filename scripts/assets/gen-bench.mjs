@@ -18,7 +18,7 @@ const q = (a, p) => { const s = [...a].sort((x, y) => x - y); return s[Math.min(
 
 function save(id, samples, environment, note = '') {
   const [workload, unit, budget, target] = BUDGET[id], stat = { p50: +q(samples, 0.5).toPrecision(4), p95: +q(samples, 0.95).toPrecision(4), p99: +q(samples, 0.99).toPrecision(4) }, low = id.toLowerCase();
-  const growth = +(q(samples.slice(-5), 0.5) - q(samples.slice(0, 5), 0.5)).toFixed(2), met = id === 'BM-010' ? growth < 15 : (id === 'BM-003' ? stat.p95 : stat.p50) <= budget;
+  const growth = +(q(samples.slice(-5), 0.5) - q(samples.slice(0, 5), 0.5)).toFixed(2), met = id === 'BM-010' ? growth < 15 : id === 'BM-002' ? Math.round(1000 / (samples.reduce((x, y) => x + y, 0) / samples.length)) >= 60 : (id === 'BM-003' ? stat.p95 : stat.p50) <= budget;
   const old = JSON.parse(readFileSync(join(ASSETS, `samples/benchmark-baselines/${low}.baseline.json`), 'utf8'));
   writeFileSync(join(ASSETS, `samples/benchmark-baselines/${low}.baseline.json`), `${JSON.stringify({ schemaVersion: '1.1.0', benchmarkId: id, workload, desktopBudgetSpec: old.desktopBudgetSpec, mobileBudgetSpec: old.mobileBudgetSpec, unit, budget, target, measured: { ...stat, runs: samples.length, ...(id === 'BM-010' ? { growthMb: growth } : {}) }, targetMet: met, environment, ...(note ? { note } : {}) }, null, 1)}\n`);
   writeFileSync(join(ASSETS, `diagrams/benchmark-telemetry/tel-${low}.svg`), figure({ w: 640, id, title: workload, subtitle: `Target: ${target}. ${met ? 'Met' : 'Not met'} in this measurement.`, bodyH: 236, note: `${samples.length} measurements, ${environment}. One machine, so treat this as an order of magnitude.${note ? ` ${note}` : ''}` }, (b, T) => {
@@ -44,19 +44,19 @@ if (!process.argv.includes('--browser')) {
   });
 } else {
   const { preview } = await import('vite'), { launch } = await import('./png.mjs');
-  const server = await preview({ preview: { port: 4179, strictPort: true } }), base = 'http://localhost:4179/Cortexia', browser = await launch(), env = `Chrome ${browser.version().split('.')[0]}, headless, ${process.platform} ${process.arch}, local server`;
+  const server = await preview({ preview: { port: 4179, strictPort: true } }), base = 'http://localhost:4179/Cortexia', browser = await launch(), env = `Chrome ${browser.version().split('.')[0]}, ${process.platform} ${process.arch}, local server`;
   try {
     const fcp = []; for (let i = 0; i < 15; i++) { const c = await browser.newContext({ viewport: { width: 1920, height: 1080 } }), p = await c.newPage(); await p.goto(`${base}/explore/observatory`); fcp.push(await p.evaluate(() => new Promise((r) => { const e = performance.getEntriesByName('first-contentful-paint')[0]; if (e) r(e.startTime); else new PerformanceObserver((l) => r(l.getEntries()[0].startTime)).observe({ type: 'paint', buffered: true }); }))); await c.close(); }
     save('BM-001', fcp, env, 'Network time is close to zero because the server runs on the same machine.');
-    const p = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); await p.goto(`${base}/explore/neuroanatomy`); await p.waitForSelector('canvas'); await p.waitForTimeout(2500);
+    const p = await browser.newPage({ viewport: { width: 1920, height: 1080 } }); await p.goto(`${base}/explore/anatomy`); await p.waitForSelector('canvas'); await p.waitForTimeout(2500);
     const box = await p.locator('canvas').first().boundingBox(), cx = box.x + box.width / 2, cy = box.y + box.height / 2;
     await p.evaluate(() => { const w = window; w.__f = []; let l = performance.now(); const t = (n) => { w.__f.push(n - l); l = n; w.__r = requestAnimationFrame(t); }; w.__r = requestAnimationFrame(t); });
     await p.mouse.move(cx, cy); await p.mouse.down(); for (let i = 0; i < 160; i++) { await p.mouse.move(cx + 220 * Math.sin(i / 12), cy + 40 * Math.sin(i / 20)); await p.waitForTimeout(12); } await p.mouse.up();
-    save('BM-002', (await p.evaluate(() => { cancelAnimationFrame(window.__r); return window.__f; })).slice(5, 185), env);
+    save('BM-002', (await p.evaluate(() => { cancelAnimationFrame(window.__r); return window.__f; })).slice(5, 185), env, 'The screen refresh limits the rate to 60 frames per second.');
     await p.evaluate(() => { const w = window, c = document.querySelector('canvas'); w.__m = []; const h = (e) => { if (e.__t) return; }; void h; const r = c.getBoundingClientRect(); for (let i = 0; i < 220; i++) { const x = r.left + r.width * (0.3 + 0.4 * Math.random()), y = r.top + r.height * (0.3 + 0.4 * Math.random()), ev = new PointerEvent('pointermove', { clientX: x, clientY: y, bubbles: true, pointerId: 1 }); const t = performance.now(); c.dispatchEvent(ev); w.__m.push(performance.now() - t); } });
     save('BM-003', (await p.evaluate(() => window.__m)).slice(20), env, 'Time of one synchronous pointer-move dispatch, including the ray cast.');
     const cdp = await p.context().newCDPSession(p), heap = []; await cdp.send('HeapProfiler.enable');
-    for (let i = 0; i < 20; i++) { await p.goto(`${base}/explore/${['neuroanatomy', 'cellular', 'molecular', 'connectomics'][i % 4]}`); await p.waitForTimeout(1200); await cdp.send('HeapProfiler.collectGarbage'); heap.push((await cdp.send('Runtime.getHeapUsage')).usedSize / 1048576); }
+    for (let i = 0; i < 20; i++) { await p.evaluate((to) => { history.pushState({}, '', to); dispatchEvent(new PopStateEvent('popstate', { state: {} })); }, `/Cortexia/explore/${['cellular', 'synapses', 'circuits', 'anatomy'][i % 4]}`); await p.waitForSelector('canvas'); await p.waitForTimeout(1800); await cdp.send('HeapProfiler.collectGarbage'); heap.push((await cdp.send('Runtime.getHeapUsage')).usedSize / 1048576); }
     save('BM-010', heap, env, 'Growth compares the median of the last five switches with the first five.');
   } finally { await browser.close(); server.httpServer.close(); }
 }

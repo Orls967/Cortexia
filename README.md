@@ -1,5 +1,14 @@
 # CORTEXIA
 
+![Screens of CORTEXIA: brain, cells, synapse, network and the Lab](public/assets/presentation/readme-hero-banner-v2-ultrawide.png)
+
+[![Website](public/assets/badges/shields/shield-gh-pages-live.svg)](https://orls967.github.io/Cortexia/)
+![Version](public/assets/badges/shields/shield-version-1-0-0.svg)
+![Models](public/assets/badges/shields/shield-models-28-verified.svg)
+![Validation cases](public/assets/badges/shields/shield-validation-19-19-pass.svg)
+![Explained entries](public/assets/badges/shields/shield-uces-100pct-coverage.svg)
+![Accessibility](public/assets/badges/shields/shield-wcag-2-1-aa.svg)
+
 **Comprehensive Neuroscience & Computational Brain Systems Platform**  
 *Explore the Brain. Decode Its Dynamics. Model Its Intelligence.*
 
@@ -40,7 +49,7 @@ flowchart LR
 |---|---|---|
 | **9 Biological Scales (`L1`–`L9`)** | Molecular → Subcellular → Cellular → Synaptic → Microcircuit → Mesoscopic → Brain Regions → Whole-Brain Networks → Systems & Cognition | [NEUROSCIENCE_SCOPE_AND_SCALES.md](docs/02-scientific-foundation/NEUROSCIENCE_SCOPE_AND_SCALES.md) |
 | **12 Primary Modules (`M01`–`M12`)** | Observatory, Neuroanatomy, Cellular, Molecular, Synaptic Plasticity, Circuits/Connectomics, Neurophysiology, Comp-Neuro Lab, Systems, Cognitive, Signal Analytics, Knowledge Library | [MODULES_OVERVIEW_SPECIFICATION.md](docs/01-product/MODULES_OVERVIEW_SPECIFICATION.md) |
-| **5 Integrated Work Environments** | Explore, Laboratory, Analytics, Knowledge, Research | [PRODUCT_ARCHITECTURE.md](docs/01-product/PRODUCT_ARCHITECTURE.md) |
+| **6 Integrated Work Environments** | Explore, Laboratory, Analytics, Knowledge, Research, Learn | [PRODUCT_ARCHITECTURE.md](docs/01-product/PRODUCT_ARCHITECTURE.md) |
 | **4 3D Visualization Studios** | Whole Brain Studio, Cellular Studio, Synaptic & Molecular Studio, Neural Network Studio | [STUDIO_SPECIFICATIONS.md](docs/09-visualization/STUDIO_SPECIFICATIONS.md) |
 | **Universal Contextual Explanation System (UCES)** | Hover tooltip + Click/Selection Inspector + Dedicated Knowledge Page across all 17+ scientific UI entity classes | [UNIVERSAL_EXPLANATION_SYSTEM.md](docs/09-visualization/UNIVERSAL_EXPLANATION_SYSTEM.md) |
 | **5-Tier Educational Brain Digital Twin** | Anatomically anchored cross-scale experiments with explicit abstraction & validity boundaries | [DIGITAL_TWIN_ARCHITECTURE.md](docs/02-scientific-foundation/DIGITAL_TWIN_ARCHITECTURE.md) |
@@ -93,7 +102,24 @@ Every computational model declares its governing equations, physical units, solv
 
 ---
 
-## 5. Running Automated Phase 0 Audits
+## 5. Development
+
+```bash
+npm ci
+npm run dev          # local server
+npm test             # data build and unit tests
+npm run build        # data, types, bundle and static pages in dist/
+npm run e2e          # browser tests against dist/
+npm run audit:assets # every file in public/assets must be used
+```
+
+The files in `public/assets/` are described in [ASSET_INTEGRATION_PLAN.md](docs/16-project-management/ASSET_INTEGRATION_PLAN.md). Most of them are written by the scripts in `scripts/assets/` from the registries, the simulation kernels and the 3D files; run the matching script again after a change.
+
+![Structure of the app](public/assets/docs-media/engineering/eng-system-architecture-layers.svg)
+
+---
+
+## 6. Running Automated Phase 0 Audits
 
 The Phase 0 audit suite validates Markdown inventory, internal relative links, JSON syntax, all 22 JSON Schemas (against registries and positive/negative fixtures), cross-registry referential integrity, duplicate IDs, model/equation/reference coverage, UCES coverage, and requirements traceability:
 

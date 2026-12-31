@@ -71,6 +71,12 @@ const SUB_RAILS: Record<string, { label: string; to: string; tag: string }[]> = 
     { label: 'Ready-made Examples', to: '/research/examples', tag: 'EXP' },
     { label: 'Report, Slides, Poster', to: '/research/publish', tag: 'PUB' },
   ],
+  about: [
+    { label: 'Overview', to: '/about', tag: 'START' },
+    { label: 'How it works', to: '/about/design', tag: 'DESIGN' },
+    { label: 'Checks', to: '/about/checks', tag: 'QA' },
+    { label: 'Files', to: '/about/files', tag: 'FILES' },
+  ],
   learn: [
     { label: 'All topics', to: '/learn', tag: 'START' },
     ...LEARN_TOPICS.map((t) => ({ label: t.title, to: `/learn/${t.id}`, tag: t.id.startsWith('mod') ? t.id.toUpperCase() : `EXP-${t.id.slice(-3)}` })),
@@ -83,6 +89,7 @@ function currentEnv(pathname: string): keyof typeof SUB_RAILS {
   if (pathname.startsWith('/knowledge')) return 'knowledge';
   if (pathname.startsWith('/research')) return 'research';
   if (pathname.startsWith('/learn')) return 'learn';
+  if (pathname.startsWith('/about')) return 'about';
   return 'explore';
 }
 
@@ -303,12 +310,12 @@ export function AppShell() {
           >
             <AssetIcon path={`icons/ui/ui-rail-${desktopRailCollapsed ? 'expand' : 'collapse'}.svg`} size={14} />
           </button>
-          <div className="cx-rail-section">{env} modules</div>
+          <div className="cx-rail-section">{env === 'about' ? 'About' : env === 'learn' ? 'Topics' : `${env} modules`}</div>
           {railLinks.map((item) => (
             <NavLink
               key={item.to + item.label}
               to={item.to}
-              end={item.to === '/lab' || item.to === '/knowledge' || item.to === '/research' || item.to === '/learn'}
+              end={item.to === '/lab' || item.to === '/knowledge' || item.to === '/research' || item.to === '/learn' || item.to === '/about'}
               className={({ isActive }) => `cx-rail-link${isActive ? ' active' : ''}`}
               onClick={() => setMobileRailOpen(false)}
             >

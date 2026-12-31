@@ -1,13 +1,20 @@
 {
-  "benchmarkId": "BM-010",
-  "workload": "20 Sequential Studio Switches Memory Soak",
-  "desktopBudgetSpec": "Heap \u0394 < 15 MB, 0 GL leak",
-  "mobileBudgetSpec": "Heap \u0394 < 15 MB, 0 crash",
-  "referenceDistributionMs": {
-    "p50": 88.5,
-    "p95": 128.3,
-    "p99": 161.1,
-    "ciFailThresholdMs": 201.4
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-010",
+ "workload": "20 studio switches: JavaScript heap after each switch",
+ "desktopBudgetSpec": "Heap Δ < 15 MB, 0 GL leak",
+ "mobileBudgetSpec": "Heap Δ < 15 MB, 0 crash",
+ "unit": "MB",
+ "budget": null,
+ "target": "Growth below 15 MB",
+ "measured": {
+  "p50": 19.06,
+  "p95": 23.8,
+  "p99": 23.8,
+  "runs": 20,
+  "growthMb": 6.07
+ },
+ "targetMet": true,
+ "environment": "Chrome 159, darwin arm64, local server",
+ "note": "Growth compares the median of the last five switches with the first five."
 }

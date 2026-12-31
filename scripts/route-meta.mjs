@@ -46,6 +46,9 @@ export const PAGES = [
   ['learn', 'Learn neuroscience', 'Lessons, flashcards, quizzes and worksheets on every module.', M + 'og-research.png'],
   ...LEARN.map(([id, title, image]) => [`learn/${id}`, `Learn: ${title}`, `${title}: a lesson with quiz, flashcards and a worksheet.`, M + image]),
   ['about', 'About CORTEXIA', 'What the platform contains, how it was checked, how to cite it, and files to download.', M + 'og-cortexia-home.webp'],
+  ['about/design', 'How CORTEXIA works', 'Structure of the app, the decisions behind it, data formats and how explanations are built.', M + 'og-cortexia-home.webp'],
+  ['about/checks', 'How CORTEXIA was checked', 'Speed, accessibility, requirements and known risks, with measured values.', M + 'og-cortexia-home.webp'],
+  ['about/files', 'Files from CORTEXIA', 'Logos, icons, slide and poster templates, diagrams and data formats to download.', M + 'og-cortexia-home.webp'],
 ];
 
 const ENTITY = {

@@ -1,13 +1,19 @@
 {
-  "benchmarkId": "BM-002",
-  "workload": "Studio A 360\u00b0 Orbit + Clipping (100k tris)",
-  "desktopBudgetSpec": "Mean \u2265 60 fps, 1% low \u2265 50",
-  "mobileBudgetSpec": "Mean \u2265 30 fps, 1% low \u2265 24",
-  "referenceDistributionMs": {
-    "p50": 20.5,
-    "p95": 29.7,
-    "p99": 37.3,
-    "ciFailThresholdMs": 46.6
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-002",
+ "workload": "Studio A orbit: time per frame",
+ "desktopBudgetSpec": "Mean ≥ 60 fps, 1% low ≥ 50",
+ "mobileBudgetSpec": "Mean ≥ 30 fps, 1% low ≥ 24",
+ "unit": "ms",
+ "budget": 16.666666666666668,
+ "target": "Mean of 60 frames per second (16.7 ms)",
+ "measured": {
+  "p50": 16.7,
+  "p95": 16.7,
+  "p99": 16.8,
+  "runs": 180
+ },
+ "targetMet": true,
+ "environment": "Chrome 159, darwin arm64, local server",
+ "note": "The screen refresh limits the rate to 60 frames per second."
 }

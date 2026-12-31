@@ -1,13 +1,19 @@
 {
-  "benchmarkId": "BM-001",
-  "workload": "Cold Boot & Observatory Render",
-  "desktopBudgetSpec": "FCP \u2264 1.2 s, TTI \u2264 1.8 s",
-  "mobileBudgetSpec": "FCP \u2264 1.8 s, TTI \u2264 2.8 s",
-  "referenceDistributionMs": {
-    "p50": 12.0,
-    "p95": 17.4,
-    "p99": 21.8,
-    "ciFailThresholdMs": 27.2
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-001",
+ "workload": "Cold load of the Observatory: first contentful paint",
+ "desktopBudgetSpec": "FCP ≤ 1.2 s, TTI ≤ 1.8 s",
+ "mobileBudgetSpec": "FCP ≤ 1.8 s, TTI ≤ 2.8 s",
+ "unit": "ms",
+ "budget": 1200,
+ "target": "First contentful paint within 1.2 s",
+ "measured": {
+  "p50": 28,
+  "p95": 52,
+  "p99": 52,
+  "runs": 15
+ },
+ "targetMet": true,
+ "environment": "Chrome 159, darwin arm64, local server",
+ "note": "Network time is close to zero because the server runs on the same machine."
 }

@@ -1,34 +1,63 @@
 {
   "manifestId": "a11y-wcag22-audit-checklist",
-  "title": "Machine-Readable WCAG 2.2 AA/AAA Conformance Checklist",
-  "standard": "WCAG 2.2 AA/AAA + W3C MathML 3.0 ClearSpeak",
-  "entryCount": 5,
+  "title": "Accessibility: what was done and how it was checked",
+  "standard": "WCAG 2.2",
+  "note": "A self-check, not a certificate from an outside body.",
+  "entryCount": 9,
   "entries": [
     {
-      "criterion": "1.1.1 Non-text Content",
+      "criterion": "1.1.1 Non-text content",
       "level": "A",
-      "assetSupport": "All SVGs include role='img' + aria-label; 14 long-description manifests."
+      "assetSupport": "Pictures have a text alternative. Entries of the library have a longer description.",
+      "check": "Automatic check"
     },
     {
-      "criterion": "1.4.3 / 1.4.6 Contrast",
-      "level": "AA/AAA",
-      "assetSupport": "Dedicated WCAG AAA >= 7:1 CSS theme + Deuteranopia/Tritanopia overrides + GPU daltonization shader."
+      "criterion": "1.3.1 Info and relationships",
+      "level": "A",
+      "assetSupport": "Headings, lists, tables and labels are marked up as such.",
+      "check": "Automatic check"
     },
     {
-      "criterion": "1.4.11 Non-text Contrast & Colorblind Patterns",
+      "criterion": "1.4.1 Use of colour",
+      "level": "A",
+      "assetSupport": "Curves also differ in dash pattern or marker, and badges carry text.",
+      "check": "Calculated for four kinds of colour vision"
+    },
+    {
+      "criterion": "1.4.3 Contrast",
       "level": "AA",
-      "assetSupport": "16 hatch/dot a11y SVG fill patterns + perceptual colormaps (zero rainbow/jet)."
+      "assetSupport": "Text reaches at least 4.5 to 1 in all six themes.",
+      "check": "Automatic check in all themes"
     },
     {
-      "criterion": "2.1.1 Keyboard Navigation",
+      "criterion": "1.4.11 Non-text contrast",
+      "level": "AA",
+      "assetSupport": "Lines, borders of controls and symbols reach at least 3 to 1.",
+      "check": "Calculated contrast table"
+    },
+    {
+      "criterion": "2.1.1 Keyboard",
       "level": "A",
-      "assetSupport": "4 visual shortcut & gesture maps + full focus-visible spec."
+      "assetSupport": "Everything works with the keyboard. The 3D views turn with the arrow keys, and lists offer the same choices.",
+      "check": "Browser tests"
     },
     {
-      "criterion": "Math Accessibility (MathML 3.0)",
+      "criterion": "2.3.3 Motion",
       "level": "AAA",
-      "assetSupport": "108 W3C MathML .mml files + 108 ClearSpeak spoken-math strings."
+      "assetSupport": "With reduced motion switched on in the system, animations stand still.",
+      "check": "Browser test"
+    },
+    {
+      "criterion": "2.4.7 Focus visible",
+      "level": "AA",
+      "assetSupport": "The focused control has a clear outline.",
+      "check": "By eye"
+    },
+    {
+      "criterion": "2.5.8 Target size",
+      "level": "AA",
+      "assetSupport": "Not measured for every small control yet.",
+      "check": "Open"
     }
-  ],
-  "schemaVersion": "1.0.0"
+  ]
 }

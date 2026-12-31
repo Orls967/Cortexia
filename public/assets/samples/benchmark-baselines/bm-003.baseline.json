@@ -1,13 +1,19 @@
 {
-  "benchmarkId": "BM-003",
-  "workload": "BVH Raycast Hover Pick (110 structures)",
-  "desktopBudgetSpec": "P95 < 1.5 ms / move",
-  "mobileBudgetSpec": "P95 < 3.5 ms / tap",
-  "referenceDistributionMs": {
-    "p50": 29.0,
-    "p95": 42.0,
-    "p99": 52.8,
-    "ciFailThresholdMs": 66.0
-  },
-  "schemaVersion": "1.0.0"
+ "schemaVersion": "1.1.0",
+ "benchmarkId": "BM-003",
+ "workload": "Studio A hover pick: pointer move handling",
+ "desktopBudgetSpec": "P95 < 1.5 ms / move",
+ "mobileBudgetSpec": "P95 < 3.5 ms / tap",
+ "unit": "ms",
+ "budget": 1.5,
+ "target": "95th percentile below 1.5 ms",
+ "measured": {
+  "p50": 0.1,
+  "p95": 0.2,
+  "p99": 0.2,
+  "runs": 200
+ },
+ "targetMet": true,
+ "environment": "Chrome 159, darwin arm64, local server",
+ "note": "Time of one synchronous pointer-move dispatch, including the ray cast."
 }

@@ -11,7 +11,7 @@ import { readGlb } from './raster.mjs';
 import { CELL_COLORS_PRINT, drawing, swc } from './swc-draw.mjs';
 import { DARK, LIGHT as T, SERIES, figure, para, plot, r, text, textWidth } from './svg.mjs';
 
-const { C, box, arrow } = boxes(true), done = [];
+const { C, arrow } = boxes(true), done = [];
 const save = (dir, file, svg) => { const p = join(ASSETS, dir, file); if (!existsSync(p)) throw new Error(`${dir}/${file} does not exist`); writeFileSync(p, svg); done.push(file); };
 const plate = (file, title, subtitle, note, bodyH, body, w = 860) => save('print-light', `plate-${file}-print.svg`, figure({ w, id: 'Print', title, subtitle, note, bodyH, light: true }, body));
 const glb = (p) => readGlb(readFileSync(join(ASSETS, 'models/studio-a', `${p}.glb`))), PAL = ['#fbbf77', '#93c5fd', '#a7e3c4', '#f5a3b5', '#c9b6f2', '#fde68a', '#a5dbe8', '#d6d3d1'];
