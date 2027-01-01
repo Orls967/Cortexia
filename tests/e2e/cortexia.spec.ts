@@ -132,6 +132,8 @@ test.describe('CORTEXIA Full Application E2E, 3D Studios, UCES, Workers & Access
   });
 
   test('checks WCAG 2.1 AA accessibility (axe-core) and mobile responsive layout', async ({ page }) => {
+    // Many pages in one test: CI renders WebGL in software and needs close to a minute.
+    test.setTimeout(180_000);
     for (const r of ['explore/observatory', 'lab/MODEL-001', 'analytics/signals', 'knowledge/ANAT-HIPPOCAMPUS']) {
       await page.goto(r, { waitUntil: 'networkidle' });
       const results = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze();
@@ -141,6 +143,8 @@ test.describe('CORTEXIA Full Application E2E, 3D Studios, UCES, Workers & Access
   });
 
   test('mobile layout: content uses the full width, nothing is clipped, navigation is reachable', async ({ page }) => {
+    // Many pages in one test: CI renders WebGL in software and needs close to a minute.
+    test.setTimeout(180_000);
     const width = 390;
     await page.setViewportSize({ width, height: 844 });
     for (const r of ['explore/observatory', 'explore/anatomy', 'explore/cellular', 'explore/synapses', 'lab/MODEL-001', 'lab/digital-twin', 'analytics/signals', 'analytics/import', 'knowledge/ANAT-HIPPOCAMPUS', 'research']) {
